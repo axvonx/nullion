@@ -22,6 +22,7 @@ A report goes next to the input (`<input>.triage.md`): every guess and what happ
 import datetime
 import importlib.util
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -46,6 +47,14 @@ SECTION_RE = re.compile(r"^## (\S+) · (.+)$")
 GUESS_RE = re.compile(r"^- (.+?) · ×(\d+)$")
 GAME_HEADER = re.compile(r"^# nullion missed guesses \(copied \d{4}-\d{2}-\d{2}\)$")  # src/game/misses.ts
 
+
+
+# Which model judges the pasted guesses: haiku (Claude, the default) or gemini (the pipeline's "gemini" role: Gemini
+# through agy when NULLION_A_BACKEND=agy). Owner, 2026-12-07: Claude usage ran low; bulk judging may run on Gemini
+# after an agreement check against Haiku's verdicts (design/misses/2026-12-07-judge-agreement.md).
+JUDGE = os.environ.get("NULLION_MISSES_JUDGE", "haiku")
+if JUDGE not in ("haiku", "gemini"):
+    raise SystemExit(f"NULLION_MISSES_JUDGE must be haiku or gemini, got {JUDGE!r}")
 
 def parse_paste(text: str) -> dict[str, dict]:
     cats: dict[str, dict] = {}
@@ -126,7 +135,7 @@ Reply with ONLY a JSON list, one object per guess, in the same order:
                 raise ValueError(f"{want!r}: tier must be one of {TIERS}")
         return o
 
-    return llm.call("haiku", ask, validate, log=log)
+    return llm.call(JUDGE, ask, validate, log=log)
 
 
 JUDGE_CHUNK = 25
