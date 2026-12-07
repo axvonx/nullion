@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Turn source finding's fetched pages into a missed-guesses paste, for misses.py to judge and add to Inboxes.
 
-Usage: python3 -I scripts/bank/authority-finds.py <out.md> <id>...
+Usage: python3 -I scripts/bank/authority-finds.py <out.md> <id>... [--shape-dropped]
 Reads design/authority/discovery/<id>.checked.json (scripts/bank/discover-authorities.py) and writes every new item
 of every fetched page (candidate or not), in the game's paste format (`## <id> · <prompt>` sections of `- <item> · ×1` lines).
 Then `python3 -I scripts/bank/misses.py <out.md>` judges them (Haiku, scope spec binding) and appends the real ones
 to the Inbox, with a report next to <out.md>. A category with no checked file fails loudly, and so does a page whose new-item list is
 not whole (pages_new); one with no new item on any page is named in a '# ' header line and skipped.
+--shape-dropped: only the items an old check's shape filter set apart (pages_new), judged once after it was removed;
+it misses a numeric category's bare numbers (802.18), which only a recheck extracts.
 Next to <out.md> it writes <out.md>.sources.json, {id: {item: [records]}}: the page URL(s) each item was listed on,
 which misses.py stores as the Inbox line's evidence (scripts/bank/provenance.py).
 """
@@ -32,10 +34,15 @@ def bare(x: str) -> str:
     return b
 
 
-def pages_new(cid: str, pages: list[dict]) -> list[tuple[str, list[str]]]:
+def pages_new(cid: str, pages: list[dict], only_shape_dropped: bool = False) -> list[tuple[str, list[str]]]:
     """Every fetched page's whole new-item list, candidate or not (owner, 2026-12-06: only candidate pages, and only
     their first 300 items, once reached triage; Wikipedia's geometric-algorithms category never did). A page checked
-    before `new_total` existed may hold a truncated list: refuse it rather than judge part of a page."""
+    before `new_total` existed may hold a truncated list: refuse it rather than judge part of a page. A page checked
+    while discover-authorities still had its shape filter (until 2026-12-07) lists the filtered items apart, in
+    `shape_dropped`: they are part of the page and are read too. `only_shape_dropped` reads only those, for the
+    one-off run that judged them after the filter went (the rest of such a page was judged already, except bare
+    numbers in a numeric category such as 802.18: the old check never extracted those; `discover-authorities.py
+    --recheck` then a plain run reaches them)."""
     out = []
     for p in pages:
         if not p.get("ok"):
@@ -45,16 +52,22 @@ def pages_new(cid: str, pages: list[dict]) -> list[tuple[str, list[str]]]:
                              f"rerun `discover-authorities.py --recheck {cid}`")
         if len(p["new"]) != p["new_total"]:
             raise SystemExit(f"{cid}: {p['url']} holds {len(p['new'])} new items of {p['new_total']}: a truncated list")
-        out.append((p["url"], p["new"]))
+        if only_shape_dropped and "shape_dropped" not in p:
+            raise SystemExit(f"{cid}: {p['url']} was checked without the shape filter (no shape_dropped): its new "
+                             f"items are whole; run authority-finds.py without --shape-dropped")
+        dropped = p.get("shape_dropped", [])
+        out.append((p["url"], dropped if only_shape_dropped else p["new"] + dropped))
     return out
 
 
 def main() -> int:
-    argv = sys.argv[1:]
+    only_dropped = "--shape-dropped" in sys.argv
+    argv = [a for a in sys.argv[1:] if a != "--shape-dropped"]
     if len(argv) < 2:
         raise SystemExit(__doc__)
     out, ids = pathlib.Path(argv[0]), argv[1:]
-    md, empty, total = ["# nullion missed guesses (Opus source finding, every fetched page's new items)", ""], [], 0
+    what = "items an old shape filter set apart" if only_dropped else "new items"
+    md, empty, total = [f"# nullion missed guesses (Opus source finding, every fetched page's {what})", ""], [], 0
     sources: dict[str, dict[str, list[dict]]] = {}
     via = f"authority-finds.py ({out.name}; discover-authorities pages)"
     for cid in ids:
@@ -62,7 +75,7 @@ def main() -> int:
         if not f.exists():
             raise SystemExit(f"{cid}: no {f.relative_to(REPO)}: run discover-authorities.py on it first")
         by_item: dict[str, list[dict]] = {}
-        for url, new in pages_new(cid, json.loads(f.read_text())):
+        for url, new in pages_new(cid, json.loads(f.read_text()), only_dropped):
             for x in new:
                 recs = by_item.setdefault(bare(x), [])
                 if all(r["source"] != url for r in recs):
