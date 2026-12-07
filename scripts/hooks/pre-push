@@ -1,0 +1,27 @@
+#!/bin/sh
+# Refuse a push whose bank/index.md does not match its committed bank files (installed by `npm run hooks`).
+#
+# The bank-index test passes locally when the index was regenerated from bank edits that are not committed, then
+# fails in CI (Deploy to Pages), which sees only the commit: it happened on 2026-12-06 and 2026-12-07. So the check
+# runs on the commit being pushed, in a throwaway worktree, never on the working tree.
+set -eu
+zero=0000000000000000000000000000000000000000
+repo=$(git rev-parse --show-toplevel)
+status=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue # a branch deletion
+  case "$local_ref" in refs/tags/*) continue ;; esac # a tag points at a commit a branch push already checked
+  tmp=$(mktemp -d "${TMPDIR:-/tmp}/nullion-prepush.XXXXXX")
+  git worktree add -q --detach "$tmp/wt" "$local_sha"
+  ln -s "$repo/node_modules" "$tmp/wt/node_modules"
+  if ! (cd "$tmp/wt" && npx vitest run src/data/bank-index.test.ts >"$tmp/log" 2>&1); then
+    echo "pre-push: bank/index.md in ${local_sha} does not match its committed bank files." >&2
+    echo "pre-push: regenerate it from the commit, not the working tree (another session's uncommitted bank edits" >&2
+    echo "pre-push: count otherwise): in a clean checkout of the commit run \`npm run bank:index\` and commit bank/index.md." >&2
+    tail -n 15 "$tmp/log" >&2
+    status=1
+  fi
+  git worktree remove --force "$tmp/wt"
+  rm -rf "$tmp"
+done
+exit $status
