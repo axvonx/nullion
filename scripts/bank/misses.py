@@ -113,13 +113,16 @@ Players typed these answers, which the game's answer list does not have yet:
 
 For EACH guess decide:
   member: true only if it is a real, named instance of what the prompt asks for (you could cite a codebase, its docs,
-          a paper or a reference work); false for misspellings of nothing, jokes, other kinds of thing, or when unsure.
+          a paper or a reference work); false for misspellings of nothing, jokes, page text and other kinds of thing.
+  unsure: true when you cannot tell, above all when you do not recognise the name: it then goes to a reviewer who
+          sees where it was found. Not knowing a name is never a reason for member false: rare answers are the point.
+          false when you are sure either way. With unsure true, give member false.
   name:   its usual spelling (e.g. "ScyllaDB" for "scylla db"); for a non-member, the guess as typed.
-  tier:   for a member, how many players would think of it: "off-by-one" (most would), "npe" (common),
-          "leak" (fairly rare), "race" (rare), "heisenbug" (very rare). Use "womm" never.
+  tier:   for a member or an unsure one, how many players would think of it: "off-by-one" (most would), "npe"
+          (common), "leak" (fairly rare), "race" (rare), "heisenbug" (very rare). Use "womm" never.
   why:    one short sentence.
 Reply with ONLY a JSON list, one object per guess, in the same order:
-[{{"guess": "<as given>", "member": true, "name": "<name>", "tier": "<tier>", "why": "<reason>"}}, ...]"""
+[{{"guess": "<as given>", "member": true, "unsure": false, "name": "<name>", "tier": "<tier>", "why": "<reason>"}}, ...]"""
 
     def validate(o):
         if not isinstance(o, list) or len(o) != len(guesses):
@@ -131,7 +134,11 @@ Reply with ONLY a JSON list, one object per guess, in the same order:
                 raise ValueError(f"{want!r}: member must be a boolean and name a non-empty string")
             if "|" in v["name"]:
                 raise ValueError(f"{want!r}: name must not contain '|'")
-            if v["member"] and v.get("tier") not in TIERS:
+            if not isinstance(v.get("unsure"), bool):
+                raise ValueError(f"{want!r}: unsure must be a boolean")
+            if v["member"] and v["unsure"]:
+                raise ValueError(f"{want!r}: unsure true needs member false")
+            if (v["member"] or v["unsure"]) and v.get("tier") not in TIERS:
                 raise ValueError(f"{want!r}: tier must be one of {TIERS}")
         return o
 
@@ -168,7 +175,10 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
     bank = BE.Bank(path, text)
     lines, aliased = [], 0
     for (g, n), v in zip(fresh, verdicts):
-        if not v["member"]:
+        # 2026-12-07: the prompt said "false ... when unsure", and Haiku rejected 1,850 items it did not recognise,
+        # many of them real (Gemini called 57 of 100 such rejections members). An unsure item goes to the Inbox,
+        # where inbox-triage's Sonnet guard judges it with where it was found.
+        if not v["member"] and not v["unsure"]:
             report.append(f"- {g} (×{n}): not an answer: {v['why']}")
             continue
         if norm(v["name"]) in playable:
@@ -188,7 +198,8 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
             raise RuntimeError(f"{cid}: {names} passed the loose key check but clashes in the bank file")
         lines.append(names[0])
         known |= {norm(x) for x in names}
-        report.append(f"- {g} (×{n}): **to the Inbox** as {v['name']} ({v['tier']}): {v['why']}")
+        report.append(f"- {g} (×{n}): **to the Inbox**{' (judge unsure)' if v['unsure'] else ''} as {v['name']} "
+                      f"({v['tier']}): {v['why']}")
     if lines:
         BE.write_bank(bank, index=False)  # main() rebuilds the index once
     return report, len(lines), aliased
