@@ -4,10 +4,16 @@ import { rng } from './day';
 import { ENDLESS_POOL, layerById } from './modes';
 import { drawPooled, poolFields, stretchAt } from './pool-draw';
 
-/** Draws at a fixed depth with no cooldown: the draw's own distribution there. */
-function sample(depth: number, n = 3000) {
-  const rand = rng(12345);
-  return Array.from({ length: n }, () => drawPooled(BANK_QUESTIONS, ENDLESS_POOL, depth, [], rand));
+/** 2,000 draws at a fixed depth with no cooldown: the draw's own distribution there (cached: the tests share them). */
+const samples = new Map<number, ReturnType<typeof drawPooled>[]>();
+function sample(depth: number) {
+  let qs = samples.get(depth);
+  if (!qs) {
+    const rand = rng(12345);
+    qs = Array.from({ length: 2000 }, () => drawPooled(BANK_QUESTIONS, ENDLESS_POOL, depth, [], rand));
+    samples.set(depth, qs);
+  }
+  return qs;
 }
 
 const kernel = layerById('kernel-entry', 'endless').from;
@@ -20,9 +26,9 @@ describe('Endless draw (the real bank)', () => {
 
   it('never asks a category above entry 3 above the kernel', () => {
     for (const s of ENDLESS_POOL.stretches.filter((x) => x.from < kernel)) {
-      for (const q of sample(s.from, 1500)) expect(poolFields(q).entry, `${q.id} at depth ${s.from}`).toBeLessThanOrEqual(3);
+      for (const q of sample(s.from)) expect(poolFields(q).entry, `${q.id} at depth ${s.from}`).toBeLessThanOrEqual(3);
     }
-    for (const q of sample(kernel - 1, 1500)) expect(poolFields(q).entry).toBeLessThanOrEqual(3);
+    for (const q of sample(kernel - 1)) expect(poolFields(q).entry).toBeLessThanOrEqual(3);
   });
 
   it("each stretch asks mostly its home domain, and still mixes in the others", () => {
