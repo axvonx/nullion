@@ -2839,3 +2839,15 @@ class ObviousBoundsSmallCategory(unittest.TestCase):
             self.assertLessEqual(lo, target)
             self.assertLessEqual(target, hi)
             self.assertLess(lo, hi, n)
+
+
+class MissesJudgeSwitch(unittest.TestCase):
+    """2026-12-07: the guess judge can run on Gemini (owner: Claude usage ran low); an unknown value fails loudly."""
+
+    def test_unknown_judge_refused(self):
+        import subprocess
+        r = subprocess.run([sys.executable, "-I", "-c", "import sys; sys.path.insert(0, 'scripts/bank'); import misses"],
+                           cwd=ROOT, capture_output=True,
+                           text=True, env={**os.environ, "NULLION_MISSES_JUDGE": "gpt"})
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("NULLION_MISSES_JUDGE must be haiku or gemini", r.stderr)
