@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.14.1-alpha — 2026-12-07
+
 - **Smooth binder motion:** the Field Manual binder opens, turns pages and riffles smoothly instead of in four stepped poses, which read as dropped frames on its full-resolution pages.
 - **Reveal notes only for picks:** an answer's own reveal line from the bank now shows only when it lands as Bit Flip or Works on my machine; any other tier gets the usual quip, so a note left behind after a tier change no longer shows.
 
