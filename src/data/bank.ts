@@ -8,6 +8,7 @@ import clustersText from '../../bank/clusters.md?raw';
 import { parseClusters, parseEntry, parseSchedule } from './schedule';
 import hintsJson from '../../bank/hints.json';
 import { safeHint } from './hint';
+import { loadChunk } from './chunk-load';
 
 /**
  * The answer bank: bank/<domain>/<id>.md, one human-edited Markdown file per category (grammar in
@@ -35,7 +36,8 @@ export interface AnswerSource {
  * Settings) and in the end card's answer sheet. Informational, never a gate: an answer from elsewhere still scores.
  * Every approved category has a file (bank.test.ts).
  */
-const SOURCE_FILES = import.meta.glob('../../bank/sources/*.json', { import: 'default' }) as Record<string, () => Promise<unknown>>;
+// Bundled, not lazy: all of them are ~4 KB gzipped, and as chunks they were a third of Endless's ~670 imports.
+const SOURCE_FILES = import.meta.glob('../../bank/sources/*.json', { import: 'default', eager: true }) as Record<string, unknown>;
 const SOURCES_BY_ID = new Map<string, readonly AnswerSource[]>();
 
 /** A sources file's content, checked: a malformed file is a bug in its generator. */
@@ -118,7 +120,7 @@ export function scheduledQuestions(puzzle: number): Question[] {
 export async function loadBankCategory(id: string): Promise<BankCategory> {
   const ref = BY_ID.get(id);
   enforce(ref, `bank: no category ${id}`);
-  const c = parseBankFile(ref.path, await ref.load());
+  const c = parseBankFile(ref.path, await loadChunk(ref.path, ref.load));
   enforce(c.id === id, `${ref.path}: header says id ${c.id}, file name says ${id}`);
   enforce(c.domain === ref.domain, `${ref.path}: header says domain ${c.domain}, folder says ${ref.domain}`);
   return c;
@@ -179,9 +181,9 @@ export function bankSourcesFor(id: string): readonly AnswerSource[] | undefined 
 
 /** Loads one category's sources file (tests check every approved category through this). */
 export async function loadSources(id: string): Promise<readonly AnswerSource[]> {
-  const load = SOURCE_FILES[`../../bank/sources/${id}.json`];
-  enforce(load, `bank/sources/${id}.json missing (run python3 -I scripts/bank/source-names.py ${id})`);
-  const s = parseSources(id, await load());
+  const raw = SOURCE_FILES[`../../bank/sources/${id}.json`];
+  enforce(raw, `bank/sources/${id}.json missing (run python3 -I scripts/bank/source-names.py ${id})`);
+  const s = parseSources(id, raw);
   SOURCES_BY_ID.set(id, s);
   return s;
 }
@@ -219,7 +221,7 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
     unique.map(async (id) => {
       const load = SEARCH_FILES[`../../bank/search/${id}.json`];
       enforce(load, `bank/search/${id}.json missing (run python3 -I scripts/bank/search-names.py ${id})`);
-      SEARCH_BY_ID.set(id, await load());
+      SEARCH_BY_ID.set(id, await loadChunk(`bank/search/${id}.json`, load));
       await loadSources(id);
     }),
   );

@@ -9,6 +9,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 - **The menu:** a ≡ key at the left of the top bar, or Esc, opens a menu during play. The clock keeps running: a timed round shows its time left, big. Daily offers Resume, the Field Manual and Settings (Restart stays grayed: one stack a day). An Endless run can be restarted, aborted to its end card (ABORTED instead of KERNEL PANIC) or left for today's stack; each asks for a second press. An aborted run is kept in the run log marked aborted (`a: true`, a save-format addition), unless nothing was answered, which leaves no record.
 
+- **Endless starts reliably:** its few hundred answer-bank files now load a couple dozen at a time and retry a failed fetch, so a hiccup from the host no longer ends the switch with "Failed to fetch dynamically imported module". A load that still fails says which file and that a reload picks up a newer version. Answer sources are bundled into the page instead of fetched one by one.
+
 ## 0.13.0-alpha — 2026-12-06
 
 - **Shorter names match:** an answer can be typed without "method", "test", "rule", "problem" or "engine" on the end, like it already could without "algorithm" or the prompt's own noun ("rosenbrock" is the Rosenbrock method, shown corrected; Enter takes it). A category can add its own such nouns in its bank file (`strip:`).
