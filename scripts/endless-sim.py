@@ -9,17 +9,27 @@ Model, per prompt: 3 s reading, the profile's answer time, 6 s of dive / reveal 
 watchdog (endlessAnswerMs at that depth) and a heart. Accepted answers land on a tier from the profile's mix and push
 `tier frames x k`. Hearts: start 3, max 3; a Bit Flip restores one; every `refill` frames earned restores one.
 The profiles are guesses (no play data yet): the table is for choosing k and refill, not a measurement.
+
+Prompts (2026-12-06): drawn like the game (src/core/pool-draw.ts with ENDLESS_POOL in src/core/modes.ts, mirrored in
+STRETCHES and draw() below: keep them in step) from the approved categories in bank/index.md and their entry levels
+in bank/entry.md. A prompt is missed with MISS_BY_ENTRY[entry] x the profile's miss factor (owner, 2026-12-06: these
+per-entry rates are the stated assumption until play data exists; the old flat rate was 6% for a good player).
+`--uniform` draws the old way (every approved category alike), for comparison.
 """
+import pathlib
 import random
+import re
 import statistics
 import sys
 
 FRAMES = {"obo": 1, "womm": 1, "npe": 2, "leak": 3, "race": 5, "heis": 8, "bitflip": 13}
+# Chance of blanking on a prompt at each entry level (bank/entry.md: 1 anyone .. 5 deep internals), for a good player.
+MISS_BY_ENTRY = {1: 0.02, 2: 0.05, 3: 0.12, 4: 0.35, 5: 0.60}
 PROFILES = {
-    # name: (answer seconds, timeout chance per prompt, tier mix of accepted answers)
-    "casual": (14, 0.12, {"obo": .45, "womm": .15, "npe": .25, "leak": .10, "race": .04, "heis": .008, "bitflip": .002}),
-    "good": (10, 0.06, {"obo": .30, "womm": .15, "npe": .28, "leak": .15, "race": .08, "heis": .035, "bitflip": .005}),
-    "strong": (7, 0.03, {"obo": .18, "womm": .12, "npe": .27, "leak": .20, "race": .14, "heis": .08, "bitflip": .01}),
+    # name: (answer seconds, miss factor on MISS_BY_ENTRY, tier mix of accepted answers)
+    "casual": (14, 1.5, {"obo": .45, "womm": .15, "npe": .25, "leak": .10, "race": .04, "heis": .008, "bitflip": .002}),
+    "good": (10, 1.0, {"obo": .30, "womm": .15, "npe": .28, "leak": .15, "race": .08, "heis": .035, "bitflip": .005}),
+    "strong": (7, 0.6, {"obo": .18, "womm": .12, "npe": .27, "leak": .20, "race": .14, "heis": .08, "bitflip": .01}),
 }
 KERNEL, RINGS, BOTTOM = 705, 1325, 2500  # System call entry; Virtual devices (the rings); Landauer
 READ_S, SHOW_S = 3, 6
@@ -30,14 +40,75 @@ def answer_ms(depth: float) -> float:
     return 30 if depth < 605 else 25 if depth < 1325 else 20 if depth < 2030 else 16
 
 
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def load_pool():
+    """(id, domain, entry) for every approved category."""
+    entry = {}
+    for line in (ROOT / "bank/entry.md").read_text().splitlines():
+        m = re.match(r"\| ([a-z0-9-]+) \| (\d) \|", line)
+        if m:
+            entry[m[1]] = int(m[2])
+    pool = []
+    for line in (ROOT / "bank/index.md").read_text().splitlines():
+        cells = [c.strip() for c in line.split("|")]
+        if len(cells) > 5 and cells[4] == "approved":
+            if cells[1] not in entry:
+                raise SystemExit(f"bank/entry.md has no entry level for approved category {cells[1]}")
+            pool.append((cells[1], cells[3], entry[cells[1]]))
+    return pool
+
+
+# ENDLESS_POOL (src/core/modes.ts): (from depth, home domain, max entry, target entry); the depths are Endless layers'.
+HOME_SHARE = 0.55
+STRETCHES = [
+    (0, "everyday-computing", 2, 1),
+    (190, "languages-tools", 3, 2),
+    (605, "os-systems", 3, 2.5),
+    (705, "os-systems", 4, 3),
+    (1035, "hardware-security-history", 4, 3.5),
+    (1325, "hardware-security-history", 5, 4),
+    (2030, "hardware-security-history", 5, 4.5),
+]
+UNIFORM = "--uniform" in sys.argv
+
+
+def draw(pool, depth, recent, rng):
+    """drawPooled (src/core/pool-draw.ts): an entry ceiling and target by depth, the home domain HOME_SHARE of the time."""
+    if UNIFORM:
+        fresh = [c for c in pool if c[0] not in recent]
+        return rng.choice(fresh or pool)
+    _, home, ceiling, target = [s for s in STRETCHES if depth >= s[0]][-1]
+    eligible = [c for c in pool if c[2] <= ceiling]
+    fresh = [c for c in eligible if c[0] not in recent]
+    if not fresh:
+        return min(eligible, key=lambda c: recent.index(c[0]))
+    at_home = [c for c in fresh if c[1] == home]
+    away = [c for c in fresh if c[1] != home]
+    if at_home and (not away or rng.random() < HOME_SHARE):
+        cands = at_home
+    else:
+        d = rng.choice(sorted({c[1] for c in away}))
+        cands = [c for c in away if c[1] == d]
+    return rng.choices(cands, [2 ** -abs(c[2] - target) for c in cands])[0]
+
+
+POOL = load_pool()
+COOLDOWN = max(1, int(len(POOL) * 0.6))
+
+
 def run(profile, k, refill: int | None, rng: random.Random):
-    ans_s, miss, mix = profile
+    ans_s, miss_factor, mix = profile
+    recent: list[str] = []
     tiers, weights = list(mix), list(mix.values())
     depth = t = 0.0
     hearts, earned_since = 3, 0.0
     t_kernel = t_rings = None
     while hearts > 0 and t < CAP_S:
-        if rng.random() < miss:
+        cat = draw(POOL, depth, recent, rng)
+        recent = (recent + [cat[0]])[-COOLDOWN:]
+        if rng.random() < min(1.0, MISS_BY_ENTRY[cat[2]] * miss_factor):
             t += READ_S + answer_ms(depth)
             hearts -= 1
             continue

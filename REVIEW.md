@@ -60,7 +60,9 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 - **Entry levels (settled 2026-12-05 on Claude's recommendations):** the suspect Haiku ratings were corrected:
   color-space and markup-language 1 to 2, complexity-class 2 to 3, quantum-algorithm 2 to 4, woman-in-computing 1
   to 2, aapi-computing-pioneer 4 to 3, timekeeping-bug 3 to 2, it-outage 2 to 1. The other ratings are still
-  Haiku's; edit `bank/entry.md` freely, then `npm run bank:schedule`.
+  Haiku's; edit `bank/entry.md` freely, then `npm run bank:schedule`. Since 2026-12-06 they also set Endless's
+  difficulty ramp (each stretch of the stack draws at or under a ceiling, `ENDLESS_POOL` in `src/core/modes.ts`), so
+  a wrong rating now shows up in every Endless run, not only in a day's opener.
 - **Re-score applied (2026-12-04): pin anything you disagree with.** `score.py --recency --apply` moved 859 `(auto)`
   lines in 145 approved categories (675 toward rarer, 184 toward commoner; 42 are recency lifts,
   `design/recency/summary.md`), after 339 borrowed Wikipedia articles stopped counting
@@ -129,6 +131,12 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 ## 2. Smaller decisions
 
+- **Endless's bottom target (2026-12-06):** "about 10% of good runs reach the Landauer limit" can't be met under the
+  per-entry miss rates now in `scripts/endless-sim.py` (a good player blanks 35% of entry-4 prompts and 60% of
+  entry-5, and the deep stretches ask them): no frame curve gets there without the kernel in about 2 minutes, and
+  softer deep stretches or a heart every 500 frames still give 0%. Recommendation: drop the bottom target to "the
+  strong player sometimes" (the sim's strong player: 6%) and keep the curve; the alternatives are easier deep
+  prompts or more forgiving hearts. Detail in `docs/modes.md` ("Frames").
 - **Live answer judging (2026-12-05), four proposals left open:** the design is decided
   (`docs/research/live-answer-judging.md`). Still yours to start, each on its own yes: (a) the matcher fixes. Today
   316 of 1,321 first names land on a real answer somewhere by typo correction, 70% of them at Race condition or
@@ -169,6 +177,9 @@ revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, a
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
 
+- Endless's depth draw (2026-12-06): play a run or two. Do the first prompts feel easy enough, does each stretch's
+  topic read as the stack's (everyday computing at the surface, OS internals in the kernel), and is 55% home too
+  much or too little (`ENDLESS_POOL.homeShare`)?
 - The reveal's background flicker (black region still, world refreshed at most every 250 ms). Enough, or calmer?
 - The end card on a phone: long prompts, the stack flying in, hide/show, tap targets.
 - The cursor's lean toward the mouse (up to 3 px), and the reached layer's glow and pointers.

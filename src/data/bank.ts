@@ -3,7 +3,8 @@ import { parseBankFile, parseIndex, playTier, type BankCategory, type IndexRow }
 import type { Question, Term } from '../core/answers';
 import indexText from '../../bank/index.md?raw';
 import scheduleText from '../../bank/schedule.md?raw';
-import { parseSchedule } from './schedule';
+import entryText from '../../bank/entry.md?raw';
+import { parseEntry, parseSchedule } from './schedule';
 import hintsJson from '../../bank/hints.json';
 
 /**
@@ -75,8 +76,12 @@ export const BANK_INDEX: readonly IndexRow[] = parseIndex(indexText);
 for (const r of BANK_INDEX) enforce(BY_ID.has(r.id), `bank/index.md lists ${r.id}, which has no file (run npm run bank:index)`);
 enforce(BANK_INDEX.length === BY_ID.size, `bank/index.md has ${BANK_INDEX.length} rows for ${BY_ID.size} files (run npm run bank:index)`);
 
+const ENTRY = parseEntry(entryText);
+
+/** A category as a question. Approved categories always have an entry level (bank.test.ts); a draft may not. */
 function toQuestion(r: IndexRow): Question {
-  return { id: r.id, tag: r.id, call: `name_a(${r.id.replaceAll('-', '_')})`, prompt: r.prompt };
+  const entry = ENTRY.get(r.id);
+  return { id: r.id, tag: r.id, call: `name_a(${r.id.replaceAll('-', '_')})`, prompt: r.prompt, domain: r.domain, ...(entry === undefined ? {} : { entry }) };
 }
 
 /** Questions the game may ask: approved categories only. */

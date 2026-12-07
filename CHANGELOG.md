@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Endless follows the stack:** prompts are no longer drawn evenly from the whole bank. Each stretch of the descent asks mostly its own topic (everyday computing at the surface, languages and tools through the runtime, OS internals through the kernel, hardware and security below the drivers; the others still mixed in) and the prompts get harder with depth: nothing above entry level 3 before the kernel.
+
 ## 0.12.0-alpha — 2026-12-06
 
 - **Settled tier names idle:** once a reveal's name finishes acting out its bug, it keeps a light loop of it instead of freezing: Works on my machine's sheen sweeps across now and then under a soft glow (it used to stop mid-word, which read as an artifact), Null pointer flips one more letter to 0 and back, Bit Flip's inverted letter hops, the leak's drops stretch, Race condition's copies twitch, Heisenbug's ghosts drift, Off-by-one's last letter wobbles. Reduced motion keeps the still pose, with the sheen off the text.

@@ -22,6 +22,10 @@ export interface Question {
   prompt: string;
   /** Plain-English scope line from the bank file (`> Accepts:`), shown gently after repeated rejections. */
   accepts?: string;
+  /** The bank domain (bank/<domain>/); pooled runs (Endless) draw by it (src/core/pool-draw.ts). */
+  domain?: string;
+  /** Entry level 1-5 (bank/entry.md); pooled runs draw by it. */
+  entry?: number;
 }
 
 

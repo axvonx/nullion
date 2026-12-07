@@ -1444,7 +1444,8 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
       advanceClock(READ_MS + 1);
       advanceClock(500);
       const q3Entries = SET.entries(activeGame.current()!.question.id);
-      const q3Rare = q3Entries.find((e) => e.tier === 'bitflip' || e.tier === 'heisenbug' || e.tier === 'race')!;
+      // Drafts under 4 characters are never checked (dynamic-quips.ts), so the rare answer must be longer.
+      const q3Rare = q3Entries.find((e) => (e.tier === 'bitflip' || e.tier === 'heisenbug' || e.tier === 'race') && e.name.length >= 4)!;
       const q3Common = q3Entries.find((e) => e.tier === 'off-by-one' || e.tier === 'womm' || e.tier === 'npe')!;
       input.value = q3Rare.name;
       input.dispatchEvent(new Event('input'));

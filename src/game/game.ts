@@ -3,6 +3,7 @@ import { rng } from '../core/day';
 import { enforce } from '../core/enforce';
 import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
 import { rulesFor, type ModeRules } from '../core/modes';
+import { drawPooled, poolFields } from '../core/pool-draw';
 import { isNonCanonical, normalize, type CategoryEntry } from '../core/match';
 import { TIER_IDS, type TierId } from '../core/tiers';
 import { text } from '../text';
@@ -114,9 +115,7 @@ export class Game {
    */
   rev = 0;
 
-  /** Cooldown-aware shuffle bag for Endless mode so prompts avoid repeating across bag boundaries. */
-  private endlessRand: () => number;
-  private endlessBag: Question[] = [];
+  /** Pooled runs: the cooldown list of prompt ids, oldest first (src/core/pool-draw.ts). */
   private recentQuestionIds: string[] = [];
 
   constructor(
@@ -127,10 +126,11 @@ export class Game {
     this.mode = opts.mode ?? 'daily';
     this.rules = rulesFor(this.mode);
     this.seed = opts.seed ?? (Math.imul(puzzle | 0, 2654435761) ^ 0x517cc1b7) >>> 0;
-    this.endlessRand = rng(this.seed);
     if (this.rules.promptSource === 'pool') {
       enforce(set.questions.length > 0, 'endless mode requires at least one question');
-      this.rounds = [this.makeRound(this.drawEndlessQuestion())];
+      for (const q of set.questions) poolFields(q);
+      this.rounds = [];
+      this.rounds.push(this.makeRound(this.drawPooledQuestion()));
     } else {
       // The day's prompts come pre-ordered from bank/schedule.md (an easy opener, then broad to deep): play them as given.
       enforce(
@@ -145,61 +145,23 @@ export class Game {
     return { question, extra: [], rejected: [], timedOut: false };
   }
 
-  private refillEndlessBag() {
-    if (this.endlessBag.length > 0) return;
-    this.endlessBag = [...this.set.questions];
-    for (let i = this.endlessBag.length - 1; i > 0; i--) {
-      const j = Math.floor(this.endlessRand() * (i + 1));
-      [this.endlessBag[i], this.endlessBag[j]] = [this.endlessBag[j]!, this.endlessBag[i]!];
-    }
-  }
-
-  private get endlessCooldown(): number {
+  private get poolCooldown(): number {
     return Math.min(this.set.questions.length - 1, Math.max(1, Math.floor(this.set.questions.length * 0.6)));
   }
 
-  /** Replay one saved prompt into the bag: what drawEndlessQuestion did when it drew `id`. */
-  private takeEndlessQuestion(id: string) {
-    this.refillEndlessBag();
-    const at = this.endlessBag.findIndex((q) => q.id === id);
-    if (at >= 0) this.endlessBag.splice(at, 1); // absent: the pool changed since; the bag just goes on
-    if (this.endlessCooldown > 0) {
-      this.recentQuestionIds.push(id);
-      if (this.recentQuestionIds.length > this.endlessCooldown) this.recentQuestionIds.shift();
-    }
+  private remember(id: string) {
+    this.recentQuestionIds.push(id);
+    while (this.recentQuestionIds.length > this.poolCooldown) this.recentQuestionIds.shift();
   }
 
-  private drawEndlessQuestion(): Question {
-    this.refillEndlessBag();
-    const cooldown = this.endlessCooldown;
-    let pickIdx = this.endlessBag.length - 1;
-    if (cooldown > 0 && this.recentQuestionIds.length > 0) {
-      const recent = new Set(this.recentQuestionIds);
-      let foundFresh = false;
-      for (let i = this.endlessBag.length - 1; i >= 0; i--) {
-        if (!recent.has(this.endlessBag[i]!.id)) {
-          pickIdx = i;
-          foundFresh = true;
-          break;
-        }
-      }
-      if (!foundFresh) {
-        // Every remaining item is in the cooldown window: pick the one seen longest ago.
-        let oldestRank = Infinity;
-        for (let i = this.endlessBag.length - 1; i >= 0; i--) {
-          const rank = this.recentQuestionIds.indexOf(this.endlessBag[i]!.id);
-          if (rank < oldestRank) {
-            oldestRank = rank;
-            pickIdx = i;
-          }
-        }
-      }
-    }
-    const q = this.endlessBag.splice(pickIdx, 1)[0]!;
-    if (cooldown > 0) {
-      this.recentQuestionIds.push(q.id);
-      if (this.recentQuestionIds.length > cooldown) this.recentQuestionIds.shift();
-    }
+  /** The next round's prompt: each round draws from its own stream (the seed and the round number), at the depth
+   *  the run has reached, so a restored run only needs its cooldown list rebuilt to draw on as it would have. */
+  private drawPooledQuestion(): Question {
+    const pool = this.rules.pool;
+    enforce(pool, `${this.mode} has no pool rules`);
+    const rand = rng((this.seed ^ Math.imul(this.rounds.length + 1, 0x9e3779b1)) >>> 0);
+    const q = drawPooled(this.set.questions, pool, this.depth, this.recentQuestionIds, rand);
+    this.remember(q.id);
     return q;
   }
 
@@ -385,7 +347,7 @@ export class Game {
         this.phase = { kind: 'done' };
         return;
       }
-      this.rounds.push(this.makeRound(this.drawEndlessQuestion()));
+      this.rounds.push(this.makeRound(this.drawPooledQuestion()));
       this.phase = { kind: 'reading', round: round + 1, until: now + READ_MS };
       return;
     }
@@ -504,13 +466,10 @@ export class Game {
     if (phase.kind === 'between' && !rounds[phase.round]!.locked && !rounds[phase.round]!.missed && !rounds[phase.round]!.timedOut)
       return bad('round is over but has no outcome');
 
-    // Bring this game's prompt bag to the same point as the saved run's, so its next prompt follows on: the same
-    // state as drawing them, when the pool is unchanged.
+    // Rebuild the cooldown list from the saved prompts, so the next prompt follows on as it would have.
     if (pool) {
-      this.endlessRand = rng(this.seed);
-      this.endlessBag = [];
       this.recentQuestionIds = [];
-      for (const r of rounds) this.takeEndlessQuestion(r.question.id);
+      for (const r of rounds) this.remember(r.question.id);
     }
     this.rounds.splice(0, this.rounds.length, ...rounds);
     this.phase = phase;

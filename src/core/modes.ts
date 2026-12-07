@@ -1,6 +1,7 @@
 import { text } from '../text';
 import { enforce } from './enforce';
 import { TIERS, type TierId } from './tiers';
+import type { PoolRules } from './pool-draw';
 import {
   DAILY_LAYERS,
   ENDLESS_LAYERS,
@@ -33,11 +34,41 @@ export interface HeartRules {
  * minutes and the rings in about 15, and about 10% of good runs reach the Landauer limit. An answer pushes its tier's
  * frames times a scale that eases off smoothly with depth, `38 / (1 + depth / 400)` (x38 at the top, ~x13 at the
  * kernel, ~x5 near the bottom; never below the tier's own frames), and every 1,000 frames earned restores a heart.
- * Simulated good player: kernel at ~5.4 min, rings at ~13.8 min, 10% at the bottom, median run ~19 min. Daily keeps
- * the locked 1-13.
+ * Simulated good player: kernel at ~5.4 min, rings at ~13.8 min, 10% at the bottom, median run ~19 min. Re-run
+ * 2026-12-06 with the depth draw (ENDLESS_POOL) and a miss chance per entry level: kernel ~5.3 min, rings ~13.7 min,
+ * 0% at the bottom; no curve meets all three targets there, so these stayed (docs/modes.md). Daily keeps the locked 1-13.
  */
 export const ENDLESS_FRAME_CURVE = { top: 38, halfAt: 400 } as const;
 export const ENDLESS_HEART_REFILL_FRAMES = 1000;
+
+const endlessFrom = (id: LayerId) => {
+  const l = ENDLESS_LAYERS.find((x) => x.id === id);
+  enforce(l, `ENDLESS_POOL: no Endless layer ${id}`);
+  return l.from;
+};
+
+/**
+ * Endless's draw (src/core/pool-draw.ts; owner, 2026-12-06). The stack is the topic: the surface (internet, browser,
+ * application) asks everyday computing, bytecode to the linker asks languages and tools, userspace and the kernel
+ * ask OS internals, the drivers down ask hardware and security; data, graphics and algorithms has no home stretch
+ * and comes up as one of the other domains. Entry levels climb with depth, and nothing above entry 3 is asked above
+ * the kernel. Entry levels are Haiku's ratings (bank/entry.md), not vetted by the owner yet.
+ */
+export const ENDLESS_POOL: PoolRules = {
+  homeShare: 0.55,
+  stretches: [
+    { from: 0, home: 'everyday-computing', maxEntry: 2, targetEntry: 1 },
+    { from: endlessFrom('bytecode'), home: 'languages-tools', maxEntry: 3, targetEntry: 2 },
+    { from: endlessFrom('userspace'), home: 'os-systems', maxEntry: 3, targetEntry: 2.5 },
+    { from: endlessFrom('kernel-entry'), home: 'os-systems', maxEntry: 4, targetEntry: 3 },
+    { from: endlessFrom('drivers'), home: 'hardware-security-history', maxEntry: 4, targetEntry: 3.5 },
+    { from: endlessFrom('vmm'), home: 'hardware-security-history', maxEntry: 5, targetEntry: 4 },
+    { from: endlessFrom('microcode'), home: 'hardware-security-history', maxEntry: 5, targetEntry: 4.5 },
+  ],
+};
+
+/** True Endless (debug-only pocket universes): every domain and entry level alike. */
+const TRUE_ENDLESS_POOL: PoolRules = { homeShare: 0, stretches: [{ from: 0, home: null, maxEntry: 5, targetEntry: 3 }] };
 
 /** Endless per-prompt watchdog tightens as you descend deeper into the stack. */
 export function endlessAnswerMs(depth: number): number {
@@ -68,8 +99,10 @@ export interface ModeRules {
   /** The layer stack and its last depth. */
   readonly layers: readonly Layer[];
   readonly maxDepth: number;
-  /** 'day': the day's 7 fixed prompts. 'pool': an anti-repeat bag over the whole bank, round after round. */
+  /** 'day': the day's 7 fixed prompts. 'pool': drawn from the whole bank round after round, by `pool`. */
   readonly promptSource: 'day' | 'pool';
+  /** How a 'pool' mode draws (src/core/pool-draw.ts); null for 'day'. */
+  readonly pool: PoolRules | null;
   /** Hearts, or null: no hearts, the game ends after its last prompt. */
   readonly hearts: HeartRules | null;
   /** Frames an accepted answer of `tier` pushes when it lands at `depth` (the tier's own frames in Daily). */
@@ -129,6 +162,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     layers: DAILY_LAYERS,
     maxDepth: MAX_DEPTH,
     promptSource: 'day',
+    pool: null,
     hearts: null,
     framesFor: tierFrames,
     answerMs: () => ANSWER_MS,
@@ -155,6 +189,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     layers: ENDLESS_LAYERS,
     maxDepth: ENDLESS_MAX_DEPTH,
     promptSource: 'pool',
+    pool: ENDLESS_POOL,
     hearts: { max: ENDLESS_HEARTS, refillFrames: ENDLESS_HEART_REFILL_FRAMES, bitflipRestores: true },
     framesFor: endlessFrames,
     answerMs: endlessAnswerMs,
@@ -181,6 +216,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     layers: TRUE_ENDLESS_LAYERS,
     maxDepth: TRUE_ENDLESS_MAX_DEPTH,
     promptSource: 'pool',
+    pool: TRUE_ENDLESS_POOL,
     // Debug-only pocket universes: unscaled frames, and hearts as the old strikes (no refills).
     hearts: { max: ENDLESS_HEARTS, refillFrames: 0, bitflipRestores: false },
     framesFor: tierFrames,
@@ -220,6 +256,7 @@ export function maxDepthFor(mode: StackMode): number {
 }
 
 for (const rules of Object.values(MODE_RULES)) {
+  enforce((rules.promptSource === 'pool') === (rules.pool !== null), `mode ${rules.id}: pool rules iff a pooled prompt source`);
   if (rules.kernelLayerId !== null) {
     enforce(rules.layers.some((l) => l.id === rules.kernelLayerId), `mode ${rules.id}: no layer '${rules.kernelLayerId}'`);
   }
