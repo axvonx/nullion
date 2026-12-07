@@ -126,7 +126,7 @@ class Finder:
         self.cid, self.norm = cid, norm  # norm: misses.norm, the game's key (passed in: misses imports this module)
         self.pages = {}  # game key of a page's new item -> [(url, item)]
         for p in checked_pages(cid):
-            for x in p.get("new", []):
+            for x in p.get("new", []) + p.get("shape_dropped", []):  # an old check's shape filter set these apart
                 b = bare(x)
                 if b and norm(b):
                     self.pages.setdefault(norm(b), []).append((p["url"], x))

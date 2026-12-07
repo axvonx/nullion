@@ -95,8 +95,9 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
   206 of them win32 functions). Small sample: two categories carry the difference, and four (sysctl keys, logging
   libraries, shading techniques, software metrics) got no list page from any model, so a stronger searcher does not
   help a category with no list to find. Report: `design/authority/discovery/compare.md`. Opus is the default since (owner, 2026-12-05).
-  Its finds reach the Inbox by `scripts/bank/authority-finds.py <out.md> <id>...` (every candidate page's new items as
-  a missed-guesses paste), then `misses.py <out.md>` (judged, real ones to the Inbox). Approved categories run in
+  Its finds reach the Inbox by `scripts/bank/authority-finds.py <out.md> <id>...` (every fetched page's new items, whole and
+  unfiltered by shape since 2026-12-07, as a missed-guesses paste; what the page reader drops as furniture is kept in
+  `checked.json` by reason), then `misses.py <out.md>` (judged, real ones to the Inbox). Approved categories run in
   batches of 20 per usage window (owner, 2026-12-06); files `design/misses/<date>-authority-opus-bNN.md`.
 - **Judge effort (2026-12-06, `scripts/research/judge-effort.py`):** 500 judged items again at the default and at
   `--effort low`: membership agreed with the first run 97.8% vs 98.0% (a rerun's noise), tiers 63% vs 58%, output

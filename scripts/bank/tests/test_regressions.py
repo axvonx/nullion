@@ -2045,6 +2045,27 @@ class SourceFindingWholeLists(unittest.TestCase):
         old = {"url": "u1", "ok": True, "new": ["Marching cubes"], "new_total": 1, "shape_dropped": ["ROWHAMMER"]}
         self.assertEqual(AF.pages_new("c", [old]), [("u1", ["Marching cubes", "ROWHAMMER"])])
         self.assertEqual(AF.pages_new("c", [old], only_shape_dropped=True), [("u1", ["ROWHAMMER"])])
+        new = {"url": "u2", "ok": True, "new": ["x"], "new_total": 1}  # checked after the filter went: whole already
+        with self.assertRaises(SystemExit):
+            AF.pages_new("c", [new], only_shape_dropped=True)
+
+    def test_finder_records_an_old_checks_shape_dropped_page(self):
+        old = [{"url": "https://e.org/l", "ok": True, "new": [], "new_total": 0, "shape_dropped": ["ROWHAMMER"]}]
+        with mock.patch.object(PV, "checked_pages", return_value=old), \
+                mock.patch.object(PV, "mined_lines", return_value=[]), \
+                mock.patch.object(PV, "memory_kept", return_value=set()), \
+                mock.patch.object(PV, "probe_answers", return_value=[]):
+            recs = PV.Finder("c", DA.misses.norm).find(["Rowhammer"], "test")
+        self.assertEqual(recs[0]["source"], "https://e.org/l")
+
+    def test_page_reader_records_every_drop(self):
+        page = ('<div id="mw-content-text"><ul><li>Main page</li><li>[1]</li><li>1 History</li><li>日本語</li>'
+                '<li>x</li><li>' + "y" * 61 + '</li><li>Rowhammer</li><li>Rowhammer</li></ul></div><div id="footer">')
+        with mock.patch.object(DA, "fetch", return_value=page):
+            got = DA.check("u", [], [], set())
+        self.assertEqual(got["new"], ["Rowhammer"])
+        self.assertEqual(sorted(got["furniture_dropped"]), ["citation", "empty or one character", "navigation word",
+                                                            "no Latin letter", "numbered heading", "over 60 characters"])
 
 
 def ev_store(sb) -> dict:
@@ -2812,8 +2833,8 @@ class ObviousBoundsSmallCategory(unittest.TestCase):
         self.assertEqual((lo, target, hi), (2, 3, 4))
         self.assertLess(lo, hi)
 
-    def test_window_never_degenerate_from_8_answers_up(self):
-        for n in range(8, 200):
+    def test_window_never_degenerate(self):
+        for n in range(2, 200):
             lo, target, hi = P.obvious_bounds(n)
             self.assertLessEqual(lo, target)
             self.assertLessEqual(target, hi)

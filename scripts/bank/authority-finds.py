@@ -7,7 +7,8 @@ of every fetched page (candidate or not), in the game's paste format (`## <id> Â
 Then `python3 -I scripts/bank/misses.py <out.md>` judges them (Haiku, scope spec binding) and appends the real ones
 to the Inbox, with a report next to <out.md>. A category with no checked file fails loudly, and so does a page whose new-item list is
 not whole (pages_new); one with no new item on any page is named in a '# ' header line and skipped.
---shape-dropped: only the items an old check's shape filter set apart (pages_new), judged once after it was removed.
+--shape-dropped: only the items an old check's shape filter set apart (pages_new), judged once after it was removed;
+it misses a numeric category's bare numbers (802.18), which only a recheck extracts.
 Next to <out.md> it writes <out.md>.sources.json, {id: {item: [records]}}: the page URL(s) each item was listed on,
 which misses.py stores as the Inbox line's evidence (scripts/bank/provenance.py).
 """
@@ -39,7 +40,9 @@ def pages_new(cid: str, pages: list[dict], only_shape_dropped: bool = False) -> 
     before `new_total` existed may hold a truncated list: refuse it rather than judge part of a page. A page checked
     while discover-authorities still had its shape filter (until 2026-12-07) lists the filtered items apart, in
     `shape_dropped`: they are part of the page and are read too. `only_shape_dropped` reads only those, for the
-    one-off run that judged them after the filter went (the rest of such a page was judged already)."""
+    one-off run that judged them after the filter went (the rest of such a page was judged already, except bare
+    numbers in a numeric category such as 802.18: the old check never extracted those; `discover-authorities.py
+    --recheck` then a plain run reaches them)."""
     out = []
     for p in pages:
         if not p.get("ok"):
@@ -49,6 +52,9 @@ def pages_new(cid: str, pages: list[dict], only_shape_dropped: bool = False) -> 
                              f"rerun `discover-authorities.py --recheck {cid}`")
         if len(p["new"]) != p["new_total"]:
             raise SystemExit(f"{cid}: {p['url']} holds {len(p['new'])} new items of {p['new_total']}: a truncated list")
+        if only_shape_dropped and "shape_dropped" not in p:
+            raise SystemExit(f"{cid}: {p['url']} was checked without the shape filter (no shape_dropped): its new "
+                             f"items are whole; run authority-finds.py without --shape-dropped")
         dropped = p.get("shape_dropped", [])
         out.append((p["url"], dropped if only_shape_dropped else p["new"] + dropped))
     return out
@@ -60,7 +66,8 @@ def main() -> int:
     if len(argv) < 2:
         raise SystemExit(__doc__)
     out, ids = pathlib.Path(argv[0]), argv[1:]
-    md, empty, total = ["# nullion missed guesses (Opus source finding, every fetched page's new items)", ""], [], 0
+    what = "items an old shape filter set apart" if only_dropped else "new items"
+    md, empty, total = [f"# nullion missed guesses (Opus source finding, every fetched page's {what})", ""], [], 0
     sources: dict[str, dict[str, list[dict]]] = {}
     via = f"authority-finds.py ({out.name}; discover-authorities pages)"
     for cid in ids:
