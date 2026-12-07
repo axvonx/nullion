@@ -171,7 +171,7 @@ export class Reveal {
     this.cancelGlitch?.();
     this.cancelGlitch = renderGlitchLine(this.line, line, { force: glitchForce, reduced: reducedMotion() });
     this.openFor(tier);
-    this.cancelNameFx = playTierName(this.name, this.nameFx, tier, reducedMotion());
+    this.cancelNameFx = playTierName(this.name, this.nameFx, tier, reducedMotion(), (b) => sound.playNameBeat(b));
   }
 
   /** The watchdog's lower-key reveal: smaller, no icon pose or rarity, just that the round pushed nothing. */

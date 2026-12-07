@@ -1,3 +1,4 @@
+import type { NameBeat } from '../audio/sound';
 import type { TierId } from '../core/tiers';
 import './tier-name-fx.css';
 
@@ -14,7 +15,13 @@ import './tier-name-fx.css';
  * The name's text never changes (screen readers, tests and the reveal layout read it): letters are wrapped in
  * spans with plain spaces between them, extra copies come from `data-text` pseudo-elements, and everything thrown
  * around (chips, drops, SIGSEGV) lives in `layer`, an aria-hidden overlay.
+ *
+ * The run calls `beat` at each moment that makes a sound (the reveal's foley, `sound.playNameBeat`; SFX lab round 8,
+ * owner 2026-12-06), from the same timers as the picture. The still pose and its idle loop are silent.
  */
+
+/** Plays one beat of the run's foley: `i` of `n` places it in a run of beats (a letter, a checkmark, a drop). */
+export type Beat = (b: NameBeat) => void;
 
 /** The idle loop's clock: `fn` runs every `ms` until the name is cancelled or replayed. */
 interface Idle {
@@ -26,7 +33,7 @@ interface Fx {
   dur: number;
   /** The settled pose; with `idle` (not under reduced motion) it also starts its light loop. */
   still(name: HTMLElement, layer: HTMLElement, idle?: Idle): void;
-  run(name: HTMLElement, layer: HTMLElement, later: (fn: () => void, ms: number) => void): void;
+  run(name: HTMLElement, layer: HTMLElement, later: (fn: () => void, ms: number) => void, beat: Beat): void;
 }
 
 /**
@@ -151,9 +158,11 @@ const FX: Record<TierId, Fx> = {
       const sp = letters(name);
       sp.at(-1)?.classList.add('is-tipped');
     },
-    run(name, layer, later) {
+    run(name, layer, later, beat) {
       name.classList.add('nf-ob');
       const sp = letters(name);
+      // Each letter's drop lands at 70% of its 320 ms.
+      sp.forEach((_, i) => later(() => beat({ beat: 'cell', i, n: sp.length }), i * 60 + 224));
       sp.forEach((s, i) =>
         s.animate([{ transform: 'translateY(-40px)', opacity: 0 }, { transform: 'translateY(4px)', opacity: 1, offset: 0.7 }, { transform: 'none' }], {
           duration: 320,
@@ -163,6 +172,7 @@ const FX: Record<TierId, Fx> = {
         }),
       );
       later(() => {
+        beat({ beat: 'tip', i: 0, n: 1 });
         shake(name, 3, 260);
         const last = sp.at(-1);
         if (!last) return;
@@ -178,8 +188,10 @@ const FX: Record<TierId, Fx> = {
     still(name) {
       name.classList.add('nf-womm', 'is-still');
     },
-    run(name, layer) {
+    run(name, layer, later, beat) {
       name.classList.add('nf-womm');
+      // It greys from 66% of its 2900 ms.
+      later(() => beat({ beat: 'sag', i: 0, n: 1 }), 1914);
       name.animate(
         [
           { transform: 'scale(.92)' },
@@ -201,6 +213,8 @@ const FX: Record<TierId, Fx> = {
         c.style.left = `${r.x + ((i + 0.5) * r.w) / 5}px`;
         c.style.top = `${r.y - 10}px`;
         layer.append(c);
+        // Each checkmark peaks at 40% of its 800 ms.
+        later(() => beat({ beat: 'check', i, n: 5 }), 200 + i * 260 + 320);
         c.animate(
           [{ transform: 'translateY(6px) scale(.5)', opacity: 0 }, { transform: 'translateY(-6px) scale(1)', opacity: 1, offset: 0.4 }, { transform: 'translateY(-14px)', opacity: 0 }],
           { duration: 800, delay: 200 + i * 260, easing: 'steps(6)', fill: 'both' },
@@ -224,10 +238,11 @@ const FX: Record<TierId, Fx> = {
         cur?.classList.add('is-null');
       }, 650);
     },
-    run(name, layer, later) {
+    run(name, layer, later, beat) {
       const sp = letters(name);
       sp.forEach((s, i) =>
         later(() => {
+          beat({ beat: 'deref', i, n: sp.length });
           s.classList.add('is-null');
           s.animate([{ transform: 'translateY(-6px) scale(1.3)' }, { transform: 'none' }], { duration: 160, easing: 'steps(3)' });
         }, 80 + i * 45),
@@ -244,6 +259,7 @@ const FX: Record<TierId, Fx> = {
         );
       }, t1);
       later(() => {
+        beat({ beat: 'stamp', i: 0, n: 1 });
         const r = at(name, layer);
         const seg = document.createElement('div');
         seg.className = 'nf-seg';
@@ -270,6 +286,8 @@ const FX: Record<TierId, Fx> = {
           s.animate([{ transform: 'translateY(-60px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 300, easing: 'steps(5)', fill: 'forwards' });
         });
       }, t1 + 1900);
+      // ...and they land near the end of that 300 ms drop.
+      later(() => beat({ beat: 'drop-back', i: 0, n: 1 }), t1 + 1900 + 240);
     },
   },
   leak: {
@@ -293,7 +311,7 @@ const FX: Record<TierId, Fx> = {
         puddle(layer, name, 0.45);
       });
     },
-    run(name, layer, later) {
+    run(name, layer, later, beat) {
       const sp = letters(name);
       const { pud, r, floor } = puddle(layer, name, 0.45);
       pud.animate([{ width: `${r.w * 0.45}px` }, { width: `${r.w * 0.95}px` }], { duration: 5200, easing: 'steps(16)', fill: 'forwards' });
@@ -317,6 +335,7 @@ const FX: Record<TierId, Fx> = {
             { duration: 1100, easing: 'steps(11)', fill: 'forwards' },
           ).onfinish = () => d.remove();
           later(() => {
+            beat({ beat: 'drip', i: n, n: 18 });
             const sx = parseFloat(d.style.left) + 7;
             chip(layer, sx - 6, floor - 3, { color: '#9feaf2', dx: -10, dy: -8, dur: 420, size: 3 });
             chip(layer, sx + 4, floor - 3, { color: '#9feaf2', dx: 10, dy: -8, dur: 420, size: 3 });
@@ -329,14 +348,17 @@ const FX: Record<TierId, Fx> = {
     still(name) {
       name.classList.add('nf-race', 'is-still');
     },
-    run(name, layer, later) {
+    run(name, layer, later, beat) {
       name.classList.add('nf-race');
       const xs = [0, 6, -4, 8, -6, 3, -8, 5, -3, 0];
+      // One beat per step of the 1100 ms jitter.
+      xs.forEach((_, i) => later(() => beat({ beat: 'jitter', i, n: xs.length }), i * 110));
       name.animate(
         xs.map((x, i) => ({ '--nf-ax': `${x}px`, '--nf-ay': `${((i % 3) - 1) * 3}px`, '--nf-bx': `${-xs[9 - i]!}px`, '--nf-bo': i % 2 ? '0.2' : '0.85' })),
         { duration: 1100, easing: 'steps(10)' },
       );
       later(() => {
+        beat({ beat: 'clash', i: 0, n: 1 });
         const r = at(name, layer);
         shake(name, 3, 200);
         for (let i = 0; i < 6; i++)
@@ -349,8 +371,10 @@ const FX: Record<TierId, Fx> = {
     still(name) {
       name.classList.add('nf-heis', 'is-still');
     },
-    run(name) {
+    run(name, _layer, later, beat) {
       name.classList.add('nf-heis');
+      // The ghosts' CSS drift: two 1.3 s cycles of 6 steps (tier-name-fx.css), a beat per step.
+      for (let i = 0; i < 12; i++) later(() => beat({ beat: 'ghost', i, n: 12 }), Math.round((i * 1300) / 6));
     },
   },
   bitflip: {
@@ -367,8 +391,9 @@ const FX: Record<TierId, Fx> = {
         cur?.classList.add('is-flipped');
       }, 1500);
     },
-    run(name, layer, later) {
+    run(name, layer, later, beat) {
       name.classList.add('nf-bf');
+      beat({ beat: 'comet', i: 0, n: 1 });
       // The name's box spans the reveal: fly and invert a span that hugs the word instead. It flies in from just
       // up-left, inside the dark core, so it stays readable on bright layers.
       const word = document.createElement('span');
@@ -387,6 +412,7 @@ const FX: Record<TierId, Fx> = {
         { duration: 1300, easing: 'steps(10)' },
       );
       later(() => {
+        beat({ beat: 'strike', i: 0, n: 1 });
         const r = at(word, layer);
         shake(name, 3, 220);
         for (let i = 0; i < 10; i++) {
@@ -410,9 +436,10 @@ function reset(name: HTMLElement, layer: HTMLElement) {
 
 /**
  * Act out `tier` on the reveal's name (whose text is already set), then settle into its still pose and idle there.
- * `reduced` skips straight to the still pose, without the idle loop. Returns a cancel that puts the name back to plain text.
+ * `reduced` skips straight to the still pose, without the idle loop and without foley. `beat` plays the run's foley.
+ * Returns a cancel that puts the name back to plain text (and drops the beats not yet played).
  */
-export function playTierName(name: HTMLElement, layer: HTMLElement, tier: TierId, reduced: boolean): () => void {
+export function playTierName(name: HTMLElement, layer: HTMLElement, tier: TierId, reduced: boolean, beat: Beat): () => void {
   const fx = FX[tier];
   const timers: number[] = [];
   const intervals: number[] = [];
@@ -433,7 +460,7 @@ export function playTierName(name: HTMLElement, layer: HTMLElement, tier: TierId
   reset(name, layer);
   if (reduced) fx.still(name, layer);
   else {
-    fx.run(name, layer, later);
+    fx.run(name, layer, later, beat);
     later(settle, fx.dur + 400);
   }
   return () => {

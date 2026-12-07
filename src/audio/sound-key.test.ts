@@ -64,6 +64,10 @@ describe('game sound effects are in C major', () => {
   for (const kind of ['mirror-flip', 'bitflip', 'mini-ghosts', 'hex-corrupt', 'cursor-blink'] as const) {
     play(`playTitleGlitch ${kind}`, (s) => s.playTitleGlitch(kind));
   }
+  for (const beat of ['cell', 'tip', 'check', 'sag', 'deref', 'stamp', 'drop-back', 'drip', 'jitter', 'clash', 'ghost', 'comet', 'strike'] as const) {
+    // Runs of beats walk their notes by `i`; the Heisenbug's ghosts pick at random, so play plenty.
+    for (let i = 0; i < 40; i++) play(`playNameBeat ${beat} ${i}`, (s) => s.playNameBeat({ beat, i, n: 40 }));
+  }
   for (const tier of TIER_IDS) {
     play(`playTier ${tier}`, (s) => s.playTier(tier, 'kernel'));
     for (const frames of [1, 3, 8, 13]) {

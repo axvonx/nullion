@@ -65,6 +65,25 @@ so everything else points toward it. Read this before adding or changing any sou
     the world and the tier reaction has the sound. Not after the day's last round (the end card follows).
   - Once per dive, never at each boundary a deep dive passes. The next answer cuts it (its voices are tracked).
 
+## The reveal's foley
+
+The reveal's tier name acts out its bug (`src/ui/tier-name-fx.ts`), and each thing that happens in it makes a light,
+dry sound (`playNameBeat` in `src/audio/sound.ts`; owner, 2026-12-06, SFX lab round 8: "full but no whooshing except
+for bit flip"). The effect calls `beat` from the same timers as the picture, so the two can't drift.
+
+- It is a "game answers" sound, but it sits under the in-world tier reaction, which keeps the music: notes are short,
+  quiet and on C major from C5 (the key test plays every beat).
+- **Per tier:** Off-by-one ticks as each letter drops into its cell, then C6 and D6, one step too far, as the last
+  letter tips. Works on my machine dings a C major arpeggio, one note per checkmark, then sags G5 → G4 as it greys.
+  Null pointer blips as each letter turns to 0, stamps a crushed C4 and a thud with SIGSEGV, and clatters as the
+  letters land back. Memory leak plips each drop into the puddle. Race condition ticks left and right out of step,
+  then plays G5 twice, 42 ms apart. Heisenbug's ghosts sound faint high notes, some of which never play. Bit Flip
+  whooshes in as a comet and strikes C6 + G6, then its ten 0s (C6) and 1s (C7).
+- Only Bit Flip's comet whooshes; the other tiers have no swishes or swells.
+- **Silent** under reduced motion (the name doesn't move, so there is nothing to sync to) and in the still pose and
+  its idle loop. Cancelling the name (the next reveal, unwinding) drops the beats not yet played; the voices are
+  tracked, so the next reaction cuts them.
+
 ## Seeing sound: cues
 
 Every world sound shows where it came from (owner, 2026-12-06, SFX lab round 7; `src/render/sound-cues.ts`): a small
@@ -107,6 +126,8 @@ pixel glyph pops out of the thing that made it and floats up for about a second.
   - roots never rise going down any stack;
   - the C endpoints: Application C4, Ring −3 C1, Landauer C1;
   - every layer except a frozen one has bed voices (what its humming things play), and they are audible.
+- `src/ui/tier-name-fx.test.ts` checks which beats each tier's run plays and when, and that reduced motion and a
+  cancelled name are silent.
 - `src/audio/sound.test.ts` checks that no bed plays by itself, and that a hum plays its layer's voices (voice and
   twin) while something hums and stops when it leaves.
 

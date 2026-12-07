@@ -1,5 +1,7 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import type { NameBeat } from '../audio/sound';
+import type { TierId } from '../core/tiers';
 import { playTierName } from './tier-name-fx';
 
 describe('playTierName', () => {
@@ -7,7 +9,7 @@ describe('playTierName', () => {
     const name = document.createElement('div');
     const layer = document.createElement('div');
     name.textContent = 'Null pointer exception';
-    playTierName(name, layer, 'npe', true);
+    playTierName(name, layer, 'npe', true, () => {});
     expect(name.textContent).toBe('Null pointer exception');
     expect([...name.querySelectorAll('.nf-w')].map((w) => w.textContent)).toEqual(['Null', 'pointer', 'exception']);
     expect(name.querySelectorAll('.nf-w .nf-l')).toHaveLength(20);
@@ -24,7 +26,7 @@ describe('the settled name idles', () => {
     name.textContent = tier === 'npe' ? 'Null pointer exception' : 'Works on my machine';
     // happy-dom lacks the Web Animations API that the runs use; the idle loops under test don't need it.
     Element.prototype.animate ??= () => ({}) as Animation;
-    const cancel = playTierName(name, layer, tier, reduced);
+    const cancel = playTierName(name, layer, tier, reduced, () => {});
     if (!reduced) vi.advanceTimersByTime(10_000);
     return { name, cancel };
   }
@@ -50,6 +52,63 @@ describe('the settled name idles', () => {
     const { name } = settled('bitflip', true);
     expect(name.classList.contains('is-idle')).toBe(false);
     expect(vi.getTimerCount()).toBe(0);
+  });
+});
+
+describe("the run's foley (SFX lab round 8, owner 2026-12-06)", () => {
+  afterEach(() => vi.useRealTimers());
+
+  const NAMES: Record<TierId, string> = {
+    'off-by-one': 'Off-by-one',
+    womm: 'Works on my machine',
+    npe: 'Null pointer exception',
+    leak: 'Memory leak',
+    race: 'Race condition',
+    heisenbug: 'Heisenbug',
+    bitflip: 'Bit Flip',
+  };
+
+  /** Run `tier`'s effect to the end; each beat with the ms it played at. */
+  function beats(tier: TierId, reduced = false, cancelAt?: number) {
+    vi.useFakeTimers();
+    Element.prototype.animate ??= () => ({}) as Animation;
+    const name = document.createElement('div');
+    const layer = document.createElement('div');
+    name.textContent = NAMES[tier];
+    const out: (NameBeat & { ms: number })[] = [];
+    const t0 = Date.now();
+    const cancel = playTierName(name, layer, tier, reduced, (b) => out.push({ ...b, ms: Date.now() - t0 }));
+    if (cancelAt !== undefined) {
+      vi.advanceTimersByTime(cancelAt);
+      cancel();
+    }
+    vi.advanceTimersByTime(10_000);
+    cancel();
+    return out;
+  }
+  const count = (bs: NameBeat[]) => bs.reduce<Record<string, number>>((m, b) => ({ ...m, [b.beat]: (m[b.beat] ?? 0) + 1 }), {});
+
+  it('plays each tier its beats, one per thing that happens', () => {
+    expect(count(beats('off-by-one'))).toEqual({ cell: 10, tip: 1 });
+    expect(count(beats('womm'))).toEqual({ check: 5, sag: 1 });
+    expect(count(beats('npe'))).toEqual({ deref: 20, stamp: 1, 'drop-back': 1 });
+    expect(count(beats('leak'))).toEqual({ drip: 18 });
+    expect(count(beats('race'))).toEqual({ jitter: 10, clash: 1 });
+    expect(count(beats('heisenbug'))).toEqual({ ghost: 12 });
+    expect(count(beats('bitflip'))).toEqual({ comet: 1, strike: 1 });
+  });
+
+  it('times them to the picture: the tip after the last letter lands, the stamp after the letters fall, the strike as the comet lands', () => {
+    const ob = beats('off-by-one');
+    expect(ob.find((b) => b.beat === 'tip')!.ms).toBe(10 * 60 + 320);
+    expect(Math.max(...ob.filter((b) => b.beat === 'cell').map((b) => b.ms))).toBeLessThan(10 * 60 + 320);
+    expect(beats('npe').find((b) => b.beat === 'stamp')!.ms).toBe(120 + 20 * 45 + 250 + 500);
+    expect(beats('bitflip').map((b) => [b.beat, b.ms])).toEqual([['comet', 0], ['strike', 600]]);
+  });
+
+  it('is silent under reduced motion (nothing moves to sync to) and once cancelled', () => {
+    expect(beats('bitflip', true)).toEqual([]);
+    expect(beats('leak', false, 1000).length).toBeLessThan(3);
   });
 });
 

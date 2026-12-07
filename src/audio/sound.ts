@@ -16,6 +16,18 @@ const N = (d: number) => sfxHz(d);
 const N4 = (d: number) => sfxHz(d, -1);
 
 /**
+ * A beat of the reveal's tier-name effect that makes a sound (`playNameBeat`). `i` of `n` is the beat's place in a
+ * run of them (a letter of the name, a checkmark, a drop), for panning and pitch.
+ */
+export interface NameBeat {
+  beat: 'cell' | 'tip' | 'check' | 'sag' | 'deref' | 'stamp' | 'drop-back' | 'drip' | 'jitter' | 'clash' | 'ghost' | 'comet' | 'strike';
+  i: number;
+  n: number;
+}
+/** Degrees of C, E, G, C, E: the C major chord tones the reveal's runs of notes walk (as heard in SFX lab round 8). */
+const CHORD_DEGREES = [0, 2, 4, 7, 9] as const;
+
+/**
  * Rich, layered procedural Web Audio API sound engine for Nullion.
  *
  * Features:
@@ -1175,6 +1187,87 @@ export class SoundEngine {
     const t = ctx.currentTime;
     this.noiseBurst(ctx, { at: t, dur: 0.02, type: 'highpass', filterHz: 3000, gain: 0.26 });
     this.layered(ctx, { freq: N(2), toFreq: N(-3), at: t, dur: 0.08, tm, gain: 0.28 });
+  }
+
+  /**
+   * The reveal's foley: one beat of its tier name's effect. src/ui/tier-name-fx.ts calls this when the beat happens,
+   * so sound and picture can't drift. Light and dry, under the tier reaction; only Bit Flip's comet whooshes (owner,
+   * 2026-12-06, SFX lab round 8: "full but no whooshing except for bit flip").
+   */
+  playNameBeat(b: NameBeat) {
+    const ctx = this.ensureCtx();
+    if (!ctx) return;
+    const t = ctx.currentTime;
+    // Left to right across the name.
+    const across = b.n > 1 ? -0.6 + (1.2 * b.i) / (b.n - 1) : 0;
+    const tick = (at: number, gain: number, pan: number) =>
+      this.noiseBurst(ctx, { at, dur: 0.018, type: 'highpass', filterHz: 4200, gain, pan, track: true });
+    const blip = (freq: number, at: number, dur: number, gain: number, pan = 0) =>
+      this.voice(ctx, { freq, at, dur, wave: 'square', filterHz: 4000, gain, pan, track: true });
+    switch (b.beat) {
+      case 'cell':
+        // Off-by-one: each letter drops into its cell.
+        tick(t, 0.05, across);
+        break;
+      case 'tip':
+        // Off-by-one: C6 then D6, one step too far.
+        blip(N(7), t, 0.06, 0.09, 0.3);
+        blip(N(8), t + 0.09, 0.11, 0.08, 0.5);
+        break;
+      case 'check':
+        // WOMM: a smug arpeggio, one ding per checkmark.
+        this.voice(ctx, { freq: N(CHORD_DEGREES[b.i % 5]!), at: t, dur: 0.12, wave: 'triangle', gain: 0.08, pan: -0.5 + (b.i % 5) * 0.25, track: true });
+        break;
+      case 'sag':
+        // WOMM: deflates as it greys, G5 down to G4.
+        this.voice(ctx, { freq: N(4), toFreq: N(-3), at: t, dur: 0.9, wave: 'triangle', filterHz: 2200, toFilterHz: 500, gain: 0.09, track: true });
+        break;
+      case 'deref':
+        // Null pointer: a letter dereferences to 0.
+        blip(N(7), t, 0.025, 0.035, across);
+        break;
+      case 'stamp':
+        // Null pointer: SIGSEGV slams in, a crushed C4 and a thud.
+        this.voice(ctx, { freq: N(-7), at: t, dur: 0.16, wave: 'pulse25', filterHz: 1800, gain: 0.12, crush: true, track: true });
+        this.thud(ctx, t, 120, 40, 0.2, 0.3, true);
+        break;
+      case 'drop-back':
+        // Null pointer: the letters land back, a little clatter.
+        for (let i = 0; i < 5; i++) tick(t + i * 0.022, 0.05, (i % 2 ? 1 : -1) * 0.4);
+        break;
+      case 'drip': {
+        // Memory leak: a drop plips into the puddle (rising, like water).
+        const f = N(CHORD_DEGREES[(b.i * 3) % 5]! + (b.i % 2 ? 0 : 7));
+        this.voice(ctx, { freq: f, toFreq: f * 1.5, at: t, dur: 0.06, wave: 'sine', gain: 0.065, pan: Math.sin(b.i * 1.7) * 0.5, track: true });
+        break;
+      }
+      case 'jitter':
+        // Race condition: a tick on the left, its copy on the right never quite in time.
+        tick(t, 0.045, -0.7);
+        tick(t + [0.03, 0.055, 0.02, 0.07, 0.04][b.i % 5]!, 0.045, 0.7);
+        break;
+      case 'clash':
+        // Race condition: G5 twice, the second copy 42 ms late and a little sharp.
+        blip(N(4), t, 0.09, 0.08, -0.5);
+        this.voice(ctx, { freq: N(4), at: t + 0.042, dur: 0.09, wave: 'square', filterHz: 3200, gain: 0.08, pan: 0.5, detune: 8, track: true });
+        this.noiseBurst(ctx, { at: t, dur: 0.12, type: 'highpass', filterHz: 3000, gain: 0.05, track: true });
+        break;
+      case 'ghost':
+        // Heisenbug: a faint high note on a ghost's step; some never play (look, and it's gone).
+        if (Math.random() < 0.4) break;
+        this.voice(ctx, { freq: N(CHORD_DEGREES[Math.floor(Math.random() * 5)]! + 7), at: t, dur: 0.08, wave: 'sine', gain: 0.04, pan: Math.random() * 1.6 - 0.8, track: true });
+        break;
+      case 'comet':
+        // Bit Flip: the comet's whoosh as it flies in.
+        this.noiseBurst(ctx, { at: t, dur: 0.6, type: 'bandpass', filterHz: 900, toFilterHz: 6000, q: 2, gain: 0.07, attack: 0.4, pan: -0.6, toPan: 0, track: true });
+        break;
+      case 'strike':
+        // Bit Flip: a bright crushed C6 + G6 as it strikes and inverts, then its ten 0s (C6) and 1s (C7).
+        this.voice(ctx, { freq: N(7), at: t, dur: 0.22, wave: 'square', filterHz: 5000, gain: 0.09, crush: true, track: true });
+        this.voice(ctx, { freq: N(11), at: t, dur: 0.22, wave: 'square', filterHz: 5000, gain: 0.06, crush: true, track: true });
+        for (let i = 0; i < 10; i++) blip(N(i % 2 ? 14 : 7), t + 0.02 + i * 0.045, 0.035, 0.035, Math.cos((i / 10) * Math.PI * 2) * 0.7);
+        break;
+    }
   }
 
   /** End-of-day backtrace reveal: warm resolved FM + chiptune chord. */
