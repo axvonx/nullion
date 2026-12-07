@@ -491,7 +491,10 @@ class PipelinePrecision(unittest.TestCase):
                 raise P.PipelineError("below")
             return f"precision 100% ({members}/{len(v)}), tier ok {members}/{len(v)}"
 
-        def fake_review(run, sample, *a):
+        seen = []
+
+        def fake_review(run, sample, *a, **kw):  # 2026-12-07: the gate runs on Sonnet, with where each was found
+            seen.append((kw.get("model"), sorted(kw.get("found") or {})))
             return {x["name"]: {"member": x["name"] != "Swift", "tier_ok": True, "why": "w"} for x in sample}
         with Sandbox() as sb, mock.patch.object(P, "py", fake_py), mock.patch.object(P, "review_answers", fake_review):
             (sb.root / "mined" / "thing").mkdir(parents=True)
@@ -502,6 +505,7 @@ class PipelinePrecision(unittest.TestCase):
             self.assertEqual(calls["score"], 2)
             self.assertEqual(run.state["gates"]["precision"]["level"], "pass")
             self.assertIn("first sample 0%", run.state["gates"]["precision"]["detail"])
+            self.assertEqual(seen[0], ("sonnet", ["Swift"]))
 
 
 class WikiIntersect(unittest.TestCase):

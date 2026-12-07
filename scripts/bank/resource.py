@@ -356,7 +356,7 @@ class Resource:
         P.write_json(names_f, names)
         P.py(self.run, "precision", "sample-precision.py", self.cid, "sample", str(PRECISION_SAMPLE), "--names", str(names_f))
         sample = json.loads((self.run.mined / "sample.json").read_text())
-        verdicts = P.review_answers(self.run, sample)
+        verdicts = P.review_answers(self.run, sample, model="sonnet", found=P.sample_found(self.run, sample))
         P.write_json(self.run.mined / f"sample-verdicts.{tag}.json", verdicts)
         P.write_json(self.run.mined / "sample-verdicts.json", verdicts)
         return sample, verdicts
