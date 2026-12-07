@@ -122,6 +122,19 @@ export function categoryTerms(c: BankCategory): Term[] {
 }
 
 const ACCEPTS_BY_ID = new Map<string, string>();
+const STRIP_BY_ID = new Map<string, readonly string[]>();
+
+/**
+ * Questions with their categories' `strip:` nouns, for buildAnswerSet. Questions are made from bank/index.md before
+ * the files load, so this runs after loadBankTerms; a question whose category did not load is a bug.
+ */
+export function withBankStrip(qs: readonly Question[]): Question[] {
+  return qs.map((q) => {
+    const strip = STRIP_BY_ID.get(q.id);
+    enforce(strip, `bank: ${q.id} is not loaded (call loadBankTerms first)`);
+    return strip.length ? { ...q, strip } : q;
+  });
+}
 
 /** Plain-English `> Accepts:` guidance for a loaded bank category, if the category file provides one. */
 export function bankAcceptsFor(id: string): string | undefined {
@@ -180,6 +193,7 @@ export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
   for (const c of cats) {
     enforce(c.status === 'approved', `bank: ${c.id} is ${c.status}, not approved`);
     if (c.accepts) ACCEPTS_BY_ID.set(c.id, c.accepts);
+    STRIP_BY_ID.set(c.id, c.strip);
   }
   await Promise.all(
     unique.map(async (id) => {

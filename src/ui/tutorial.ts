@@ -53,7 +53,7 @@ let cachedSetPromise: Promise<AnswerSet> | undefined;
 export function loadTutorialAnswerSet(): Promise<AnswerSet> {
   if (!cachedSetPromise) {
     cachedSetPromise = loadBankCategory(TUTORIAL_CATEGORY_ID).then((cat) => {
-      const q: Question = { ...TUTORIAL_QUESTION, prompt: cat.prompt, ...(cat.accepts ? { accepts: cat.accepts } : {}) };
+      const q: Question = { ...TUTORIAL_QUESTION, prompt: cat.prompt, ...(cat.accepts ? { accepts: cat.accepts } : {}), ...(cat.strip.length ? { strip: cat.strip } : {}) };
       return buildAnswerSet('tutorial', 'Tutorial', categoryTerms(cat), [q]);
     });
     // A failed fetch (offline, a deploy replaced the chunk) is not cached: the next "How to play" tries again.

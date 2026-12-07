@@ -241,6 +241,25 @@ describe('matching', () => {
       expect(ciphers.check('Lorenzz')).toMatchObject({ kind: 'accepted', corrected: true }); // typo of the full key
     });
 
+    it('"method" and the other generic nouns drop off too: "rosenbrock" is the Rosenbrock method', () => {
+      const ode = new CategoryIndex(
+        [
+          { name: 'Rosenbrock method', tier: 'heisenbug', keys: ['rosenbrockmethod', 'rosenbrock4'], forms: ['Rosenbrock method', 'Rosenbrock4'] },
+          { name: 'Rosenbrock-W', tier: 'heisenbug', keys: ['rosenbrockw', 'rosw'], forms: ['Rosenbrock-W', 'ROSW'] },
+        ],
+        'Name an ODE solver',
+      );
+      const r = ode.check('rosenbrock');
+      expect(r.kind === 'accepted' && r.entry.name).toBe('Rosenbrock method');
+    });
+
+    it("a category's own strip nouns (the bank file's strip: line) drop off only in that category", () => {
+      const entries = [{ name: 'Hydra system', tier: 'npe' as const, keys: ['hydrasystem'], forms: ['Hydra system'] }];
+      expect(new CategoryIndex(entries, 'Name an operating system research project').check('hydra').kind).toBe('rejected');
+      const r = new CategoryIndex(entries, 'Name an operating system research project', ['system']).check('hydra');
+      expect(r.kind === 'accepted' && r.entry.name).toBe('Hydra system');
+    });
+
     it('two entries in the same round is ambiguous and rejected', () => {
       const amb = new CategoryIndex(
         [

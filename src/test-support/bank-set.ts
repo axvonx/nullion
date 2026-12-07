@@ -1,5 +1,5 @@
 import { buildAnswerSet, type AnswerSet, type Question, type Term } from '../core/answers';
-import { BANK_QUESTIONS, loadBankTerms } from '../data/bank';
+import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '../data/bank';
 import { enforce } from '../core/enforce';
 
 /**
@@ -21,5 +21,6 @@ export function bankTestTerms(): Promise<Term[]> {
 }
 
 export async function bankTestSet(): Promise<AnswerSet> {
-  return buildAnswerSet('bank', 'Answer bank', await bankTestTerms(), TEST_QUESTIONS);
+  const terms = await bankTestTerms();
+  return buildAnswerSet('bank', 'Answer bank', terms, withBankStrip(TEST_QUESTIONS));
 }

@@ -98,6 +98,9 @@ const GENERIC_TAILS = [
   'algorithm', 'algo', 'language', 'lang', 'filesystem', 'file system', 'fs', 'format', 'file format', 'protocol',
   'scheme', 'function', 'command', 'tool', 'module', 'extension', 'license', 'licence', 'os', 'operating system',
   'attack', 'cipher', 'allocator', 'technique',
+  // Owner, 2026-12-06 ("rosenbrock" for "Rosenbrock method" was rejected). "system" and "model" stay out: they
+  // shorten to junk ("P system" -> "p"); a category that wants them lists them in its `strip:` line.
+  'method', 'test', 'rule', 'problem', 'engine',
 ];
 
 /** Singular forms of a plural word ("mutexes" → "mutex", "queries" → "query", "trees" → "tree"); none for others. */
@@ -176,11 +179,13 @@ export class CategoryIndex {
   constructor(
     readonly entries: readonly CategoryEntry[],
     prompt?: string,
+    /** The category's own extra nouns (the bank file's `strip:` line). */
+    strip: readonly string[] = [],
   ) {
     const subject = prompt ? promptSubject(prompt).toLowerCase() : undefined;
     const head = subject?.split(/\s+/).at(-1);
     // Longest first, so "memory allocator" is tried before "allocator".
-    this.tails = [...new Set([...(subject ? [subject] : []), ...(head ? [head] : []), ...GENERIC_TAILS])].sort((a, b) => b.length - a.length);
+    this.tails = [...new Set([...(subject ? [subject] : []), ...(head ? [head] : []), ...GENERIC_TAILS, ...strip])].sort((a, b) => b.length - a.length);
     for (const e of entries) {
       enforce(e.keys.length > 0, `entry ${e.name} has no keys`);
       for (const k of e.keys) {

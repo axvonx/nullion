@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Shorter names match:** an answer can be typed without "method", "test", "rule", "problem" or "engine" on the end, like it already could without "algorithm" or the prompt's own noun ("rosenbrock" is the Rosenbrock method, shown corrected; Enter takes it). A category can add its own such nouns in its bank file (`strip:`).
+
 - **The reveal has foley:** the tier name's effect makes small sounds as it plays out: Off-by-one's letters tick into
   their cells, Works on my machine dings a checkmark arpeggio and sags, SIGSEGV stamps, the leak's drops plip, the race
   ticks out of step, Heisenbug's ghosts hum faintly, and Bit Flip's comet whooshes and strikes. Silent under reduced

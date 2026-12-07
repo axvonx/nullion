@@ -9,7 +9,7 @@ import { manualStore } from './game/manual';
 import { enforce } from './core/enforce';
 import { formatLocalDate, parseLocalDate, puzzleNumber } from './core/day';
 import { layerAt, rulesFor } from './core/modes';
-import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions } from './data/bank';
+import { BANK_QUESTIONS, loadBankTerms, scheduledQuestions, withBankStrip } from './data/bank';
 import { Game } from './game/game';
 import { mountDynamicQuips } from './ui/dynamic-quips';
 import { Session } from './game/session';
@@ -53,7 +53,10 @@ const SETS: Record<string, AnswerSetSource> = {
     pool: BANK_QUESTIONS,
     // A frozen per-day schedule, so approving categories never reshuffles a day already in play.
     daily: scheduledQuestions,
-    load: async (qs) => buildAnswerSet('bank', 'Answer bank', await loadBankTerms(qs.map((q) => q.id)), qs),
+    load: async (qs) => {
+      const terms = await loadBankTerms(qs.map((q) => q.id));
+      return buildAnswerSet('bank', 'Answer bank', terms, withBankStrip(qs));
+    },
   },
 };
 

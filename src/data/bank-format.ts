@@ -9,6 +9,8 @@ import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
  *   # Name a type of lock
  *   id: lock · domain: os-systems · status: approved
  *   > Accepts: any locking or mutual-exclusion primitive or protocol.     (optional, one or more lines)
+ *   strip: method, solver              (optional) nouns a player may leave off this category's answers, on top of
+ *                                      the prompt's own noun and the matcher's generic list (src/core/match.ts)
  *
  *   ## Off-by-one                      one section per tier, in the canonical order, each at most once
  *   - mutex
@@ -55,6 +57,8 @@ export interface BankCategory {
   domain: Domain;
   status: Status;
   accepts: string;
+  /** Extra nouns a guess may drop off the end in this category (`strip:` header line), lowercase. */
+  strip: string[];
   entries: BankEntry[];
   inbox: InboxEntry[];
 }
@@ -62,6 +66,7 @@ export interface BankCategory {
 const TIER_BY_HEADING = new Map<string, TierId>(TIER_IDS.map((t) => [TIERS[t].name, t]));
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const HEADER_RE = /^id: (\S+) · domain: (\S+) · status: (\S+)$/;
+const STRIP_RE = /^[a-z0-9]+(?:[ -][a-z0-9]+)*$/;
 const SUGGESTED_RE = /^(.*?)\s+\(suggested: ([a-z-]+)\)$/;
 const AUTO_RE = /^(.*?)\s+\(auto\)$/;
 
@@ -109,6 +114,15 @@ export function parseBankFile(path: string, text: string): BankCategory {
   const accepts: string[] = [];
   while (next()?.startsWith('> ')) {
     accepts.push(lines[i]!.slice(2).trim());
+    i++;
+  }
+  const strip: string[] = [];
+  if (next()?.startsWith('strip: ')) {
+    for (const s of lines[i]!.slice(7).split(',').map((x) => x.trim())) {
+      enforce(STRIP_RE.test(s), `${at()}: strip noun "${s}" must be lowercase words (e.g. "strip: method, solver")`);
+      enforce(!strip.includes(s), `${at()}: strip noun "${s}" listed twice`);
+      strip.push(s);
+    }
     i++;
   }
 
@@ -177,13 +191,14 @@ export function parseBankFile(path: string, text: string): BankCategory {
     // Works on my machine is optional (krillion leaves it out too): only the clever pick earns it (owner, 2026-11-29).
   }
 
-  return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), entries, inbox };
+  return { id, prompt, domain: domain as Domain, status: status as Status, accepts: accepts.join(' '), strip, entries, inbox };
 }
 
 /** Serialise a category back to the canonical layout (used for generated drafts and round-trip tests). */
 export function formatBankFile(c: BankCategory): string {
   const out = [`# ${c.prompt}`, `id: ${c.id} · domain: ${c.domain} · status: ${c.status}`];
   if (c.accepts) out.push(`> ${c.accepts}`);
+  if (c.strip.length) out.push(`strip: ${c.strip.join(', ')}`);
   for (const t of TIER_IDS) {
     const es = c.entries.filter((e) => e.tier === t);
     if (!es.length) continue;

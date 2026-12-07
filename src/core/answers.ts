@@ -22,6 +22,8 @@ export interface Question {
   prompt: string;
   /** Plain-English scope line from the bank file (`> Accepts:`), shown gently after repeated rejections. */
   accepts?: string;
+  /** Extra nouns a guess may drop off the end (the bank file's `strip:` line); see CategoryIndex. */
+  strip?: readonly string[];
   /** The bank domain (bank/<domain>/); pooled runs (Endless) draw by it (src/core/pool-draw.ts). */
   domain?: string;
   /** Entry level 1-5 (bank/entry.md); pooled runs draw by it. */
@@ -73,7 +75,7 @@ export function buildAnswerSet(id: string, label: string, terms: readonly Term[]
     enforce(entries && entries.length > 0, `question ${q.id} queries tag ${q.tag} with no terms`);
     const bitflips = entries.filter((e) => e.tier === 'bitflip');
     enforce(bitflips.length === 1, `question ${q.id} must have exactly one Bit Flip answer, has ${bitflips.length}`);
-    indexes.set(q.id, new CategoryIndex(entries, q.prompt));
+    indexes.set(q.id, new CategoryIndex(entries, q.prompt, q.strip));
   }
 
   const idx = (qid: string) => {

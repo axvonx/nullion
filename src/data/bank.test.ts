@@ -112,6 +112,15 @@ describe('bank file grammar', () => {
     expect(c.inbox).toEqual([{ name: 'hemlock', aliases: [], suggested: 'heisenbug' }, { name: 'qspinlock', aliases: [] }]);
   });
 
+  it("reads a category's strip: line, refuses a malformed one, and writes it back", () => {
+    const c = parse('> Any lock.\nstrip: method, lock family\n\n## Off-by-one\n- spinlock\n');
+    expect(c.strip).toEqual(['method', 'lock family']);
+    expect(parse('## Off-by-one\n- spinlock\n').strip).toEqual([]);
+    expect(() => parse('strip: Method\n## Off-by-one\n- x\n')).toThrow(/lowercase words/);
+    expect(() => parse('strip: method, method\n## Off-by-one\n- x\n')).toThrow(/listed twice/);
+    expect(parseBankFile('t.md', formatBankFile(c)).strip).toEqual(['method', 'lock family']);
+  });
+
   it('ignores comments and blank lines; keeps names that contain # or parentheses', () => {
     const c = parse('<!-- hi -->\n\n## Off-by-one\n\n- C# lock (old)\n');
     expect(c.entries[0]!.name).toBe('C# lock (old)');
