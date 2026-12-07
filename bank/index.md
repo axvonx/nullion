@@ -143,7 +143,7 @@
 | payment-system | Name a payment system | everyday-computing | approved | 508 | 506 | 19 |
 | pda | Name a PDA or handheld computer | everyday-computing | draft | 126 | 125 | 6 |
 | portable-media-player | Name a portable media player | everyday-computing | approved | 67 | 65 | 22 |
-| pre-web-online-service | Name a pre-web online service or network | everyday-computing | draft | 112 | 111 | 7 |
+| pre-web-online-service | Name a pre-web online service or network | everyday-computing | draft | 94 | 93 | 12 |
 | product-codename | Name a product codename | everyday-computing | draft | 0 | 0 | 0 |
 | removable-storage | Name an optical disc or removable storage format | everyday-computing | approved | 111 | 109 | 5 |
 | screensaver | Name a screensaver | everyday-computing | draft | 114 | 113 | 32 |
