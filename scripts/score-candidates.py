@@ -47,7 +47,7 @@ WEIGHTS = {"kernel": 0.5, "dblp": 1.0, "arxiv": 1.0}
 CUTOFFS = [("off-by-one", 0.88), ("npe", 0.56), ("leak", 0.32), ("race", 0.22)]
 NORM_RANK = 2
 PINNABLE = {"womm", "bitflip"}
-TIERS = {"off-by-one", "womm", "npe", "leak", "race", "heisenbug", "bitflip"}
+TIERS = set(BE.TIER_IDS)
 STRONG_MIN = 10
 # Order of the count-assignable tiers, shallow → deep, for measuring how far counts and judgement disagree.
 LADDER = ["off-by-one", "npe", "leak", "race", "heisenbug"]
@@ -67,8 +67,7 @@ def fts_query(ps: list[str]) -> str:
     return " OR ".join('"' + p.replace('"', '""') + '"' for p in ps)
 
 
-TIER_HEADINGS = {"Off-by-one": "off-by-one", "Works on my machine": "womm", "Null pointer exception": "npe",
-                 "Memory leak": "leak", "Race condition": "race", "Heisenbug": "heisenbug", "Bit Flip": "bitflip"}
+TIER_HEADINGS = {h: i for i, h, _ in BE.TIER_TABLE}
 HEADING_OF = {v: k for k, v in TIER_HEADINGS.items()}
 ORDER = list(HEADING_OF)
 SUGGESTED = re.compile(r"^(.*?)\s+\(suggested: ([a-z-]+)\)$")

@@ -51,11 +51,20 @@ RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-hai
 EVIDENCE = "inbox-evidence.json"
 ORPHANS = "inbox-evidence-orphans.json"  # records of lines the owner removed by hand: archived by write(), never dropped
 
-TIERS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug",
-         "Bit Flip"]
-OWNER = {"Bit Flip", "Works on my machine"}
-SUGGEST = {"Off-by-one": "off-by-one", "Null pointer exception": "npe", "Memory leak": "leak",
-           "Race condition": "race", "Heisenbug": "heisenbug"}  # the tiers a script may suggest or fill
+def read_tiers(path: pathlib.Path) -> list[tuple[str, str, bool]]:
+    """The game's tier table (`TIER_LIST` in src/core/tiers.ts), shallow to deep: (id, heading, pick) per tier. The
+    pipeline's one copy: every script takes its tier names from here (seven kept their own lists until 2026-12-07)."""
+    rows = re.findall(r"\{ id: '([a-z-]+)',[^\n]*?name: '([^']+)',[^\n]*?pick: (true|false) \}", path.read_text())
+    if len(rows) < 2:
+        raise RuntimeError(f"no tier table (`{{ id: ..., name: ..., pick: ... }}` rows) in {path}")
+    return [(i, h, p == "true") for i, h, p in rows]
+
+
+TIER_TABLE = read_tiers(REPO / "src" / "core" / "tiers.ts")
+TIER_IDS = [i for i, _, _ in TIER_TABLE]
+TIERS = [h for _, h, _ in TIER_TABLE]  # the bank file's section headings, in order
+OWNER = {h for _, h, p in TIER_TABLE if p}  # the owner's picks: Bit Flip, Works on my machine
+SUGGEST = {h: i for i, h, p in TIER_TABLE if not p}  # the tiers a script may suggest or fill
 HEADING = {v: k for k, v in SUGGEST.items()}
 AUTO = re.compile(r"\s+\(auto\)$")
 COMMENT = re.compile(r"^\s*<!--.*-->\s*$")  # skipped by the loader (src/data/bank-format.ts)

@@ -48,7 +48,7 @@ SUSPECT_ALIAS = 0.5  # audit: an alias scoring below this against its own line's
 LEVELS = ["Different things that are not related",
           "Related but distinct things (siblings, versions, variants, a part of the other)",
           "The same thing: another name, spelling, abbreviation, code or nickname for it"]
-TIERS = ["Off-by-one", "Works on my machine", "Null pointer exception", "Memory leak", "Race condition", "Heisenbug", "Bit Flip"]
+TIERS = BE.TIERS
 OUT = REPO / "design" / "merge"
 
 

@@ -44,7 +44,7 @@ _dupes = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_dupes)
 norm = _dupes.norm
 
-TIERS = ["off-by-one", "womm", "npe", "leak", "race", "heisenbug"]
+TIERS = [t for t in BE.TIER_IDS if t != "bitflip"]  # a miss may land anywhere but Bit Flip (one hand-picked answer)
 SECTION_RE = re.compile(r"^## (\S+) · (.+)$")
 GUESS_RE = re.compile(r"^- (.+?) · ×(\d+)$")
 GAME_HEADER = re.compile(r"^# nullion missed guesses \(copied \d{4}-\d{2}-\d{2}\)$")  # src/game/misses.ts

@@ -88,9 +88,8 @@ LIFT = {"clicks": 30000, "se": 1000, "stars": 20000}
 # that old is in the ordinary evidence by now, or was a blip.
 RECENCY_LIFT = {"heisenbug": "race", "race": "leak", "leak": "npe"}
 RECENCY_MAX_DAYS = 180
-TIERS = ["off-by-one", "npe", "leak", "race", "heisenbug"]
-HEADINGS = {"off-by-one": "Off-by-one", "npe": "Null pointer exception", "leak": "Memory leak",
-            "race": "Race condition", "heisenbug": "Heisenbug"}
+TIERS = list(BE.SUGGEST.values())  # the tiers a score may assign: never a pick
+HEADINGS = BE.HEADING
 HEADING_TIER = {v: k for k, v in HEADINGS.items()}
 
 
