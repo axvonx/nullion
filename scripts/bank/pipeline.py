@@ -829,9 +829,11 @@ def line_numbers(refs, n: int, where: str) -> list[int]:
         raise ValueError(f"{where}: expected a list of line numbers and \"a-b\" ranges, got {refs!r}")
     out: list[int] = []
     for r in refs:
-        m = re.fullmatch(r"\s*(\d+)\s*-\s*(\d+)\s*", r) if isinstance(r, str) else None
+        m = re.fullmatch(r"\s*(\d+)\s*(?:-\s*(\d+)\s*)?", r) if isinstance(r, str) else None
         if isinstance(r, int) and not isinstance(r, bool):
             lo = hi = r
+        elif m and m[2] is None:  # "541": a model that quotes its numbers means the line, not a malformed reply
+            lo = hi = int(m[1])
         elif m and int(m[1]) <= int(m[2]):
             lo, hi = int(m[1]), int(m[2])
         else:
@@ -1032,11 +1034,15 @@ def stage_escalate(run: Run) -> None:
         dp = run.mined / f"disputed-{n:02d}.json"
         crc, cra = run.mined / f"resolved-{n:02d}-candidates.json", run.mined / f"resolved-{n:02d}-aliases.json"
         crd = run.mined / f"resolved-{n:02d}-dropped.json"
+        # A chunk's replies are reused only for the very disputes they decided: after a rerun from filter, chunk 00 can
+        # hold 40 different disputes, and the old replies (numbered 1..40) would still pass check_resolution and pin
+        # their kept entries and drop reasons on the wrong names (review, 2026-12-06).
+        same = dp.exists() and json.loads(dp.read_text()) == chunk
         write_json(dp, chunk)
 
         def resolved(d, chunk=chunk, crd=crd):
             return check_resolution({**d, "dropped": json.loads(crd.read_text())}, run.cid, chunk)
-        if not (valid_file(crc, resolved) and valid_file(cra, check_aliases)):
+        if not (same and valid_file(crc, resolved) and valid_file(cra, check_aliases)):
             for f in (crc, cra, crd):
                 f.unlink(missing_ok=True)
             prompt = (template.replace("{PROMPT}", b["prompt"]).replace("{ID}", run.cid)

@@ -2380,6 +2380,35 @@ class MinerVerdicts(unittest.TestCase):
             P.stage_escalate(run)
             return {f: json.loads((mined / f).read_text()) for f in ("resolved-candidates.json", "resolved-dropped.json")}
 
+    def test_escalate_redoes_a_chunk_whose_disputes_changed(self):
+        """Review 2026-12-06: after a rerun from filter, chunk 00 held other disputes, and its old replies (numbered
+        1..2) still validated, so the old drop reasons were pinned on the new names."""
+        calls = []
+
+        def fake_call(model, prompt, validate, out_path=None, log=None, also_out=()):
+            calls.append(1)
+            reply = {"thing": [{"name": "802.1", "aliases": [], "judge": "race", "why": "w", "n": [1]}],
+                     "dropped": [{"n": 2, "why": "advisory group"}]}
+            out_path.write_text(json.dumps(reply))
+            for f in also_out:
+                f.write_text("{}")
+            return validate(json.loads(json.dumps(reply)))
+        with Sandbox() as sb, mock.patch.object(P.llm, "call", fake_call), mock.patch.object(P, "scope_block", lambda cid: ""):
+            mined = sb.root / "mined" / "thing"
+            mined.mkdir(parents=True)
+            (mined / "disputed.json").write_text(json.dumps([self.dispute("802.1"), self.dispute("802.18")]))
+            P.stage_escalate(P.Run("thing"))
+            P.stage_escalate(P.Run("thing"))  # same disputes: reused
+            self.assertEqual(len(calls), 1)
+            (mined / "disputed.json").write_text(json.dumps([self.dispute("802.3"), self.dispute("802.11")]))
+            P.stage_escalate(P.Run("thing"))  # other disputes, same count: decided afresh
+            self.assertEqual(len(calls), 2)
+
+    def test_quoted_line_numbers_count(self):
+        self.assertEqual(P.line_numbers(["541", 3, "5-6"], 600, "x"), [541, 3, 5, 6])
+        with self.assertRaises(ValueError):
+            P.line_numbers(["5a"], 600, "x")
+
     def test_escalate_records_its_drops(self):
         got = self.escalate({"thing": [{"name": "802.1", "aliases": [], "judge": "race", "why": "w", "n": [1]}],
                              "dropped": [{"n": 2, "why": "advisory group, not a standard"}]})
