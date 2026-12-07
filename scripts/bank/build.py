@@ -45,7 +45,7 @@ import llm  # noqa: E402
 
 PY = [sys.executable, "-I"]
 def read_domains(path: pathlib.Path) -> list[str]:
-    """The bank loader's own domain list (`export const DOMAINS = [...]` in src/data/bank-format.ts), so a new domain
+    """The bank loader's own domain list (`export const DOMAINS = [...]` in src/core/topics.ts), so a new domain
     is added in one place. A copy kept here once missed everyday-computing."""
     m = re.search(r"export const DOMAINS = \[(.*?)\]", path.read_text(), re.S)
     names = re.findall(r"'([a-z0-9-]+)'", m.group(1)) if m else []
@@ -54,7 +54,7 @@ def read_domains(path: pathlib.Path) -> list[str]:
     return names
 
 
-DOMAINS = read_domains(REPO / "src" / "data" / "bank-format.ts")
+DOMAINS = read_domains(REPO / "src" / "core" / "topics.ts")
 ENV = {"NULLION_A_BACKEND": "claude", "NULLION_A_MODEL": "claude-haiku-5-5", "NULLION_HAIKU_MODEL": "claude-haiku-5-5"}
 
 

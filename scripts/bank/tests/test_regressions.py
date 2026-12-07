@@ -869,11 +869,12 @@ class BankEdit(unittest.TestCase):
 
 class BuildDomains(unittest.TestCase):
     """build.py kept its own DOMAINS copy and missed everyday-computing, so `bank:build new --domain
-    everyday-computing` was refused. It now reads the list from src/data/bank-format.ts, the loader's own."""
+    everyday-computing` was refused. It now reads the list from src/core/topics.ts, the loader's own (moved there
+    from src/data/bank-format.ts on 2026-12-07)."""
 
     def test_domains_match_the_bank_format(self):
         import re
-        ts = (ROOT / "src" / "data" / "bank-format.ts").read_text()
+        ts = (ROOT / "src" / "core" / "topics.ts").read_text()
         want = re.findall(r"'([a-z-]+)'", re.search(r"export const DOMAINS = \[(.*?)\]", ts).group(1))
         BD = load("bank_build", "scripts/bank/build.py")
         self.assertEqual(BD.DOMAINS, want)
