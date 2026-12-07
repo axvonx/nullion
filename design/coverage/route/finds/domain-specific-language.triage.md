@@ -1,0 +1,155 @@
+# Universe routing finds: domain-specific-language
+
+- .QL (×1): **to the Inbox** as QL (race): CodeQL's Datalog-based query language for code analysis, a domain-specific notation.
+- ANSI/ISO C Specification Language (×1): the model's name 'ACSL' is already in the bank: A behavioural specification language for annotating C code, used in Frama-C.
+- APMonitor (×1): **to the Inbox** as APMonitor (heisenbug): APMonitor Modeling Language, a domain-specific notation for optimization and dynamic modelling.
+- ARC Macro Language (×1): **to the Inbox** (judge unsure) as ARC Macro Language (heisenbug): I do not recognise this name well enough to confirm it as a named domain language.
+- ASN.1 (×1): not an answer: A schema notation for data structures and serialization, which the scope excludes like protobuf IDL.
+- Abbreviated Language for Authorization (×1): **to the Inbox** as ALFA (heisenbug): An authorization policy DSL built on XACML, with a published specification.
+- Abstract State Machine Language (×1): **to the Inbox** as AsmL (heisenbug): Microsoft's formal specification language based on abstract state machines.
+- Access query language (×1): **to the Inbox** (judge unsure) as Access query language (race): Ambiguous: could refer to Microsoft Access's SQL dialect or another notation, so I cannot tell.
+- Action description language (×1): **to the Inbox** as ADL (heisenbug): Pednault's Action Description Language, a named notation for describing planning actions.
+- Adobe Pixel Bender (×1): **to the Inbox** as Pixel Bender (race): Adobe's domain-specific language for image-processing kernels in Photoshop and After Effects.
+- Antescofo (×1): **to the Inbox** as Antescofo (heisenbug): A domain-specific language for synchronous music score following and interactive performance.
+- ArchiMate (×1): **to the Inbox** as ArchiMate (race): The Open Group's modelling language for enterprise architecture, with a published standard.
+- Arden syntax (×1): **to the Inbox** as Arden Syntax (heisenbug): An HL7 standard language for writing medical logic modules.
+- Assertion definition language (×1): **to the Inbox** as Assertion Definition Language (heisenbug): Accellera's hardware verification language for defining assertions.
+- Axum (×1): **to the Inbox** (judge unsure) as Axum (heisenbug): Microsoft's concurrency-focused language, but I am not sure it is framed as a domain language.
+- BPEL script (×1): **to the Inbox** as BPEL (race): WS-BPEL, the OASIS standard language for business process orchestration.
+- Battle management language (×1): **to the Inbox** as Battle Management Language (heisenbug): A standardized military command-and-control language, including the coalition C-BML.
+- Biological Dynamics Markup Language (×1): **to the Inbox** (judge unsure) as Biological Dynamics Markup Language (heisenbug): I do not recognise this name well enough to confirm it as a named language.
+- BrookGPU (×1): **to the Inbox** as Brook (heisenbug): A stream-programming language for GPUs, usually described as domain-specific.
+- Business Process Execution Language (×1): the model's name 'BPEL' is **in the Inbox only: still rejected in play**: The full name of WS-BPEL, the OASIS standard for business process orchestration.
+- Business Process Modeling Language (×1): **to the Inbox** as BPML (heisenbug): The BPMI XML-based language for modelling business processes.
+- CSN.1 (×1): not an answer: A message-syntax notation for GSM encoding, excluded like other serialization schemas (as with ASN.1).
+- Call-Processing Language (×1): **to the Inbox** as CPL (heisenbug): The IETF XML-based language (RFC 3880) for describing telephony call routing.
+- Clock Constraints Specification Language (×1): **to the Inbox** as CCSL (heisenbug): A UML/MARTE language for specifying clock and timing constraints.
+- Common Workflow Language (×1): **to the Inbox** as CWL (heisenbug): A standard language for describing portable scientific and bioinformatics workflows.
+- Concise Command Language (×1): **to the Inbox** (judge unsure) as Concise Command Language (heisenbug): I cannot confirm this as a named domain language with published documentation.
+- Configuration Menu Language (×1): **to the Inbox** (judge unsure) as Configuration Menu Language (heisenbug): I cannot confirm this as a named language; it may be a generic description of Kconfig-like notations.
+- CoreASM (×1): **to the Inbox** as CoreASM (heisenbug): An executable Abstract State Machine specification language for modelling, with published documentation.
+- Data Access Language (×1): **to the Inbox** (judge unsure) as Data Access Language (heisenbug): The name is generic and I cannot tie it to a specific named language.
+- Dexterity (×1): **to the Inbox** (judge unsure) as Dexterity (race): Microsoft Dexterity is a business-application 4GL, and I am unsure whether it counts as domain-specific rather than general-purpose.
+- DialogOS (×1): **to the Inbox** (judge unsure) as DialogOS (heisenbug): I believe it is a visual language for voice dialogue systems, but I cannot verify its documentation or status as a language.
+- Dialog Control Language (×1): **to the Inbox** (judge unsure) as Dialog Control Language (heisenbug): I cannot identify a specific named language with this name.
+- Document Style Semantics and Specification Language (×1): **to the Inbox** as DSSSL (race): The ISO standard for document style specification, a domain-specific language for SGML and XML documents.
+- E-LOTOS (×1): **to the Inbox** as E-LOTOS (heisenbug): Extended LOTOS, an ISO formal specification language for concurrent systems.
+- ETamil (×1): **to the Inbox** (judge unsure) as ETamil (heisenbug): I cannot identify this as a known named language.
+- EXAPT (×1): **to the Inbox** as EXAPT (heisenbug): A process-planning language for NC machining, derived from APT, with published documentation.
+- Electronic Commerce Modeling Language (×1): **to the Inbox** (judge unsure) as Electronic Commerce Modeling Language (heisenbug): I cannot confirm a specific named language with this exact name.
+- Energy systems language (×1): **to the Inbox** as Energy Systems Language (heisenbug): Howard Odum's diagrammatic modelling notation for energy systems, named as a language in ecology literature.
+- Enterprise Privacy Authorization Language (×1): **to the Inbox** as EPAL (heisenbug): IBM's XML-based language for expressing enterprise privacy policies, with published specifications.
+- Extended Enterprise Modeling Language (×1): **to the Inbox** as EEML (heisenbug): A modelling language for enterprise modelling, described in published literature.
+- Filetab (×1): **to the Inbox** (judge unsure) as Filetab (heisenbug): This appears to be a file or configuration name rather than a named language, and I cannot confirm otherwise.
+- FreeFem++ (×1): **to the Inbox** as FreeFem++ (heisenbug): A domain-specific language for finite element methods, with published documentation.
+- Frenetic (×1): **to the Inbox** as Frenetic (heisenbug): A domain-specific language for software-defined network programming, from academic research.
+- Function block diagram (×1): **to the Inbox** as Function Block Diagram (race): A graphical PLC programming language defined in IEC 61131-3 for industrial control.
+- GNU MathProg (×1): **to the Inbox** as GNU MathProg (heisenbug): The modelling language of GLPK, a documented subset of AMPL for mathematical programming.
+- GOAL agent programming language (×1): the model's name 'GOAL' is already in the bank: A real agent-oriented language, but I am unsure whether it counts as domain-specific rather than general-purpose.
+- GOLOG (×1): **to the Inbox** as GOLOG (heisenbug): A situation-calculus-based logic programming language for planning and robotics, from academic research.
+- GRASS (×1): **to the Inbox** (judge unsure) as GRASS (heisenbug): I cannot confirm a specific named language; GRASS is best known as a GIS, so this may not match.
+- GReAT (×1): **to the Inbox** as GReAT (heisenbug): Graph Rewriting and Transformation, a domain-specific language for model transformation in the Generic Modeling Environment.
+- Gesture Description Language (×1): **to the Inbox** (judge unsure) as Gesture Description Language (heisenbug): I cannot confirm a specific published language with this name.
+- Goal-oriented Requirements Language (×1): **to the Inbox** as Goal-oriented Requirements Language (race): A named requirements-modelling notation from the goal-oriented RE literature (GRL, used in jUCMNav and TRACE).
+- Grammatical Framework (×1): **to the Inbox** as Grammatical Framework (race): GF is a named DSL for writing multilingual grammars, with its own language and documentation.
+- Grasshopper 3D (×1): not an answer: A visual programming plugin for Rhino, i.e. an environment and product, not a named language.
+- Gri graphical language (×1): **to the Inbox** as Gri (race): Gri is a named scripting language for scientific graph plotting, documented by its author Dan Kelley.
+- High-Level Shader Language (×1): the model's name 'HLSL' is already in the bank: HLSL is Microsoft's shading language for DirectX, a named graphics DSL.
+- IDEF1X (×1): **to the Inbox** as IDEF1X (race): IDEF1X is a standardised notation for data and information modelling, part of the IDEF family.
+- IFPS (×1): **to the Inbox** as IFPS (heisenbug): IFPS (Interactive Financial Planning System) had its own named financial-modelling language.
+- Installer (×1): not an answer: A generic word for installation software, not a named language.
+- Ixi lang (×1): **to the Inbox** (judge unsure) as Ixi lang (heisenbug): I do not recognise this as a named language, so I cannot confirm it.
+- JAPE (×1): **to the Inbox** as JAPE (heisenbug): JAPE (Java Annotation Patterns Engine) is GATE's documented pattern-matching language for text annotation.
+- JFugue (×1): not an answer: JFugue is a Java music library, so it is out under the library rule.
+- JSONiq (×1): **to the Inbox** as JSONiq (race): JSONiq is a named query language for JSON, modelled on XQuery, with a published specification.
+- JavaFX Script (×1): **to the Inbox** as JavaFX Script (race): JavaFX Script was Sun's declarative DSL for building JavaFX user interfaces.
+- Job Submission Description Language (×1): not an answer: JSDL is an XML schema that carries job data rather than instructions, so it is out.
+- JuMP (×1): not an answer: JuMP is a Julia modelling library, so it is out under the library rule.
+- Kinetic Rule Language (×1): **to the Inbox** as Kinetic Rule Language (heisenbug): KRL is Kynetx's named event-driven rule language for web applications.
+- Knowledge Interchange Format (×1): **to the Inbox** as Knowledge Interchange Format (heisenbug): KIF is a named first-order logic language for knowledge representation, with a published specification.
+- Kodu Game Lab (×1): **to the Inbox** as Kodu (heisenbug): Kodu is Microsoft's named visual programming language for game creation, with documentation.
+- Language for Instruction Set Architecture (×1): **to the Inbox** as LISA (heisenbug): LISA is a named architecture description language for processor design, from RWTH Aachen.
+- Legal Knowledge Interchange Format (×1): **to the Inbox** as Legal Knowledge Interchange Format (heisenbug): LKIF is a named knowledge-representation language for legal rules and ontologies, from the ESTRELLA project.
+- Less (×1): **to the Inbox** as Less (leak): Less is a named CSS preprocessor language that compiles to CSS.
+- LibreLogo (×1): **to the Inbox** as LibreLogo (heisenbug): LibreLogo is a named Logo-style turtle-graphics language built into LibreOffice.
+- Lifecycle Modeling Language (×1): **to the Inbox** as Lifecycle Modeling Language (heisenbug): LML is a named, standardised modelling language for systems and product lifecycles.
+- Lightweight Imaging Device Interface Language (×1): **to the Inbox** (judge unsure) as Lightweight Imaging Device Interface Language (heisenbug): I do not recognise this as a named language, so I cannot confirm it.
+- Lingo (×1): **to the Inbox** as Lingo (leak): Lingo is the named scripting language of Macromedia/Adobe Director for multimedia authoring.
+- LinkML (×1): **to the Inbox** as LinkML (race): Linked Data Modeling Language, a YAML-based schema modelling language with a published specification.
+- Liquidsoap (×1): **to the Inbox** as Liquidsoap (race): A scripting language for audio and media stream processing, with its own documented syntax.
+- Little b (×1): **to the Inbox** (judge unsure) as Little b (heisenbug): I do not reliably recognise this name as a specific language.
+- MOF Model to Text Transformation Language (×1): **to the Inbox** as MOF Model to Text Transformation Language (heisenbug): OMG standard (MOFM2T) for model-to-text transformation, a domain-specific language.
+- MapBasic (×1): **to the Inbox** as MapBasic (race): MapInfo's BASIC-derived language for GIS scripting, with published documentation.
+- Microsoft Interface Definition Language (×1): not an answer: An interface description IDL, which the scope excludes by analogy with protobuf IDL.
+- Modeling and Analysis of Real Time and Embedded systems (×1): not an answer: MARTE is an OMG UML profile, not a named language in its own right.
+- Molecular Query Language (×1): **to the Inbox** (judge unsure) as Molecular Query Language (heisenbug): I do not reliably recognise this as a specific named query language.
+- Namespace-based Validation Dispatching Language (×1): **to the Inbox** as Namespace-based Validation Dispatching Language (heisenbug): NVDL, an ISO/IEC standard language for dispatching XML validation.
+- Namespace Routing Language (×1): **to the Inbox** as Namespace Routing Language (heisenbug): NRL, an ISO Document Schema Definition Languages (DSDL) component with a published standard.
+- Network Definition Language (×1): **to the Inbox** (judge unsure) as Network Definition Language (heisenbug): The name is used for several unrelated things and I cannot tell which, if any, is meant.
+- NeuroML (×1): **to the Inbox** as NeuroML (heisenbug): XML-based markup language for describing neuronal models in computational neuroscience.
+- NonProcedural Language (×1): not an answer: A generic category term, not a named language.
+- Object Description Language (×1): **to the Inbox** (judge unsure) as Object Description Language (heisenbug): Possibly a variant name for ODMG's Object Definition Language, but I cannot confirm it.
+- OpenQASM (×1): **to the Inbox** as OpenQASM (heisenbug): Open quantum assembly language for describing quantum circuits, with a published specification.
+- OpenROAD (×1): not an answer: An open-source EDA toolkit, not a language.
+- Optimization Programming Language (×1): **to the Inbox** as Optimization Programming Language (race): OPL, IBM's modelling language for mathematical optimization.
+- P4 (×1): **to the Inbox** as P4 (race): Domain-specific language for programming packet-processing data planes, with a published specification.
+- PEBL (×1): **to the Inbox** as PEBL (heisenbug): Psychology Experiment Building Language, a DSL for psychology experiments.
+- PGF/TikZ (×1): **to the Inbox** as PGF/TikZ (race): TikZ is a drawing notation the community calls a language, embedded in TeX.
+- PLaSM (×1): **to the Inbox** as PLaSM (heisenbug): Academic language for geometric and solid modelling, described in the research literature.
+- P (×1): **to the Inbox** as P (heisenbug): Microsoft's P, a DSL for modelling asynchronous event-driven systems.
+- Pan (×1): **to the Inbox** as Pan (heisenbug): Pan Configuration Language, a DSL for system configuration used in Quattor.
+- Praspel (×1): **to the Inbox** (judge unsure) as Praspel (heisenbug): I believe this is a probabilistic specification language but cannot confirm it.
+- PyX (×1): not an answer: A Python library for generating PostScript and PDF, not a language.
+- QUIKSCRIPT (×1): **to the Inbox** (judge unsure) as QUIKSCRIPT (heisenbug): I do not recognise this as a named domain-specific language, so it goes to review.
+- Q Sharp (×1): **to the Inbox** as Q# (race): Microsoft's notation for quantum programming, a domain-specific language for one field.
+- RAML (×1): **to the Inbox** as RAML (race): RESTful API Modeling Language, a YAML-based notation for describing REST APIs.
+- RDF query language (×1): not an answer: This is a generic category, not a named language; the specific instance would be SPARQL.
+- RascalMPL (×1): **to the Inbox** as RascalMPL (heisenbug): A metaprogramming language built for source code analysis and transformation.
+- Real-time Cmix (×1): **to the Inbox** as RTcmix (heisenbug): A real-time music synthesis language descended from the CMix Music-N family.
+- Rebeca (×1): **to the Inbox** as Rebeca (heisenbug): An actor-based modelling language built for model checking.
+- Rich Representation Language (×1): **to the Inbox** (judge unsure) as Rich Representation Language (heisenbug): I do not recognise this as a named domain-specific language, so it goes to review.
+- Ring Tone Text Transfer Language (×1): **to the Inbox** as RTTTL (heisenbug): The text notation for describing phone ringtones, built for that one purpose.
+- Rosetta-lang (×1): **to the Inbox** (judge unsure) as Rosetta-lang (heisenbug): I do not recognise this as a named domain-specific language, so it goes to review.
+- Routing Policy Specification Language (×1): **to the Inbox** as RPSL (heisenbug): The internet routing policy language specified in RFC 2622 for registry data.
+- SA-C (×1): **to the Inbox** as SA-C (heisenbug): Single Assignment C, a dataflow dialect of C built for image processing.
+- SQR (×1): **to the Inbox** as SQR (race): Structured Query Report, a report-writing language used in PeopleSoft.
+- STELLA (×1): **to the Inbox** (judge unsure) as STELLA (heisenbug): I am not certain this is a named language rather than a software product, so it goes to review.
+- S (×1): not an answer: S is a general statistics-oriented language, which is out of scope like R.
+- Schematron (×1): **to the Inbox** as Schematron (race): A rule-based XML schema language expressed with XPath.
+- SecPAL (×1): **to the Inbox** as SecPAL (heisenbug): The Security Policy Assertion Language, a notation for trust management policies.
+- Semantic Application Design Language (×1): **to the Inbox** as SADL (heisenbug): A language for designing semantic applications, built on OWL ontologies.
+- Semantic Web Rule Language (×1): **to the Inbox** as SWRL (race): A rule language for the Semantic Web, combining OWL with RuleML.
+- Semantic Web Services Language (×1): **to the Inbox** as SWSL (heisenbug): A semantic web services language specified as a W3C submission.
+- ShapeJS (×1): **to the Inbox** (judge unsure) as ShapeJS (heisenbug): I do not recognise this as a named domain-specific language, so it goes to review.
+- Speech Recognition Grammar Specification (×1): **to the Inbox** as SRGS (race): The W3C standard grammar notation for speech recognition.
+- Streaming Transformations for XML (×1): **to the Inbox** as STX (heisenbug): A streaming XML transformation language.
+- Structured text (×1): **to the Inbox** as Structured Text (race): The IEC 61131-3 PLC language for industrial control.
+- Stylus (×1): **to the Inbox** as Stylus (race): A CSS preprocessor with its own notation, like Sass or Less.
+- Substation Configuration Language (×1): **to the Inbox** as Substation Configuration Language (heisenbug): IEC 61850 SCL is a standardized XML-based configuration language for electrical substation systems.
+- Superlog HDL (×1): **to the Inbox** as Superlog (heisenbug): Superlog was a hardware description language from Co-Design Automation, donated to Accellera and merged into SystemVerilog.
+- Swift (×1): not an answer: Swift is a general-purpose programming language.
+- Systems modeling language (×1): **to the Inbox** as SysML (race): SysML is the OMG's domain-specific modelling language for systems engineering.
+- TNSDL (×1): **to the Inbox** as TNSDL (heisenbug): TNSDL is Ericsson's telecom-specific dialect of SDL, a specification language for telecom systems.
+- TTCN (×1): **to the Inbox** as TTCN (race): TTCN (Tree and Tabular Combined Notation) is an ITU-T notation for specifying telecom conformance tests.
+- TTCN-3 (×1): the model's name 'TTCN' is **in the Inbox only: still rejected in play**: TTCN-3 is a later version of TTCN, so it counts as the parent name per the scope's alias rule.
+- TidalCycles (×1): **to the Inbox** as TidalCycles (heisenbug): TidalCycles is a live-coding DSL for pattern-based music, embedded in Haskell.
+- ToneScript (×1): **to the Inbox** (judge unsure) as ToneScript (heisenbug): I cannot identify a language by this name with confidence.
+- Transaction Language 1 (×1): **to the Inbox** as TL1 (heisenbug): TL1 is a telecom network management command language standardized by Telcordia and ANSI.
+- Tritium (×1): **to the Inbox** (judge unsure) as Tritium (heisenbug): I cannot identify a domain-specific language by this name with confidence.
+- UIML (×1): **to the Inbox** as UIML (heisenbug): UIML is an XML-based User Interface Markup Language standardized by OASIS for device-independent UI description.
+- UML-RSDS (×1): **to the Inbox** (judge unsure) as UML-RSDS (heisenbug): It appears to be a UML-based modelling notation and tool, but I am unsure whether it qualifies as a DSL.
+- Universal Interface Language (×1): **to the Inbox** (judge unsure) as Universal Interface Language (heisenbug): I do not recognise a language under this name; the closest match I know, UIL, is a different language.
+- Universal Test Specification Language (×1): **to the Inbox** (judge unsure) as Universal Test Specification Language (heisenbug): I do not recognise a language under this name.
+- Urbiscript (×1): not an answer: Urbiscript is a general-purpose prototype-based scripting language used with the Urbi robotics platform, not a domain notation.
+- Value Delivery Modelling Language (×1): **to the Inbox** as VDML (heisenbug): VDML is an OMG standard modelling language for value delivery networks.
+- WIDL (×1): **to the Inbox** (judge unsure) as WIDL (heisenbug): WIDL is a web interface definition language, but I am unsure whether an interface IDL falls within the scope.
+- WebML (×1): **to the Inbox** as WebML (heisenbug): WebML is a Politecnico di Milano domain-specific modelling language for designing web applications.
+- Web Ontology Language (×1): **to the Inbox** as OWL (race): OWL is a W3C standard language for describing ontologies in knowledge engineering.
+- Web Services Conversation Language (×1): **to the Inbox** as WSCL (heisenbug): WSCL is a W3C note defining an XML language for describing conversations between web services.
+- Web Services Description Language (×1): **to the Inbox** as WSDL (race): WSDL is a W3C XML language for describing web service interfaces and operations.
+- WordBASIC (×1): **to the Inbox** as WordBASIC (heisenbug): WordBASIC is Microsoft Word's embedded macro language for document automation.
+- Wright (×1): **to the Inbox** as Wright (heisenbug): Wright is an architecture description language from Robert Allen's research on formal component connectors.
+- XPIDL (×1): **to the Inbox** (judge unsure) as XPIDL (heisenbug): XPIDL is Mozilla's cross-platform interface definition language, but I am unsure whether an IDL falls within the scope.
+- YANG (×1): **to the Inbox** as YANG (race): YANG is a data-modeling language for NETCONF network configuration, specified in RFC 6020 and RFC 7950.
+- YAWL (×1): **to the Inbox** as YAWL (heisenbug): YAWL (Yet Another Workflow Language) is an academic workflow-specification language with published papers and documentation.
+- Zebra Programming Language (×1): **to the Inbox** (judge unsure) as Zebra Programming Language (heisenbug): I do not recognise a domain-specific language by this name, so it needs reviewer checking.

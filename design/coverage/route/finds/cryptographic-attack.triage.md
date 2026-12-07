@@ -1,0 +1,27 @@
+# Universe routing finds: cryptographic-attack
+
+- Algebraic attack (×1): **to the Inbox** as Algebraic attack (race): Named family of cryptanalytic methods that solve systems of polynomial equations, e.g. against stream ciphers.
+- Bicycle attack (×1): **to the Inbox** (judge unsure) as Bicycle attack (heisenbug): I cannot place this name in the cryptanalysis literature, so a reviewer should check where it was found.
+- Cache timing attack (×1): **to the Inbox** as Cache timing attack (npe): Named side-channel family (Bernstein, Osvik et al.) that recovers keys from cache access timing.
+- Coppersmith method (×1): **to the Inbox** as Coppersmith's method (leak): Coppersmith's method for small polynomial roots underlies named attacks on RSA.
+- Cryptanalysis of the Enigma (×1): not an answer: Names a historical codebreaking effort against a machine, not a named attack method.
+- Cryptanalysis of the Lorenz cipher (×1): not an answer: Names a historical codebreaking effort against a cipher, not a named attack method.
+- Custom hardware attack (×1): not an answer: Generic description of an attack type, not a named method.
+- Distinguishing attack (×1): **to the Inbox** as Distinguishing attack (race): Established cryptanalysis term for attacks that tell a cipher's output from random.
+- EFAIL (×1): **to the Inbox** as EFAIL (race): Named attack (Poddebniak et al., 2018) that breaks encrypted email by exploiting malleable OpenPGP and S/MIME modes.
+- GoFetch (×1): **to the Inbox** as GoFetch (heisenbug): Named 2024 side-channel attack using the data-memory-dependent prefetcher to leak constant-time crypto keys.
+- Heartbleed (×1): not an answer: Named OpenSSL bug, which the scope excludes as a vulnerability rather than a method.
+- KRACK (×1): **to the Inbox** as KRACK (race): Named key reinstallation attack (Vanhoef and Piessens, 2017) on the WPA2 handshake.
+- Key finding attacks (×1): not an answer: Generic category of key recovery, not a named attack.
+- Kr00k (×1): not an answer: Named vulnerability in Wi-Fi chips (CVE-2019-15126), excluded as a bug rather than a method.
+- Man-in-the-middle attack (×1): not an answer: Generic threat category, which counts only under a crypto-specific name.
+- Passive attack (×1): not an answer: Generic classification of attacks, not a named method.
+- Pohlig–Hellman algorithm (×1): **to the Inbox** as Pohlig–Hellman algorithm (race): Named discrete logarithm method that exploits factorisation of the group order.
+- Pollard's rho algorithm for logarithms (×1): the model's name "Pollard's rho" is already in the bank: Named discrete logarithm method (Pollard's rho) listed in the scope's public-key attacks.
+- Predictable serial number attack (×1): not an answer: Descriptive phrase for a bug class rather than a named attack.
+- Reconstruction attack (×1): not an answer: Generic term for attacks that rebuild data, not a named method.
+- Reflection attack (×1): **to the Inbox** as Reflection attack (race): Named attack on Feistel ciphers and authentication protocols (Kelsey, Schneier and Wagner).
+- SigSpoof (×1): **to the Inbox** as SigSpoof (heisenbug): Named 2018 attack (Müller et al.) that forges signature verification results in encrypted email.
+- TLBleed (×1): **to the Inbox** as TLBleed (heisenbug): Named 2018 side-channel attack (Gras et al.) leaking crypto keys via TLB timing.
+- Watermarking attack (×1): not an answer: Generic category for attacking watermarks, not a named cryptographic method.
+- Zerologon (×1): not an answer: Named Netlogon vulnerability (CVE-2020-1472), excluded as a bug rather than a method.

@@ -1,9 +1,41 @@
 {
+ ".NET Persistence API": [
+  {
+   "source": "https://en.wikipedia.org/wiki/.NET_Persistence_API",
+   "text": ".NET Persistence API",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache Empire-db": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apache_Empire-db",
+   "text": "Open-source Java library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache OJB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apache_OJB",
+   "text": "Java software tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Base One Foundation Component Library": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software",
    "text": "Base One Foundation Component Library",
    "via": "authority-finds.py (orm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Batoo JPA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Batoo_JPA",
+   "text": "Batoo JPA",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -37,6 +69,14 @@
    "text": "Bookshelf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CLSQL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CLSQL",
+   "text": "CLSQL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CakePHP": [

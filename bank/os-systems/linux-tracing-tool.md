@@ -270,3 +270,4 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - dynamic ftrace (suggested: race)
 - relayfs | relayfs or something (suggested: heisenbug)
 - SystemTap lwtools (suggested: heisenbug)
+- DProbes (suggested: heisenbug)

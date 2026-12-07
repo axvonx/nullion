@@ -462,3 +462,4 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - GI-complete (suggested: race)
 - NP-equivalent (suggested: race)
 - NP-intermediate (suggested: leak)
+- Low (suggested: heisenbug)

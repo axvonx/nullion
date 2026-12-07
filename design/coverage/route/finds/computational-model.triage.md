@@ -1,0 +1,94 @@
+# Universe routing finds: computational-model
+
+- Abstract rewriting machine (×1): **to the Inbox** (judge unsure) as Abstract rewriting machine (heisenbug): Possibly a variant of the abstract rewriting system, but I cannot confirm it is a named model.
+- Actor model and process calculi (×1): not an answer: A compound answer naming two model families rather than one named model.
+- Actor model middle history (×1): not an answer: Describes a history of the actor model, not a named model.
+- Actor model theory (×1): the model's name 'Actor model' is already in the bank: Refers to the actor model (Hewitt, Bishop, Steiger), a named concurrency model.
+- Alternating tree automata (×1): the model's name 'Alternating tree automaton' is already in the bank: A named automaton family over trees from automata theory.
+- Amorphous computing (×1): **to the Inbox** as Amorphous computing (race): A named model of distributed computation from Abelson et al. and the MIT amorphous computing work.
+- Aperiodic finite-state automaton (×1): **to the Inbox** as Aperiodic finite-state automaton (heisenbug): A named restricted class of finite automata, linked to star-free languages.
+- Arithmetic circuit complexity (×1): not an answer: A complexity topic measured against circuit models, not a model itself.
+- Attributed graph grammar (×1): **to the Inbox** as Attributed graph grammar (heisenbug): A named graph-rewriting formalism from the graph grammar literature (Ehrig et al.).
+- Bigraph (×1): **to the Inbox** as Bigraph (heisenbug): Milner's bigraphical reactive systems, a named formal model of concurrency.
+- Bird–Meertens formalism (×1): **to the Inbox** (judge unsure) as Bird–Meertens formalism (race): A calculus for program derivation over lists, but it leans toward a programming methodology.
+- Boson sampling (×1): **to the Inbox** as Boson sampling (race): A named quantum sampling model from Aaronson and Arkhipov, used as a model of quantum computation.
+- Bridging model (×1): **to the Inbox** as Bridging model (race): Valiant's bridging model for parallel computation, a named model alongside BSP.
+- CO-OPN (×1): **to the Inbox** (judge unsure) as CO-OPN (heisenbug): A Petri-net-based formal specification formalism, but it may be counted as a language rather than a model.
+- Circuit (×1): not an answer: A generic word without a named formal definition.
+- Circuits over sets of natural numbers (×1): **to the Inbox** (judge unsure) as Circuits over sets of natural numbers (heisenbug): Appears to be a named circuit model from the research literature, but I cannot confirm it.
+- Cirquent calculus (×1): **to the Inbox** (judge unsure) as Cirquent calculus (heisenbug): A named calculus by Japaridze, but it is primarily a logic and proof framework, so membership is unclear.
+- Co-Büchi automaton (×1): **to the Inbox** as Co-Büchi automaton (heisenbug): A named ω-automaton from automata theory.
+- CoDi (×1): **to the Inbox** (judge unsure) as CoDi (heisenbug): I do not recognise this as a named computational model.
+- Continuous automaton (×1): **to the Inbox** (judge unsure) as Continuous automaton (heisenbug): Possibly a continuous-state automaton from the literature, but I cannot confirm a named model.
+- Critters (×1): not an answer: Appears to be a game or artificial-life simulator, not a formal model.
+- Cubical type theory (×1): **to the Inbox** (judge unsure) as Cubical type theory (heisenbug): A named type theory and calculus, but it is mainly a logic and proof system, so membership is unclear.
+- DNA computing (×1): **to the Inbox** (judge unsure) as DNA computing (race): A broad field with named models such as Adleman's, but the term alone is not a specific model.
+- Domain relational calculus (×1): not an answer: A query language formalism from database theory, not a computational model.
+- Domino computer (×1): **to the Inbox** (judge unsure) as Domino computer (heisenbug): Possibly a tiling-based model of computation from the literature, but I cannot confirm it.
+- Double pushout graph rewriting (×1): **to the Inbox** as Double pushout graph rewriting (race): Double pushout is a named graph-rewriting formalism from theory, a rewriting system in the scope's sense.
+- Dualistic Petri nets (×1): **to the Inbox** (judge unsure) as Dualistic Petri nets (heisenbug): I do not recognise this as a named Petri net variant, so it needs review.
+- Event-driven finite-state machine (×1): not an answer: This describes a software design pattern for finite-state machines and is not a distinct named model beyond the finite automaton.
+- Filtered-popping recursive transition network (×1): **to the Inbox** (judge unsure) as Filtered-popping recursive transition network (heisenbug): Recursive transition networks are real, but I cannot confirm this specific filtered-popping variant.
+- Fork–join model (×1): **to the Inbox** as Fork–join model (leak): The fork-join model of parallelism is a named concurrency model used in parallel computing theory.
+- General purpose analog computer (×1): **to the Inbox** as General purpose analog computer (heisenbug): The GPAC is Shannon's named model of analog computation, from the theory literature.
+- General recursive function (×1): **to the Inbox** as General recursive function (leak): General recursive functions are a classical formal model of computation, equivalent to Turing machines.
+- Generalized nondeterministic finite automaton (×1): **to the Inbox** as Generalized nondeterministic finite automaton (race): The GNFA is a named automaton construction used in standard textbook proofs, such as Sipser's state elimination.
+- Globally asynchronous locally synchronous (×1): **to the Inbox** (judge unsure) as Globally asynchronous locally synchronous (race): GALS is a hardware system-design paradigm, which may fall under chips and architectures, so it needs review.
+- Growing context-sensitive grammar (×1): **to the Inbox** as Growing context-sensitive grammar (heisenbug): Growing context-sensitive grammars are a named grammar formalism from the mildly context-sensitive literature, which is a rewriting system.
+- Gödel machine (×1): **to the Inbox** as Gödel machine (race): The Gödel machine is Schmidhuber's named self-referential machine model from the research literature.
+- HBJ model (×1): **to the Inbox** (judge unsure) as HBJ model (heisenbug): I do not recognise this name as a computational model, so it needs review.
+- Hack computer (×1): not an answer: The Hack computer is a specific teaching hardware platform from Nand2Tetris, which is an architecture and is out of scope.
+- Highlife (×1): **to the Inbox** as HighLife (heisenbug): HighLife is a named Life-like cellular automaton rule (B36/S23).
+- Hypercomputation (×1): not an answer: Hypercomputation is a broad field of hypothetical machines, not a single named formal model.
+- Indexed grammar (×1): **to the Inbox** as Indexed grammar (heisenbug): Indexed grammars are Aho's named formal grammar model between context-free and context-sensitive grammars.
+- Input/output automaton (×1): **to the Inbox** as Input/output automaton (race): The I/O automaton is Lynch and Tuttle's named concurrency model from the theory literature.
+- Interactive computation (×1): **to the Inbox** (judge unsure) as Interactive computation (leak): This names a field of computation, while the named model is Wegner's interaction machines, so it needs review.
+- Intermittent computing (×1): **to the Inbox** (judge unsure) as Intermittent computing (heisenbug): This is a research area in energy-harvesting systems, and I cannot confirm a single named model behind it.
+- Kappa calculus (×1): **to the Inbox** (judge unsure) as Kappa calculus (heisenbug): I believe a Kappa-calculus exists, but I cannot confirm which definition is meant, so it needs review.
+- Lambda calculus definition (×1): the model's name 'Lambda calculus' is already in the bank: The guess refers to lambda calculus, a named calculus model, although the phrase adds a definition request.
+- Learning automaton (×1): **to the Inbox** as Learning automaton (leak): Learning automata are a named stochastic automaton model from the Narendra and Thathachar literature.
+- Levenshtein automaton (×1): **to the Inbox** as Levenshtein automaton (race): The Levenshtein automaton is a named finite automaton family, as defined by Schulz and Mihov.
+- Life-like cellular automaton (×1): **to the Inbox** as Life-like cellular automaton (race): Life-like cellular automata are a named family of cellular automaton rules, which is in scope.
+- Linear graph grammar (×1): **to the Inbox** as Linear graph grammar (heisenbug): Linear graph grammars are a named graph-grammar formalism from theory, a rewriting system in scope.
+- Liquid computing (×1): **to the Inbox** as Liquid computing (race): Liquid state machine / liquid computing is a named neural computing model from Maass et al. (2002).
+- Little Man Computer (×1): not an answer: Pedagogical instruction set architecture and simulator, which the scope excludes.
+- MIX (×1): **to the Inbox** as MIX (race): Knuth's hypothetical machine model from The Art of Computer Programming, a textbook machine model.
+- Mano machine (×1): not an answer: Morris Mano's textbook basic computer is a register-level architecture, which the scope excludes.
+- Matrix grammar (×1): **to the Inbox** as Matrix grammar (race): Matrix grammars (Abraham, 1967) are a named rewriting-based generative formalism in formal language theory.
+- McCarthy Formalism (×1): **to the Inbox** as McCarthy formalism (heisenbug): McCarthy's 1960 formalism for recursive functions of symbolic expressions is a named formal model of computation.
+- Nested sequent calculus (×1): not an answer: A proof-theoretic deductive system, not a model of computation.
+- Nobili cellular automata (×1): **to the Inbox** (judge unsure) as Nobili cellular automata (heisenbug): I do not recognise this named cellular automata model, so a reviewer should check it.
+- Non-local quantum computation (×1): **to the Inbox** as Non-local quantum computation (heisenbug): Nonlocal quantum computation (Beigi and König; Broadbent and Jeffery) is a named model in the quantum computing literature.
+- One clean qubit (×1): **to the Inbox** as One clean qubit model (heisenbug): The one clean qubit model (DQC1, Knill and Laflamme 1998) is a named quantum computation model.
+- Paterson's worms (×1): not an answer: A combinatorial game, not a formal model of computation.
+- Population protocol (×1): **to the Inbox** as Population protocol (race): Population protocols (Angluin et al., 2006) are a named formal model of distributed computation.
+- Primitive recursive functional (×1): **to the Inbox** (judge unsure) as Primitive recursive functional (heisenbug): Possibly Gödel's System T or a class of higher-type functionals, but I cannot tell whether it is a model, so a reviewer should check.
+- Prioritised Petri net (×1): **to the Inbox** as Prioritized Petri net (heisenbug): Prioritized Petri nets are a named Petri net variant treated as a distinct model in the literature.
+- Production system (×1): **to the Inbox** as Production system (race): Post's production systems are a named rewriting-system model of computation.
+- Programming Computable Functions (×1): not an answer: PCF is Plotkin's programming language, which the scope excludes.
+- Pure type system (×1): **to the Inbox** as Pure type system (heisenbug): Pure type systems (Barendregt) are a named family of typed calculi.
+- Q-systems (×1): **to the Inbox** (judge unsure) as Q-systems (heisenbug): Possibly a rewriting formalism in formal language theory, but I cannot confirm it, so a reviewer should check.
+- Quantum walk (×1): **to the Inbox** as Quantum walk (race): Quantum walk-based computation (Childs, 2009) is a named model of quantum computation.
+- Quotient automaton (×1): not an answer: A construction from a congruence on an automaton, not a distinct named model.
+- Real RAM (×1): **to the Inbox** as Real RAM (race): The real RAM model (Shamos) is a named machine model in computational geometry.
+- Recursive transition network (×1): **to the Inbox** as Recursive transition network (race): Recursive transition networks (Woods) are a named automaton model equivalent in power to pushdown automata.
+- Relational transducer (×1): **to the Inbox** as Relational transducer (heisenbug): Relational transducers (Abiteboul and Vianu) are a named formal model of database and web service computation.
+- Roll-away computer (×1): not an answer: No named formal model of this name exists; it appears to be a joke or non-existent term.
+- Seeds (×1): **to the Inbox** as Seeds (heisenbug): Seeds is a named two-state cellular automaton rule (B2/S), comparable to Game of Life.
+- Semi-Thue system (×1): **to the Inbox** as Semi-Thue system (leak): A named string-rewriting system (Thue system without inverse rules) from formal language theory.
+- Sequent calculus (×1): not an answer: A proof system for logic, not a model of how computation happens.
+- Simplified Instructional Computer (×1): not an answer: A teaching architecture/ISA, which the scope excludes.
+- Single pushout graph rewriting (×1): **to the Inbox** as Single pushout graph rewriting (heisenbug): A named formal graph-rewriting model (SPO) from algebraic graph transformation theory.
+- Standard model (×1): not an answer: A generic phrase without a named computational-model definition.
+- Straight-line program (×1): **to the Inbox** as Straight-line program (race): A named model of computation in algebraic complexity and grammar-based compression.
+- Suffix automaton (×1): not an answer: A substring-indexing data structure, which the scope excludes.
+- System U (×1): **to the Inbox** as System U (heisenbug): A named typed lambda calculus from Girard and Coquand's work on type theory.
+- Tagged Deterministic Finite Automaton (×1): **to the Inbox** as Tagged deterministic finite automaton (heisenbug): A named automaton variant (TDFA) from regex submatch-extraction theory, extending Laurikari's tagged NFA.
+- Top-down parsing language (×1): **to the Inbox** as Top-down parsing language (heisenbug): A named formal model of parsing (TDPL) from Aho and Ullman's theory work.
+- Tuple relational calculus (×1): **to the Inbox** as Tuple relational calculus (race): A named calculus from database theory (Codd) defining a formal query model.
+- Turing machine equivalents (×1): not an answer: A generic phrase describing a property, not a named model.
+- Unambiguous finite automaton (×1): **to the Inbox** as Unambiguous finite automaton (race): A named automaton variant (UFA) in formal language and automata theory.
+- Virtual finite-state machine (×1): not an answer: No standard named formal model matches this; it reads as a generic phrase.
+- Wang tile (×1): **to the Inbox** (judge unsure) as Wang tile (race): A named tile type used in tiling and tile-based computation, but it is unclear whether it counts as a model rather than a tile set.
+- Wolfram's 2-state 3-symbol Turing machine (×1): **to the Inbox** as Wolfram's 2-state 3-symbol Turing machine (heisenbug): A specific named Turing machine instance (the (2,3) machine) from Wolfram's work.
+- ZX-calculus (×1): **to the Inbox** as ZX-calculus (heisenbug): A named graphical calculus for quantum computation.

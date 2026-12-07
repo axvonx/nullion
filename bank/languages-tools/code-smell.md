@@ -140,3 +140,4 @@ id: code-smell · domain: languages-tools · status: approved
 ## Inbox
 - Lazy Test (suggested: heisenbug)
 - Indirect Testing (suggested: heisenbug)
+- Circular Dependency (suggested: leak)

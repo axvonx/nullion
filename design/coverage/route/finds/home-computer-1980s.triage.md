@@ -1,0 +1,96 @@
+# Universe routing finds: home-computer-1980s
+
+- AS-1000 (×1): **to the Inbox** (judge unsure) as AS-1000 (heisenbug): Not recognised as a 1980s home computer; needs review.
+- Aamber Pegasus (×1): **to the Inbox** as Aamber Pegasus (race): Early 1980s UK microcomputer from Aamber, sold to home and small-business buyers.
+- Actrix (×1): **to the Inbox** (judge unsure) as Actrix (heisenbug): Not recognised as a 1980s home computer; needs review.
+- Amico 2000 (×1): **to the Inbox** (judge unsure) as Amico 2000 (heisenbug): Associated with Commodore's Amico project, but unclear whether it was sold as a home computer; needs review.
+- Amstrad NC100 (×1): **to the Inbox** as Amstrad NC100 (race): 1987 consumer portable word-processing notebook from Amstrad.
+- Apply 300 (×1): not an answer: Misspelling of Apple III, which is a business machine outside this scope.
+- Aster CT-80 (×1): **to the Inbox** (judge unsure) as Aster CT-80 (heisenbug): Possibly a Spanish home computer, but not confirmed; needs review.
+- Bandai RX-78 (×1): not an answer: RX-78 is a Gundam mecha model, not a computer.
+- CP-200 (×1): **to the Inbox** (judge unsure) as CP-200 (heisenbug): Not recognised as a 1980s home computer; needs review.
+- CP-500 (×1): **to the Inbox** (judge unsure) as CP-500 (heisenbug): Not recognised as a 1980s home computer; needs review.
+- Canon Cat (×1): **to the Inbox** as Canon Cat (race): 1987 consumer word-processing appliance designed by Jef Raskin and sold by Canon.
+- Canon V-20 (×1): **to the Inbox** as Canon V-20 (race): Canon MSX home computer from the mid-1980s.
+- Canon X-07 (×1): **to the Inbox** as Canon X-07 (heisenbug): Canon home computer from the early 1980s, sold in Japan.
+- Casio PV-7 (×1): **to the Inbox** (judge unsure) as Casio PV-7 (heisenbug): Casio model number, but not confirmed as a 1980s home computer; needs review.
+- Commodore LCD (×1): **to the Inbox** as Commodore LCD (race): 1985 Commodore portable computer with an LCD screen.
+- Commodore SX-64 (×1): not an answer: Portable variant of the Commodore 64, excluded as a per-variant name.
+- D8000 (×1): **to the Inbox** (judge unsure) as D8000 (heisenbug): Not recognised as a 1980s home computer; needs review.
+- Dimension 68000 (×1): **to the Inbox** (judge unsure) as Dimension 68000 (heisenbug): Possibly a 1980s 68000 micro, but not confirmed; needs review.
+- Dragon 32/64 (×1): the model's name 'Dragon 32' is already in the bank: Dragon 32 is a listed 1980s UK home computer; the Dragon 64 was its sibling.
+- Dynacom MX1600 (×1): **to the Inbox** (judge unsure) as Dynacom MX1600 (heisenbug): Not recognised as a 1980s home computer; needs review.
+- E'Lite (×1): **to the Inbox** (judge unsure) as E'Lite (heisenbug): Not recognised as a 1980s home computer; needs review.
+- EDUC-8 (×1): **to the Inbox** (judge unsure) as EDUC-8 (heisenbug): Possibly an educational 1980s micro, but not confirmed; needs review.
+- Educator 64 (×1): **to the Inbox** (judge unsure) as Educator 64 (heisenbug): Possibly a Commodore 64 education variant, but not confirmed; needs review.
+- Enterprise (×1): the model's name 'Enterprise 64' is already in the bank: 1984 UK home computer from Enterprise Computers, sold as the Enterprise 64.
+- FM-8 (×1): **to the Inbox** as FM-8 (race): Fujitsu FM-series Japanese home computer from 1981, a sibling of the listed FM-7.
+- Gorenje Dialog (×1): **to the Inbox** (judge unsure) as Gorenje Dialog (heisenbug): I cannot confirm this as a named 1980s home computer model, so it goes to review.
+- Great Wall 0520CH (×1): **to the Inbox** as Great Wall 0520CH (heisenbug): A Chinese 1980s home computer line, named in regional computing histories.
+- HC (×1): not an answer: A bare abbreviation that names no specific machine.
+- Hector (×1): **to the Inbox** as Hector (race): The French Hector (HR) home computer line from the early 1980s, sold by Micronique.
+- History of the Amiga (×1): not an answer: This is an article title, not a machine.
+- Hitachi Flora Prius (×1): **to the Inbox** (judge unsure) as Hitachi Flora Prius (heisenbug): I cannot confirm this as a named 1980s home computer, so it goes to review.
+- Hobby ZR-84 (×1): **to the Inbox** (judge unsure) as Hobby ZR-84 (heisenbug): I cannot identify this name, so it goes to review.
+- Humdinger (×1): not an answer: This is a joke answer, not a computer.
+- IBM JX (×1): **to the Inbox** as IBM JX (race): The Japanese-market name of the IBM PCjr, a 1980s home-oriented machine.
+- ICON (×1): not an answer: This is a generic word that names no specific 1980s home computer.
+- Juku E5101 (×1): **to the Inbox** (judge unsure) as Juku E5101 (heisenbug): I cannot confirm this as a named 1980s home computer, so it goes to review.
+- LZ Color 64 (×1): **to the Inbox** (judge unsure) as LZ Color 64 (heisenbug): A Chinese Commodore 64-style machine that I cannot verify, so it goes to review.
+- Lambda 8300 (×1): **to the Inbox** (judge unsure) as Lambda 8300 (heisenbug): I cannot confirm whether this is a home computer rather than a non-consumer machine, so it goes to review.
+- Laser 128 (×1): **to the Inbox** as Laser 128 (race): An Apple II-compatible home computer sold by Video Technology in 1984.
+- Lola 8 (×1): **to the Inbox** (judge unsure) as Lola 8 (heisenbug): I cannot identify this name, so it goes to review.
+- MAX Machine (×1): **to the Inbox** (judge unsure) as MAX Machine (race): A Japanese MSX-era machine name I cannot verify, so it goes to review.
+- MAŤO (×1): **to the Inbox** (judge unsure) as MAŤO (heisenbug): I cannot identify this name, so it goes to review.
+- MUPID (×1): **to the Inbox** (judge unsure) as MUPID (heisenbug): A possible Eastern bloc computer name I cannot verify, so it goes to review.
+- Max-80 (×1): **to the Inbox** as Max-80 (race): A 1980 TRS-80 Model I compatible computer from Lobo Systems, sold to households as a kit.
+- Micro-80 (×1): **to the Inbox** (judge unsure) as Micro-80 (heisenbug): I cannot confirm this as a home computer rather than a hobby board, so it goes to review.
+- NDR-Klein-Computer (×1): **to the Inbox** as NDR Klein-Computer (heisenbug): An East German 1980s home computer line from the Robotron and NDR family.
+- NE-Z80 (×1): **to the Inbox** (judge unsure) as NE-Z80 (heisenbug): This may be a Z80 hobby board rather than a home computer, so it goes to review.
+- NE-Z8000 (×1): not an answer: This is a Z8000 hobby board and not a 1980s home computer.
+- NMS-8250 (×1): **to the Inbox** as NMS 8250 (heisenbug): The Philips NMS 8250 is an MSX2 home computer model.
+- Orion-128 (×1): **to the Inbox** as Orion-128 (heisenbug): A Soviet-era 1980s home computer named in Eastern bloc computing histories.
+- PV-2000 (×1): **to the Inbox** as PV-2000 (race): Casio's 1983 home console-computer hybrid, a borderline case that sources name.
+- Panasonic FS-A1WSX (×1): **to the Inbox** as Panasonic FS-A1WSX (heisenbug): Panasonic MSX2 model in the FS-A1 series.
+- Philips NMS-1205 (×1): **to the Inbox** as Philips NMS 1205 (heisenbug): Philips MSX home computer model from 1985.
+- Philips NMS 8220 (×1): **to the Inbox** as Philips NMS 8220 (heisenbug): Philips MSX home computer model.
+- Philips NMS 8245 (×1): **to the Inbox** as Philips NMS 8245 (heisenbug): Philips MSX2 home computer model.
+- Philips NMS 8280 (×1): **to the Inbox** as Philips NMS 8280 (heisenbug): Philips MSX2 home computer model.
+- Philips VG-8230 (×1): **to the Inbox** as Philips VG 8230 (heisenbug): Philips MSX home computer model.
+- Philips VG-8235 (×1): **to the Inbox** as Philips VG 8235 (heisenbug): Philips MSX home computer model.
+- Philips VG 8000 (×1): **to the Inbox** as Philips VG 8000 (race): Philips' first MSX home computer, sold in 1983.
+- Pravetz 82 (×1): **to the Inbox** as Pravetz 82 (heisenbug): Bulgarian Apple II-compatible home computer, same Eastern-bloc family as the Pravetz 8 in scope.
+- Ringo R470 (×1): **to the Inbox** (judge unsure) as Ringo R470 (heisenbug): I cannot place this machine in any source I know.
+- SAPI-1 (×1): **to the Inbox** (judge unsure) as SAPI-1 (heisenbug): I cannot confirm this machine or its home-market status.
+- SV-318 (×1): the model's name 'Spectravideo SV-318' is already in the bank: Spectravideo MSX-compatible home computer from 1983.
+- SVI-838 (×1): **to the Inbox** as Spectravideo SVI-838 (heisenbug): Spectravideo MSX2 home computer model.
+- Sanyo PHC (×1): **to the Inbox** as Sanyo PHC (heisenbug): Sanyo's PHC series of MSX home computers.
+- Sharp QT-8B (×1): **to the Inbox** (judge unsure) as Sharp QT-8B (heisenbug): I cannot confirm this model as a 1980s home machine.
+- Shin-ei Companion FY-2 (×1): **to the Inbox** (judge unsure) as Shin-ei Companion FY-2 (heisenbug): I cannot confirm this machine or its market.
+- Sistema 700 (×1): **to the Inbox** (judge unsure) as Sistema 700 (heisenbug): I do not recognise this name as a computer.
+- Solution 16 (×1): **to the Inbox** (judge unsure) as Solution 16 (heisenbug): I do not recognise this name as a computer.
+- Sord IS-11 (×1): **to the Inbox** (judge unsure) as Sord IS-11 (heisenbug): I cannot confirm this Sord model.
+- Sord M23P (×1): **to the Inbox** as Sord M23P (race): Japanese Sord micro in the M23 line of the early 1980s.
+- Specialist (×1): **to the Inbox** as Specialist (race): Soviet 1980s home computer, documented in Russian retro-computing archives.
+- TIM-600 (×1): **to the Inbox** (judge unsure) as TIM-600 (heisenbug): I cannot place this machine.
+- TK-3000 IIe (×1): **to the Inbox** as Microdigital TK-3000 IIe (heisenbug): Brazilian Apple IIe-compatible home computer from 1985.
+- TK80 (×1): **to the Inbox** (judge unsure) as TK80 (heisenbug): I cannot confirm whether this was a home machine rather than a hobbyist kit.
+- TK82 (×1): **to the Inbox** as TK82 (race): Hungarian Videoton ZX81-compatible home computer from the mid-1980s, an Eastern bloc clone in the same class as Pravetz.
+- TK83 (×1): **to the Inbox** as TK83 (race): Hungarian Videoton ZX81-compatible home computer from the mid-1980s, an Eastern bloc clone in the same class as Pravetz.
+- TK85 (×1): **to the Inbox** as TK85 (race): Hungarian Videoton ZX Spectrum-compatible home computer from the mid-1980s.
+- TK95 (×1): **to the Inbox** as TK95 (heisenbug): Hungarian Videoton Spectrum-compatible home computer from the late 1980s, though I am less certain of its details.
+- TRS-80 Model 4 (×1): **to the Inbox** as TRS-80 Model 4 (race): Radio Shack 1983 Z80 machine, a model line in the TRS-80 family sold to home and small business users.
+- Tekpix (×1): **to the Inbox** (judge unsure) as Tekpix (heisenbug): I do not recognise this name as a home computer, so it goes to a reviewer.
+- Thomson TO7/70 (×1): **to the Inbox** as Thomson TO7/70 (race): French 1983 home computer from Thomson, a variant of the TO7 line sold to households.
+- Thomson TO9 (×1): **to the Inbox** as Thomson TO9 (race): French 1986 home computer from Thomson, sold for household use.
+- Thorn EMI Liberator (×1): **to the Inbox** as Thorn EMI Liberator (race): 1983 British home computer from Thorn EMI, sold to households.
+- Toshiba Pasopia (×1): **to the Inbox** as Toshiba Pasopia (race): Japanese Toshiba home computer line from 1983, a family name the market used.
+- Toshiba Pasopia 5 (×1): **to the Inbox** as Toshiba Pasopia 5 (heisenbug): A named model in the Toshiba Pasopia Japanese home computer line.
+- Toshiba Pasopia 7 (×1): **to the Inbox** as Toshiba Pasopia 7 (heisenbug): A named model in the Toshiba Pasopia Japanese home computer line.
+- Toshiba Pasopia IQ (×1): **to the Inbox** as Toshiba Pasopia IQ (heisenbug): A named model in the Toshiba Pasopia Japanese home computer line.
+- Transam Triton (×1): **to the Inbox** (judge unsure) as Transam Triton (heisenbug): I am not certain this 1980s machine exists or was sold for home use, so it goes to a reviewer.
+- UKNC (×1): **to the Inbox** (judge unsure) as UKNC (heisenbug): A Soviet microcomputer line, but I am unsure whether it was marketed for home use, so it goes to a reviewer.
+- UT-88 (×1): **to the Inbox** (judge unsure) as UT-88 (heisenbug): A Soviet hobbyist kit, which the scope excludes if sold only to hobbyists, so it goes to a reviewer.
+- Varix VC 50 (×1): **to the Inbox** (judge unsure) as Varix VC 50 (heisenbug): I do not recognise this name as a home computer, so it goes to a reviewer.
+- Vila Velebita (×1): **to the Inbox** (judge unsure) as Vila Velebita (heisenbug): I believe this was a Yugoslav home computer but cannot confirm it, so it goes to a reviewer.
+- Zenith Eazy PC (×1): **to the Inbox** as Zenith Eazy PC (heisenbug): A 1980s Zenith Data Systems PC marketed to home users.

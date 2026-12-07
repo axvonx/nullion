@@ -1,0 +1,45 @@
+# Universe routing finds: cad-software
+
+- 3DLDF (×1): **to the Inbox** (judge unsure) as 3DLDF (heisenbug): A 3D drawing language I cannot place confidently as a CAD program.
+- 3D Home Architect (×1): **to the Inbox** as 3D Home Architect (leak): A consumer home-architecture design program that produces floor plans and building models.
+- 3D Kitchen (×1): **to the Inbox** as 3D Kitchen (race): A kitchen layout design program from the same family as 3D Home Architect.
+- 3D Slash (×1): **to the Inbox** (judge unsure) as 3D Slash (heisenbug): A 3D modeling app I cannot identify well enough to judge its engineering focus.
+- AC3D (×1): not an answer: A polygon modeler for game and flight-simulator assets, not precise engineering CAD.
+- ANSA pre-processor (×1): **to the Inbox** (judge unsure) as ANSA (race): A CAE pre-processor with geometry editing, borderline between CAE tooling and CAD.
+- ASi-Profile (×1): **to the Inbox** (judge unsure) as ASi-Profile (heisenbug): A name I do not recognise as a known design program.
+- Amapi (×1): **to the Inbox** (judge unsure) as Amapi (heisenbug): A surface modeler whose engineering focus I cannot confirm.
+- Ascalaph Designer (×1): not an answer: A molecular modeling tool for computational chemistry, not CAD.
+- AutoCAD version history (×1): not an answer: A query about a program's history, not the name of a program.
+- AutoShade (×1): **to the Inbox** as AutoShade (leak): Autodesk's historical 3D modeling and rendering add-on for AutoCAD.
+- Autokon (×1): **to the Inbox** (judge unsure) as Autokon (race): A name I believe may be a CAD system but cannot confirm.
+- CAD Overlay (×1): **to the Inbox** (judge unsure) as CAD Overlay (heisenbug): Could be a product or a generic description; I cannot tell which.
+- CATS (×1): not an answer: Known as a Blender add-on for character model conversion, not CAD.
+- COGO (×1): not an answer: A surveying coordinate-geometry command set, not a named CAD program.
+- Chief Architect Software (×1): the model's name 'Chief Architect' is already in the bank: A home and building design program producing architectural BIM models.
+- CityEngine (×1): **to the Inbox** (judge unsure) as CityEngine (race): Esri's procedural urban modeling tool, borderline between GIS visualization and design CAD.
+- Clara.io (×1): not an answer: A web-based general 3D art and animation tool.
+- CoolSPICE (×1): **to the Inbox** (judge unsure) as CoolSPICE (heisenbug): A circuit tool I cannot identify well enough to judge whether it captures schematics.
+- DriveWorks (×1): **to the Inbox** (judge unsure) as DriveWorks (race): A CAD automation add-on, borderline between a CAD product and a plug-in.
+- FastTrack Automation Studio (×1): **to the Inbox** (judge unsure) as FastTrack Automation Studio (heisenbug): A name I cannot confirm as a CAD or schematic design program.
+- Femap (×1): **to the Inbox** (judge unsure) as Femap (race): An FEA pre- and post-processor with some geometry modeling, borderline for CAD.
+- Geomagic (×1): **to the Inbox** as Geomagic (race): Geomagic Design X is a scan-to-CAD reverse engineering program producing CAD models.
+- Gmax (×1): not an answer: A free game-asset 3D modeler, a general 3D art tool rather than CAD.
+- Gmsh (×1): **to the Inbox** (judge unsure) as Gmsh (race): A mesh generator with a built-in CAD engine, borderline between CAD and meshing.
+- Graphisoft MEP Modeler (×1): **to the Inbox** as Graphisoft MEP Modeler (leak): Graphisoft's BIM design module for MEP systems in ArchiCAD, a named product that produces engineered models.
+- HydroCAD (×1): **to the Inbox** (judge unsure) as HydroCAD (race): Stormwater hydrology modeling tool; unclear whether it counts as CAD or as pure analysis.
+- LASCAD (×1): **to the Inbox** (judge unsure) as LASCAD (heisenbug): Name not recognised; may be a CAD product but I cannot confirm it.
+- LDraw (×1): not an answer: A file format and parts library, which is out of scope; its editors such as LDCad or LeoCAD would count.
+- Makers Empire 3D (×1): **to the Inbox** (judge unsure) as Makers Empire 3D (leak): Block-based 3D design app aimed at children; unclear whether it counts as precise engineering modeling.
+- Modo (×1): not an answer: Foundry's general 3D art and rendering tool with no engineering focus, so out of scope.
+- NC-CAM (×1): **to the Inbox** (judge unsure) as NC-CAM (heisenbug): Name not recognised as a specific CAM or CAD product; cannot confirm.
+- OpenStructures (×1): **to the Inbox** (judge unsure) as OpenStructures (heisenbug): Name not recognised; may be an infrastructure data framework rather than a CAD program.
+- PCB-Investigator (×1): **to the Inbox** (judge unsure) as PCB-Investigator (heisenbug): Possible PCB analysis tool; cannot tell whether it is design software.
+- Photopia Optical Design Software (×1): **to the Inbox** (judge unsure) as Photopia Optical Design Software (heisenbug): Lighting simulation software; unclear whether it counts as design modeling.
+- STAAD (×1): **to the Inbox** as STAAD (leak): STAAD.Pro, Bentley's structural modeling and design program for engineered structures.
+- Sim4Life/SEMCAD (×1): not an answer: Electromagnetic and biomedical simulation tools; out of scope as pure simulation.
+- SmartCAM (×1): **to the Inbox** as SmartCAM (race): CNC programming software combining CAM with CAD design, comparable to Mastercam.
+- Surface Evolver (×1): **to the Inbox** (judge unsure) as Surface Evolver (heisenbug): Research tool for modeling minimal surfaces; unclear whether it counts as CAD.
+- T-Square (×1): **to the Inbox** (judge unsure) as T-Square (heisenbug): Possibly a drafting program; not confidently identified.
+- TranslateCAD (×1): not an answer: A CAD file translator; interchange tools are out of scope.
+- VGACAD (×1): **to the Inbox** (judge unsure) as VGACAD (heisenbug): Name not recognised; cannot confirm it as a CAD program.
+- Zemax (×1): **to the Inbox** (judge unsure) as Zemax (race): Optical design software; unclear whether its lens modeling counts as CAD or as analysis.

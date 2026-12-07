@@ -23,12 +23,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Region-based memory management": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Region-based_memory_management",
+   "text": "Memory allocation scheme",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Worst fit": [
   {
    "source": "https://memory-pool-system.readthedocs.io/en/latest/mmref/alloc.html",
    "text": "worst fit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "obstack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Obstack",
+   "text": "Obstack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

@@ -147,3 +147,8 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - SER 2.0 (suggested: heisenbug)
 - Intel i740 | i740 (suggested: race)
 - Intel i752 | i752 (suggested: heisenbug)
+- AMD Horus (suggested: heisenbug)
+- PICA200 (suggested: heisenbug)
+- RealityEngine (suggested: heisenbug)
+- S3 Savage (suggested: race)
+- S3 ViRGE (suggested: race)

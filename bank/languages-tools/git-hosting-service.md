@@ -105,3 +105,5 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - SEUL (suggested: heisenbug)
 - Disroot (suggested: race)
 - gitweb.freedesktop.org (suggested: heisenbug)
+- Hugging Face (suggested: race)
+- Springloops (suggested: heisenbug)

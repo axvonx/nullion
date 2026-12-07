@@ -1,0 +1,51 @@
+# Universe routing finds: mobile-operating-system
+
+- Apple Newton (×1): the model's name 'Newton OS' is already in the bank: Apple's PDA operating system for the Newton handheld, listed in scope as Newton OS.
+- Aquos K SHF32 (×1): not an answer: A Sharp phone model, not an operating system.
+- BlackBerry (×1): the model's name 'BlackBerry OS' is already in the bank: Ambiguous, but BlackBerry OS is the handset operating system in scope.
+- BlueOS (×1): not an answer: A Linux-based OS for underwater robots, not a phone, PDA or tablet OS.
+- ColorOS (×1): not an answer: OPPO's Android skin, which is out of scope.
+- Fira OS (×1): **to the Inbox** (judge unsure) as Fira OS (heisenbug): Not recognised as a phone OS; sent to a reviewer.
+- Funtouch OS (×1): not an answer: vivo's Android skin, which is out of scope.
+- HarmonyOS version history (×1): not an answer: Page text (a version-history heading), not an OS name.
+- HiOS (×1): not an answer: Tecno's Android skin, which is out of scope.
+- IOS version history (×1): not an answer: Page text (a version-history heading), not an OS name.
+- IPadOS 13 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 14 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 15 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 16 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 17 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 18 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 26 (×1): the model's name 'iPadOS' is already in the bank: A release of iPadOS, the tablet OS in scope.
+- IPadOS 27 (×1): **to the Inbox** (judge unsure) as iPadOS 27 (npe): Follows the iPadOS naming pattern, but may postdate what I know; sent to a reviewer.
+- IPadOS version history (×1): not an answer: Page text (a version-history heading), not an OS name.
+- IPhone (×1): not an answer: Names the hardware line rather than an operating system.
+- IPhone 4 (×1): not an answer: A handset model, not an operating system.
+- IPhone OS 1 (×1): the model's name 'iPhone OS' is already in the bank: The original iPhone OS, named in scope.
+- LeWa OS (×1): **to the Inbox** (judge unsure) as LeWa OS (heisenbug): Possibly a branded Android-based phone system, but unclear whether it is a skin; sent to a reviewer.
+- MIUI (×1): not an answer: Xiaomi's Android skin, which is out of scope.
+- Magic OS (×1): not an answer: Honor's Android-based skin, which is out of scope.
+- Microsoft Lumia 535 (×1): not an answer: A phone model, not an operating system.
+- One UI (×1): not an answer: Samsung's custom skin, which the scope rules out.
+- Origin OS (×1): not an answer: Vivo's custom skin on Android, which the scope rules out.
+- Outline of iOS (×1): not an answer: Page text, not the name of an operating system.
+- OxygenOS (×1): not an answer: OnePlus's Android skin, which the scope rules out.
+- PinePhone (×1): not an answer: A phone device by Pine64, not an operating system.
+- Pocket PC 2000 (×1): **to the Inbox** as Pocket PC 2000 (race): A Pocket PC release, the Windows CE handheld OS of that era.
+- Pocket PC 2002 (×1): **to the Inbox** as Pocket PC 2002 (race): A Pocket PC release, the Windows CE handheld OS of that era.
+- Redmi Note Prime (×1): not an answer: A Xiaomi phone model, not an operating system.
+- Samsung Galaxy J1 mini prime (×1): not an answer: A Samsung phone model, not an operating system.
+- SavaJe (×1): **to the Inbox** as SavaJe (heisenbug): A real, obscure Java-based mobile phone OS from the early 2000s.
+- Smarterphone (×1): not an answer: Not a named operating system.
+- Smartisan OS (×1): not an answer: Smartisan's custom Android skin, which the scope rules out.
+- Sony Xperia XZ3 (×1): not an answer: A Sony phone model, not an operating system.
+- Sony Xperia Z5 (×1): not an answer: A Sony phone model, not an operating system.
+- Symobi (×1): the model's name 'Symbian' is already in the bank: A misspelling of Symbian, the Nokia smartphone OS.
+- T-Mobile Sidekick (×1): not an answer: A phone device line, not an operating system.
+- UIQ (×1): not an answer: A user-interface layer that ran on Symbian, not an operating system itself.
+- Uhuru Mobile (×1): **to the Inbox** (judge unsure) as Uhuru Mobile (heisenbug): I do not recognise this as a named mobile operating system, so a reviewer should check it.
+- WebOS version history (×1): the model's name 'webOS' is already in the bank: Refers to webOS, a web-runtime phone OS, though phrased as a version-history page.
+- Windows 10 Mobile version history (×1): the model's name 'Windows 10 Mobile' is already in the bank: Refers to Windows 10 Mobile, Microsoft's phone OS successor to Windows Phone.
+- Windows Phone version history (×1): the model's name 'Windows Phone' is already in the bank: Refers to Windows Phone, Microsoft's phone OS, though phrased as a version-history page.
+- XOS (×1): not an answer: Infinix's custom Android skin, which the scope rules out.
+- Xiaomi HyperOS (×1): not an answer: Xiaomi's Android-based skin, the successor to MIUI, which the scope rules out.

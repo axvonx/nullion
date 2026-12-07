@@ -39,6 +39,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Binding Properties": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Binding_properties_pattern",
+   "text": "Binding properties pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Blackboard": [
   {
    "source": "https://en.wikipedia.org/wiki/Design_Patterns",
@@ -79,6 +87,14 @@
    "text": "Canonical model",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Canonical Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Canonical_protocol_pattern",
+   "text": "Canonical protocol pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Class Table Inheritance": [
@@ -305,12 +321,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Hierarchical Model–View–Controller": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hierarchical_model%E2%80%93view%E2%80%93controller",
+   "text": "Software design pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Identity Field": [
   {
    "source": "https://martinfowler.com/eaaCatalog/",
    "text": "Identity Field",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Immutable Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Immutable_interface",
+   "text": "Design pattern in object-oriented programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Initialization-on-demand holder idiom": [
@@ -333,6 +365,14 @@
    "text": "Interceptor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Join pattern": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Join-pattern",
+   "text": "Software design pattern for parallel computing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Layer Supertype": [
@@ -385,6 +425,14 @@
    "under": "iluwatar/java-design-patterns/ (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Logic Centralization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Logic_centralization_pattern",
+   "text": "Logic centralization pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Marker interface pattern": [
@@ -500,6 +548,14 @@
    "text": "Point of delivery",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Post/Redirect/Get": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Post/Redirect/Get",
+   "text": "Web development design pattern to avoid duplicate form submissions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Presentation-abstraction-control": [
@@ -643,6 +699,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Skeleton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Skeleton_%28computer_programming%29",
+   "text": "Design pattern in software development",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Strangler Fig pattern": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
@@ -663,6 +727,14 @@
    "text": "Table Data Gateway",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Target–Action": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Target%E2%80%93action",
+   "text": "Software architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Test Double": [

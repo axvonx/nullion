@@ -85,3 +85,5 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Brent's method (brenth) | brenth (suggested: race)
 - Bailey's method (suggested: heisenbug)
 - MPSolve (suggested: heisenbug)
+- Lindsey–Fox algorithm (suggested: heisenbug)
+- Stochastic approximation (suggested: race)

@@ -37,6 +37,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Arden2ByteCode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arden2ByteCode",
+   "text": "Arden2ByteCode",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Azul Platform Prime": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
@@ -137,12 +145,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Common Language Infrastructure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Common_Language_Infrastructure",
+   "text": "Open specification for runtime environments",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CoreCLR": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines",
    "text": "NET Core",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DoJa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DoJa",
+   "text": "Java device platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Duktape": [
@@ -161,6 +185,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Excelsior JET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Excelsior_JET",
+   "text": "Excelsior JET",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Genetix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Genetix",
+   "text": "Virtual machine",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Guile VM": [
   {
    "source": "model memory",
@@ -177,12 +217,28 @@
    "when": "2026-12-06"
   }
  ],
+ "HotRuby": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HotRuby",
+   "text": "HotRuby",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HotSpot": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
    "text": "HotSpot JVM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IJVM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IJVM",
+   "text": "IJVM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Inferno": [
@@ -230,6 +286,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Java Optimized Processor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_Optimized_Processor",
+   "text": "Processor which can execute Java bytecode",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jython": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Jython",
+   "text": "Java implementation of Python",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LLInt": [
   {
    "source": "model memory",
@@ -246,6 +318,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MRI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ruby_MRI",
+   "text": "Interpreter for the Ruby programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MSJVM": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
@@ -258,6 +338,14 @@
    "text": "MSJVM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MagLev": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MagLev_%28software%29",
+   "text": "Ruby interpreter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Microsoft P-code": [
@@ -345,6 +433,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RiscLua": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RiscLua",
+   "text": "Implementation of Lua to RISC OS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SQLite": [
@@ -438,6 +534,14 @@
    "text": "StoffelVM [ 8 ]",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Strongtalk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Strongtalk",
+   "text": "Smalltalk environment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sun CVM": [
@@ -558,6 +662,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "phoneME": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PhoneME",
+   "text": "PhoneME",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "rbpf": [

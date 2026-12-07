@@ -1,0 +1,58 @@
+# Universe routing finds: ide
+
+- ASP.NET Web Matrix (×1): **to the Inbox** as ASP.NET Web Matrix (race): Microsoft's lightweight web development IDE, also known as WebMatrix.
+- Ada Programming Support Environment (×1): **to the Inbox** (judge unsure) as Ada Programming Support Environment (heisenbug): A standards term for an Ada environment specification, not clearly a named product.
+- AppleScript Editor (×1): **to the Inbox** (judge unsure) as AppleScript Editor (race): Apple's script editor with compile and run tools, but it is unclear whether it counts as an IDE.
+- Architect (×1): **to the Inbox** (judge unsure) as Architect (heisenbug): Too generic a name to identify a specific IDE.
+- Carbide.c++ (×1): **to the Inbox** as Carbide.c++ (heisenbug): Nokia's Eclipse-based IDE for Symbian C++ development.
+- Cloud9 IDE (×1): the model's name 'Cloud9' is already in the bank: A browser and cloud IDE, listed in the scope's browser and cloud IDE sub-kind.
+- Codea (×1): **to the Inbox** as Codea (race): An iPad IDE for writing Lua programs.
+- DX Studio (×1): not an answer: A 3D game engine authoring tool, and game engine editors are out of scope.
+- Dashcode (×1): **to the Inbox** as Dashcode (race): Apple's historical IDE for building web-based Dashboard widgets.
+- DataFlex (×1): **to the Inbox** as DataFlex (heisenbug): A 4GL language product from Data Access Corporation that bundles its own IDE.
+- EasyEclipse (×1): **to the Inbox** as EasyEclipse (heisenbug): A named, packaged Eclipse-based IDE distribution.
+- Free Pascal (×1): not an answer: A compiler on its own; its separate Lazarus project is the IDE.
+- GPHPedit (×1): **to the Inbox** (judge unsure) as GPHPEdit (heisenbug): A named PHP editor, but unclear whether it is an IDE or only a text editor.
+- Google AI Studio (×1): not an answer: A web tool for prompting AI models, not a programming IDE.
+- Impromptu (×1): **to the Inbox** (judge unsure) as Impromptu (heisenbug): A named live-coding environment, but unclear whether it counts as an IDE.
+- Integrated Project Support Environment (×1): **to the Inbox** (judge unsure) as Integrated Project Support Environment (heisenbug): A standards-style term for a class of environments, not clearly a named product.
+- Interactive C (×1): **to the Inbox** (judge unsure) as Interactive C (heisenbug): A historical C interpreter environment, but unclear whether it counts as an IDE.
+- Keysight VEE (×1): **to the Inbox** as Keysight VEE (heisenbug): A named visual engineering programming environment with editing and run tools.
+- LANSA (×1): **to the Inbox** (judge unsure) as LANSA (heisenbug): A named low-code platform with an IDE, but unclear whether the answer should be the IDE itself.
+- LINQPad (×1): **to the Inbox** as LINQPad (race): A named .NET scratchpad and IDE for C# and F#.
+- MPLAB (×1): the model's name 'MPLAB X IDE' is already in the bank: Microchip's named IDE family, with MPLAB X as the current product.
+- Macintosh Common Lisp (×1): **to the Inbox** as Macintosh Common Lisp (heisenbug): A historical Lisp development environment for the Mac.
+- Macintosh Programmer's Workshop (×1): **to the Inbox** as Macintosh Programmer's Workshop (race): Apple's historical development environment with editor, build and debug tools.
+- Maestro I (×1): **to the Inbox** (judge unsure) as Maestro I (heisenbug): A historical named programming environment, but its details are unclear to me.
+- MetaCard (×1): **to the Inbox** as MetaCard (heisenbug): A named HyperCard-style development environment for building applications.
+- Microsoft Visual Studio Express (×1): **to the Inbox** as Visual Studio Express (leak): Microsoft's free lightweight editions of Visual Studio, each a bundled editor, build and debug IDE.
+- Microsoft WebMatrix (×1): **to the Inbox** as Microsoft WebMatrix (race): Microsoft's free web development IDE bundling an editor, local web server, and database tools.
+- Microsoft XNA Game Studio (×1): not an answer: A game development toolkit that extends Visual Studio, so it is an extension rather than a standalone IDE.
+- MolIDE (×1): **to the Inbox** (judge unsure) as MolIDE (heisenbug): I do not recognise this name as a known IDE.
+- Oracle Enterprise Pack for Eclipse (×1): **to the Inbox** as Oracle Enterprise Pack for Eclipse (heisenbug): Oracle's packaged Eclipse-based development IDE for Oracle and Java EE tooling.
+- Oracle SQL Developer (×1): **to the Inbox** as Oracle SQL Developer (race): Oracle's free IDE for writing, debugging and running SQL and PL/SQL.
+- PL/SQL Developer (×1): **to the Inbox** as PL/SQL Developer (race): A commercial IDE from Allround Automations for developing and debugging Oracle PL/SQL code.
+- PSeInt (×1): **to the Inbox** as PSeInt (heisenbug): A Spanish-language pseudocode IDE with an editor, interpreter and step debugger.
+- PeopleTools (×1): **to the Inbox** (judge unsure) as PeopleTools (heisenbug): Oracle's PeopleSoft development toolset, and I cannot tell whether it counts as a named IDE.
+- Project Builder (×1): **to the Inbox** as Project Builder (leak): Apple's pre-Xcode IDE for Mac OS X development, with editor, build and debug tools.
+- PythonAnywhere (×1): **to the Inbox** as PythonAnywhere (race): A browser-based Python cloud workspace with an editor and console, marketed as a cloud IDE.
+- QB64 (×1): **to the Inbox** as QB64 (race): A QBasic-compatible compiler with a bundled IDE offering an editor and debugger.
+- RKWard (×1): **to the Inbox** as RKWard (heisenbug): A KDE-based IDE for the R statistical language with editor, console and data tools.
+- Revolution (×1): **to the Inbox** as Revolution (heisenbug): Runtime Revolution, the rapid application development IDE that preceded LiveCode.
+- RoboMind (×1): **to the Inbox** as RoboMind (heisenbug): An educational IDE for programming robots, with an editor, simulator and debugging.
+- Rodin tool (×1): **to the Inbox** as Rodin Platform (heisenbug): An Eclipse-based IDE for Event-B formal modelling and proof.
+- RubyMotion (×1): not an answer: A Ruby compiler and toolchain for iOS and Android, not an IDE.
+- Script Debugger (×1): **to the Inbox** as Script Debugger (heisenbug): A Mac AppleScript IDE with an editor and debugger from Late Night Software.
+- Smile (×1): **to the Inbox** (judge unsure) as Smile (heisenbug): I am not sure which Smile environment is meant or whether it is an IDE.
+- Stagecast Creator (×1): **to the Inbox** (judge unsure) as Stagecast Creator (heisenbug): A visual programming environment for children, and I cannot tell whether it counts as an IDE.
+- Strongtalk (×1): **to the Inbox** as Strongtalk (heisenbug): A Smalltalk implementation with an integrated programming environment and browser.
+- TeXShop (×1): **to the Inbox** as TeXShop (heisenbug): A Mac LaTeX front end bundling an editor, build step and preview.
+- TeXnicCenter (×1): **to the Inbox** as TeXnicCenter (race): A Windows LaTeX IDE with an editor, build tools and viewer integration.
+- TeXstudio (×1): **to the Inbox** as TeXstudio (race): A cross-platform LaTeX IDE with an editor, build tools and preview.
+- Text Adventure Development System (×1): **to the Inbox** (judge unsure) as Text Adventure Development System (heisenbug): I believe this is TADS, an interactive fiction authoring system, and cannot tell whether it counts as an IDE.
+- Turbo C Sharp (×1): **to the Inbox** (judge unsure) as Turbo C Sharp (race): I don't recognise a Borland product by this name, so it needs reviewer checking.
+- Visual Objects (×1): **to the Inbox** as Visual Objects (heisenbug): Computer Associates' Visual Objects was a Windows xBase development environment with editor, compiler and debugger.
+- Visual Smalltalk Enterprise (×1): **to the Inbox** as Visual Smalltalk Enterprise (heisenbug): ObjectShare's Visual Smalltalk Enterprise was a commercial Smalltalk development environment, which the scope counts.
+- XMLSpy (×1): **to the Inbox** as XMLSpy (race): Altova XMLSpy is marketed as an XML IDE, bundling editing, validation and XSLT/XQuery debugging.
+- Xilinx ISE (×1): **to the Inbox** as Xilinx ISE (race): Xilinx ISE (Integrated Synthesis Environment) was a vendor FPGA design suite that bundled editing, synthesis and simulation, like the scope's vendor toolchain shells.
+- Zembly (×1): **to the Inbox** as Zembly (heisenbug): Yahoo's Zembly was a browser-based IDE for building JavaScript web apps, which the scope counts.

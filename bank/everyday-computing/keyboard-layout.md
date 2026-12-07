@@ -227,3 +227,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 - Esperanto QWERTY (suggested: race)
 - thorn (suggested: heisenbug)
 - underdots (suggested: heisenbug)
+- Arabic keyboard (suggested: leak)
+- ETAOI keyboard (suggested: race)
+- ISIRI 9147 (suggested: race)
+- Thumb-shift keyboard (suggested: heisenbug)

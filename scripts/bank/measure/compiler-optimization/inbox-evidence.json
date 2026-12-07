@@ -22,11 +22,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Defunctionalization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Defunctionalization",
+   "text": "Compile-time transformation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enabling transformation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enabling_transformation",
+   "text": "Compiler optimization that improves other optimizations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Induction variable recognition and elimination": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Inline caching": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inline_caching",
+   "text": "Programming language runtime optimization technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Internalize Global Symbols": [
@@ -42,6 +66,30 @@
    "under": "llvm/llvm-project/llvm/lib/Transforms/IPO (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Loop fission and fusion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loop_fission_and_fusion",
+   "text": "Compiler optimization",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Loop optimization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loop_optimization",
+   "text": "Increasing execution speed and reducing the overheads associated with loops",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Loop perforation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loop_perforation",
+   "text": "Loop perforation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MemCpyOpt": [

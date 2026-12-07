@@ -1,0 +1,26 @@
+# Universe routing finds: copy-protection
+
+- Always-on DRM (×1): not an answer: A generic description of a DRM style that requires an online connection, not a named scheme.
+- AudioLock (×1): **to the Inbox** (judge unsure) as AudioLock (heisenbug): I do not recognise this as a named copy-protection scheme, so it needs review.
+- CD and DVD copy protection (×1): not an answer: A generic descriptor covering many schemes, with no single named system.
+- Coded anti-piracy (×1): not an answer: A generic phrase for anti-piracy techniques, not a named scheme.
+- Copy detection pattern (×1): not an answer: A generic anti-counterfeiting printing technique with no named system, and it protects printed material rather than software or media.
+- Copy protection (×1): not an answer: The generic category itself, not a named scheme.
+- Digital rights management (×1): not an answer: The generic category itself, not a named scheme.
+- FinalCode (×1): **to the Inbox** as FinalCode (race): Digital Arts' FinalCode is a named rights-management product that encrypts and restricts documents.
+- FlashCP (×1): **to the Inbox** (judge unsure) as FlashCP (heisenbug): I do not recognise this as a named copy-protection scheme, so it needs review.
+- ISMACryp (×1): **to the Inbox** as ISMACryp (heisenbug): ISMACryp is a named content-protection specification for encrypting streamed media, from the ISMA standards body.
+- Integrated circuit layout design protection (×1): not an answer: This is a legal regime for chip designs (mask-work rights), which is policy rather than a technical scheme.
+- MPEG-21 (×1): not an answer: A multimedia framework standard; its rights-expression parts are not a named DRM scheme in themselves.
+- Multi-party authorization (×1): not an answer: A generic authorization concept, not a named scheme.
+- Node-locked licensing (×1): not an answer: A generic licensing technique with no named system.
+- Online pass (×1): **to the Inbox** as EA Online Pass (race): EA Online Pass is a named account-based access scheme that restricts use of games, such as used copies.
+- Pirate Pay (×1): **to the Inbox** (judge unsure) as Pirate Pay (heisenbug): I do not recognise this as a named copy-protection scheme, and it may be a joke, so it needs review.
+- Protected Streaming (×1): **to the Inbox** (judge unsure) as Protected Streaming (heisenbug): I am not sure whether this is a specific named streaming DRM system or only a generic phrase, so it needs review.
+- Security of Advanced Access Content System (×1): the model's name 'AACS' is already in the bank: This is a garbled expansion of AACS (Advanced Access Content System), the Blu-ray and HD DVD content protection scheme.
+- Semantic Copyright (×1): **to the Inbox** (judge unsure) as Semantic Copyright (heisenbug): I do not recognise this as a named copy-protection scheme, so it needs review.
+- Software metering (×1): not an answer: A generic licensing technique with no named system.
+- Spoofing (×1): not an answer: A general security attack term, not a protection scheme.
+- Stardock Central (×1): not an answer: A game distribution and account platform, not a technical scheme whose purpose is to prevent copying.
+- System Locked Pre-installation (×1): **to the Inbox** as System Locked Preinstallation (heisenbug): System Locked Preinstallation is a named Microsoft OEM Windows activation scheme that binds licences to hardware.
+- Trident Media Guard (×1): **to the Inbox** (judge unsure) as Trident Media Guard (heisenbug): I am not certain this is a real named DRM product, so it needs review.

@@ -118,3 +118,5 @@ id: hardware-description-language · domain: hardware-security-history · status
 - DFiant | https://github.com/DFiantHDL/DFiant (suggested: heisenbug)
 - Spatial | https://github.com/stanford-ppl/spatial (suggested: race)
 - PHDL | https://github.com/wnew/phdl (suggested: heisenbug)
+- BSDL | Boundary scan description language (suggested: race)
+- SCALD (suggested: heisenbug)

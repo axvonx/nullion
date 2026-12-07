@@ -1,0 +1,30 @@
+# Universe routing finds: bug
+
+- Badlock (×1): not an answer: A named 2016 Samba/Windows vulnerability (CVE-2016-2118), so it is a specific bug instance, which is out of scope.
+- Beaujolais effect (×1): **to the Inbox** (judge unsure) as Beaujolais effect (heisenbug): I do not recognise this as a named software defect, so it goes to review.
+- Bridging fault (×1): **to the Inbox** as Bridging fault (race): A named hardware defect model in VLSI testing where two signal lines are shorted, matching the hardware-failure kinds in scope.
+- Bufferbloat (×1): **to the Inbox** as Bufferbloat (race): A named networking defect where excessive queue buffering causes high latency, as documented by Jim Gettys.
+- Bug (×1): not an answer: This is the generic category itself, not a named kind of defect.
+- Bus error (×1): not an answer: This is the name of a SIGBUS error message or signal, which is out of scope.
+- Byzantine fault (×1): **to the Inbox** as Byzantine fault (race): A named fault class in distributed systems literature, from the Byzantine generals problem.
+- Compilation error (×1): not an answer: A generic error category, not a named kind of defect.
+- Cupertino effect (×1): **to the Inbox** (judge unsure) as Cupertino effect (heisenbug): I am not certain this is an established named software defect, so it goes to review.
+- Fandango on core (×1): **to the Inbox** as Fandango on core (heisenbug): A Jargon File folklore name for a bug where a program corrupts memory and behaves erratically.
+- Far Lands (×1): not an answer: This is one specific terrain-generation glitch in Minecraft, a single instance rather than a kind of bug.
+- Glitch (×1): not an answer: A generic word for any malfunction, not a named kind of defect.
+- Green lightning (×1): **to the Inbox** (judge unsure) as Green lightning (heisenbug): I do not recognise this as a named software defect, so it goes to review.
+- Halloween Problem (×1): **to the Inbox** as Halloween Problem (race): A named database concurrency defect where an update changes rows that the same scan is reading.
+- Hardware bug (×1): not an answer: A generic category, not a named kind of defect.
+- JASBUG (×1): **to the Inbox** (judge unsure) as JASBUG (heisenbug): I do not recognise this name, so it goes to review.
+- Linux kernel oops (×1): not an answer: This is a kernel error report message, which is out of scope.
+- Paper cut bug (×1): **to the Inbox** (judge unsure) as Paper cut bug (race): It is a usage for minor usability defects, but I am not sure it is an established named kind, so it goes to review.
+- Poison message (×1): **to the Inbox** as Poison message (race): A named failure pattern in messaging systems where one message repeatedly crashes its consumer, from Hohpe and Woolf's enterprise patterns.
+- Rootpipe (×1): not an answer: A specific macOS privilege-escalation vulnerability, which is a particular instance and out of scope.
+- Shellshock (×1): not an answer: A specific named Bash vulnerability (CVE-2014-6271), which is a particular instance and out of scope.
+- Software bug (×1): not an answer: A generic category, not a named kind of defect.
+- Software regression (×1): not an answer: Regression is a process term explicitly listed as out of scope.
+- Storage violation (×1): **to the Inbox** (judge unsure) as Storage violation (heisenbug): I cannot tell whether this is an established named defect kind, so it goes to review.
+- Time formatting and storage bugs (×1): not an answer: A descriptive phrase for a family of time bugs, not a single named kind.
+- Uncontrolled format string (×1): **to the Inbox** as Uncontrolled format string (race): A named defect class (CWE-134) where externally controlled input is used as a printf-style format string.
+- Z-fighting (×1): **to the Inbox** as Z-fighting (race): A named rendering defect where coplanar surfaces flicker because of limited depth-buffer precision.
+- Zero-day vulnerability (×1): not an answer: Describes a vulnerability's disclosure status (unknown to the vendor), not a named kind of defect.

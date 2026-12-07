@@ -1,0 +1,22 @@
+# Universe routing finds: consensus-protocol
+
+- Apache ZooKeeper (×1): not an answer: ZooKeeper is a product that implements Zab, and products are out of scope.
+- Bitcoin (×1): not an answer: Bitcoin is a product and cryptocurrency network, and the scope lists it as out.
+- Bitcoin protocol (×1): not an answer: It names the Bitcoin system rather than a consensus protocol, and the scope lists Bitcoin as out.
+- Bully algorithm (×1): not an answer: The bully algorithm is leader election on its own, which the scope excludes.
+- Chandra–Toueg consensus algorithm (×1): the model's name 'Chandra-Toueg' is already in the bank: Chandra-Toueg is a named failure-detector-based consensus algorithm in the scope's asynchronous and randomized list.
+- Confidential Consortium Framework (×1): not an answer: CCF is a framework that implements a consensus protocol, so it falls under the product exclusion.
+- Corosync Cluster Engine (×1): not an answer: Corosync is a cluster engine product built on the Totem protocol, and products are out of scope.
+- EOS.IO (×1): not an answer: EOS.IO is a blockchain platform, and the scope excludes products that implement a protocol.
+- Ethereum (×1): not an answer: Ethereum is a product and network, and the scope lists it as out.
+- Hedera (×1): not an answer: Hedera is a network product built on Hashgraph, and products are out of scope.
+- Marzullo's algorithm (×1): not an answer: Marzullo's algorithm is a clock synchronization method, and clocks are out of scope.
+- Nervos Network (×1): not an answer: Nervos Network is a blockchain product, and products are out of scope.
+- Proof of authority (×1): not an answer: Proof of authority is a mechanism, not a named protocol, and mechanisms are out of scope.
+- Proof of identity (×1): not an answer: Proof of identity is not a consensus protocol or a recognised named consensus mechanism.
+- Proof of space (×1): not an answer: Proof of space is a mechanism, and mechanisms are out of scope.
+- Proof of stake (×1): not an answer: Proof of stake is a mechanism, and mechanisms are out of scope.
+- Terminating Reliable Broadcast (×1): not an answer: It is a broadcast primitive without agreement, which the scope excludes.
+- Three-phase commit protocol (×1): not an answer: Three-phase commit is atomic commit, which the scope explicitly excludes.
+- Two-phase commit protocol (×1): not an answer: Two-phase commit is atomic commit, which the scope explicitly excludes.
+- XRP Ledger (×1): **to the Inbox** (judge unsure) as XRP Ledger (race): The ledger's consensus is named the XRP Ledger Consensus Protocol, but the bare name usually denotes the product, so a reviewer should decide.

@@ -99,3 +99,4 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Simon algorithm | Simon's algorithm (suggested: heisenbug)
 - Suffix automaton (suggested: race)
 - Fischer–Paterson | Fischer (suggested: race)
+- Factor oracle (suggested: heisenbug)

@@ -1,0 +1,256 @@
+# Universe routing finds: serialization-format
+
+- AIXM (×1): **to the Inbox** (judge unsure) as AIXM (race): Aeronautical Information Exchange Model is an XML-based data model, so it may be a schema rather than a standalone encoding.
+- ANSI 834 Enrollment Implementation Format (×1): **to the Inbox** as ANSI X12 834 (race): The HIPAA 834 benefit enrollment transaction set is a named X12 EDI format for transporting structured data.
+- ANSI C12.19 (×1): **to the Inbox** (judge unsure) as ANSI C12.19 (heisenbug): A utility-meter data table standard whose encoding may fall under a standards document rather than a named serialization format.
+- APE tag (×1): **to the Inbox** (judge unsure) as APE tag (heisenbug): A metadata tag format embedded in individual audio files, which the scope places out of bounds.
+- ARINC 424 (×1): **to the Inbox** as ARINC 424 (heisenbug): A named aviation navigation data format that encodes structured records for storage and transport.
+- ASC CDL (×1): **to the Inbox** as ASC CDL (race): The ASC Color Decision List is a named XML-based interchange format for colour grading data.
+- ASTERIX (×1): **to the Inbox** as ASTERIX (race): All Purpose Structured Eurocontrol Surveillance Information Exchange is a named binary format for transporting surveillance data.
+- Activity Streams (×1): **to the Inbox** as Activity Streams (race): Activity Streams 2.0 is a named JSON-based format for encoding activity data for transport.
+- Ads.txt (×1): not an answer: A per-site plain-text file, which the scope excludes as an individual file.
+- Advanced Authoring Format (×1): **to the Inbox** (judge unsure) as Advanced Authoring Format (heisenbug): A media container format with structured metadata, which sits near the storage-format boundary.
+- Advanced Scientific Data Format (×1): **to the Inbox** as ASDF (race): Advanced Scientific Data Format is a named YAML-based tree format for storing scientific data.
+- AecXML (×1): **to the Inbox** as AecXML (heisenbug): AecXML is a named XML-based interchange format for architecture, engineering and construction data.
+- AnIML (×1): **to the Inbox** as AnIML (heisenbug): The Analytical Information Markup Language is a named XML format for analytical chemistry data.
+- Analyzed Layout and Text Object (×1): **to the Inbox** as ALTO (race): ALTO is a named XML format for OCR layout and text data, from the Library of Congress.
+- Apache CarbonData (×1): **to the Inbox** (judge unsure) as Apache CarbonData (heisenbug): A columnar file format for big-data storage, which may count as a storage engine rather than a serialization format.
+- Apache ORC (×1): **to the Inbox** as Apache ORC (race): Optimized Row Columnar is a named columnar file format for storing structured data.
+- Argument Interchange Format (×1): **to the Inbox** as Argument Interchange Format (heisenbug): The Argument Interchange Format is a named standard for encoding argument-mapping data for exchange.
+- AutoCAD DXF (×1): **to the Inbox** as DXF (race): Drawing Exchange Format is a named text and binary format for CAD data interchange.
+- BAM (×1): **to the Inbox** as BAM (race): Binary Alignment Map is a named binary format for storing sequence alignments.
+- BED (×1): **to the Inbox** as BED (heisenbug): Browser Extensible Data is a named text format for genomic interval data.
+- BIM Collaboration Format (×1): **to the Inbox** as BCF (heisenbug): BIM Collaboration Format is a named XML and zip-based format for exchanging BIM issues.
+- BOM (×1): not an answer: A byte order mark or bill of materials, neither of which is a serialization format.
+- BagIt (×1): **to the Inbox** (judge unsure) as BagIt (heisenbug): A packaging convention for digital preservation, which may be closer to an archive layout than an encoding format.
+- Bathymetric attributed grid (×1): **to the Inbox** as BAG (heisenbug): Bathymetric Attributed Grid is a named HDF5-based format for storing bathymetry data.
+- Be-Music Source (×1): **to the Inbox** as BMS (heisenbug): Be-Music Source is a named text format for encoding rhythm game chart data.
+- BeerXML (×1): **to the Inbox** as BeerXML (race): An XML-based interchange format for beer recipe data with its own published schema.
+- BiM (×1): **to the Inbox** (judge unsure) as BiM (heisenbug): Not recognised as a named serialization format, so it needs review.
+- Binary Application Markup Language (×1): **to the Inbox** as BAML (heisenbug): WPF's documented binary encoding of XAML markup (MS-BAML).
+- Binary XML (×1): **to the Inbox** (judge unsure) as Binary XML (npe): A generic term that could mean WBXML, EXI, or Fast Infoset, so it is not clearly one named format.
+- BioPAX (×1): **to the Inbox** as BioPAX (heisenbug): A named biological pathway exchange format encoded as RDF/XML.
+- Broadcast Exchange Format (×1): **to the Inbox** as BXF (heisenbug): SMPTE 2021 XML-based standard for exchanging broadcast scheduling data.
+- CAEX (×1): **to the Inbox** as CAEX (heisenbug): Computer Aided Engineering Exchange, an XML-based plant engineering data format in IEC 62424.
+- CCP4 (×1): **to the Inbox** (judge unsure) as CCP4 (heisenbug): Mainly the name of a crystallography software suite, though its map and MTZ formats share the name, so it needs review.
+- CDXML (×1): **to the Inbox** as CDXML (heisenbug): The XML-based chemical drawing format used by ChemDraw.
+- CDX Format (×1): **to the Inbox** as CDX (heisenbug): The binary chemical drawing format used by ChemDraw.
+- CGNS (×1): **to the Inbox** as CGNS (heisenbug): CFD General Notation System, a standard data format for storing CFD datasets.
+- CLIMAT (×1): **to the Inbox** as CLIMAT (heisenbug): A WMO code form for transmitting climate summary data as text.
+- CRAM (×1): **to the Inbox** as CRAM (race): A reference-based binary format for sequence alignment records, from the SAM/BAM family.
+- Channel Definition Format (×1): **to the Inbox** as Channel Definition Format (CDF) (heisenbug): Microsoft's historical XML format for describing push channels.
+- CityGML (×1): **to the Inbox** as CityGML (heisenbug): An OGC XML-based GML application schema and encoding for 3D city models.
+- Common Alerting Protocol (×1): **to the Inbox** as Common Alerting Protocol (CAP) (race): An OASIS XML format for emergency alert messages.
+- Common Data Format (×1): **to the Inbox** as Common Data Format (CDF) (race): NASA's self-describing Common Data Format for scientific data.
+- Compound File Binary Format (×1): **to the Inbox** (judge unsure) as Compound File Binary Format (race): A structured storage container closer to a file system than a data encoding, so it is a borderline case for review.
+- Comtrade (×1): **to the Inbox** as COMTRADE (heisenbug): IEEE C37.111, a standard format for power system fault recording data.
+- Crystallographic Information File (×1): **to the Inbox** as CIF (race): The IUCr text-based format for crystallographic data.
+- DGML (×1): **to the Inbox** as DGML (heisenbug): Microsoft's Directed Graph Markup Language, an XML format for graphs.
+- DSTV NC (×1): **to the Inbox** as DSTV (heisenbug): The text-based NC data format for steel fabrication CNC machines.
+- Darwin Core Archive (×1): **to the Inbox** as Darwin Core Archive (race): A biodiversity data packaging standard built on delimited text files with an XML descriptor.
+- Databank format (×1): **to the Inbox** (judge unsure) as Databank format (heisenbug): Ambiguous, possibly referring to the PDB format, so it needs review.
+- Datex II (×1): **to the Inbox** as DATEX II (heisenbug): A European XML-based standard for traffic and transport data exchange.
+- Digital Forensics XML (×1): **to the Inbox** as Digital Forensics XML (race): DFXML is a named XML-based format for digital forensic metadata, with its own published schema.
+- Directory Services Markup Language (×1): **to the Inbox** as DSML (race): DSML is a named XML format for encoding LDAP directory data.
+- Dual Independent Map Encoding (×1): **to the Inbox** (judge unsure) as Dual Independent Map Encoding (heisenbug): I can't confirm a format by this exact expansion; DIME is known as Direct Internet Message Encapsulation, so this needs review.
+- EDIF (×1): **to the Inbox** as EDIF (heisenbug): EDIF (Electronic Design Interchange Format) is a named S-expression-style netlist interchange format.
+- EULUMDAT (×1): **to the Inbox** as EULUMDAT (heisenbug): EULUMDAT is a named text format for luminaire photometric data.
+- Ecological Metadata Language (×1): **to the Inbox** as Ecological Metadata Language (race): EML is a named XML metadata format for ecological datasets.
+- Election Markup Language (×1): **to the Inbox** as Election Markup Language (race): EML is a named OASIS XML standard for exchanging election data.
+- Encoded Archival Context (×1): **to the Inbox** as Encoded Archival Context (heisenbug): EAC-CPF is a named XML format for archival authority records.
+- Encoded Archival Description (×1): **to the Inbox** as Encoded Archival Description (race): EAD is a named XML standard for archival finding aids.
+- Enhanced TV Binary Interchange Format (×1): **to the Inbox** as Enhanced TV Binary Interchange Format (heisenbug): EBIF is a named binary format for enhanced television content.
+- European Data Format (×1): **to the Inbox** as European Data Format (race): EDF is a named format for storing biosignal recordings such as EEG.
+- Extensible Binary Meta Language (×1): **to the Inbox** as Extensible Binary Meta Language (race): EBML is a named binary encoding format, used by Matroska.
+- Extensible Configuration Checklist Description Format (×1): **to the Inbox** as Extensible Configuration Checklist Description Format (heisenbug): XCCDF is a named NIST XML format for security checklists.
+- Extensible Data Format (×1): **to the Inbox** (judge unsure) as Extensible Data Format (heisenbug): I don't recognise a standard format under this generic name, so it needs review.
+- Extensible Metadata Platform (×1): **to the Inbox** as XMP (race): XMP (Extensible Metadata Platform) is Adobe's named metadata format, serialized as RDF/XML.
+- FASTA format (×1): **to the Inbox** as FASTA (race): FASTA is a named text format for biological sequence data.
+- FASTQ format (×1): **to the Inbox** as FASTQ (race): FASTQ is a named text format for sequence reads with quality scores.
+- Fibex (×1): **to the Inbox** as FIBEX (heisenbug): FIBEX (Field Bus Exchange Format) is a named XML format for automotive bus data.
+- FictionBook (×1): **to the Inbox** as FictionBook (heisenbug): FictionBook (FB2) is a named XML ebook format.
+- Flow Cytometry Standard (×1): **to the Inbox** as Flow Cytometry Standard (heisenbug): FCS is a named binary data format for flow cytometry.
+- FpML (×1): **to the Inbox** as FpML (race): FpML is a named XML markup standard for financial derivatives.
+- FundsXML (×1): **to the Inbox** as FundsXML (heisenbug): FundsXML is a named XML standard for investment fund data.
+- GDSII (×1): **to the Inbox** as GDSII (heisenbug): GDSII is a named binary stream format for integrated circuit layouts.
+- GENDEX (×1): **to the Inbox** (judge unsure) as GENDEX (heisenbug): I don't recognise a data format under this name, so it needs review.
+- GESMES/TS (×1): **to the Inbox** as GESMES/TS (heisenbug): GESMES/TS is a named XML statistical data exchange format used by the ECB.
+- GGUF (×1): **to the Inbox** as GGUF (race): Binary container for structured model metadata and tensors, used for storage and transport, though it is closer to a model file format than a general-purpose serialization format.
+- GPS Exchange Format (×1): **to the Inbox** as GPS Exchange Format (race): XML-based format (GPX) for encoding GPS waypoints, tracks and routes for storage and transport.
+- GTFS (×1): **to the Inbox** as GTFS (race): General Transit Feed Specification, a standard set of CSV tables for encoding transit data.
+- GTFS Realtime (×1): **to the Inbox** as GTFS Realtime (race): Protocol Buffers-based transit wire format for real-time feed data.
+- GXL (×1): **to the Inbox** as GXL (heisenbug): Graph eXchange Language, an XML-based format for exchanging graphs.
+- Gene transfer format (×1): **to the Inbox** as Gene Transfer Format (heisenbug): GTF, a tab-separated text format for gene annotations.
+- General Data Format for Biomedical Signals (×1): **to the Inbox** as General Data Format for Biomedical Signals (heisenbug): GDF, a binary format for storing biomedical signal recordings (EEG, ECG and similar).
+- General Exchange Format (×1): **to the Inbox** (judge unsure) as General Exchange Format (heisenbug): Cannot tell which named format this refers to; it may be GEF or another standard.
+- General feature format (×1): **to the Inbox** as General Feature Format (heisenbug): GFF, a tab-separated text format for genomic features.
+- Generic sensor format (×1): **to the Inbox** as Generic Sensor Format (heisenbug): GSF, a binary format for multibeam sonar and sensor data.
+- GeoSciML (×1): not an answer: A GML application schema and data model for geoscience, which describes data rather than defining its own encoding.
+- GraphML (×1): **to the Inbox** as GraphML (leak): XML-based file format for graphs.
+- Graph Modelling Language (×1): **to the Inbox** as Graph Modelling Language (heisenbug): GML, a text format for describing graphs.
+- Green Building XML (×1): **to the Inbox** as Green Building XML (heisenbug): gbXML, an XML schema for exchanging building design data.
+- HAR (×1): **to the Inbox** as HAR (leak): HTTP Archive format, a JSON-based format for recording web requests and responses.
+- HOCR (×1): **to the Inbox** as hOCR (heisenbug): HTML-based format for encoding OCR results.
+- Harwell-Boeing file format (×1): **to the Inbox** as Harwell-Boeing File Format (heisenbug): Text format for encoding sparse matrices for storage and exchange.
+- Hierarchical Data Format (×1): **to the Inbox** as Hierarchical Data Format (leak): HDF, a binary format for storing hierarchical structured scientific data (HDF5 being the current version).
+- IEEE 1849 (×1): **to the Inbox** as IEEE 1849 (heisenbug): IEEE 1849-2016 standardises XES, an XML-based format for event logs.
+- IGC (×1): **to the Inbox** as IGC (heisenbug): International Gliding Commission flight log format, a text format for flight records.
+- IPTC Information Interchange Model (×1): **to the Inbox** as IPTC Information Interchange Model (heisenbug): IIM, a binary format for embedding structured metadata in image files.
+- ISO 2709 (×1): **to the Inbox** as ISO 2709 (heisenbug): ISO standard for bibliographic record exchange, the basis of the MARC exchange format.
+- IXML (×1): **to the Inbox** (judge unsure) as IXML (heisenbug): Cannot tell which format this means; Invisible XML is a grammar notation, not a serialization format.
+- Incident Object Description Exchange Format (×1): **to the Inbox** as Incident Object Description Exchange Format (heisenbug): IODEF, an XML-based format for exchanging computer security incident data (RFC 5070).
+- Industry Foundation Classes (×1): **to the Inbox** as Industry Foundation Classes (leak): IFC, an ISO 16739 STEP-based format for exchanging building information model data.
+- Ink Serialized Format (×1): **to the Inbox** (judge unsure) as Ink Serialized Format (heisenbug): Ink's JSON runtime format is real, but I can't confirm this exact name as a standalone format.
+- Intel HEX (×1): **to the Inbox** as Intel HEX (race): A named text format that encodes binary data as hex records for storage and transport.
+- Interchange File Format (×1): **to the Inbox** as Interchange File Format (IFF) (race): A named chunk-based container format for structured data, used on Amiga and in other systems.
+- Intrusion Detection Message Exchange Format (×1): **to the Inbox** as Intrusion Detection Message Exchange Format (IDMEF) (heisenbug): An XML-based message format defined in RFC 4765.
+- Intuit Interchange Format (×1): **to the Inbox** as Intuit Interchange Format (IIF) (heisenbug): A text import/export format for QuickBooks data.
+- JSON Feed (×1): **to the Inbox** as JSON Feed (race): A named JSON-based syndication format with its own published specification.
+- Job Definition Format (×1): **to the Inbox** as Job Definition Format (JDF) (heisenbug): An XML-based print-job format from the CIP4 standards body.
+- KLV (×1): **to the Inbox** as KLV (race): Key-Length-Value is a named encoding standard (SMPTE 336M) for structured metadata.
+- KMEHR (×1): **to the Inbox** as KMEHR (heisenbug): A Belgian XML e-health messaging standard for exchanging medical records.
+- Keyhole Markup Language (×1): **to the Inbox** as Keyhole Markup Language (KML) (leak): An XML-based format for geographic data, standardized by OGC.
+- LDAP Data Interchange Format (×1): **to the Inbox** as LDAP Data Interchange Format (LDIF) (race): A text format for LDAP directory entries defined in RFC 2849.
+- LIDO (×1): **to the Inbox** as LIDO (heisenbug): Lightweight Information Describing Objects, an XML format for museum object data.
+- LandXML (×1): **to the Inbox** as LandXML (heisenbug): An XML format for civil engineering and surveying data.
+- Legal Electronic Data Exchange Standard (×1): **to the Inbox** as Legal Electronic Data Exchange Standard (LEDES) (heisenbug): A standard text-based billing data format for legal invoices.
+- Log ASCII standard (×1): **to the Inbox** as Log ASCII Standard (LAS) (heisenbug): A text format for well-log data in the petrophysics industry.
+- M3U (×1): **to the Inbox** as M3U (race): A named text playlist format that encodes lists of media references.
+- MARC standards (×1): the model's name 'MARC' is already in the bank: Machine-Readable Cataloging, a family of formats for encoding bibliographic records.
+- METAR (×1): **to the Inbox** as METAR (heisenbug): A standardized coded text format for aviation weather observations.
+- MPP (×1): **to the Inbox** as MPP (heisenbug): The binary project-file format of Microsoft Project, documented as a named format.
+- MPX Microsoft Project Exchange File Format (×1): **to the Inbox** as MPX (Microsoft Project Exchange File Format) (heisenbug): A text interchange format for Microsoft Project data.
+- MT940 (×1): **to the Inbox** as MT940 (heisenbug): A SWIFT bank statement message format for account data.
+- MacBinary (×1): **to the Inbox** as MacBinary (heisenbug): A named encapsulation format that packs Mac resource and data forks into one byte stream.
+- Macromolecular Crystallographic Information File (×1): **to the Inbox** as mmCIF (Macromolecular Crystallographic Information File) (heisenbug): A text data format from the CIF family for crystallographic structures.
+- Management Information Format (×1): **to the Inbox** as Management Information Format (MIF) (heisenbug): A text-based component data format used by the Desktop Management Interface.
+- MapInfo Interchange Format (×1): **to the Inbox** as MapInfo Interchange Format (MIF) (heisenbug): A text interchange format for MapInfo GIS data, paired with MID files.
+- Maschinelles Austauschformat für Bibliotheken (×1): **to the Inbox** as MAB (heisenbug): German library bibliographic exchange format (MAB) that encodes structured records for transport.
+- Matrix Market exchange formats (×1): **to the Inbox** as Matrix Market exchange format (race): Named text format for encoding sparse and dense matrices for storage and exchange.
+- Meta Content Framework (×1): **to the Inbox** as Meta Content Framework (heisenbug): Named 1990s text format (MCF) for encoding structured site and metadata descriptions.
+- Metadata Encoding and Transmission Standard (×1): the model's name 'METS' is **in the Inbox only: still rejected in play**: XML-based digital library metadata standard; unclear whether it counts as a format or only a schema.
+- Metalink (×1): **to the Inbox** as Metalink (heisenbug): Named XML format (RFC 5854) for describing downloads and their mirrors.
+- Metro 2 format (×1): **to the Inbox** as Metro 2 (heisenbug): Named fixed-width text record format for credit bureau data reporting.
+- MicroDVD (×1): **to the Inbox** as MicroDVD (heisenbug): Named text subtitle format that encodes timed structured entries.
+- Molden (×1): **to the Inbox** as Molden (heisenbug): Named text format for molecular and quantum chemistry data.
+- Mork (×1): **to the Inbox** as Mork (heisenbug): Named Mozilla text serialization format for structured database records.
+- NMR-STAR file format (×1): **to the Inbox** as NMR-STAR (heisenbug): Named STAR text format for encoding NMR structured data for exchange.
+- NZB (×1): **to the Inbox** as NZB (race): Named XML format describing Usenet file segments for transport.
+- National Transfer Format (×1): **to the Inbox** as National Transfer Format (heisenbug): Named UK Ordnance Survey format for encoding spatial data for transfer.
+- NeTEx (×1): **to the Inbox** (judge unsure) as NeTEx (heisenbug): CEN XML standard for transport network data exchange; unclear whether it counts as a format or only a schema.
+- NeXML format (×1): **to the Inbox** as NeXML (heisenbug): Named XML format for encoding phylogenetic and biological data.
+- Network Data Representation (×1): **to the Inbox** as NDR (heisenbug): Named data-interchange wire encoding listed in the scope.
+- Neural Network Exchange Format (×1): **to the Inbox** as NNEF (heisenbug): Named Khronos format for encoding neural network models for exchange.
+- Newick format (×1): **to the Inbox** as Newick (race): Named text format for encoding phylogenetic trees.
+- Nexus file (×1): **to the Inbox** as NEXUS (heisenbug): Named text format for phylogenetic data and trees.
+- Nl (×1): not an answer: Not a named data format.
+- Notation Interchange File Format (×1): the model's name 'NIFF' is **in the Inbox only: still rejected in play**: Named music notation interchange format encoding structured score data.
+- ODB++ (×1): **to the Inbox** as ODB++ (heisenbug): Named PCB manufacturing data format for storage and transfer.
+- OIOXML (×1): **to the Inbox** (judge unsure) as OIOXML (heisenbug): Danish public sector XML standard; unclear whether it counts as a format or only schemas.
+- ONIX (×1): **to the Inbox** as ONIX (race): Named XML format for exchanging book product metadata.
+- ONIX for Books (×1): the model's name 'ONIX' is **in the Inbox only: still rejected in play**: Same named XML format for exchanging book product metadata.
+- OPML (×1): **to the Inbox** as OPML (race): Named XML format (Outline Processor Markup Language) for encoding outlines.
+- Object Description Language (×1): **to the Inbox** (judge unsure) as Object Description Language (race): NASA PDS label language for describing data files; it is close to PVL, so it may be a metadata description language rather than a serialization format.
+- Office Open XML (×1): **to the Inbox** as Office Open XML (leak): ECMA-376 / ISO 29500 standard that encodes document structure as XML inside zip packages.
+- Office Open XML file formats (×1): the model's name 'Office Open XML' is **in the Inbox only: still rejected in play**: Same standard as Office Open XML, named with a descriptive suffix.
+- OpenDocument (×1): **to the Inbox** as OpenDocument (leak): ISO/IEC 26300 (ODF), an XML-based document format standard.
+- OpenLR (×1): **to the Inbox** as OpenLR (heisenbug): Standard for encoding road-network location references as compact binary/base64 data for transport.
+- OpenOffice.org XML (×1): **to the Inbox** as OpenOffice.org XML (race): Historical XML document format used by OpenOffice.org, precursor to ODF.
+- Open Data Description Language (×1): **to the Inbox** as ODDL (heisenbug): Text format by Eric Lengyel for serializing structured data in game engines.
+- Open Financial Exchange (×1): **to the Inbox** as OFX (race): SGML/XML-based format for exchanging financial data.
+- Open Neural Network Exchange (×1): **to the Inbox** as ONNX (race): Protobuf-based serialization format for machine-learning models.
+- Open Publication Distribution System (×1): **to the Inbox** as OPDS (heisenbug): Atom/XML-based catalogue format for distributing e-publications.
+- PDB (×1): **to the Inbox** (judge unsure) as PDB (race): Ambiguous: Protein Data Bank file format, Microsoft Program Database, or Palm database, so a reviewer should decide.
+- PKCS 12 (×1): the model's name 'PKCS #12' is **in the Inbox only: still rejected in play**: ASN.1 key-and-certificate container; it may fall under the excluded encryption/credential category.
+- PKCS 7 (×1): the model's name 'PKCS #7' is **in the Inbox only: still rejected in play**: Cryptographic Message Syntax, an ASN.1 structure that may fall under the excluded encryption category.
+- PQDIF (×1): **to the Inbox** as PQDIF (heisenbug): IEEE 1159.3 binary format for power-quality data interchange.
+- Page Analysis and Ground Truth Elements (×1): **to the Inbox** as PAGE XML (heisenbug): XML schema for page-layout and ground-truth data in document analysis.
+- Parameter Value Language (×1): **to the Inbox** as PVL (heisenbug): CCSDS/NASA text format for encoding structured parameter values.
+- People Finder Interchange Format (×1): **to the Inbox** as PFIF (heisenbug): XML-based data interchange format for missing-person records.
+- Petri Net Markup Language (×1): **to the Inbox** as PNML (heisenbug): XML format for serializing Petri net models.
+- PhyloXML (×1): **to the Inbox** as PhyloXML (heisenbug): XML format for phylogenetic trees and related data.
+- Portable Application Description (×1): **to the Inbox** as PAD (heisenbug): XML-based software metadata format for distribution, from the Association of Shareware Professionals.
+- Portable Draughts Notation (×1): **to the Inbox** as PDN (heisenbug): Text notation format for recording draughts game data.
+- Portable Format for Analytics (×1): **to the Inbox** as PFA (heisenbug): Avro/JSON-based format for serializing analytic models.
+- Portable Game Notation (×1): the model's name 'PGN' is already in the bank: Text format for recording chess games.
+- Predictive Model Markup Language (×1): **to the Inbox** as PMML (race): XML standard for serializing predictive and statistical models.
+- Protein Data Bank (×1): **to the Inbox** (judge unsure) as Protein Data Bank (race): Names the database; the PDB file format it uses is the intended format, so a reviewer should decide.
+- QTI (×1): **to the Inbox** as QTI (heisenbug): IMS Question and Test Interoperability is a named XML-based interchange format for assessment data.
+- QWK (×1): **to the Inbox** as QWK (heisenbug): QWK is a named offline BBS mail packet format for storing and transporting messages.
+- QuakeML (×1): **to the Inbox** as QuakeML (heisenbug): QuakeML is a named XML format for seismological data exchange.
+- Quicken Interchange Format (×1): **to the Inbox** as Quicken Interchange Format (race): QIF is a named text format for exchanging financial records.
+- RCFile (×1): **to the Inbox** as RCFile (heisenbug): RCFile is a named Hadoop columnar file format for storing structured records.
+- RINEX (×1): **to the Inbox** as RINEX (heisenbug): RINEX (Receiver Independent Exchange Format) is a named text format for GNSS observation data.
+- RIS (×1): **to the Inbox** as RIS (race): RIS is a named tagged-text format for bibliographic citation records.
+- RNDF (×1): **to the Inbox** as RNDF (heisenbug): RNDF (Route Network Definition File) is a named text format for describing road networks, used in DARPA challenges.
+- RSS (×1): **to the Inbox** as RSS (npe): RSS (Really Simple Syndication) is a named XML format for web feeds.
+- RailML (×1): **to the Inbox** as RailML (heisenbug): RailML is a named XML format for railway infrastructure and timetable data.
+- Really Simple Discovery (×1): **to the Inbox** as Really Simple Discovery (heisenbug): Really Simple Discovery (RSD) is a named XML document format for advertising API endpoints.
+- Requirements Interchange Format (×1): **to the Inbox** as Requirements Interchange Format (race): ReqIF is a named OMG XML standard for exchanging requirements data.
+- Resource Interchange File Format (×1): **to the Inbox** as Resource Interchange File Format (race): RIFF is a named chunk-based binary container format, used by WAV and AVI.
+- Resources of a Resource (×1): not an answer: Not a recognised named data format; it is not a real format name.
+- RoadXML (×1): **to the Inbox** (judge unsure) as RoadXML (heisenbug): Unsure whether this is a recognised named road-data format.
+- Rule Interchange Format (×1): **to the Inbox** as Rule Interchange Format (race): RIF is a named W3C standard for exchanging rules, with XML-based serializations.
+- SAF-T (×1): **to the Inbox** as SAF-T (race): SAF-T (Standard Audit File for Tax) is a named XML format for exchanging accounting data.
+- SAM (×1): **to the Inbox** as SAM (heisenbug): SAM (Sequence Alignment/Map) is a named text format for bioinformatics alignments.
+- SEG-Y (×1): **to the Inbox** as SEG-Y (heisenbug): SEG-Y is a named binary format for seismic trace data.
+- SFZ (×1): **to the Inbox** as SFZ (heisenbug): SFZ is a named open text format for describing sampler instruments.
+- SIE (×1): **to the Inbox** as SIE (heisenbug): SIE (Standard Import Format) is a named text format for accounting data exchange in Sweden.
+- SPKAC (×1): **to the Inbox** as SPKAC (heisenbug): SPKAC (Signed Public Key and Challenge) is a named structured format for certificate requests.
+- SXML (×1): **to the Inbox** as SXML (heisenbug): SXML is a named S-expression encoding of XML.
+- Sample and Data Relationship Format (×1): **to the Inbox** as Sample and Data Relationship Format (heisenbug): SDRF is a named tab-delimited format from MAGE-TAB for sample metadata.
+- Self-defining Text Archive and Retrieval (×1): **to the Inbox** as Self-defining Text Archive and Retrieval (heisenbug): STAR is a named self-describing text format used in crystallography (the basis of mmCIF).
+- SensorML (×1): **to the Inbox** as SensorML (race): OGC XML/JSON encoding standard for describing sensors and processes.
+- Short Payment Descriptor (×1): **to the Inbox** (judge unsure) as Short Payment Descriptor (heisenbug): Not recognised as a named serialization format.
+- Simple Outline XML (×1): **to the Inbox** (judge unsure) as Simple Outline XML (heisenbug): Not recognised as a named XML format.
+- Simple file verification (×1): not an answer: SFV is a checksum list format, which is out of scope.
+- Sitemaps (×1): **to the Inbox** as Sitemaps (race): Sitemap protocol XML format for URL metadata.
+- Smart Game Format (×1): **to the Inbox** as Smart Game Format (race): SGF text format for Go game records.
+- Sol (×1): not an answer: Not a known serialization format.
+- Spatial Archive and Interchange Format (×1): **to the Inbox** as Spatial Archive and Interchange Format (heisenbug): SAIF is a named geospatial archive and interchange format.
+- Standard Interchange Format (×1): **to the Inbox** (judge unsure) as Standard Interchange Format (heisenbug): Not confidently identified as a named format.
+- Standard Test Data Format (×1): **to the Inbox** as Standard Test Data Format (heisenbug): STDF is a binary format for semiconductor test data.
+- Standard flowgram format (×1): **to the Inbox** as Standard Flowgram Format (heisenbug): SFF is a binary format for 454 sequencing flowgrams.
+- Stockholm format (×1): **to the Inbox** as Stockholm format (heisenbug): Stockholm is a text alignment format used by Pfam and Rfam.
+- Substation Configuration Language (×1): **to the Inbox** as Substation Configuration Language (race): IEC 61850-6 XML-based substation configuration format.
+- Symbolic Link (×1): not an answer: A filesystem object, not a data format.
+- Synthetic Biology Open Language (×1): **to the Inbox** as Synthetic Biology Open Language (heisenbug): SBOL is an RDF/XML-based data standard for synthetic biology.
+- TenDRA Distribution Format (×1): **to the Inbox** (judge unsure) as TenDRA Distribution Format (heisenbug): Unsure whether this TDF is a general serialization format.
+- TermBase eXchange (×1): **to the Inbox** as TermBase eXchange (race): TBX (ISO 30042) is an XML terminology exchange format.
+- Topologically Integrated Geographic Encoding and Referencing (×1): not an answer: TIGER is a Census geographic dataset, not an encoding format.
+- Training Center XML (×1): **to the Inbox** as Training Center XML (race): TCX is Garmin's XML format for fitness data.
+- Translation Memory eXchange (×1): **to the Inbox** as Translation Memory eXchange (race): TMX is an XML format for translation memories.
+- TriX (×1): **to the Inbox** as TriX (heisenbug): TriX is an XML serialization of RDF graphs.
+- Trivial Graph Format (×1): **to the Inbox** as Trivial Graph Format (heisenbug): TGF is a simple text format for graphs.
+- Trusted Data Format (×1): **to the Inbox** (judge unsure) as Trusted Data Format (heisenbug): Not recognised as a named format.
+- Two-line element set (×1): **to the Inbox** as Two-Line Element Set (leak): TLE is a text format for satellite orbital elements.
+- Type–length–value (×1): not an answer: A generic encoding pattern, not a named format.
+- UNIDOC (×1): **to the Inbox** (judge unsure) as UNIDOC (heisenbug): I do not recognise this as a named serialization format.
+- URDF (×1): **to the Inbox** as URDF (heisenbug): Unified Robot Description Format is a named XML-based format for encoding robot models.
+- Unified Font Object (×1): **to the Inbox** as Unified Font Object (UFO) (race): UFO is a named font-source format that stores structured data in property-list files.
+- Universal Business Language (×1): **to the Inbox** as Universal Business Language (UBL) (leak): UBL is an OASIS standard XML vocabulary for encoding business documents for interchange.
+- Universal File Format (×1): **to the Inbox** (judge unsure) as Universal File Format (heisenbug): The name is too generic to match a specific format, and I cannot tell which one is meant.
+- Universal Subtitle Format (×1): **to the Inbox** as Universal Subtitle Format (USF) (race): USF is a named XML-based subtitle format.
+- Value change dump (×1): **to the Inbox** as Value Change Dump (VCD) (race): VCD is a named IEEE 1364 text format for recording simulation signal changes.
+- Variable Message Format (×1): **to the Inbox** as Variable Message Format (VMF) (race): VMF is a named military message format standard for encoding messages for transmission.
+- Variant Call Format (×1): **to the Inbox** as Variant Call Format (VCF) (race): VCF is a named text format for encoding genetic variant data.
+- Vector tiles (×1): not an answer: This is a generic concept rather than a named format; the named format is Mapbox Vector Tile.
+- Video Ad Serving Template (×1): **to the Inbox** as Video Ad Serving Template (VAST) (race): VAST is a named XML format for describing video ad responses.
+- WXXM (×1): **to the Inbox** as WXXM (heisenbug): WXXM is a named XML-based weather information exchange model used in aviation.
+- Web Services Inspection Language (×1): **to the Inbox** as Web Services Inspection Language (WS-Inspection) (heisenbug): WS-Inspection is a named XML format for discovering web service descriptions.
+- Well-known text representation of coordinate reference systems (×1): **to the Inbox** as Well-known text (WKT) for coordinate reference systems (race): This is the OGC text encoding for coordinate reference systems, a named part of the WKT format.
+- Well-known text representation of geometry (×1): **to the Inbox** as Well-known text (WKT) (leak): WKT is the named OGC text format for encoding geometries.
+- XBRL (×1): **to the Inbox** as XBRL (race): XBRL is a named XML-based standard for encoding business and financial reporting data.
+- XDMF (×1): **to the Inbox** as XDMF (heisenbug): XDMF (eXtensible Data Model and Format) is a named format pairing XML descriptions with HDF5 data.
+- XDXF (×1): **to the Inbox** as XDXF (heisenbug): XDXF (XML Dictionary Exchange Format) is a named XML format for dictionaries.
+- XGMML (×1): **to the Inbox** as XGMML (heisenbug): XGMML (eXtensible Graph Markup and Modeling Language) is a named XML format for graphs.
+- XMF (×1): **to the Inbox** as XMF (Extensible Music Format) (heisenbug): XMF is a named MMA container format that packages MIDI and metadata.
+- XML-binary Optimized Packaging (×1): **to the Inbox** as XML-binary Optimized Packaging (XOP) (heisenbug): XOP is a named W3C packaging encoding for transmitting binary data within XML.
+- XML/EDIFACT (×1): **to the Inbox** as XML/EDIFACT (heisenbug): XML/EDIFACT is a named XML encoding of UN/EDIFACT interchange messages.
+- XMLTV (×1): **to the Inbox** as XMLTV (heisenbug): XMLTV is a named XML format for TV listings data.
+- XML Metadata Interchange (×1): **to the Inbox** as XML Metadata Interchange (XMI) (race): XMI is the OMG standard for serializing UML and MOF models as XML.
+- XML Telemetric and Command Exchange (×1): **to the Inbox** as XML Telemetric and Command Exchange (XTCE) (heisenbug): XTCE is a named XML format for describing spacecraft telemetry and command databases.
+- XOXO (×1): **to the Inbox** as XOXO (heisenbug): A real XHTML-based microformat for encoding outlines as markup, so it is a named text format for structured data.
+- XPDL (×1): **to the Inbox** as XPDL (race): The XML Process Definition Language is a named WfMC XML interchange format for workflow definitions.
+- XRDS (×1): **to the Inbox** as XRDS (heisenbug): Extensible Resource Descriptor Sequence is a named XML-based format used in Yadis and OpenID discovery.
+- Zarr (×1): **to the Inbox** as Zarr (race): Zarr is a named chunked, compressed array storage format with JSON metadata, defined by its own specification.

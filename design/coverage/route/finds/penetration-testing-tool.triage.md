@@ -1,0 +1,27 @@
+# Universe routing finds: penetration-testing-tool
+
+- Assured Compliance Assessment Solution (×1): **to the Inbox** as Assured Compliance Assessment Solution (heisenbug): ACAS is Tenable's DoD-distributed, Nessus-based vulnerability scanner, a named product used in security assessment.
+- Attack Surface Analyzer (×1): **to the Inbox** as Attack Surface Analyzer (heisenbug): Microsoft's named Windows tool for auditing attack-surface exposure, used by security testers and defenders alike.
+- BackTrack (×1): not an answer: BackTrack is a penetration-testing Linux distribution, which the scope excludes as a distribution.
+- COPS (×1): **to the Inbox** as COPS (heisenbug): COPS (Computer Oracle and Password System) is Dan Farmer's historical Unix host security checker.
+- Charles Proxy (×1): **to the Inbox** as Charles Proxy (race): Charles Proxy is a named HTTP debugging proxy widely used for web application testing.
+- China Chopper (×1): **to the Inbox** (judge unsure) as China Chopper (race): A named webshell and backdoor used by attackers, which is borderline between red-team tooling and malware.
+- Chkrootkit (×1): **to the Inbox** as chkrootkit (race): chkrootkit is a named Unix rootkit-detection scanner used in host security audits.
+- DaveGrohl (×1): not an answer: A personal name and joke, not a security tool.
+- Dradis Framework (×1): **to the Inbox** as Dradis Framework (heisenbug): Dradis is a named open-source collaboration and reporting framework used by penetration testers.
+- Firesheep (×1): **to the Inbox** as Firesheep (race): Firesheep is a named Firefox extension that demonstrated session hijacking on open Wi-Fi.
+- HCL AppScan (×1): **to the Inbox** as HCL AppScan (race): HCL AppScan is a named commercial web application security scanner, formerly sold by IBM.
+- Hping (×1): the model's name 'hping3' is already in the bank: hping3 is a named packet crafting and network scanning tool.
+- KisMAC (×1): **to the Inbox** as KisMAC (heisenbug): KisMAC is a named macOS wireless network discovery and cracking tool.
+- Kon-Boot (×1): **to the Inbox** as Kon-Boot (heisenbug): Kon-Boot is a named tool that bypasses operating system login authentication, used in host security testing.
+- L0phtCrack (×1): **to the Inbox** as L0phtCrack (race): L0phtCrack is a named Windows password auditing and cracking tool.
+- Microsoft Baseline Security Analyzer (×1): **to the Inbox** as Microsoft Baseline Security Analyzer (heisenbug): MBSA is Microsoft's named tool for scanning Windows systems for missing patches and misconfigurations.
+- Pentera (×1): **to the Inbox** as Pentera (heisenbug): Pentera is a named automated penetration testing platform.
+- SAINT (×1): **to the Inbox** as SAINT (heisenbug): SAINT is a named network vulnerability scanner descended from SATAN.
+- Security Administrator Tool for Analyzing Networks (×1): **to the Inbox** as SATAN (race): SATAN is the named network vulnerability scanner by Farmer and Venema, and this is its expansion.
+- ShieldsUP (×1): **to the Inbox** as ShieldsUP! (heisenbug): ShieldsUP! is Steve Gibson's named online port-scanning and exposure-testing tool.
+- SoftWare Hash IDentifier (×1): **to the Inbox** (judge unsure) as SoftWare Hash IDentifier (heisenbug): I do not recognise this expansion as a named tool; it may refer to hash-identifier, which is unconfirmed.
+- Tcpkill (×1): **to the Inbox** as tcpkill (heisenbug): tcpkill is a named tool from the dsniff suite that resets TCP connections for network testing.
+- ToneLoc (×1): **to the Inbox** as ToneLoc (heisenbug): ToneLoc is a named war-dialing tool used to find exposed modem lines.
+- WarVOX (×1): **to the Inbox** as WarVOX (heisenbug): WarVOX is a named VoIP and telephony war-dialing tool.
+- ZmEu (×1): **to the Inbox** as ZmEu (heisenbug): ZmEu is a named scanner that probes web servers for known vulnerabilities.

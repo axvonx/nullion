@@ -1,4 +1,12 @@
 {
+ "AIVA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AIVA",
+   "text": "Artificial composer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Acoustica": [
   {
    "source": "batch-00.txt line 122",
@@ -53,6 +61,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Aoki Lapis": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aoki_Lapis",
+   "text": "Voice synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Aria Maestosa": [
   {
    "source": "unknown",
@@ -80,6 +96,14 @@
    "text": "AudioDesk",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Auxy Beat Studio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Auxy%3A_Beat_Studio",
+   "text": "Music sequencer app for the Apple iPad",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "B-Step Sequencer": [
@@ -121,12 +145,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Bloom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bloom_%28software%29",
+   "text": "Generative music application for iOS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bol Processor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_audio_programming_languages",
    "text": "Bol Processor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CLAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CLAM_%28audio_software%29",
+   "text": "CLAM (audio software)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Calf Studio Gear": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Calf_Studio_Gear",
+   "text": "Open source audio software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Canorus": [
@@ -149,6 +197,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cheetah Sound Sampler": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cheetah_Sound_Sampler",
+   "text": "Defunct sound sampler program used in the 1980s",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Chika": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Chika_%28software%29",
+   "text": "Vocaloid synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Chrome Music Lab": [
@@ -184,6 +248,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Cross DJ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cross/CrossDJ",
+   "text": "DJ software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cross-platform Audio Creation Tool": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cross-platform_Audio_Creation_Tool",
+   "text": "Cross-platform Audio Creation Tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cubase": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_scorewriters",
@@ -205,6 +285,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DarwinTunes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DarwinTunes",
+   "text": "Research project into natural selection in music creation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DefleMask": [
@@ -254,6 +342,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Diva": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIVA_software",
+   "text": "DIVA software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Dr.T's KCS": [
   {
    "source": "model memory",
@@ -271,12 +367,36 @@
    "when": "2026-12-06"
   }
  ],
+ "E-mu Emulator X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/E-mu_Emulator_X",
+   "text": "Software-based audio sampler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EarSketch": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
    "text": "EarSketch",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Early notation typesetter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Early_notation_typesetter",
+   "text": "Scorewriter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Endel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Endel_%28app%29",
+   "text": "Generative music app",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Endlesss": [
@@ -295,12 +415,36 @@
    "when": "2026-12-06"
   }
  ],
+ "EyeHarp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EyeHarp",
+   "text": "Electronic musical instrument",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FamiTracker": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FarPlay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FarPlay",
+   "text": "Ultra-low-latency audio software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Final Scratch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Final_Scratch",
+   "text": "Final Scratch",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Flat.io": [
@@ -345,6 +489,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Fronimo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fronimo_%28software%29",
+   "text": "Fronimo (software)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Furnace": [
   {
    "source": "model memory",
@@ -367,6 +519,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gig Performer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gig_Performer",
+   "text": "Audio host software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Glicol": [
@@ -393,6 +553,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Hiyama Kiyoteru": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hiyama_Kiyoteru",
+   "text": "Singing voice synthesizer developed by AH-Software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Incredibox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Incredibox",
+   "text": "Musical beatbox browser game",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Instant Music": [
   {
    "source": "unknown",
@@ -416,6 +592,14 @@
    "under": "Wikipedia Category:Digital audio workstation software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JamKazam": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JamKazam",
+   "text": "JamKazam",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Jamulus": [
@@ -446,6 +630,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kokone": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kokone",
+   "text": "Vocaloid synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Korg Collection": [
@@ -489,6 +681,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LoLa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LoLa_%28software%29",
+   "text": "Music performance software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Logic Express": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
@@ -521,6 +721,14 @@
    "text": "Magix Samplitude",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MUCOM88": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MUCOM88",
+   "text": "Music composition system for the NEC PC-8801",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MachFive": [
@@ -569,6 +777,38 @@
    "when": "2026-12-06"
   }
  ],
+ "MainStage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MainStage_%28software%29",
+   "text": "Music application by Apple",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Melomics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Melomics",
+   "text": "System for the automatic composition of music (",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Melomics109": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Melomics109",
+   "text": "Music composition computer at Universidad de Málaga",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Merli": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Merli_%28software%29",
+   "text": "Voice synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MetaSynth": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
@@ -584,6 +824,14 @@
    "under": "Wikipedia Category:Software synthesizers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Musical Instruments": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Musical_Instruments",
+   "text": "1992 educational software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MidiEditor": [
@@ -608,12 +856,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Music Center for PC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Music_Center_for_PC",
+   "text": "Windows software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Music Mouse": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MusicKit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Music_Kit",
+   "text": "Music Kit",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NIAONiao Virtual Singer": [
@@ -623,6 +887,14 @@
    "under": "Wikipedia Category:Software synthesizers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NSynth": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NSynth",
+   "text": "Machine learning audio synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Notator": [
@@ -699,6 +971,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Patatap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Patatap",
+   "text": "Visual sound software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PetSynth": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PetSynth",
+   "text": "PetSynth",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Power Tab Editor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
@@ -711,6 +999,22 @@
    "text": "Power Tab Editor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Professional Music Driver": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Professional_Music_Driver",
+   "text": "Music driver and MML composition system for NEC PC-9801 computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PxTone": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PxTone",
+   "text": "Freeware music editing program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Pyramix": [
@@ -727,6 +1031,22 @@
    "text": "RiffWorks",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RipX DAW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RipX",
+   "text": "Audio software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Roland Cloud": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Roland_Cloud",
+   "text": "Subscription service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Roland Zenology": [
@@ -746,11 +1066,35 @@
    "when": "2026-12-06"
   }
  ],
+ "SF-A2 Miki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SF-A2_Miki",
+   "text": "Voice synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sachiko": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sachiko_%28software%29",
+   "text": "Voice synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sardine": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Scala": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scala_%28software%29",
+   "text": "Software to work with musical scales",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ScoreCloud Express": [
@@ -775,6 +1119,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Scorewriter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scorewriter",
+   "text": "Software used for creating sheet music",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sequoia": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_digital_audio_editors",
@@ -791,12 +1143,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Serato Scratch Live": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scratch_Live",
+   "text": "Vinyl emulation software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Serum": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SimTunes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SimTunes",
+   "text": "1996 video game",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sinsy": [
@@ -891,6 +1259,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Suno": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Suno",
+   "text": "Music generator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Surge XT": [
   {
    "source": "model memory",
@@ -930,6 +1306,14 @@
    "when": "2026-12-06"
   }
  ],
+ "The Orchestra": [
+  {
+   "source": "https://en.wikipedia.org/wiki/The_Orchestra_%28app%29",
+   "text": "The Orchestra (app)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TiMidity++": [
   {
    "source": "batch-00.txt line 323",
@@ -954,12 +1338,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Tone Rion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tone_Rion",
+   "text": "Voice synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "U-MYX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/U-MYX",
+   "text": "Music software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "UPIC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
    "text": "UPIC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Udio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Udio",
+   "text": "Generative text-to-music model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Virtual Piano": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_piano",
+   "text": "Virtual piano",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Vital": [
@@ -979,6 +1395,62 @@
    "when": "2026-12-06"
   }
  ],
+ "Vocaloid 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vocaloid_2",
+   "text": "2007 singing voice synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vocaloid 3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vocaloid_3",
+   "text": "2011 singing voice synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vocaloid 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vocaloid_4",
+   "text": "2014 singing voice synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vocaloid 5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vocaloid_5",
+   "text": "2018 singing voice synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vocaloid 6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vocaloid_6",
+   "text": "2022 singing voice synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vocaloid Editor for Cubase": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vocaloid_Editor_for_Cubase",
+   "text": "Version of Vocaloid editor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WavePad Audio Editor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WavePad_Audio_Editor",
+   "text": "Audio editing software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Wavosaur": [
   {
    "source": "model memory",
@@ -987,12 +1459,28 @@
    "when": "2026-12-06"
   }
  ],
+ "WildMIDI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WildMIDI",
+   "text": "Software synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WinScore": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_scorewriters",
    "text": "WinScore",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xwax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xwax",
+   "text": "Open source vinyl emulation software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Yoshimi": [
@@ -1016,6 +1504,14 @@
    "under": "Wikipedia Category:Electronic music software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ZOLA Project": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ZOLA_Project",
+   "text": "Voice synthesizer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Zrythm": [

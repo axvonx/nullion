@@ -187,6 +187,14 @@
    "when": "2026-12-07"
   }
  ],
+ "AutoTester": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AutoTester",
+   "text": "AutoTester",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "BDD-for-C": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -241,6 +249,14 @@
    "text": "BeanTest",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Behat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Behat_%28software%29",
+   "text": "Behat (software)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Breeze Test": [
@@ -423,6 +439,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Cram": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cram_%28software%29",
+   "text": "Cram (software)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Crawljax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Crawljax",
+   "text": "Crawljax",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Crosscheck": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -543,12 +575,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ECATT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ECATT",
+   "text": "Software testing tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
    "text": "EUnit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Eggplant Functional": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Eggplant_Functional",
+   "text": "Programming tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "EmbUnit": [
@@ -613,6 +661,14 @@
    "text": "FCTX",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "FIT (Framework for Integrated Test)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Framework_for_integrated_test",
+   "text": "Open-source tool for automated customer tests",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "FORT": [
@@ -820,12 +876,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Galen Framework": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Galen_Framework",
+   "text": "Galen Framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Gallio": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
    "text": "Gallio",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gatling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gatling_%28software%29",
+   "text": "Load- and performance-testing framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gauge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gauge_%28software%29",
+   "text": "Cross-platform test automation tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GoConvey": [
@@ -992,6 +1072,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Java Device Test Suite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_Device_Test_Suite",
+   "text": "Java Device Test Suite",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JavaTest harness": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JavaTest_harness",
+   "text": "JavaTest harness",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Jnario": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1116,6 +1212,14 @@
    "text": "Lighttest",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Linux Desktop Testing Project (LDTP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Linux_Desktop_Testing_Project",
+   "text": "Testing tool that uses computer assistive technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LuaUnit": [
@@ -1324,6 +1428,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Oracle Application Testing Suite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oracle_Application_Testing_Suite",
+   "text": "Testing suite developed by Oracle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PGUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1401,6 +1513,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Probo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Probo",
+   "text": "User automated testing tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Puppetry": [
   {
    "source": "https://github.com/DanielBodnar/awesome-testing-tools",
@@ -1414,6 +1534,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
    "text": "QA Systems Cantata",
    "via": "authority-finds.py (test-framework.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QF-Test": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QF-Test",
+   "text": "Software test automation tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1504,6 +1632,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ranorex Studio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ranorex_Studio",
+   "text": "Software test automation tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "React Native Testing Library": [
   {
    "source": "https://github.com/DanielBodnar/awesome-testing-tools",
@@ -1536,6 +1672,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Runscope": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Runscope",
+   "text": "Software testing tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SASUnit": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1564,6 +1708,14 @@
    "text": "SRFI-64",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "STAF (Software Testing Automation Framework)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_Testing_Automation_Framework",
+   "text": "Software Testing Automation Framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SUnit": [
@@ -1666,6 +1818,14 @@
    "text": "SoapUI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Spec Explorer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spec_Explorer",
+   "text": "Spec Explorer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Speclj": [
@@ -1810,6 +1970,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Test Studio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Test_Studio",
+   "text": "Software test automation tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Test Template Framework": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Test_Template_Framework",
+   "text": "Test Template Framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Test::Able": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -1949,6 +2125,30 @@
    "when": "2026-12-06"
   }
  ],
+ "TestPartner": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TestPartner",
+   "text": "Software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TestStand": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TestStand",
+   "text": "TestStand",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TestU01": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TestU01",
+   "text": "Collection of utilities for empirical randomness testing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Testeez": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -2035,6 +2235,14 @@
    "text": "TwistedTrial",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UFT One": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UFT_One",
+   "text": "Software testing automation tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Unified Functional Testing": [
@@ -2157,6 +2365,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Visual Test": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Visual_Test",
+   "text": "Visual Test",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Vows": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks",
@@ -2178,6 +2394,14 @@
    "source": "https://github.com/DanielBodnar/awesome-testing-tools",
    "text": "http://watir.com/",
    "via": "authority-finds.py (test-framework.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WinRunner": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WinRunner",
+   "text": "WinRunner",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

@@ -117,3 +117,7 @@ id: debugger · domain: languages-tools · status: approved
 - Java Platform Debugger Architecture (suggested: leak)
 - Nexus (suggested: heisenbug)
 - OLIVER (suggested: heisenbug)
+- Bochs (suggested: race)
+- Cheat Engine (suggested: race)
+- Dr. Watson (suggested: leak)
+- Script Debugger (suggested: race)

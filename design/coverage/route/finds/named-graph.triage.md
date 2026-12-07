@@ -1,0 +1,64 @@
+# Universe routing finds: named-graph
+
+- 1-planar graph (×1): **to the Inbox** as 1-planar graph (race): A named graph class defined by drawings where each edge is crossed at most once, studied in the graph drawing literature.
+- Aperiodic graph (×1): **to the Inbox** (judge unsure) as Aperiodic graph (heisenbug): Aperiodic is a term for digraphs with cycle-length gcd 1, but I cannot confirm it as an established named graph kind.
+- BF-graph (×1): **to the Inbox** (judge unsure) as BF-graph (heisenbug): I do not recognise this as a named graph or family.
+- Beta skeleton (×1): **to the Inbox** as β-skeleton (race): A named proximity graph family defined by a parameter β, from computational geometry.
+- Biclique-free graph (×1): **to the Inbox** as biclique-free graph (race): A named graph class in the literature (K_{t,t}-free graphs) defined by forbidding a structure.
+- Bipartite hypergraph (×1): **to the Inbox** as bipartite hypergraph (leak): A named hypergraph variant with its own standard name in combinatorics.
+- Blossom tree (×1): not an answer: A blossom is an algorithmic structure in Edmonds' matching method, not a named graph kind.
+- Book (×1): the model's name 'book graph' is already in the bank: The book graph is a named family of graphs, n triangles sharing a common edge, in Wikipedia and MathWorld.
+- Bounded expansion (×1): **to the Inbox** as bounded expansion graph class (heisenbug): A named graph class property from sparsity theory (Nešetřil and Ossona de Mendez).
+- Calkin–Wilf tree (×1): **to the Inbox** as Calkin–Wilf tree (heisenbug): A named infinite binary tree whose nodes enumerate the positive rationals.
+- Cantor tree (×1): **to the Inbox** (judge unsure) as Cantor tree (heisenbug): I cannot identify a standard named graph or tree by this name.
+- Causal graph (×1): **to the Inbox** (judge unsure) as causal graph (leak): Used as a directed-graph model in causal inference and planning, but it is more a generic term than a fixed named graph kind.
+- Centered tree (×1): **to the Inbox** (judge unsure) as centered tree (heisenbug): I cannot confirm a standard named tree family by this name.
+- Chi-bounded (×1): **to the Inbox** as χ-bounded graph class (heisenbug): A named graph class where chromatic number is bounded by a function of clique number, from the structural graph theory literature.
+- Clique graph (×1): **to the Inbox** as clique graph (race): The clique graph K(G) is a named graph construction and class in graph theory.
+- Covering graph (×1): **to the Inbox** as covering graph (race): A named graph kind, both graph covers in topological graph theory and the covering graph (Hasse diagram) of a poset.
+- D-interval hypergraph (×1): **to the Inbox** as d-interval hypergraph (heisenbug): A named hypergraph class where each edge is a union of d intervals, studied in combinatorics.
+- Deterministic scale-free network (×1): **to the Inbox** as deterministic scale-free network (heisenbug): A named family of deterministic network models with scale-free degree distributions, in the network science literature.
+- Erdős–Diophantine graph (×1): **to the Inbox** (judge unsure) as Erdős–Diophantine graph (heisenbug): I believe this is a named graph from the literature on Diophantine graphs, but I cannot verify it with confidence.
+- Gabriel graph (×1): **to the Inbox** as Gabriel graph (race): A named proximity graph from computational geometry.
+- Games graph (×1): **to the Inbox** (judge unsure) as Games graph (heisenbug): I do not recognise this as a named graph or family.
+- Geometric spanner (×1): **to the Inbox** as geometric spanner (race): A named class of geometric graphs (Euclidean spanners) in computational geometry.
+- Graphs with few cliques (×1): not an answer: A descriptive phrase rather than a name of a graph kind.
+- Grünbaum–Rigby configuration (×1): **to the Inbox** as Grünbaum–Rigby graph (heisenbug): The guess names a configuration, but its Levi graph is the named Grünbaum–Rigby graph, a single named graph.
+- H tree (×1): **to the Inbox** as H-tree (leak): A named recursive tree topology used in VLSI layout and clock distribution.
+- Homogeneous tree (×1): **to the Inbox** as Homogeneous tree (race): The infinite k-regular tree, a named tree family in graph theory literature.
+- Hypertree network (×1): **to the Inbox** as Hypertree network (heisenbug): A named interconnection topology from parallel computing literature (Goodman and Hedetniemi).
+- K-outerplanar graph (×1): **to the Inbox** as k-outerplanar graph (race): A named graph class defined by a planarity-type structural property.
+- Kramer graph (×1): **to the Inbox** (judge unsure) as Kramer graph (heisenbug): I do not recognise this as a named graph and cannot verify it.
+- Levi graph (×1): **to the Inbox** as Levi graph (race): The incidence graph of a configuration, a named graph construction (e.g. the Levi graph of the Heawood configuration).
+- Line graph of a hypergraph (×1): **to the Inbox** as Line graph of a hypergraph (heisenbug): A named derived-graph construction from hypergraph theory, a variant of the line graph.
+- M22 graph (×1): **to the Inbox** as M22 graph (heisenbug): A named strongly regular special graph on 77 vertices, tied to the Mathieu group M22.
+- Magic graph (×1): **to the Inbox** as Magic graph (heisenbug): A named graph class defined by admitting a magic labelling (Sedláček).
+- Marked graph (×1): **to the Inbox** as Marked graph (heisenbug): A named directed graph model, a restricted class of Petri nets, in the literature.
+- Matchstick graph (×1): **to the Inbox** as Matchstick graph (heisenbug): A named graph class: planar unit-distance graphs, studied in graph theory literature.
+- Moral graph (×1): **to the Inbox** as Moral graph (race): The undirected graph obtained by moralizing a Bayesian network, a named graph kind.
+- Nearest neighbor graph (×1): **to the Inbox** as Nearest neighbor graph (race): A named proximity graph family, e.g. the k-nearest neighbour graph in computational geometry.
+- Penny graph (×1): **to the Inbox** as Penny graph (heisenbug): A named contact graph class of non-overlapping unit circles.
+- Prime graph (×1): **to the Inbox** (judge unsure) as Prime graph (heisenbug): The term has a possible modular-decomposition sense, but I cannot confirm it is a named graph kind here.
+- Process graph (×1): not an answer: A generic phrase for a workflow diagram, not a named graph kind.
+- Propositional directed acyclic graph (×1): **to the Inbox** (judge unsure) as Propositional directed acyclic graph (heisenbug): A named logic representation (PDAG), but it is closer to a data structure than a graph kind.
+- Pseudorandom graph (×1): **to the Inbox** (judge unsure) as Pseudorandom graph (heisenbug): A term from extremal graph theory, but it is a property notion rather than a clearly named family.
+- Quantum graph (×1): **to the Inbox** (judge unsure) as Quantum graph (heisenbug): A metric graph with a differential operator in spectral theory, but I cannot place it as a graph kind with confidence.
+- Quasi-median networks (×1): **to the Inbox** as Quasi-median networks (heisenbug): A named phylogenetic network class built on quasi-median graphs.
+- Recursive tree (×1): **to the Inbox** as Recursive tree (race): A named random tree model (random recursive tree) in graph theory literature.
+- Relative neighborhood graph (×1): **to the Inbox** as Relative neighborhood graph (race): A named proximity graph from computational geometry (Toussaint).
+- Semi-Yao graph (×1): **to the Inbox** as Semi-Yao graph (heisenbug): A named geometric spanner, a variant of the Yao graph.
+- Sequence graph (×1): **to the Inbox** (judge unsure) as Sequence graph (heisenbug): Used in bioinformatics for a sequence-based data structure, which I cannot confirm as a named graph kind.
+- Shift graph (×1): **to the Inbox** as Shift graph (heisenbug): A named graph from chromatic number theory (Erdős and Hajnal).
+- Shortest-path tree (×1): **to the Inbox** as Shortest-path tree (race): A named tree kind (rooted tree of shortest paths), comparable to a spanning tree.
+- Smith graph (×1): **to the Inbox** as Smith graph (race): A named 12-vertex special graph listed in graph-theory references such as MathWorld and Wikipedia's lists of graphs.
+- Square lattice (×1): **to the Inbox** as Square lattice (npe): Alternate name for the grid graph, a basic parametrised family.
+- St-planar graph (×1): **to the Inbox** as st-planar graph (heisenbug): A named graph class defined by planarity with an s-t embedding property, used in graph drawing literature.
+- Stepwise irregular graph (×1): **to the Inbox** as Stepwise irregular graph (heisenbug): A named graph class in the chemical-graph-theory irregularity literature, where adjacent vertices have degrees differing by exactly one.
+- Temporal network (×1): **to the Inbox** as Temporal network (leak): A named network model in network science literature (Holme and Saramäki) for graphs with time-stamped edges.
+- Thrackle (×1): **to the Inbox** (judge unsure) as Thrackle (heisenbug): Conway's thrackle is a drawing rule, and whether it names a graph class (thrackleable graphs) needs review.
+- Tree of primitive Pythagorean triples (×1): **to the Inbox** as Berggren tree (heisenbug): A named infinite ternary tree from the literature (Berggren, Barning–Hall) that is also called the tree of primitive Pythagorean triples.
+- Tree structure (×1): the model's name 'Tree' is already in the bank: A plain alias for the tree family, which is an accepted named graph kind.
+- Uniquely colorable graph (×1): **to the Inbox** as Uniquely colorable graph (race): A named graph class defined by having a unique k-colouring up to permutation, found in the graph theory literature.
+- Unit distance graph (×1): **to the Inbox** as Unit distance graph (race): A named geometric graph class in the literature, such as the Moser spindle and Erdős's chromatic problem.
+- Urquhart graph (×1): **to the Inbox** as Urquhart graph (heisenbug): A named special graph from Urquhart's hypohamiltonian work, listed in MathWorld and Wikipedia.
+- Yao graph (×1): **to the Inbox** as Yao graph (heisenbug): A named geometric graph family from computational geometry (Yao, 1982) used for spanner constructions.

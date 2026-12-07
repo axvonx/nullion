@@ -8,6 +8,22 @@
    "when": "2026-12-06"
   }
  ],
+ "AAA Map 'n' Go": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AAA_Map_%27n%27_Go",
+   "text": "Mapping software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ATAK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Android_Team_Awareness_Kit",
+   "text": "Geospatial app",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AfriGIS Maps": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -56,6 +72,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Aspen Movie Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aspen_Movie_Map",
+   "text": "Virtual tour software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AutoNavi": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -70,6 +94,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BGS Groundhog Desktop": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BGS_Groundhog_Desktop",
+   "text": "Free geomodelling software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Baato Maps": [
@@ -94,6 +126,14 @@
    "text": "Balad [ 3 ] [ 4 ] [ 5 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BenMAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BenMAP",
+   "text": "BenMAP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Bing Geocode Dataflow API": [
@@ -133,6 +173,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Canada Geographic Information System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Canada_Geographic_Information_System",
+   "text": "Early geographic information system developed for the Government of Canada",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Canadian Geographic Information System": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -141,12 +189,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Chandigarh Landstack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Chandigarh_Landstack",
+   "text": "GIS-based digital land records platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CoPilot": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Conservation Geoportal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Conservation_Geoportal",
+   "text": "Online geoportal of geographic information systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DAVE-G": [
@@ -201,6 +265,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DeepMap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DeepMap",
+   "text": "American self-driving vehicle mapping software company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Digimap": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -222,6 +294,14 @@
    "text": "Dragon/ips",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "EJScreen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EJScreen",
+   "text": "EJScreen",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "EOS Landviewer": [
@@ -262,12 +342,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Epi Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Epi_Map",
+   "text": "Epi Map",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Etak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Etak",
+   "text": "Defunct American mapping company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "European Atlas of the Seas": [
+  {
+   "source": "https://en.wikipedia.org/wiki/European_Atlas_of_the_Seas",
+   "text": "Web-based atlas",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FIRMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fire_Information_for_Resource_Management_System",
+   "text": "Conflagration mapping platform developed by NASA",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FME Cloud": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
    "text": "FME Cloud",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ferret": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ferret_Data_Visualization_and_Analysis",
+   "text": "Earth science visualisation software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GIS Arta": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GIS_Arta",
+   "text": "Military software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GIS Live DVD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GIS_Live_DVD",
+   "text": "Thematic live DVD for Geographic Information System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GMS_%28software%29",
+   "text": "GMS (software)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GPlates": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GPlates",
+   "text": "Open-source application software for interactive plate-tectonic reconstructions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Gaia GPS": [
@@ -284,6 +436,30 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GenGIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GenGIS",
+   "text": "Bioinformatics software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Geo-Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geo-Wiki",
+   "text": "Collaborative land cover mapping wiki project",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GeoAPI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoAPI",
+   "text": "GIS software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GeoBase": [
@@ -330,6 +506,30 @@
    "when": "2026-12-06"
   }
  ],
+ "GeoPlanet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoPlanet",
+   "text": "GeoPlanet",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GeoSTAC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoSTAC",
+   "text": "GIS set of spatial data and tools",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GeoTime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoTime",
+   "text": "Geospatial analysis software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Geosoft": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -344,6 +544,14 @@
    "text": "GfK GeoMarketing",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GlobeXplorer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GlobeXplorer",
+   "text": "GlobeXplorer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Google Earth": [
@@ -393,6 +601,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HKmap.live": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HKmap.live",
+   "text": "Hong Kong live web mapping service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Here WeGo": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -413,6 +629,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ICEBlock": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ICEBlock",
+   "text": "Online map",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "INSPIRE Geoportal": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -429,6 +653,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Itiner-e": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Itiner-e",
+   "text": "Web mapping dataset for Roman roads",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kalypso": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -437,12 +669,44 @@
    "when": "2026-12-06"
   }
  ],
+ "LandView": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LandView",
+   "text": "LandView",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Landmap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Landmap",
+   "text": "Former spatial data download service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Leica Photogrammetry Suite": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
    "text": "Leica Photogrammetry Suite",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Libre Map Project": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Libre_Map_Project",
+   "text": "Libre Map Project",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Liveuamap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Liveuamap",
+   "text": "Web mapping service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Longdo Map": [
@@ -517,12 +781,60 @@
    "when": "2026-12-06"
   }
  ],
+ "MarineTraffic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MarineTraffic",
+   "text": "Online marine traffic tracking service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MetaCarta": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
    "text": "MetaCarta",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Research Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Research_Maps",
+   "text": "Online repository of US aerial imagery",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MoPilot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MoPilot",
+   "text": "MoPilot",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MountainsMap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MountainsMap",
+   "text": "MountainsMap",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multi-Agency Geographic Information for the Countryside": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multi-Agency_Geographic_Information_for_the_Countryside",
+   "text": "Multi-Agency Geographic Information for the Countryside",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NDrive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NDrive",
+   "text": "Portuguese company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NOSTRA Map": [
@@ -557,6 +869,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Navigon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Navigon",
+   "text": "Navigon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Navizon": [
   {
    "source": "batch-01.txt line 913",
@@ -564,6 +884,14 @@
    "under": "Wikipedia Category:Geographical technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nearmap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nearmap",
+   "text": "Australian technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Nominatim": [
@@ -574,12 +902,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Nukemap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nukemap",
+   "text": "Declassified nuclear weapons effects data map software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OS Maps": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "\"OS Maps\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ocean Data View": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ocean_Data_View",
+   "text": "Ocean Data View",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "One Navi": [
@@ -590,12 +934,36 @@
    "when": "2026-12-07"
   }
  ],
+ "OneGeology": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OneGeology",
+   "text": "OneGeology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OneMap": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "\"OneMap\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OpenCPN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenCPN",
+   "text": "Open source maritime plotter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenCelliD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenCelliD",
+   "text": "Collaborative community project that collects GPS positions of cell towers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "OpenTripPlanner": [
@@ -612,6 +980,14 @@
    "text": "Overpass",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PC Globe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC_Globe",
+   "text": "Software atlas",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Panoramio": [
@@ -640,6 +1016,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Platial": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Platial",
+   "text": "Former website providing map services",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "QField": [
   {
    "source": "model memory",
@@ -654,6 +1038,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ramani Huria": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ramani_Huria",
+   "text": "Tanzanian mapping project",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RegioGraph": [
@@ -719,6 +1111,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SOTA Mapping Project": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SOTA_Mapping_Project",
+   "text": "Website providing geographical mapping tools",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SYMAP": [
   {
    "source": "model memory",
@@ -735,6 +1135,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sightsmap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sightsmap",
+   "text": "Sightseeing popularity heatmap overlaid on Google Maps",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sogou Map": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
@@ -743,12 +1151,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Spyglass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spyglass_%28app%29",
+   "text": "Mobile navigation and augmented reality application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Stadia Maps": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "Stadia Maps",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Street Atlas USA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Street_Atlas_USA",
+   "text": "Mapping platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Street Finder": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Street_Finder",
+   "text": "Street Finder",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Streetdirectory.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Streetdirectory.com",
+   "text": "Online web mapping service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Survey123": [
@@ -767,12 +1207,60 @@
    "when": "2026-12-06"
   }
  ],
+ "TOXMAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TOXMAP",
+   "text": "GIS of the U.S. National Library of Medicine",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tamil Nadu Landstack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tamil_Nadu_Landstack",
+   "text": "GIS-based digital land records platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TeleNav": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TeleNav",
+   "text": "Location services company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TerraGo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TerraGo",
+   "text": "TerraGo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TerraServer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Terraserver.com",
+   "text": "Aerial imagery website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TerraServer-USA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
    "text": "TerraServer-USA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Territorial Environmental Information System of the Colombian Amazon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Territorial_Environmental_Information_System_of_the_Colombian_Amazon",
+   "text": "Territorial Environmental Information System of the Colombian Amazon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "The Australian National Map": [
@@ -848,6 +1336,30 @@
    "under": "Wikipedia Category:GIS software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vector Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vector_Map",
+   "text": "Vector-based collection of geographic information system (GIS) data about Earth",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VisionMap A3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VisionMap_A3_Digital_Mapping_System",
+   "text": "VisionMap A3 Digital Mapping System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WeoGeo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WeoGeo",
+   "text": "WeoGeo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Whitebox GAT": [

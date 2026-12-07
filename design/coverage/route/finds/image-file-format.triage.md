@@ -1,0 +1,27 @@
+# Universe routing finds: image-file-format
+
+- ANI (×1): not an answer: Windows animated cursor format; it stores animation rather than a single picture.
+- BMP file format (×1): the model's name 'BMP' is already in the bank: Windows Bitmap, a standard raster image format.
+- CALS Raster file format (×1): the model's name 'CALS Raster' is already in the bank: US military CALS Type I raster exchange format (MIL-R-28002).
+- Design Web Format (×1): not an answer: Autodesk DWF is a CAD publishing and exchange format, which is out of scope.
+- Desktop Color Separations (×1): the model's name 'DCS' is already in the bank: DCS is an EPS-based image format for CMYK separations, used by Photoshop and QuarkXPress.
+- Digital raster graphic (×1): **to the Inbox** as DRG (heisenbug): Digital Raster Graphic is a scanned-map raster format (MIL-STD-2411).
+- Drawn File (×1): **to the Inbox** as Drawfile (heisenbug): RISC OS Drawfile is a vector graphics format.
+- FXG (×1): **to the Inbox** as FXG (race): Flex Graphic, an Adobe XML vector graphics format.
+- GeoTIFF (×1): **to the Inbox** as GeoTIFF (leak): A TIFF raster image with georeferencing tags.
+- Gerber format (×1): not an answer: RS-274X is a PCB manufacturing exchange format, which falls under CAD exchange and is out of scope.
+- High Efficiency Image File Format (×1): the model's name 'HEIF' is already in the bank: High Efficiency Image File Format, an image container standard widely used for photos.
+- ICER (×1): **to the Inbox** (judge unsure) as ICER (heisenbug): NASA wavelet image compression scheme, which may be a codec rather than a file format; a reviewer should decide.
+- Image Cytometry Standard (×1): **to the Inbox** as ICS (heisenbug): ICS is a microscopy image file format (with IDS).
+- JPEG Network Graphics (×1): the model's name 'JNG' is already in the bank: JNG is a PNG-family format that stores JPEG-compressed image data.
+- Lottie (×1): not an answer: A JSON vector animation format, which is animation rather than a single picture.
+- MBM (×1): **to the Inbox** as MBM (heisenbug): Psion/EPOC Multi-Bitmap file format.
+- MRC (×1): **to the Inbox** as MRC (heisenbug): MRC is a microscopy and cryo-EM image file format.
+- MrSID (×1): **to the Inbox** as MrSID (race): Multi-resolution Seamless Image Database, a wavelet raster format by LizardTech.
+- Multiple-image Network Graphics (×1): the model's name 'MNG' is already in the bank: MNG is the PNG-family animated image format.
+- National Imagery Transmission Format (×1): the model's name 'NITF' is already in the bank: NITF is a military imagery format that stores image data.
+- Neuroimaging Informatics Technology Initiative (×1): not an answer: NIfTI is a 3D volumetric neuroimaging data format, not a single picture.
+- ORF format (×1): the model's name 'ORF' is already in the bank: Olympus Raw Format, a camera raw image format.
+- OTA bitmap (×1): **to the Inbox** as OTA (heisenbug): Nokia OTA bitmap is a monochrome logo image format for phones.
+- Precision Graphics Markup Language (×1): the model's name 'PGML' is already in the bank: PGML is an XML-based 2D vector graphics format proposed by Adobe and Sun.
+- Segmented Hyper Graphics (×1): **to the Inbox** (judge unsure) as Segmented Hyper Graphics (heisenbug): I do not recognise this name as an image format, so a reviewer should check where it was found.

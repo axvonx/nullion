@@ -1,0 +1,157 @@
+# Universe routing finds: programming-language
+
+- *Lisp (×1): **to the Inbox** as *Lisp (race): A parallel Lisp dialect for the Connection Machine, and Lisp-family names count.
+- ACC (×1): **to the Inbox** (judge unsure) as ACC (heisenbug): Several unrelated systems use this name and I cannot confirm which, if any, is a programming language.
+- ALGOL Y (×1): **to the Inbox** as ALGOL Y (heisenbug): An ALGOL-family language from the 1960s, named in the family's usual form.
+- ANSI C (×1): not an answer: A standard for C, and standards documents are out; it answers as C.
+- ARC Macro Language (×1): **to the Inbox** (judge unsure) as ARC Macro Language (heisenbug): I cannot confirm this macro language or its existence.
+- ASSIST (×1): **to the Inbox** (judge unsure) as ASSIST (heisenbug): I cannot confirm whether this assembler-based language is a distinct programming language.
+- Acornsoft LISP (×1): **to the Inbox** as Acornsoft LISP (heisenbug): A Lisp implementation for the BBC Micro, which answers as Lisp.
+- Action description language (×1): not an answer: A planning and knowledge-representation notation whose statements are not programs executed by a runtime.
+- Adobe ColdFusion (×1): the model's name 'ColdFusion' is already in the bank: The ColdFusion platform's CFML language, which answers as ColdFusion.
+- Adobe Pixel Bender (×1): **to the Inbox** as Pixel Bender (heisenbug): A kernel programming language for image processing from Adobe.
+- Advanced Continuous Simulation Language (×1): **to the Inbox** as ACSL (heisenbug): A real continuous-simulation programming language.
+- AlphaBasic (×1): **to the Inbox** (judge unsure) as AlphaBasic (heisenbug): I cannot confirm this BASIC dialect.
+- Amber Smalltalk (×1): **to the Inbox** as Amber Smalltalk (heisenbug): A Smalltalk dialect that compiles to JavaScript.
+- Apple Business BASIC (×1): **to the Inbox** as Apple Business BASIC (heisenbug): Apple's business BASIC dialect for the Apple II.
+- Apple Pascal (×1): **to the Inbox** as Apple Pascal (race): Apple's Pascal implementation, which answers as Pascal.
+- Arden syntax (×1): **to the Inbox** as Arden Syntax (heisenbug): A medical logic programming language standard.
+- Artspeak (×1): **to the Inbox** (judge unsure) as Artspeak (heisenbug): I cannot confirm this as a programming language.
+- Associative Programming Language (×1): **to the Inbox** (judge unsure) as Associative Programming Language (heisenbug): I cannot confirm a language by this exact name.
+- Autocoder (×1): **to the Inbox** as Autocoder (heisenbug): IBM's assembly-style programming language for the 1401 and related machines.
+- B32 Business Basic (×1): **to the Inbox** (judge unsure) as B32 Business Basic (heisenbug): I cannot confirm this BASIC dialect.
+- BASIC-11 (×1): **to the Inbox** as BASIC-11 (heisenbug): Digital Equipment Corporation's BASIC for the RSX-11 systems.
+- BASICODE (×1): **to the Inbox** as BASICODE (heisenbug): A cross-platform BASIC standard from the 1980s.
+- BASIC Atom (×1): **to the Inbox** as BASIC Atom (heisenbug): Parallax's BASIC dialect for microcontrollers.
+- Basic-256 (×1): **to the Inbox** as BASIC-256 (heisenbug): An educational BASIC dialect.
+- Basic/Four (×1): **to the Inbox** as Basic/Four (heisenbug): A business BASIC dialect for Basic/Four business systems.
+- Benton Harbor BASIC (×1): **to the Inbox** as Benton Harbor BASIC (race): A BASIC dialect used at Benton Harbor High School, documented in computing histories.
+- Beta BASIC (×1): **to the Inbox** as Beta BASIC (race): A structured BASIC dialect from the 1980s with its own documented syntax.
+- Bigloo (×1): **to the Inbox** as Bigloo (race): A Scheme dialect and compiler, and implementations answer as their language.
+- Binary combinatory logic (×1): **to the Inbox** as Binary combinatory logic (heisenbug): John Tromp's binary encoding of combinatory logic, defined as a notation for writing programs.
+- BrookGPU (×1): **to the Inbox** as BrookGPU (race): Brook is a C-based stream programming language for GPUs, and BrookGPU is its implementation.
+- Business Basic (×1): **to the Inbox** as Business Basic (race): A BASIC dialect for business systems, notably on Basic Four and Pick machines.
+- Böhm's language (×1): **to the Inbox** as Böhm's language (heisenbug): Corrado Böhm's 1954 formal language, defined in his paper on the Böhm–Jacopini theorem.
+- C++26 (×1): not an answer: A specific standard release of C++, which the scope excludes as an answer.
+- C99 (×1): not an answer: A C standard version, which the scope excludes as an answer.
+- CALL/360:BASIC (×1): **to the Inbox** as CALL/360:BASIC (race): IBM's timesharing BASIC dialect for System/360.
+- CLPython (×1): **to the Inbox** as CLPython (race): A Python implementation in Common Lisp, which answers as Python.
+- CMS Pipelines (×1): **to the Inbox** as CMS Pipelines (heisenbug): IBM's pipeline-based programming language for VM/CMS, with its own syntax and semantics.
+- CRM114 (×1): **to the Inbox** (judge unsure) as CRM114 (heisenbug): Known as a text-classification program with a scripting notation, so it may be a program rather than a language.
+- CircuitPython (×1): **to the Inbox** as CircuitPython (race): Adafruit's Python derivative, which answers as Python.
+- Concise Command Language (×1): **to the Inbox** (judge unsure) as Concise Command Language (heisenbug): I do not recognise this name as a specific documented language.
+- Concurrent MetateM (×1): **to the Inbox** as Concurrent MetateM (heisenbug): A temporal-logic-based concurrent programming language from Fisher and Gabbay's work.
+- Conversational Programming System (×1): **to the Inbox** (judge unsure) as Conversational Programming System (heisenbug): I cannot confirm whether this names a specific language, as opposed to a general concept or system.
+- Daplex (×1): **to the Inbox** as Daplex (heisenbug): A functional database programming and query language from Shipman's 1981 paper.
+- Dartmouth Oversimplified Programming Experiment (×1): **to the Inbox** (judge unsure) as Dartmouth Oversimplified Programming Experiment (heisenbug): I cannot confirm this as a language name, and it may be a joke expansion of an acronym.
+- Data General Extended BASIC (×1): **to the Inbox** as Data General Extended BASIC (race): A BASIC dialect for Data General minicomputers.
+- Deep Blue C (×1): **to the Inbox** (judge unsure) as Deep Blue C (heisenbug): Likely a C compiler product, which the scope excludes, though I am not certain.
+- DialogOS (×1): **to the Inbox** (judge unsure) as DialogOS (heisenbug): Appears to be a visual dialog-design environment, which the scope excludes as a tool, though I am not certain.
+- Dialog Control Language (×1): **to the Inbox** (judge unsure) as Dialog Control Language (heisenbug): I do not recognise this name; the known command language is DCL, Digital Command Language.
+- ECL programming language (×1): the model's name 'ECL' is already in the bank: The data-centric language of the HPCC Systems platform, named ECL.
+- ELLA (×1): **to the Inbox** as ELLA (race): A hardware description and programming language from the 1970s to 1980s, documented in the literature.
+- Embeddable Common Lisp (×1): the model's name 'Common Lisp' is already in the bank: Embeddable Common Lisp is an implementation of Common Lisp, which answers as that language.
+- Embedded C++ (×1): the model's name 'C++' is already in the bank: Embedded C++ is a defined subset of C++, which answers as that language.
+- Extended Color BASIC (×1): the model's name 'BASIC' is already in the bank: Extended Color BASIC is a Microsoft BASIC dialect for the TRS-80 Color Computer, which answers as BASIC.
+- FOR TRANSIT (×1): **to the Inbox** (judge unsure) as FOR TRANSIT (heisenbug): Not recognised with enough confidence to judge.
+- Family BASIC (×1): the model's name 'BASIC' is already in the bank: Family BASIC is Nintendo's BASIC dialect for the Famicom, which answers as BASIC.
+- Flora-2 (×1): **to the Inbox** as Flora-2 (race): Flora-2 is a documented object-oriented logic programming language built on Prolog-style semantics.
+- FortranM (×1): the model's name 'Fortran' is already in the bank: FortranM is a message-passing extension of Fortran, which answers as Fortran.
+- Function block diagram (×1): **to the Inbox** as Function Block Diagram (heisenbug): Function Block Diagram is one of the five IEC 61131-3 PLC programming languages.
+- GASP (×1): **to the Inbox** as GASP (heisenbug): GASP (General Activity Simulation Program) is a documented Fortran-based simulation language.
+- GLBasic (×1): the model's name 'BASIC' is already in the bank: GLBasic is a BASIC dialect for game development, which answers as BASIC.
+- GNU Data Language (×1): the model's name 'IDL' is already in the bank: GNU Data Language is an IDL-compatible implementation, which answers as IDL.
+- GOAL agent programming language (×1): the model's name 'GOAL' is already in the bank: GOAL is a documented agent-oriented programming language from the academic literature.
+- GW-BASIC (×1): the model's name 'BASIC' is already in the bank: GW-BASIC is Microsoft's BASIC dialect, which answers as BASIC.
+- Galaksija BASIC (×1): the model's name 'BASIC' is already in the bank: Galaksija BASIC is the BASIC dialect of the Galaksija home computer, which answers as BASIC.
+- Gen (×1): **to the Inbox** (judge unsure) as Gen (heisenbug): Several projects use the name Gen and I cannot tell which, if any, is a programming language.
+- Genius (×1): **to the Inbox** as GEL (heisenbug): Genius is a mathematics tool whose documented programming language is GEL.
+- Gri graphical language (×1): **to the Inbox** as Gri (heisenbug): Gri is a documented graphics scripting language for scientific plotting.
+- HiLog (×1): **to the Inbox** as HiLog (heisenbug): HiLog is a higher-order logic programming language extension defined in the research literature.
+- History of Python (×1): not an answer: This is a document about Python, not a language.
+- History of the Dylan programming language (×1): not an answer: This is a history paper title, not a language name.
+- IBM 1401 Symbolic Programming System (×1): **to the Inbox** (judge unsure) as IBM 1401 Symbolic Programming System (heisenbug): It is an assembly-level system for the IBM 1401, which sits on the boundary of the assembler exclusion.
+- ISO/IEC 8652 (×1): not an answer: This is the standard number for Ada, and standards documents are out of scope.
+- Industrial Real-Time Fortran (×1): the model's name 'Fortran' is already in the bank: Industrial Real-Time Fortran is a standardised Fortran extension, which answers as Fortran.
+- Informix-4GL (×1): **to the Inbox** as Informix-4GL (heisenbug): Informix-4GL is a documented fourth-generation programming language from Informix.
+- Jaql (×1): not an answer: Jaql is a query language for JSON, and query languages are out of scope.
+- JavaScript OSA (×1): the model's name 'JavaScript for Automation' is already in the bank: macOS OSA dialect of JavaScript, so it answers as JavaScript.
+- Java version history (×1): not an answer: A history of Java releases, which is a version topic and not a separate language.
+- KM3 (×1): not an answer: A metamodelling notation for defining models, not a programming language that programs are executed from.
+- Kermeta (×1): **to the Inbox** as Kermeta (heisenbug): An executable metamodelling language with an imperative action language.
+- Ket (×1): **to the Inbox** as Ket (heisenbug): A quantum programming language with its own syntax and semantics.
+- Knowledge Query and Manipulation Language (×1): not an answer: KQML is an agent message-exchange language, not a language programs are run from.
+- L1 and L2 (×1): **to the Inbox** (judge unsure) as L1 and L2 (heisenbug): The guess is too vague to identify a specific named language.
+- LOOP (×1): **to the Inbox** as LOOP (heisenbug): A restricted programming language for primitive recursive functions, from Meyer and Ritchie.
+- LibreLogo (×1): **to the Inbox** as LibreLogo (heisenbug): An educational Logo-derived programming language built into LibreOffice.
+- Lightweight Java (×1): **to the Inbox** (judge unsure) as Lightweight Java (heisenbug): I cannot confidently identify a specific language by this name.
+- LispMe (×1): **to the Inbox** as LispMe (heisenbug): A Lisp implementation for Palm OS, so it answers as Lisp.
+- Lispkit Lisp (×1): **to the Inbox** as LispKit Lisp (heisenbug): A Lisp-based functional language defined by Henderson.
+- LogicBlox (×1): not an answer: A commercial database platform, not a programming language; its language is LogiQL.
+- ML/I (×1): **to the Inbox** (judge unsure) as ML/I (heisenbug): A macro processor and macro language, and it is unclear whether it counts as a programming language here.
+- MML (×1): not an answer: MML is a music or markup notation, not a programming language.
+- MSWLogo (×1): **to the Inbox** as MSWLogo (heisenbug): A Windows implementation of Logo, so it answers as Logo.
+- MacBASIC (×1): **to the Inbox** as MacBASIC (heisenbug): A BASIC implementation for the Macintosh, so it answers as BASIC.
+- Mallard BASIC (×1): **to the Inbox** as Mallard BASIC (heisenbug): A BASIC dialect and implementation, so it answers as BASIC.
+- Mentat (×1): **to the Inbox** as Mentat (heisenbug): An object-oriented parallel programming language.
+- Metafont (×1): **to the Inbox** as Metafont (heisenbug): Knuth's programming language for defining fonts.
+- Microsoft Basic 1.0 (×1): the model's name 'Microsoft BASIC' is already in the bank: A version of BASIC, which answers as BASIC.
+- MiniKanren (×1): **to the Inbox** as miniKanren (heisenbug): A relational programming language family, embedded in Scheme and Racket.
+- Multi-user BASIC (×1): **to the Inbox** (judge unsure) as Multi-user BASIC (heisenbug): I cannot confidently identify a specific language by this name.
+- Namespace Routing Language (×1): **to the Inbox** (judge unsure) as Namespace Routing Language (heisenbug): I cannot confidently identify a specific language by this name.
+- OTcl (×1): **to the Inbox** as OTcl (heisenbug): An object-oriented extension of Tcl, so it answers as Tcl.
+- ObjectVision (×1): **to the Inbox** (judge unsure) as ObjectVision (heisenbug): Borland's ObjectVision was a Windows application environment with a scripting language, but I cannot confirm the language name.
+- Operational Control Language (×1): **to the Inbox** (judge unsure) as Operational Control Language (heisenbug): I do not recognise this name well enough to confirm it as a programming language.
+- Outline of the C++ programming language (×1): not an answer: This is a Wikipedia outline page title, not the name of a language.
+- Outline of the C sharp programming language (×1): not an answer: This is a Wikipedia outline page title, not the name of a language.
+- Outline of the Rust programming language (×1): not an answer: This is a Wikipedia outline page title, not the name of a language.
+- PBASIC (×1): **to the Inbox** as PBASIC (race): Parallax's BASIC Stamp programming language, with documented syntax and semantics.
+- PC-LISP (×1): **to the Inbox** as PC-LISP (heisenbug): A Lisp dialect implemented for personal computers.
+- PEBL (×1): **to the Inbox** as PEBL (heisenbug): Psychology Experiment Building Language, a scripting language for psychology experiments.
+- PLAICE (×1): **to the Inbox** as PLAICE (heisenbug): A parallel functional/dataflow programming language from the academic literature.
+- PLaSM (×1): **to the Inbox** as PLaSM (heisenbug): Programming Language for Solid Modeling, a functional language with a published definition.
+- Pacbase (×1): not an answer: Cincom's CASE repository product suite, a tool rather than a programming language.
+- Parrot intermediate representation (×1): not an answer: It is the intermediate representation of the Parrot runtime, not a language people program in.
+- Perfect Developer (×1): **to the Inbox** as Perfect Developer (heisenbug): A formal specification and verification language from Escher Technologies.
+- Petriscript (×1): **to the Inbox** (judge unsure) as Petriscript (heisenbug): I cannot confirm this name as a programming language.
+- ProbLog (×1): **to the Inbox** as ProbLog (race): A probabilistic extension of Prolog with a documented syntax and semantics.
+- Prolog++ (×1): **to the Inbox** as Prolog++ (heisenbug): An object-oriented extension of Prolog from the literature.
+- QUIKSCRIPT (×1): **to the Inbox** (judge unsure) as QUIKSCRIPT (heisenbug): I cannot confirm this name as a programming language.
+- RAMIS (×1): **to the Inbox** as RAMIS (heisenbug): RAMIS II, a fourth-generation language from Mathematica Products.
+- RapidQ (×1): **to the Inbox** as RapidQ (heisenbug): A BASIC-dialect programming language for Windows.
+- Rebeca (×1): **to the Inbox** as Rebeca (heisenbug): Reactive Object Language, an actor-based modelling language with a published definition.
+- Register transfer language (×1): not an answer: This is a general hardware-description notation concept, not a named language.
+- RenderMan Shading Language (×1): **to the Inbox** as RenderMan Shading Language (heisenbug): The shading language for Pixar's RenderMan, with a documented syntax and semantics.
+- Reo Coordination Language (×1): **to the Inbox** as Reo Coordination Language (heisenbug): Reo, a channel-based coordination language from academic research.
+- Rulelog (×1): **to the Inbox** (judge unsure) as Rulelog (heisenbug): A rule-based logic formalism that I cannot confirm as a programming language.
+- S-1 Lisp (×1): **to the Inbox** as S-1 Lisp (heisenbug): A Lisp dialect developed at Stanford for the S-1 project.
+- S-BASIC (×1): **to the Inbox** as S-BASIC (race): A 1980s BASIC dialect for CP/M systems, documented in period manuals.
+- S/SL programming language (×1): the model's name 'S/SL' is already in the bank: IBM's Syntax-directed Simulation Language from the 1960s, a documented simulation language.
+- SDS BASIC (×1): **to the Inbox** as SDS BASIC (heisenbug): The BASIC implementation for Scientific Data Systems computers, documented in period manuals.
+- SIOD (×1): **to the Inbox** as SIOD (heisenbug): Scheme In One Defun, a small Scheme interpreter whose documentation defines the language.
+- Scheme 48 (×1): **to the Inbox** as Scheme 48 (race): A Scheme implementation and dialect documented by Richard Kelsey and Jonathan Rees.
+- ScriptX (×1): **to the Inbox** as ScriptX (heisenbug): Kaleida's multimedia scripting language from the 1990s, with published documentation.
+- SdlBasic (×1): **to the Inbox** as SdlBasic (heisenbug): A BASIC dialect for game and multimedia programming built on SDL.
+- Sequential function chart (×1): **to the Inbox** as Sequential Function Chart (race): One of the IEC 61131-3 PLC programming languages, a graphical notation executed by controller runtimes.
+- ShapeJS (×1): not an answer: A JavaScript library for 3D modelling, not a programming language in its own right.
+- Small-C (×1): **to the Inbox** as Small-C (heisenbug): A C subset and compiler for 8-bit systems, documented by Ron Cain in Dr. Dobb's.
+- Smalltalk MT (×1): **to the Inbox** (judge unsure) as Smalltalk MT (heisenbug): Not recognised as a named Smalltalk variant, so it goes to review.
+- Sola Access Information Language (×1): **to the Inbox** (judge unsure) as Sola Access Information Language (heisenbug): Not recognised, so it goes to review.
+- Southampton BASIC System (×1): **to the Inbox** (judge unsure) as Southampton BASIC System (heisenbug): Possibly a historical university BASIC, but not recognised with confidence, so it goes to review.
+- Spacecraft command language (×1): **to the Inbox** (judge unsure) as Spacecraft command language (heisenbug): Possibly a mission-specific command language, but not recognised as a named language, so it goes to review.
+- Standard Interchange Language (×1): **to the Inbox** (judge unsure) as Standard Interchange Language (heisenbug): Not recognised with confidence as a programming language, so it goes to review.
+- Standard Test and Programming Language (×1): **to the Inbox** (judge unsure) as Standard Test and Programming Language (heisenbug): Possibly a test-equipment language, but not recognised with confidence, so it goes to review.
+- SuperWaba (×1): **to the Inbox** as SuperWaba (heisenbug): A Java-like language and virtual machine for handheld devices, documented by its maintainers.
+- Symbolic Optimal Assembly Program (×1): **to the Inbox** as SOAP (heisenbug): An assembly language for the IBM 650, a notation the scope counts even though assemblers are out.
+- System/34 BASIC (×1): **to the Inbox** as System/34 BASIC (heisenbug): IBM's BASIC for the System/34 minicomputer, documented in IBM manuals.
+- TScript (×1): **to the Inbox** (judge unsure) as TScript (heisenbug): Possibly a scripting language, but not recognised with confidence, so it goes to review.
+- Tactile programming language (×1): **to the Inbox** (judge unsure) as Tactile programming language (heisenbug): Not recognised with confidence, so it goes to review.
+- ToneScript (×1): **to the Inbox** (judge unsure) as ToneScript (heisenbug): Not recognised with confidence, so it goes to review.
+- TreeDL (×1): **to the Inbox** (judge unsure) as TreeDL (heisenbug): Not recognised with confidence, so it goes to review.
+- Universal Interface Language (×1): not an answer: Motif's UIL is an interface-definition language, not a programming language.
+- Ur (×1): **to the Inbox** as Ur (race): A functional programming language designed by Adam Chlipala, documented in papers and the Ur/Web project.
+- Wang BASIC (×1): **to the Inbox** as Wang BASIC (race): A BASIC dialect developed by Wang Laboratories for its minicomputers, documented in Wang's programming manuals.
+- XBase (×1): **to the Inbox** as xBase (leak): The xBase family of database programming languages, descended from dBase and including Clipper and FoxPro.
+- XLISP (×1): **to the Inbox** as XLISP (race): A Lisp dialect and interpreter written by David Betz, documented in its published distribution.
+- XLispStat (×1): **to the Inbox** as XLISP-STAT (heisenbug): A statistical computing dialect of XLISP created by Luke Tierney, described in his book Lisp-Stat.
+- Z-level programming language (×1): **to the Inbox** (judge unsure) as Z-level programming language (heisenbug): I cannot identify a named programming language by this name, and it may be a game or wiki term rather than a language.

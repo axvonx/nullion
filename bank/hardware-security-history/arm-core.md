@@ -163,3 +163,4 @@ id: arm-core · domain: hardware-security-history · status: approved
 - X-Gene 2 (suggested: heisenbug)
 - X-Gene 3 | X-Gene 3 [ 76 ] (suggested: heisenbug)
 - Avalanche and Blizzard (suggested: leak)
+- AMULET (suggested: heisenbug)

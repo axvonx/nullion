@@ -39,6 +39,14 @@
    "when": "2026-12-06"
   }
  ],
+ "7/16 DIN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/7/16_DIN_connector",
+   "text": "7/16 DIN connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "8-pin DIN": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -173,6 +181,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DIN 1.0/2.3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIN_1.0/2.3",
+   "text": "DIN 1.0/2.3",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DIN-5": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -195,6 +211,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Digital Control Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Control_Bus",
+   "text": "Proprietary MIDI-like electronic port",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Interface for Video and Audio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Interface_for_Video_and_Audio",
+   "text": "Bi-directional audio/video over Cat6A",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DiiVA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -209,6 +241,22 @@
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DockPort": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DockPort",
+   "text": "DockPort",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enhanced mini-USB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enhanced_mini-USB",
+   "text": "Type of hybrid electrical connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Euroblock": [
@@ -232,12 +280,52 @@
    "when": "2026-12-06"
   }
  ],
+ "ExpressCard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ExpressCard",
+   "text": "Specification for expansion and memory cards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FC connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FC_connector",
+   "text": "Fiber-optic connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FME": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "FME",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Feature connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Feature_connector",
+   "text": "Internal connector used in older graphics cards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GBIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gigabit_interface_converter",
+   "text": "Standard for transceivers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GG45": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GG45",
+   "text": "Connector interface for twisted pair cabling",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GPMI": [
@@ -304,6 +392,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HSSI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High-Speed_Serial_Interface",
+   "text": "High-Speed Serial Interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Hex-Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_connectors",
@@ -333,6 +429,14 @@
    "under": "Wikipedia Category:Electrical connectors (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Keystone module": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keystone_module",
+   "text": "Type of data connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LEMO 00": [
@@ -373,6 +477,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MMJ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Modified_Modular_Jack",
+   "text": "Serial port connector type",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mini-UHF": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -395,12 +507,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Motorola connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_connector",
+   "text": "Common coaxial cable RF connector in the automotive industry",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multimedia extension connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multimedia_extension_connector",
+   "text": "Multimedia extension connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NEMA 5-15": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OpenLDI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenLDI",
+   "text": "Digital video interface standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "P&D": [
@@ -415,6 +551,62 @@
    "text": "P&D",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PC Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PC_Card",
+   "text": "Expansion card standard for laptop computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Palm Multi-Connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Palm_Multi-Connector",
+   "text": "Power, audio and data interface connector designed by Palm, Inc.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Palm Universal Connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Palm_Universal_Connector",
+   "text": "Palm Universal Connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pin header": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pin_header",
+   "text": "Type of simple electrical connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Planar Crown connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Planar_Crown_connector",
+   "text": "Planar Crown connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pogo pin": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pogo_pin",
+   "text": "Type of electrical connector mechanism",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PoweredUSB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PoweredUSB",
+   "text": "Proprietary extension to the USB standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RP-SMA": [
@@ -507,6 +699,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Small Form-factor Pluggable (SFP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable",
+   "text": "Modular communications interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SpaceWire": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -535,6 +735,14 @@
    "text": "TDIF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TERA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TERA",
+   "text": "Shielded twisted pair connector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TNC": [
@@ -583,6 +791,22 @@
    "when": "2026-12-06"
   }
  ],
+ "TagConnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TagConnect",
+   "text": "TagConnect",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Telephone jack and plug": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Telephone_jack_and_plug",
+   "text": "Connectors for wiring of telephone equipment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Triax": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -615,6 +839,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Unified Display Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unified_Display_Interface",
+   "text": "Digital video interface specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VESA Plug and Display": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VESA_Plug_and_Display",
+   "text": "VESA Plug and Display",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "VIVO": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
@@ -627,6 +867,30 @@
    "text": "VIVO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Video-in video-out": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Video-in_video-out",
+   "text": "Bidirectional graphics port standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X2 transceiver": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X2_transceiver",
+   "text": "10 gigabit per second modular fiber optic interface intended for use in routers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zoomed Video port": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zoomed_video_port",
+   "text": "Unidirectional video bus allowing laptops to display real-time video",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

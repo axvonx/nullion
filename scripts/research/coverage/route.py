@@ -3,6 +3,7 @@ prompt (id, prompt, the start of its Accepts line) and 100 universe articles, an
 answers (usually none). Tested on a sample, not the universe:
 
   python3 -I scripts/research/coverage/route.py [--random 10000] [--jobs 6]
+  python3 -I scripts/research/coverage/route.py --all [--jobs 8]   # the whole depth <= 4 universe (owner, 2026-12-07)
 
 Sample = N random universe articles (depth <= 4) + the pilot's judged finds (design/coverage/<pilot>/judged.json)
 + 3,000 bank answers that name a universe article (the router's recall). Cached in design/coverage/route/routes.json.
@@ -66,7 +67,13 @@ def main() -> int:
     jobs = int(args[args.index("--jobs") + 1]) if "--jobs" in args else 6
     OUT.mkdir(parents=True, exist_ok=True)
     cats = approved()
-    titles, desc, known = sample(n)
+    if "--all" in args:  # every universe article; sample.json (the experiment's record) is left as it is
+        desc = dict(l.split("\t", 1) for l in (ROOT / "design/coverage/shortdesc.tsv").read_text().splitlines())
+        titles = [l.split("\t")[0] for l in (ROOT / "design/coverage/universe.tsv").read_text().splitlines()
+                  if int(l.split("\t")[1]) <= 4]
+        known = {}
+    else:
+        titles, desc, known = sample(n)
     cache_p = OUT / "routes.json"
     cache = json.loads(cache_p.read_text()) if cache_p.exists() else {}
     todo = [t for t in titles if t not in cache]

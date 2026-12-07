@@ -1,0 +1,30 @@
+# Universe routing finds: arm-core
+
+- AMULET (×1): **to the Inbox** as AMULET (heisenbug): Manchester's asynchronous ARM-compatible processor family (AMULET1-3), a named licensed or research ARM core design.
+- ARM11 (×1): not an answer: ARM11 as a family name with no model number is out of scope.
+- ARM C-series (×1): not an answer: A family or product-line name with no model number, not a named core.
+- ARM Cortex-A (×1): not an answer: Cortex-A is a family name with no model number, which is out of scope.
+- ARM Cortex-A34 (×1): the model's name 'Cortex-A34' is already in the bank: Real low-power ARMv8-A application core from ARM Holdings.
+- ARM Cortex-A510 (×1): the model's name 'Cortex-A510' is already in the bank: Real Armv9 efficiency core from ARM Holdings, part of the Cortex-A5xx line.
+- ARM Cortex-A520 (×1): the model's name 'Cortex-A520' is already in the bank: Real Armv9.2 efficiency core from ARM Holdings.
+- ARM Cortex-A53 (×1): the model's name 'Cortex-A53' is already in the bank: Real widely used ARMv8-A application core from ARM Holdings.
+- ARM Cortex-A55 (×1): the model's name 'Cortex-A55' is already in the bank: Real ARMv8.2 efficiency core from ARM Holdings, used in many phone and board SoCs.
+- ARM Cortex-A57 (×1): the model's name 'Cortex-A57' is already in the bank: Real ARMv8-A application core from ARM Holdings, used in early big.LITTLE designs.
+- ARM Cortex-A710 (×1): the model's name 'Cortex-A710' is already in the bank: Real Armv9 mid-range application core from ARM Holdings.
+- ARM Cortex-A715 (×1): the model's name 'Cortex-A715' is already in the bank: Real Armv9 application core from ARM Holdings.
+- ARM Cortex-A72 (×1): the model's name 'Cortex-A72' is already in the bank: Real ARMv8-A application core from ARM Holdings, used in the Raspberry Pi 4.
+- ARM Cortex-A720 (×1): the model's name 'Cortex-A720' is already in the bank: Real Armv9.2 application core from ARM Holdings.
+- ARM Cortex-A725 (×1): the model's name 'Cortex-A725' is already in the bank: Real Armv9.2 application core from ARM Holdings.
+- ARM Cortex-A73 (×1): the model's name 'Cortex-A73' is already in the bank: Real ARMv8-A application core from ARM Holdings.
+- ARM Cortex-A75 (×1): the model's name 'Cortex-A75' is already in the bank: Real ARMv8.2 application core from ARM Holdings.
+- ARM Cortex-A76 (×1): the model's name 'Cortex-A76' is already in the bank: Real ARMv8.2 application core from ARM Holdings, used in the Raspberry Pi 5.
+- ARM Cortex-A77 (×1): the model's name 'Cortex-A77' is already in the bank: Real ARMv8.2 application core from ARM Holdings.
+- ARM Cortex-A78 (×1): the model's name 'Cortex-A78' is already in the bank: Real ARMv8.2 application core from ARM Holdings, common in phones.
+- ARM Cortex-M (×1): not an answer: Cortex-M is a family name with no model number, which is out of scope.
+- ARM Cortex-R (×1): not an answer: Cortex-R is a family name with no model number, which is out of scope.
+- ARM Cortex-X1 (×1): the model's name 'Cortex-X1' is already in the bank: Real Cortex-X performance core from ARM Holdings, listed in the scope.
+- ARM Cortex-X2 (×1): the model's name 'Cortex-X2' is already in the bank: Real Armv9 Cortex-X performance core from ARM Holdings.
+- ARM Cortex-X3 (×1): the model's name 'Cortex-X3' is already in the bank: Real Armv9 Cortex-X performance core from ARM Holdings.
+- ARM Cortex-X4 (×1): the model's name 'Cortex-X4' is already in the bank: Named Cortex-X performance core from ARM's own line, explicitly in scope; the ARM prefix is the company name and is dropped.
+- ARM Cortex-X925 (×1): the model's name 'Cortex-X925' is already in the bank: Real ARM Cortex-X performance core (Armv9.2, 2024) that fits the in-scope Cortex-X tier; the ARM prefix is dropped.
+- ARM Neoverse (×1): not an answer: Neoverse is a family name with no model number, which the scope lists as Out.

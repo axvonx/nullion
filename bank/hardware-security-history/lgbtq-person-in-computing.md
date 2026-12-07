@@ -62,3 +62,7 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Robyn Leigh Tanguay (suggested: heisenbug)
 - Robyn McCutcheon (suggested: heisenbug)
 - Rochelle Diamond (suggested: heisenbug)
+- Andrew Hodges (suggested: race)
+- Larry Tesler (suggested: race)
+- Maddy Thorson (suggested: heisenbug)
+- Maia Arson Crimew (suggested: heisenbug)

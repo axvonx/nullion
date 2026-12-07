@@ -83,3 +83,5 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Group FFT | Group FFTs (suggested: race)
 - Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm (suggested: leak)
+- Fast Fourier transform (suggested: off-by-one)
+- Sparse Fourier transform (suggested: race)

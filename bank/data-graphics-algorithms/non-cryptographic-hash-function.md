@@ -156,3 +156,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - VHASH-64 (suggested: race)
 - mirhashstrict32low (suggested: heisenbug)
 - pair multiply-shift (suggested: heisenbug)
+- Lane (suggested: heisenbug)
+- Nilsimsa (suggested: heisenbug)
+- UUHash (suggested: heisenbug)

@@ -1,0 +1,181 @@
+# Universe routing finds: payment-system
+
+- 1mdc (×1): not an answer: Not a recognisable payment system; looks like a typo or fragment.
+- Access (×1): **to the Inbox** as Access (race): Access was a UK bank card scheme (now part of Mastercard), a named card scheme.
+- Afriex (×1): **to the Inbox** as Afriex (heisenbug): Afriex is a cross-border payments platform that moves money across African markets.
+- Amazon Coins (×1): not an answer: Amazon Coins is an in-app virtual currency, and currencies are out of scope.
+- AmbaCoin (×1): not an answer: Sounds like a cryptocurrency, which is out of scope.
+- Antom (×1): **to the Inbox** as Antom (race): Antom is Ant International's cross-border payment platform, rebranded from Alipay+.
+- Apple Card (×1): **to the Inbox** as Apple Card (npe): Apple Card is a named card product on the Mastercard network, and a bank's own named payment product is in.
+- AstroPay (×1): **to the Inbox** as AstroPay (race): AstroPay is a payment wallet and processing platform used across Latin America and Africa.
+- Atlantic Money (×1): **to the Inbox** as Atlantic Money (heisenbug): Atlantic Money is a fintech money-transfer service between the US and UK.
+- Auroracoin (×1): not an answer: Auroracoin is a cryptocurrency, which is out of scope.
+- AzeriCard (×1): **to the Inbox** as AzeriCard (heisenbug): AzeriCard is Azerbaijan's national payment card processing company and scheme.
+- Azimo (×1): **to the Inbox** as Azimo (race): Azimo is an online money-transfer and remittance platform.
+- BC Card (×1): **to the Inbox** as BC Card (race): BC Card is a South Korean card network.
+- Bank Clearing Center (×1): **to the Inbox** (judge unsure) as Bank Clearing Center (heisenbug): Generic-sounding name that could be a bank's internal unit rather than a named payment system.
+- Bank of America Merchant Services (×1): **to the Inbox** as Bank of America Merchant Services (race): A named merchant payment processing service, which is the bank's own payment product.
+- Bankcard (×1): **to the Inbox** as Bankcard (heisenbug): Bankcard was a named Australian card scheme, now defunct.
+- Barik card (×1): **to the Inbox** (judge unsure) as Barik card (heisenbug): Unfamiliar name that may be a local card product; cannot confirm it is a named payment system.
+- Bill.com (×1): **to the Inbox** as Bill.com (race): Bill.com is AP/AR software that moves money through its Bill Pay ACH and card rails.
+- BitPay (×1): **to the Inbox** as BitPay (race): BitPay is a payment processor and gateway that settles payments, not itself a cryptocurrency.
+- Bitcoin (×1): not an answer: Bitcoin is a cryptocurrency, which is out of scope.
+- Bitcoin Cash (×1): not an answer: Bitcoin Cash is a cryptocurrency, which is out of scope.
+- Bitcoin Gold (×1): not an answer: Bitcoin Gold is a cryptocurrency, which is out of scope.
+- Bitcoin Satoshi Vision (×1): not an answer: Bitcoin Satoshi Vision is a cryptocurrency, which is out of scope.
+- Bitcoin protocol (×1): not an answer: The Bitcoin protocol is a cryptocurrency network, which is out of scope.
+- Bitstamp (×1): not an answer: Bitstamp is a cryptocurrency exchange, not a payment system, and crypto is out of scope.
+- Blockchain.com (×1): not an answer: A crypto wallet and exchange company; cryptocurrency and blockchain networks are out of scope.
+- BusPlus (×1): **to the Inbox** (judge unsure) as BusPlus (heisenbug): Unrecognised transit fare-card system; unclear whether it settles payments as a named scheme.
+- CB Bank Card Group (×1): **to the Inbox** as Carte Bancaire (CB) (race): The French domestic card scheme, known as CB, which is a card network.
+- CIPURSE (×1): **to the Inbox** as CIPURSE (heisenbug): An open standard for contactless smart-card payment and transit ticketing from the OSPT Alliance.
+- Carte Bleue (×1): **to the Inbox** as Carte Bleue (race): The earlier name of the French Carte Bancaire card scheme.
+- Cayan (×1): **to the Inbox** as Cayan (heisenbug): A US payment processing and gateway company.
+- Chime (×1): not an answer: A US neobank, which is a bank or issuer as such rather than a payment scheme.
+- China T-Union (×1): **to the Inbox** as China T-Union (heisenbug): A Chinese multi-bank card and mobile payment platform for transit and retail payments.
+- Clipper card (×1): **to the Inbox** (judge unsure) as Clipper (race): Clipper is a Bay Area transit stored-value system, which may or may not count as a payment scheme.
+- Coinye (×1): not an answer: A joke cryptocurrency name.
+- CryptoNote (×1): not an answer: A cryptocurrency protocol specification; cryptocurrencies are out of scope.
+- Crypto Rial (×1): not an answer: A cryptocurrency, which is out of scope.
+- DESUCA (×1): **to the Inbox** (judge unsure) as DESUCA (heisenbug): Unrecognised name; cannot confirm whether it is a named payment scheme.
+- Dankort (×1): **to the Inbox** as Dankort (race): The Danish domestic card scheme.
+- Dash (×1): not an answer: A cryptocurrency, which is out of scope.
+- Diem (×1): not an answer: A blockchain-based stablecoin project, which falls under cryptocurrency and blockchain networks.
+- Digital euro (×1): **to the Inbox** as Digital euro (race): The euro area central bank digital currency project, and CBDCs are in scope.
+- Digital pound (×1): **to the Inbox** as Digital pound (race): The UK central bank digital currency project, and CBDCs are in scope.
+- Digital renminbi (×1): **to the Inbox** as Digital renminbi (e-CNY) (race): China's central bank digital currency, e-CNY, which the scope names as in.
+- Digital ruble (×1): **to the Inbox** as Digital ruble (race): Russia's central bank digital currency project, and CBDCs are in scope.
+- Digital rupee (×1): **to the Inbox** as Digital rupee (race): India's central bank digital currency pilot, the e-rupee, and CBDCs are in scope.
+- Discover Financial (×1): the model's name 'Discover' is already in the bank: The Discover card network, which is listed in scope, though the company name is strictly the issuer.
+- Dogecoin (×1): not an answer: A cryptocurrency, which is out of scope.
+- E-Cedi (×1): **to the Inbox** as e-Cedi (heisenbug): Ghana's central bank digital currency project, and CBDCs are in scope.
+- E-Toll (×1): **to the Inbox** (judge unsure) as E-Toll (race): A generic term for electronic road tolling, though some named e-toll systems may settle payments.
+- E-ZPass (×1): **to the Inbox** as E-ZPass (npe): US electronic toll payment network whose prepaid accounts settle payments between agencies through interagency clearing.
+- E-commerce payment system (×1): not an answer: Generic category, not a named system.
+- ECache (×1): **to the Inbox** (judge unsure) as ECache (heisenbug): Not recognised as a named payment system.
+- EZ TAG (×1): **to the Inbox** (judge unsure) as EZ TAG (heisenbug): Possibly a toll tag scheme, but I cannot confirm it as a named payment system.
+- EasyCard (×1): **to the Inbox** as EasyCard (race): Taiwan's stored-value card scheme used for transit and retail payments.
+- Eko Bharat Ventures Private Limited (×1): not an answer: A company name, not a payment system.
+- Electronic Banking Internet Communication Standard (×1): the model's name 'EBICS' is already in the bank: German banking communication standard for exchanging payment transactions between banks and clients.
+- Electronic Payment Services (×1): **to the Inbox** (judge unsure) as Electronic Payment Services (heisenbug): Generic phrase that may loosely match Austria's EPS, but not a clearly named system.
+- Electronic cash (×1): not an answer: Generic payment method category, not a named scheme.
+- Elo (×1): **to the Inbox** as Elo (race): Brazilian domestic card network.
+- Escrow.com (×1): **to the Inbox** as Escrow.com (race): Online escrow platform that holds and transfers funds between parties.
+- Eurocard (×1): **to the Inbox** as Eurocard (heisenbug): Historical European card scheme that later merged into Mastercard.
+- FASTag (×1): **to the Inbox** as FASTag (race): India's NPCI-run electronic toll payment system using prepaid accounts.
+- Facebook Credits (×1): not an answer: A virtual currency for Facebook purchases, which is excluded as a currency.
+- FasTrak (×1): **to the Inbox** as FasTrak (race): California electronic toll payment system with prepaid accounts.
+- Firo (×1): not an answer: A cryptocurrency, which is out of scope.
+- Geldkarte (×1): **to the Inbox** as Geldkarte (heisenbug): German chip-based prepaid electronic payment scheme.
+- Gravity Payments (×1): **to the Inbox** as Gravity Payments (race): US payment processor that moves and settles merchant card payments.
+- Gridcoin (×1): not an answer: A cryptocurrency, which is out of scope.
+- HGS (×1): **to the Inbox** (judge unsure) as HGS (heisenbug): Possibly a Korean toll system abbreviation, but I cannot confirm it.
+- Hi-pass (×1): **to the Inbox** as Hi-pass (race): South Korea's electronic toll payment system run by the Korea Expressway Corporation.
+- Hypur (×1): **to the Inbox** (judge unsure) as Hypur (heisenbug): Not recognised as a named payment system.
+- I-Pass (×1): **to the Inbox** as I-PASS (race): Illinois Tollway electronic toll payment system with prepaid accounts.
+- IC e-card (×1): **to the Inbox** (judge unsure) as IC e-card (heisenbug): Not recognised as a named payment system.
+- IOTA (×1): not an answer: A cryptocurrency and distributed ledger, which is out of scope.
+- IPASS (×1): already added to the Inbox earlier in this run: Unrecognised as a payment scheme; it may be a transit or VPN product rather than a payment system.
+- International Payments Framework (×1): **to the Inbox** (judge unsure) as International Payments Framework (race): Unrecognised as a named payment system and could be a generic bank or vendor framework label.
+- Internet Open Trading Protocol (×1): **to the Inbox** as Internet Open Trading Protocol (heisenbug): IETF electronic payment protocol (IOTP, RFCs 2801-2804) for trading and payments on the internet.
+- Israel Credit Cards (×1): not an answer: A generic description of a national card market, not a named payment scheme.
+- Istanbulkart (×1): **to the Inbox** (judge unsure) as Istanbulkart (race): Istanbul transit smart card; it is a stored-value fare card, so membership is unclear under the scope.
+- JPM Coin (×1): not an answer: A JPMorgan blockchain-based token, which falls under the cryptocurrency exclusion.
+- JPOS (×1): **to the Inbox** as jPOS (heisenbug): Open-source Java framework for building ISO 8583 payment systems.
+- Jak Lingko (×1): **to the Inbox** (judge unsure) as Jak Lingko (race): Jakarta integrated transit payment card; membership is unclear because it is a fare card rather than a payment scheme.
+- Kitaca (×1): **to the Inbox** (judge unsure) as Kitaca (race): JR Hokkaido IC transit card with stored value; membership is unclear under the scope.
+- LBCoin (×1): **to the Inbox** (judge unsure) as LBCoin (race): Not recognised, and it may be a cryptocurrency, which would be out of scope.
+- LBRY (×1): not an answer: A blockchain-based content platform with its own cryptocurrency, which is out of scope.
+- Laser (×1): **to the Inbox** as Laser (race): Former UK debit card payment scheme operated by the Laser card network.
+- Leaf (×1): **to the Inbox** (judge unsure) as Leaf (race): Not recognised as a named payment system.
+- Lightning Network (×1): not an answer: Bitcoin layer-two network, explicitly out of scope as cryptocurrency.
+- Litecoin (×1): not an answer: A cryptocurrency, which is out of scope.
+- LuLuCa (×1): **to the Inbox** (judge unsure) as LuLuCa (race): Not recognised; it may be a transit card, which is unclear under the scope.
+- MBridge (×1): **to the Inbox** as mBridge (heisenbug): Multi-CBDC payment platform developed by the BIS and central banks, which counts as public payment infrastructure.
+- MOBIB (×1): **to the Inbox** (judge unsure) as MOBIB (race): Brussels transit smart card; membership is unclear because it is a fare card.
+- Macau Pass (×1): **to the Inbox** (judge unsure) as Macau Pass (race): Macau transit stored-value card; membership is unclear under the scope.
+- MazaCoin (×1): not an answer: A cryptocurrency, which is out of scope.
+- Mejiron Nimoca (×1): **to the Inbox** (judge unsure) as Mejiron Nimoca (race): Nagoya IC transit card; membership is unclear because it is a fare card.
+- MetaMask (×1): not an answer: A cryptocurrency wallet for Ethereum, which falls under the cryptocurrency exclusion.
+- MobileCoin (×1): not an answer: A cryptocurrency, which is out of scope.
+- Monero (×1): not an answer: A cryptocurrency, which is out of scope.
+- Moniepoint Inc. (×1): **to the Inbox** (judge unsure) as Moniepoint Inc. (race): Nigerian fintech company; it may be a company or bank rather than a named payment system.
+- Mt. Gox (×1): not an answer: A cryptocurrency exchange, and cryptocurrencies are out of scope.
+- MyRapid Card (×1): **to the Inbox** (judge unsure) as MyRapid Card (heisenbug): I do not recognise this card or whether it is a payment scheme.
+- MyanmarPay (×1): **to the Inbox** (judge unsure) as MyanmarPay (heisenbug): I do not recognise this payment service.
+- Nano (×1): not an answer: A cryptocurrency, which is out of scope.
+- Naranja X (×1): **to the Inbox** as Naranja X (leak): The digital wallet and banking product of the Argentine Naranja card scheme, so a scheme's own payment product.
+- National Parking Platform (×1): **to the Inbox** (judge unsure) as National Parking Platform (heisenbug): I do not recognise this platform or whether it moves payments.
+- Nationwide Mutual Usage Service (×1): **to the Inbox** (judge unsure) as Nationwide Mutual Usage Service (heisenbug): I do not recognise this service.
+- Nimoca (×1): **to the Inbox** as Nimoca (heisenbug): A Japanese prepaid IC card and e-money scheme, comparable to Suica or Octopus.
+- Noda (×1): **to the Inbox** (judge unsure) as Noda (heisenbug): I do not recognise this as a payment system.
+- North (×1): **to the Inbox** (judge unsure) as North (heisenbug): A bare generic word; I cannot tell whether it names a payment system.
+- Nxt (×1): not an answer: A cryptocurrency and blockchain platform, which is out of scope.
+- OV-chipkaart (×1): **to the Inbox** as OV-chipkaart (heisenbug): The Dutch transit smart card and e-money scheme, comparable to Octopus.
+- Octopus card (×1): the model's name 'Octopus' is already in the bank: The Hong Kong Octopus stored-value payment scheme, named in the scope list.
+- Oink (×1): **to the Inbox** (judge unsure) as Oink (heisenbug): I do not recognise this as a payment system.
+- Online Banking ePayments (×1): not an answer: A generic payment method description, not a named scheme.
+- Opay (×1): **to the Inbox** as OPay (leak): A Nigerian fintech wallet and mobile payment platform.
+- Oyster card (×1): **to the Inbox** as Oyster (npe): The London transport smartcard payment scheme run by TfL.
+- Ozow (×1): **to the Inbox** as Ozow (heisenbug): A South African instant EFT payment processor.
+- PIN (×1): not an answer: A generic authentication method, not a named payment system.
+- PalmPay (×1): **to the Inbox** as PalmPay (race): A Nigerian mobile payment and wallet platform.
+- ParkMobile (×1): **to the Inbox** as ParkMobile (race): A mobile payment platform that moves money for parking.
+- PayDirect (×1): **to the Inbox** (judge unsure) as PayDirect (heisenbug): I do not recognise this payment system.
+- Paya, Inc. (×1): the model's name 'Paya' is already in the bank: A US payment processor and gateway, later acquired by Nuvei.
+- Pepper (×1): **to the Inbox** (judge unsure) as Pepper (heisenbug): I do not recognise this as a payment system.
+- PiTaPa (×1): **to the Inbox** as PiTaPa (heisenbug): A Japanese Kansai-area IC transit and e-money card scheme.
+- Pingping (×1): **to the Inbox** (judge unsure) as Pingping (heisenbug): Possibly a Chinese cross-border payment platform, but I cannot confirm it as a named payment system.
+- PlaySpan (×1): **to the Inbox** as PlaySpan (heisenbug): PlaySpan was a payment platform for online game virtual goods, later acquired by Visa.
+- Powa Technologies (×1): **to the Inbox** (judge unsure) as Powa Technologies (heisenbug): A UK mobile payments company, but I cannot tell whether its named platform counts as a payment system rather than a company.
+- Presto card (×1): **to the Inbox** as Presto (heisenbug): Presto is Ontario's stored-value transit fare payment scheme, comparable to Octopus.
+- Primecoin (×1): not an answer: A cryptocurrency, which is out of scope.
+- Qchex (×1): **to the Inbox** as Qchex (heisenbug): Qchex is an online electronic check payment service that moves money between parties.
+- Qi Card (×1): **to the Inbox** (judge unsure) as Qi Card (heisenbug): I believe this is a regional payment card scheme, but I cannot confirm its details.
+- RGK Mobile (×1): **to the Inbox** (judge unsure) as RGK Mobile (heisenbug): I do not recognise this name as a payment system.
+- Rabbit Card (×1): **to the Inbox** (judge unsure) as Rabbit Card (heisenbug): Possibly a transit stored-value card scheme, but I cannot confirm it.
+- Rain (×1): **to the Inbox** (judge unsure) as Rain (heisenbug): Rain is a name used by several fintech and crypto-card companies, and I cannot identify which one is meant.
+- Rapid Pass (×1): **to the Inbox** (judge unsure) as Rapid Pass (heisenbug): Likely a transit pass or fare card, but I cannot confirm it is a payment scheme.
+- RecargaPay (×1): **to the Inbox** (judge unsure) as RecargaPay (heisenbug): Possibly a Latin American mobile top-up or payments app, but I cannot confirm it.
+- SOL Project (×1): not an answer: SOL refers to the Solana cryptocurrency and blockchain, which is out of scope.
+- SUBE card (×1): **to the Inbox** as SUBE (heisenbug): SUBE is Argentina's national electronic ticketing and stored-value payment system for public transport.
+- Sarafu-Credit (×1): **to the Inbox** (judge unsure) as Sarafu-Credit (heisenbug): A community voucher or token system, which may count as a currency, so I cannot decide membership.
+- Scalapay (×1): **to the Inbox** as Scalapay (heisenbug): Scalapay is an Italian buy-now-pay-later payment platform, comparable to Klarna.
+- Shanghai Public Transport Card (×1): **to the Inbox** as Shanghai Public Transport Card (heisenbug): It is a named stored-value transit payment card scheme, comparable to Octopus.
+- Shenzhen Tong (×1): **to the Inbox** as Shenzhen Tong (heisenbug): Shenzhen Tong is a named stored-value transit payment card scheme.
+- SmarTrip (×1): **to the Inbox** as SmarTrip (heisenbug): SmarTrip is the stored-value fare payment card system for the Washington, D.C. area transit network.
+- SmartRider (×1): **to the Inbox** as SmartRider (heisenbug): SmartRider is the stored-value transit fare payment system in Western Australia.
+- Solo (×1): **to the Inbox** as Solo (leak): Solo was a named UK debit card scheme, operated alongside Switch and later withdrawn.
+- SpankChain (×1): not an answer: A blockchain-based cryptocurrency token project, which is out of scope.
+- Stellar (×1): not an answer: A blockchain and cryptocurrency network, which is out of scope.
+- StormPay (×1): **to the Inbox** as StormPay (heisenbug): StormPay was an early online payment service that competed with PayPal.
+- Suica (×1): **to the Inbox** as Suica (leak): Suica is JR East's stored-value IC card scheme, which also works as e-money for payments in Japan.
+- SunPass (×1): **to the Inbox** as SunPass (leak): Florida electronic toll account scheme that settles toll payments.
+- TOICA (×1): **to the Inbox** as TOICA (race): JR East stored-value IC card scheme for Tokyo-area transit, like Octopus.
+- Tarjeta Transporte Público (×1): **to the Inbox** (judge unsure) as Tarjeta Transporte Público (heisenbug): Generic Spanish term for a transit card; could name a specific city scheme.
+- Tarjeta bip! (×1): **to the Inbox** as Tarjeta bip! (heisenbug): Santiago de Chile stored-value transit card scheme.
+- Telepass (×1): **to the Inbox** as Telepass (leak): Italian electronic toll and payment service that settles toll charges.
+- Terra (×1): not an answer: Terra was a cryptocurrency blockchain, which is out of scope.
+- Tipalti (×1): **to the Inbox** as Tipalti (race): Accounts payable and global payouts platform that moves money.
+- Titcoin (×1): not an answer: Not a real payment system; a joke or invented name.
+- Tmoney (×1): **to the Inbox** as T-money (heisenbug): Seoul transit stored-value card scheme that also pays at retailers.
+- Tornado Cash (×1): not an answer: Ethereum cryptocurrency mixer; cryptocurrency is out of scope.
+- TrialPay (×1): **to the Inbox** (judge unsure) as TrialPay (heisenbug): Offer-based consumer payments platform; unsure whether it moves or settles money.
+- TrueMoney (×1): **to the Inbox** as TrueMoney (race): Southeast Asian e-wallet and payment network.
+- TxTag (×1): **to the Inbox** as TxTag (leak): Texas electronic toll tag payment system.
+- USDC (×1): not an answer: Stablecoin, a cryptocurrency and currency; out of scope.
+- Ualá (×1): **to the Inbox** as Ualá (race): Argentine fintech digital wallet and payment account.
+- V Pay (×1): **to the Inbox** as V PAY (race): Visa's European debit card payment scheme.
+- Ventra (×1): **to the Inbox** as Ventra (heisenbug): Chicago transit fare payment system.
+- Verge (×1): not an answer: Cryptocurrency (XVG); out of scope.
+- Visa Electron (×1): **to the Inbox** as Visa Electron (leak): Visa's debit card scheme.
+- VisionPLUS (×1): **to the Inbox** as VisionPLUS (heisenbug): Card issuing and processing platform that settles card payments.
+- Viva Wallet Group (×1): **to the Inbox** as Viva Wallet (race): Greek payment acquirer and digital wallet.
+- VugaPay (×1): **to the Inbox** (judge unsure) as VugaPay (heisenbug): Not recognised; may be a fintech payment service.
+- WAP billing (×1): not an answer: Generic carrier-billing method, not a named system.
+- Wave Financial (×1): **to the Inbox** as Wave Financial (race): Accounting software vendor whose Wave Payments arm processes card and bank payments.
+- XRP Ledger (×1): not an answer: Cryptocurrency ledger; out of scope.
+- Yang Cheng Tong (×1): not an answer: This is a personal name, not a payment system, scheme, or platform.
+- YooKassa (×1): **to the Inbox** as YooKassa (race): YooKassa is a Russian payment processor and gateway, formerly Yandex.Checkout, that moves and settles payments.
+- Zcash (×1): not an answer: Zcash is a cryptocurrency and blockchain network, which is out of scope.
+- Zentoshin (×1): **to the Inbox** (judge unsure) as Zentoshin (heisenbug): I do not recognise this as a payment system or any other known name, so it goes to a reviewer.

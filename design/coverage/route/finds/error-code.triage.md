@@ -1,0 +1,44 @@
+# Universe routing finds: error-code
+
+- Bacon–Shor code (×1): **to the Inbox** as Bacon–Shor code (heisenbug): A named quantum error-correcting subsystem code from the Bacon–Shor construction in the literature.
+- Binary Reed–Solomon encoding (×1): not an answer: A description of how Reed–Solomon codes are encoded over GF(2^m), not a distinct named code.
+- Bit-count integrity (×1): not an answer: A generic phrase with no named scheme.
+- Block check character (×1): not an answer: A generic term for a check byte, not a distinct named code.
+- Block code (×1): not an answer: A broad class of codes, not a named code or family.
+- Burst error-correcting code (×1): not an answer: A generic class description with no specific named code.
+- CCIR 476 (×1): **to the Inbox** as CCIR 476 (heisenbug): A named 7-bit constant-weight error-detecting code used in teleprinter links such as SITOR and NAVTEX.
+- CSS code (×1): **to the Inbox** as CSS code (heisenbug): The Calderbank–Shor–Steane quantum error-correcting code family.
+- Checksum (×1): not an answer: A generic word with no named scheme.
+- Concatenated error correction code (×1): not an answer: A generic construction technique, not a named code.
+- Cyclic code (×1): **to the Inbox** as Cyclic code (leak): A named textbook family of linear codes that includes CRCs, BCH and Reed–Solomon codes.
+- Data Integrity Field (×1): not an answer: A standard field that carries a CRC guard tag, not a code itself.
+- Erasure code (×1): not an answer: A generic class term with no specific named code.
+- Error-correcting codes with feedback (×1): not an answer: A generic class description, not a named code.
+- Even code (×1): **to the Inbox** as Even-weight code (npe): The even-weight code is a named single-parity-check family, which falls under the parity sub-kind.
+- FX.25 Forward Error Correction (×1): not an answer: A protocol-wrapping standard that carries Reed–Solomon codes, not a code itself.
+- Five-qubit error correcting code (×1): **to the Inbox** as Five-qubit error-correcting code (heisenbug): The Laflamme et al. [[5,1,3]] quantum code, a named quantum error-correcting code.
+- Frame check sequence (×1): not an answer: A per-instance field such as the Ethernet FCS, not a named code.
+- Gnu code (×1): not an answer: No known error-detecting or error-correcting code by this name.
+- Gottesman–Kitaev–Preskill code (×1): **to the Inbox** as Gottesman–Kitaev–Preskill code (heisenbug): The GKP bosonic quantum error-correcting code.
+- Group code (×1): not an answer: A generic class term with no specific named code.
+- Header check sequence (×1): not an answer: A field that carries a check value, not a named code.
+- Hexacode (×1): **to the Inbox** as Hexacode (heisenbug): A named [6,3,4] error-correcting code over GF(4), used in the construction of the Golay code.
+- Hybrid automatic repeat request (×1): not an answer: A retransmission protocol that combines ARQ and FEC, not a code.
+- Kasami code (×1): **to the Inbox** as Kasami code (heisenbug): A named family of binary codes (Kasami codes), a BCH-derived family used for error correction and sequences.
+- Lifted-product code (×1): **to the Inbox** as Lifted-product code (heisenbug): A named family of quantum LDPC error-correcting codes (Panteleev and Kalachev).
+- Mathematics of cyclic redundancy checks (×1): not an answer: This is a topic or article title, not the name of a code.
+- Modulo-N code (×1): **to the Inbox** as Modulo-N code (leak): A named arithmetic check scheme for detecting errors in computed data.
+- Online codes (×1): **to the Inbox** as Online codes (heisenbug): A named rateless erasure code (fountain code) by Maymounkov, 2002.
+- Parchive (×1): not an answer: It is a file format that carries Reed-Solomon parity data, which the scope excludes.
+- Polynomial code (×1): not an answer: A generic description of a code class, not a named scheme.
+- Punctured code (×1): not an answer: Puncturing is a technique applied to codes, not a named code.
+- Quantum convolutional code (×1): **to the Inbox** as Quantum convolutional code (heisenbug): A named family of quantum error-correcting codes (Ollivier and Tillich).
+- RAM parity (×1): not an answer: It names a use of the parity bit in memory, a field that carries it, not a code's own name.
+- Shor code (×1): **to the Inbox** as Shor code (race): The 9-qubit quantum error-correcting code devised by Peter Shor.
+- Space–time trellis code (×1): **to the Inbox** as Space-time trellis code (heisenbug): A named MIMO error-correcting code by Tarokh, Seshadri and Calderbank.
+- Stabilizer code (×1): **to the Inbox** as Stabilizer code (race): A named family of quantum error-correcting codes (Gottesman).
+- Steane code (×1): **to the Inbox** as Steane code (race): The 7-qubit quantum error-correcting code due to Andrew Steane.
+- Sudoku code (×1): **to the Inbox** (judge unsure) as Sudoku code (heisenbug): I do not recognise this as a named error-correcting code, so it goes to review.
+- Surface code (×1): **to the Inbox** as Surface code (race): A named topological quantum error-correcting code.
+- The Automatic Proofreader (×1): not an answer: This looks like a title or page text, not a code name.
+- Two-out-of-five code (×1): **to the Inbox** as Two-out-of-five code (leak): A named m-of-n constant-weight code, used for error detection in barcodes and digits.

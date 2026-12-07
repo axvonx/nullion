@@ -1,4 +1,20 @@
 {
+ "ACM/IEEE International Conference on Human-Robot Interaction (HRI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Human%E2%80%93Robot_Interaction",
+   "text": "Annual conference series on human–robot interaction",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AI Expo Taiwan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AI_Expo_Taiwan",
+   "text": "Annual artificial intelligence exhibition in Taiwan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ALGO": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_science_conference_acronyms",
@@ -21,6 +37,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Africa Open Data Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Africa_Open_Data_Conference",
+   "text": "Biennial conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Agile Conference": [
@@ -46,6 +70,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Android Developer Lab": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Android_Developer_Lab",
+   "text": "Series of mobile software development-focused events",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AofA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AofA%E2%80%94International_Meeting_on_Combinatorial%2C_Probabilistic%2C_and_Asymptotic_Methods_in_the_Analysis_of_Algorithms",
+   "text": "Annual meeting in computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AppleFest": [
   {
    "source": "unknown",
@@ -60,12 +100,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Arse Elektronika": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arse_Elektronika",
+   "text": "Recurring conference on sex and technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Asia Source": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Asia_Source",
+   "text": "Free and open-source software event series",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Asian Young Researchers Conference on Computational and Omics Biology": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Asian_Young_Researchers_Conference_on_Computational_and_Omics_Biology",
+   "text": "Asian Young Researchers Conference on Computational and Omics Biology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Atlassian Team": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Augmented World Expo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Augmented_World_Expo",
+   "text": "Annual conference on AR and VR",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Autodesk University": [
@@ -83,6 +155,14 @@
    "under": "Wikipedia Category:Las Vegas Valley conventions and trade shows (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BETT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BETT",
+   "text": "Educational technology trade exhibition",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "BSDCan": [
@@ -135,6 +215,14 @@
    "under": "refs/dblp-venues.tsv (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bioinformatics Open Source Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bioinformatics_Open_Source_Conference",
+   "text": "Bioinformatics Open Source Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Blackhoodie": [
@@ -219,6 +307,22 @@
    "when": "2026-12-06"
   }
  ],
+ "CNBloggerCon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CNBloggerCon",
+   "text": "CNBloggerCon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSUN Assistive Technology Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CSUN_Assistive_Technology_Conference",
+   "text": "Conference on accessibility technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CactusCon": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
@@ -243,6 +347,46 @@
    "when": "2026-12-06"
   }
  ],
+ "ChinICT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ChinICT",
+   "text": "Chinese tech conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CommunicAsia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CommunicAsia",
+   "text": "Technological exhibition and conference in Singapore",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Computational Intelligence Methods for Bioinformatics and Biostatistics (CIBB)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Computational_Intelligence_Methods_for_Bioinformatics_and_Biostatistics",
+   "text": "Yearly scientific conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Computer Animation and Social Agents": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Computer_Animation_and_Social_Agents",
+   "text": "International conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Conference on Implementation and Application of Automata": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Conference_on_Implementation_and_Application_of_Automata",
+   "text": "Conference on Implementation and Application of Automata",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cop CON": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
@@ -256,6 +400,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Custom Integrated Circuits Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Custom_Integrated_Circuits_Conference",
+   "text": "Custom Integrated Circuits Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CyberArts International": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CyberArts_International",
+   "text": "Series of technology conferences",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CypherCon": [
@@ -384,6 +544,14 @@
    "when": "2026-12-06"
   }
  ],
+ "EVA Conferences": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EVA_Conferences",
+   "text": "EVA Conferences",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Embedded Systems Conference": [
   {
    "source": "model memory",
@@ -398,6 +566,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Esri Education User Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Esri_Education_User_Conference",
+   "text": "Esri's Education User Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Esri International User Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Esri_International_User_Conference",
+   "text": "Geographic information system technology event",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "EuroBSDCon": [
@@ -428,6 +612,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Eurographics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Eurographics",
+   "text": "Eurographics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "European Chapter on Combinatorial Optimization": [
@@ -468,6 +660,22 @@
    "when": "2026-12-06"
   }
  ],
+ "European Conference on Digital Libraries": [
+  {
+   "source": "https://en.wikipedia.org/wiki/European_Conference_on_Digital_Libraries",
+   "text": "European Conference on Digital Libraries",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "European Dialogue on Internet Governance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/European_Dialogue_on_Internet_Governance",
+   "text": "European Dialogue on Internet Governance",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FOSS4G": [
   {
    "source": "unknown",
@@ -499,12 +707,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Formal Techniques for Networked and Distributed Systems (FORTE)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Formal_Techniques_for_Networked_and_Distributed_Systems",
+   "text": "International Conference on Formal Techniques for Networked and Distributed Systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fri3d Camp": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
    "text": "Fri3d",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GITEX AI Europe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GITEX_AI_Europe",
+   "text": "Annual technology trade show in Berlin, Germany",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GITEX Vietnam": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GITEX_Vietnam",
+   "text": "GITEX Vietnam",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Galactic Hacker Party": [
@@ -535,6 +767,22 @@
    "under": "Wikipedia Category:Video game trade shows (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Game Developers Session": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Game_Developers_Session",
+   "text": "Czech video game development conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Game-On": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Game-On",
+   "text": "Series of academic conferences on simulation and AI in computer games",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Gamercom": [
@@ -576,6 +824,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GikII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GikII",
+   "text": "European tech law conference series",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GitHub Universe": [
   {
    "source": "model memory",
@@ -584,12 +840,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Global Artificial Intelligence Summit & Awards": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_Artificial_Intelligence_Summit_%26_Awards",
+   "text": "Annual computer and electronics trade show",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Global Game Jam": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Global Mobile Internet Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_Mobile_Internet_Conference",
+   "text": "Global Mobile Internet Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Global Standards Symposium": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_Standards_Symposium",
+   "text": "International 4-yearly conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Gnomedex": [
@@ -607,12 +887,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Google Developer Day": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Google_Developer_Day",
+   "text": "Google promotional events for developers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GopherCon": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gotland Game Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gotland_Game_Conference",
+   "text": "Gotland Game Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GreHack": [
@@ -763,6 +1059,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Humanoids Summit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Humanoids_Summit",
+   "text": "Annual robotic technology conferencen",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM Think": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_Think_conference",
+   "text": "Conference held annually by IBM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ICISSP": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
@@ -824,6 +1136,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE Conference on Local Computer Networks (LCN)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_Computer_Networks_Conference",
+   "text": "Local Computer Networks Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IEEE Global Communications Conference (GLOBECOM)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_science_conferences",
@@ -843,6 +1163,14 @@
    "under": "Wikipedia Category:Computer science conferences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE International Frequency Control Symposium": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_International_Frequency_Control_Symposium",
+   "text": "IEEE International Frequency Control Symposium",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IEEE WIFS": [
@@ -920,6 +1248,46 @@
    "when": "2026-12-06"
   }
  ],
+ "ITHC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ITHC",
+   "text": "ITHC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ITU Telecom World": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ITU_Telecom_World",
+   "text": "ITU Telecom World",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Imagina": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Imagina",
+   "text": "1986–2000 technology festival in Monaco",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "India Mobile Congress": [
+  {
+   "source": "https://en.wikipedia.org/wiki/India_Mobile_Congress",
+   "text": "Indian telecommunications forum",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "India Telecom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/India_Telecom",
+   "text": "Indian telecom trade show",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IndoCrypt": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_science_conference_acronyms",
@@ -935,6 +1303,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Information Processing in Medical Imaging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Information_Processing_in_Medical_Imaging",
+   "text": "IPMI conference series",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Information Systems International Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Information_Systems_International_Conference",
+   "text": "Information Systems International Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Information Systems for Crisis Response and Management": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Information_Systems_for_Crisis_Response_and_Management",
+   "text": "Information Systems for Crisis Response and Management",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Intel Innovation": [
   {
    "source": "model memory",
@@ -943,12 +1335,100 @@
    "when": "2026-12-06"
   }
  ],
+ "International Broadcasting Convention": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Broadcasting_Convention",
+   "text": "Trade show for the TV industry",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Colloquium on Structural Information and Communication Complexity": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Colloquium_on_Structural_Information_and_Communication_Complexity",
+   "text": "International Colloquium on Structural Information and Communication Complexity",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Advances in ICT for Emerging Regions": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Advances_in_ICT_for_Emerging_Regions",
+   "text": "International Conference on Advances in ICT for Emerging Regions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Bioinformatics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Bioinformatics",
+   "text": "International Conference on Bioinformatics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Computer and Information Technology (ICCIT)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Computer_and_Information_Technology",
+   "text": "International Conference on Computer and Information Technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Information Systems Security and Privacy (ICISSP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Information_Systems_Security_and_Privacy",
+   "text": "International Conference on Information Systems Security and Privacy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Pattern Recognition and Image Analysis (IPRIA)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Pattern_Recognition_and_Image_Analysis",
+   "text": "International Conference on Pattern Recognition and Image Analysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Software Engineering and Formal Methods (SEFM)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Software_Engineering_and_Formal_Methods",
+   "text": "International conference series",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International Conference on Theory and Practice of Electronic Governance (ICEGOV)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Conference_on_Theory_and_Practice_of_Electronic_Governance",
+   "text": "Annual conference concerning electronic governance",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "International ICT Expo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_ICT_Expo",
+   "text": "International ICT Expo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "International Symposium on Distributed Computing": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_science_conference_acronyms",
    "text": "WDAG",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "International Teletraffic Congress (ITC)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Teletraffic_Congress",
+   "text": "International Teletraffic Congress",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Internet World": [
@@ -1062,6 +1542,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MEDINFO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MedInfo",
+   "text": "MedInfo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MENA ICT Forum": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_conferences",
@@ -1077,6 +1565,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MICAD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MICAD",
+   "text": "MICAD",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MLH Hackathons": [
   {
    "source": "model memory",
@@ -1085,11 +1581,27 @@
    "when": "2026-12-06"
   }
  ],
+ "MWC Barcelona": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MWC_Barcelona",
+   "text": "Mobile industry exhibition",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MWC Shanghai": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Macworld Australia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macworld_Australia",
+   "text": "Australian version of Macworld",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Mediterranean Conference on Embedded Computing": [
@@ -1100,12 +1612,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Mensch und Computer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mensch_Computer",
+   "text": "Mensch Computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Message Understanding Conference (MUC)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Message_Understanding_Conference",
+   "text": "Message Understanding Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Meta Connect": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mexican International Conference on Artificial Intelligence (MICAI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mexican_International_Conference_on_Artificial_Intelligence",
+   "text": "Annual conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Microprocessor Forum": [
@@ -1123,6 +1659,22 @@
    "under": "Wikipedia Category:Computer conferences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NZNOG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NZNOG",
+   "text": "NZNOG",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NetHui": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NetHui",
+   "text": "Internet-related conference in New Zealand",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NodeConf": [
@@ -1186,6 +1738,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Office 2.0 Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Office_2.0_Conference",
+   "text": "Office 2.0 Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Open Angel Forum": [
@@ -1308,6 +1868,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pirate Security Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pirate_Security_Conference",
+   "text": "Annual event in Munich",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PyData": [
   {
    "source": "model memory",
@@ -1378,11 +1946,27 @@
    "when": "2026-12-06"
   }
  ],
+ "RightsCon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RightsCon",
+   "text": "Conference on digital rights",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RubyConf": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RubyKaigi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RubyKaigi",
+   "text": "Annual programming conference in Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RuhrSec": [
@@ -1428,6 +2012,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Russian Internet Forum": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Russian_Internet_Forum",
+   "text": "Russian Internet Forum",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RustConf": [
   {
    "source": "model memory",
@@ -1442,6 +2034,14 @@
    "text": "S4:SCADA Security Scientific Symposium",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SAPO Codebits": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SAPO_Codebits",
+   "text": "Lisbon computing conference held 2007–2014",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SAScon": [
@@ -1459,6 +2059,14 @@
    "text": "0SecCon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SEMICON Taiwan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Semicon_Taiwan",
+   "text": "Annual semiconductor exhibition in Taiwan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SEMICON West": [
@@ -1602,12 +2210,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Shape Modeling International": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shape_Modeling_International",
+   "text": "Shape Modeling International",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ShellCon": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
    "text": "ShellCon",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SiliCon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SiliCon",
+   "text": "Pop-culture technology convention in the U.S.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Singapore FinTech Festival": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Singapore_FinTech_Festival",
+   "text": "Financial technology conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SkyDogCon": [
@@ -1666,11 +2298,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Stereoscopic Displays and Applications": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stereoscopic_Displays_and_Applications",
+   "text": "Academic technical conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Storage Developer Conference": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Storage World Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Storage_World_Conference",
+   "text": "Storage World Conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Strange Loop": [
@@ -1740,6 +2388,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Text Retrieval Conference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Text_Retrieval_Conference",
+   "text": "Meetings for information retrieval research",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "The Hackers Conference": [
   {
    "source": "https://en.wikipedia.org/wiki/Computer_security_conference",
@@ -1770,6 +2426,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Trinoc*coN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trinoc%2AcoN",
+   "text": "Trinoc*coN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Ubuntu Developer Summit": [
   {
    "source": "model memory",
@@ -1784,6 +2448,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VRTO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VRTO",
+   "text": "International exhibition and professional conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "VidCon": [
@@ -1895,6 +2567,30 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Workshop on Information Technologies and Systems": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Workshop_on_Information_Technologies_and_Systems",
+   "text": "Workshop on Information Technologies and Systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "World Multiconference on Systemics, Cybernetics and Informatics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/World_Multiconference_on_Systemics%2C_Cybernetics_and_Informatics",
+   "text": "Annual computer science conference",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X_%28Xbox_show%29",
+   "text": "Annually held trade show by Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "XOXO": [

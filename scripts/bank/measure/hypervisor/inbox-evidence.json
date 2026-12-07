@@ -55,6 +55,14 @@
    "when": "2026-12-06"
   }
  ],
+ "EmbeddedXEN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EmbeddedXEN",
+   "text": "EmbeddedXEN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HP Integrity Virtual Machines": [
   {
    "source": "https://en.wikipedia.org/wiki/Hypervisor",
@@ -135,6 +143,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Merge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Merge_%28software%29",
+   "text": "Virtualisation software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Microsoft Hyper-V Server": [
@@ -243,6 +259,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Proxmox Virtual Environment": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Proxmox_Virtual_Environment",
+   "text": "Open-source server virtualization platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RTS Hypervisor": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -337,6 +361,14 @@
    "text": "TRANGO Virtual Processors",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UTM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UTM_%28software%29",
+   "text": "Virtual machine software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "User Mode Linux": [
@@ -511,6 +543,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Win4Lin": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Win4Lin",
+   "text": "Discontinued Linux software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Wind River Hypervisor": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -539,6 +579,14 @@
    "text": "XenClient",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ZeroVM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ZeroVM",
+   "text": "ZeroVM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "vkernel": [

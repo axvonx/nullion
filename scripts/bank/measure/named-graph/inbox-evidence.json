@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "1-planar graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/1-planar_graph",
+   "text": "Graph with at most one crossing per edge",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "120-cell graph": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_graphs_by_edges_and_vertices",
@@ -127,6 +135,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Aperiodic graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aperiodic_graph",
+   "text": "Aperiodic graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Archimedean Dual Graph": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -140,6 +156,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BF-graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BF-graph",
+   "text": "Type of directed hypergraph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Banana Tree Graph": [
@@ -156,6 +180,14 @@
    "text": "Beineke Graphs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Berggren tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tree_of_primitive_Pythagorean_triples",
+   "text": "Mathematical tree of integer right triangles",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Bi-Cayley Graph": [
@@ -302,6 +334,22 @@
    "under": "Wikipedia page: Gallery of named graphs (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Calkin–Wilf tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Calkin%E2%80%93Wilf_tree",
+   "text": "Binary tree of rational numbers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cantor tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cantor_tree",
+   "text": "Infinite binary tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Caterpillar Graph": [
@@ -691,6 +739,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Erdős–Diophantine graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Diophantine_graph",
+   "text": "Complete graph on the integer plane which cannot be expanded",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Erdős–Rényi graph": [
   {
    "source": "https://networkx.org/documentation/stable/reference/generators.html",
@@ -777,6 +833,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Gabriel graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gabriel_graph",
+   "text": "Graph defined from a set of points in the Euclidean plane",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Games graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Games_graph",
+   "text": "Games graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Generalized Keller Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -841,11 +913,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Grünbaum–Rigby graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gr%C3%BCnbaum%E2%80%93Rigby_configuration",
+   "text": "Grünbaum–Rigby configuration",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "H-star connected graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "H Star Connected Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H-tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H_tree",
+   "text": "Right-angled fractal canopy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -979,11 +1067,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Homogeneous tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Homogeneous_tree",
+   "text": "Homogeneous tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Honeycomb Toroidal Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Honeycomb Toroidal Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hypertree network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hypertree_network",
+   "text": "Type of computer/communication network topology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1137,6 +1241,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Kramer graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kramer_graph",
+   "text": "Kramer graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kronecker product graph": [
   {
    "source": "unknown",
@@ -1199,11 +1311,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Levi graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Levi_graph",
+   "text": "Graph representing incident points and lines",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Lindgren Sousselier Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Lindgren Sousselier Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Line graph of a hypergraph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Line_graph_of_a_hypergraph",
+   "text": "Generalization of line graphs to hypergraphs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1247,6 +1375,22 @@
    "when": "2026-12-07"
   }
  ],
+ "M22 graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/M22_graph",
+   "text": "Strongly regular graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Magic graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Magic_graph",
+   "text": "Magic graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Map graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -1263,11 +1407,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Marked graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Marked_graph",
+   "text": "Specific type of Petri net",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Matchstick Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Matchstick Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Matchstick graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matchstick_graph",
+   "text": "Graph with edges of length one, able to be drawn without crossings",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1335,11 +1495,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Moral graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Moral_graph",
+   "text": "Moral graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Möbius ladder graph": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Moebius Ladder Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Nearest neighbor graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nearest_neighbor_graph",
+   "text": "Type of directed graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1525,6 +1701,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Penny graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Penny_graph",
+   "text": "Graph formed by touching unit circles",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Perfect Group Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -1637,6 +1821,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Prime graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Prime_graph",
+   "text": "Undirected graph defined from a group",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Projective planar forbidden topological minor graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -1650,6 +1842,22 @@
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Projective Planar Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Propositional directed acyclic graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Propositional_directed_acyclic_graph",
+   "text": "Propositional directed acyclic graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pseudorandom graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pseudorandom_graph",
+   "text": "Graph obeys some properties of random graphs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1677,11 +1885,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Quantum graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_graph",
+   "text": "Type of graph in mathematics and physics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Quasi-Regular Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Quasi-Regular Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Quasi-median networks": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quasi-median_networks",
+   "text": "Quasi-median networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1709,11 +1933,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Recursive tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Recursive_tree",
+   "text": "Tree graph with nodes numbered in order of distance from the root",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Regular Polychoron Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Regular Polychoron Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Relative neighborhood graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Relative_neighborhood_graph",
+   "text": "Geometric graph connecting nearby points",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1797,6 +2037,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Semi-Yao graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Semi-Yao_graph",
+   "text": "Semi-Yao graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Semisymmetric Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -1811,6 +2059,14 @@
    "text": "Septic Graphs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sequence graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sequence_graph",
+   "text": "Graph in comparative genomics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Series Reduced Graphs": [
@@ -1835,6 +2091,22 @@
    "text": "Sextic Graphs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Shift graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shift_graph",
+   "text": "Shift graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shortest-path tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shortest-path_tree",
+   "text": "Type of spanning tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sierpiński Carpet Graphs": [
@@ -1937,6 +2209,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Smith graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Smith_graph",
+   "text": "Type of graph in graph theory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Snub cube graph": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_graphs_by_edges_and_vertices",
@@ -1985,6 +2265,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Square lattice": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Square_lattice",
+   "text": "2-dimensional integer lattice",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Square-Free Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -2006,6 +2294,14 @@
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Stacked Prism Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Stepwise irregular graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stepwise_irregular_graph",
+   "text": "Stepwise irregular graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2057,6 +2353,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Temporal network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Temporal_network",
+   "text": "Network whose links change over time",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tetrahedral graph": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_graphs_by_edges_and_vertices",
@@ -2077,6 +2381,14 @@
    "text": "Theta Graphs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Thrackle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thrackle",
+   "text": "Graph drawn with all edges intersecting",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Thresholded random geometric graph": [
@@ -2420,6 +2732,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Uniquely colorable graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Uniquely_colorable_graph",
+   "text": "Graph with only one possible coloring",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Unit distance graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unit_distance_graph",
+   "text": "Geometric graph with unit edge lengths",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Unit-Distance Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -2441,6 +2769,14 @@
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Untraceable Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Urquhart graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Urquhart_graph",
+   "text": "Subgraph of Delaunay triangulation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2532,6 +2868,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Yao graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Yao_graph",
+   "text": "Undirected graph with graph distances linearly bounded w.r.t. Euclidean distances",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Zero-Symmetric Graphs": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
@@ -2547,11 +2891,27 @@
    "when": "2026-12-06"
   }
  ],
+ "biclique-free graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Biclique-free_graph",
+   "text": "Property in graph theory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "bipartite graph": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Bicolorable Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "bipartite hypergraph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bipartite_hypergraph",
+   "text": "Bipartite hypergraph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2580,11 +2940,43 @@
    "when": "2026-12-06"
   }
  ],
+ "bounded expansion graph class": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bounded_expansion",
+   "text": "Family of graphs whose shallow minors are sparse graphs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "causal graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Causal_graph",
+   "text": "Directed graph that models causal relationships between variables",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "centered tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Centered_tree",
+   "text": "Tree graph with only one center",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "chordal graph": [
   {
    "source": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
    "text": "Triangulated Graphs",
    "via": "authority-finds.py (named-graph.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "clique graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Clique_graph",
+   "text": "Graph representing structure of another graph's cliques",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2762,6 +3154,14 @@
    "when": "2026-12-06"
   }
  ],
+ "covering graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Covering_graph",
+   "text": "Graph related to another graph by a covering map",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "crossbar network": [
   {
    "source": "unknown",
@@ -2847,12 +3247,36 @@
    "when": "2026-12-06"
   }
  ],
+ "d-interval hypergraph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D-interval_hypergraph",
+   "text": "Hypergraph representing intervals on real number lines",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "deterministic scale-free network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Deterministic_scale-free_network",
+   "text": "Deterministic scale-free network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "dragonfly topology": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "geometric spanner": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geometric_spanner",
+   "text": "Type of weighted geometric graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "hexagonal lattice graph": [
@@ -2893,6 +3317,14 @@
    "text": "random_k_out_graph",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "k-outerplanar graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/K-outerplanar_graph",
+   "text": "Type of planar graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "lexicographic product of graphs": [
@@ -2994,6 +3426,14 @@
    "when": "2026-12-06"
   }
  ],
+ "st-planar graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/St-planar_graph",
+   "text": "Planar directed acyclic graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "strong product of graphs": [
   {
    "source": "unknown",
@@ -3020,6 +3460,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "β-skeleton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Beta_skeleton",
+   "text": "Beta skeleton",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "χ-bounded graph class": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Chi-bounded",
+   "text": "Chi-bounded",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

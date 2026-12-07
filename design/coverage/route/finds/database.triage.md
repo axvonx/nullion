@@ -1,0 +1,58 @@
+# Universe routing finds: database
+
+- Array DBMS (×1): not an answer: A generic category of DBMS, not a named product.
+- Artade (×1): **to the Inbox** (judge unsure) as Artade (heisenbug): I do not recognise this as a database system.
+- AskSam (×1): **to the Inbox** as AskSam (race): AskSam was a named text-database system for Windows.
+- BRS/Search (×1): **to the Inbox** as BRS/Search (heisenbug): BRS was a named bibliographic retrieval database management system.
+- BigCouch (×1): **to the Inbox** as BigCouch (heisenbug): BigCouch was Cloudant's clustered distributed fork of CouchDB.
+- Brix (×1): **to the Inbox** (judge unsure) as Brix (heisenbug): I do not recognise this as a database system.
+- CAMPUS (×1): **to the Inbox** (judge unsure) as CAMPUS (heisenbug): I do not recognise this as a database system.
+- CDS ISIS (×1): **to the Inbox** as CDS/ISIS (race): CDS/ISIS is UNESCO's named bibliographic database management system.
+- Common Source Data Base (×1): **to the Inbox** (judge unsure) as Common Source Data Base (heisenbug): I do not recognise this as a named database system.
+- Cornerstone (×1): **to the Inbox** (judge unsure) as Cornerstone (heisenbug): The name is ambiguous and I cannot confirm a database system by it.
+- Couchbase, Inc. (×1): the model's name 'Couchbase Server' is already in the bank: The company's flagship database product is Couchbase Server.
+- DIMA (×1): **to the Inbox** (judge unsure) as DIMA (heisenbug): I do not recognise this as a database system.
+- Datacomputer (×1): **to the Inbox** as Datacomputer (heisenbug): Datacomputer was a named early distributed database system from CCA.
+- DbDOS (×1): **to the Inbox** (judge unsure) as DbDOS (heisenbug): I cannot confirm this as a named database system.
+- Distributional–relational database (×1): not an answer: This describes a type of database model, not a named system.
+- FAME (×1): **to the Inbox** (judge unsure) as FAME (heisenbug): I cannot confirm which named database system this refers to.
+- FileMan (×1): **to the Inbox** as VA FileMan (race): VA FileMan is a named database management system used by the VA.
+- Formatted File System (×1): not an answer: This is a generic file system concept, not a DBMS.
+- GeneDB (×1): not an answer: This is a biological data resource, not a database management system.
+- H2 Database Engine (×1): the model's name 'H2' is already in the bank: H2 is a named embedded Java database engine.
+- HP Neoview (×1): **to the Inbox** as HP Neoview (heisenbug): HP Neoview was a named MPP relational data warehouse DBMS.
+- Heurist (×1): **to the Inbox** as Heurist (heisenbug): Heurist is a named database system for humanities research.
+- Hollywood (×1): not an answer: Hollywood is a multimedia framework, not a database system.
+- Human Protein Reference Database (×1): not an answer: This is a protein data resource, not a database management system.
+- IBM Planning Analytics (×1): **to the Inbox** as IBM Planning Analytics (race): IBM Planning Analytics is a named OLAP database product, formerly TM1.
+- IBM STAIRS (×1): **to the Inbox** as IBM STAIRS (race): IBM's Storage and Information Retrieval System, a named document database product from the 1970s-80s.
+- Islander (×1): **to the Inbox** (judge unsure) as Islander (heisenbug): Cannot confirm whether this is a named database system.
+- KnowledgeMan (×1): **to the Inbox** as KnowledgeMan (race): Named PC database product from Micro Data Base Systems, dBASE-era.
+- Leiden Open Variation Database (×1): **to the Inbox** (judge unsure) as Leiden Open Variation Database (heisenbug): LOVD is a genetic-variant database application built on MySQL, which is borderline against the scope's DBMS-as-a-whole rule.
+- MSDE (×1): **to the Inbox** as MSDE (race): Microsoft Data Engine, the desktop edition of SQL Server.
+- MemcacheDB (×1): **to the Inbox** as MemcacheDB (race): Named distributed key-value store built on Berkeley DB with the memcached protocol.
+- Metakit (×1): **to the Inbox** as Metakit (race): Named embedded database library by Jean-Claude Wippler.
+- Microsoft Analysis Services (×1): **to the Inbox** as Microsoft Analysis Services (leak): Named Microsoft OLAP and analytical data engine that stores and queries cubes.
+- Microsoft Azure SQL Database (×1): the model's name 'Azure SQL Database' is already in the bank: Hosted database service sold under its own product name.
+- NOMAD (×1): **to the Inbox** as NOMAD (race): Named 1970s-80s DBMS and fourth-generation database system (NOMAD2 family).
+- Outline of MySQL (×1): not an answer: A Wikipedia outline page title, not a database system.
+- PolyQ (×1): **to the Inbox** (judge unsure) as PolyQ (heisenbug): Cannot identify this as a named database system.
+- Q&A (×1): **to the Inbox** as Q&A (race): Symantec's Q&A, a named PC database and information manager.
+- RETAIN (×1): **to the Inbox** (judge unsure) as RETAIN (heisenbug): Cannot tell whether this is a named database system or an unrelated tool.
+- Recode (×1): not an answer: A character-set conversion tool, not a database system.
+- Recutils (×1): **to the Inbox** as GNU recutils (heisenbug): GNU text-based record database library and tools that store and query rec files.
+- SPIKE (×1): **to the Inbox** (judge unsure) as SPIKE (heisenbug): Cannot confirm a named database system by this name.
+- SQL Server Express (×1): **to the Inbox** as SQL Server Express (npe): Free edition of Microsoft SQL Server, a named DBMS product.
+- Simple Sloppy Semantic Database (×1): **to the Inbox** as Simple Sloppy Semantic Database (heisenbug): Named RDF triple-store library (SSSD) by Steve Harris.
+- Snowflake Inc. (×1): the model's name 'Snowflake' is already in the bank: Snowflake is a hosted cloud data platform sold under its own product name; the guess names the company.
+- Stanford Physics Information Retrieval System (×1): **to the Inbox** as SPIRES (heisenbug): Named database system for high-energy physics literature, developed at Stanford and SLAC.
+- TAO (×1): **to the Inbox** as TAO (race): Facebook's distributed graph store, a named system described in a published paper.
+- Tables (×1): not an answer: A generic word for data structures, not a named database system.
+- TinySPARQL (×1): **to the Inbox** as TinySPARQL (heisenbug): Named embedded RDF database engine from the Tracker project, formerly libtracker-sparql.
+- TreapDB (×1): **to the Inbox** (judge unsure) as TreapDB (heisenbug): Cannot identify this as a named database system.
+- U1DB (×1): **to the Inbox** as U1DB (race): U1DB was Ubuntu One's embedded, syncable document database library.
+- Unisys DMSII (×1): the model's name 'DMSII' is already in the bank: DMSII (Data Management System II) is Unisys's network DBMS for its MCP mainframes.
+- VMDS (×1): **to the Inbox** (judge unsure) as VMDS (heisenbug): I cannot identify VMDS as a named database system, so a reviewer should check.
+- Virtuoso Universal Server (×1): the model's name 'OpenLink Virtuoso' is already in the bank: OpenLink Virtuoso is a hybrid RDBMS, RDF, and document server sold under this name.
+- XDB Enterprise Server (×1): **to the Inbox** (judge unsure) as XDB Enterprise Server (heisenbug): I am not certain this is a named database product, so a reviewer should check.
+- Zoomracks (×1): **to the Inbox** (judge unsure) as Zoomracks (heisenbug): I cannot identify Zoomracks as a named database system, and it may be a joke or unrelated term.

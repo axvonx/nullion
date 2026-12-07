@@ -69,6 +69,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AudioLock": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AudioLock",
+   "text": "AudioLock",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "B-CAS": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_rights_management",
@@ -213,6 +221,30 @@
    "when": "2026-12-06"
   }
  ],
+ "EA Online Pass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Online_pass",
+   "text": "Digital rights management system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FinalCode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FinalCode",
+   "text": "FinalCode",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FlashCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FlashCP",
+   "text": "Copyright enforcement technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Google Play Integrity": [
   {
    "source": "https://en.wikipedia.org/wiki/Digital_rights_management",
@@ -226,6 +258,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ISMACryp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISMACryp",
+   "text": "ISMACryp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Information Rights Management": [
@@ -319,6 +359,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pirate Pay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pirate_Pay",
+   "text": "Anti-piracy software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PlayStation wobble groove": [
   {
    "source": "model memory",
@@ -340,6 +388,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Protected Streaming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Protected_Streaming",
+   "text": "Protected Streaming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Regional Playback Control": [
@@ -426,6 +482,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Semantic Copyright": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Semantic_Copyright",
+   "text": "Digital Rights Management tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sentinel HASP": [
   {
    "source": "model memory",
@@ -471,11 +535,27 @@
    "when": "2026-12-06"
   }
  ],
+ "System Locked Preinstallation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/System_Locked_Pre-installation",
+   "text": "Product activation mechanism for Microsoft Windows",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TraceMark": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Trident Media Guard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trident_Media_Guard",
+   "text": "Trident Media Guard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Trymedia": [

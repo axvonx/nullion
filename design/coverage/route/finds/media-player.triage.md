@@ -1,0 +1,39 @@
+# Universe routing finds: media-player
+
+- ActiveMovie (×1): not an answer: A Microsoft multimedia framework (DirectShow's predecessor), not a player application.
+- Amkette EvoTV (×1): not an answer: A hardware media streamer/set-top device, which is out of scope.
+- AntennaPod (×1): **to the Inbox** as AntennaPod (race): An open-source Android podcast app that plays audio streams and files.
+- Aplay (×1): **to the Inbox** as aplay (heisenbug): The ALSA command-line utility that plays audio files.
+- Apple TV app (×1): not an answer: Primarily Apple's streaming service front-end, which is out of scope.
+- BubbleUPnP (×1): not an answer: A UPnP/DLNA control point and client for streaming to renderers, not a standalone player.
+- CD Player (×1): not an answer: A generic term for hardware or a category, not a named instance.
+- CinePlayer (×1): **to the Inbox** (judge unsure) as CinePlayer (heisenbug): I do not recognise this as a named player, so it goes to review.
+- Cortado (×1): **to the Inbox** as Cortado (heisenbug): Fluendo's Java applet media player for Ogg Theora and Vorbis streams.
+- Digital media player (×1): not an answer: A generic category term for hardware devices, not a named instance.
+- Electric Jukebox (×1): **to the Inbox** (judge unsure) as Electric Jukebox (heisenbug): I do not recognise this name, so it goes to review.
+- Empeg Car (×1): not an answer: An in-car hardware jukebox, which is out of scope.
+- Freemake Music Box (×1): **to the Inbox** (judge unsure) as Freemake Music Box (heisenbug): I am not certain whether this is a player or a downloader, so it goes to review.
+- Gnash (×1): **to the Inbox** as Gnash (heisenbug): The GNU Flash player that plays SWF movies, including their video and audio.
+- Helix (×1): the model's name 'Helix Player' is already in the bank: RealNetworks' open-source Helix DNA media player project.
+- I-Doser (×1): not an answer: A binaural-beat audio program, not a media player.
+- MSN Video Player (×1): not an answer: A Microsoft web video streaming player, which is out of scope.
+- MX Player (×1): **to the Inbox** as MX Player (npe): A well-known Android video player app.
+- Madplayer (×1): the model's name 'madplay' is already in the bank: A command-line MP3 player built on libmad.
+- ModPlug (×1): **to the Inbox** as ModPlug Player (heisenbug): The Windows module-tracker music player, later developed as OpenMPT.
+- ModPlug Player (×1): already added to the Inbox earlier in this run: The Windows module-tracker music player, later developed as OpenMPT.
+- Music (×1): **to the Inbox** as Music (leak): The macOS Music app, the successor to iTunes, is named in scope.
+- Music MiniPlayer (×1): **to the Inbox** (judge unsure) as Music MiniPlayer (heisenbug): I do not recognise this as a separate player, so it goes to review.
+- Music Player Daemon (×1): not an answer: A playback server (MPD), which is out of scope.
+- OverDrive Media Console (×1): **to the Inbox** as OverDrive Media Console (heisenbug): A library app that plays audiobook files.
+- Popcorn Time (×1): not an answer: A BitTorrent streaming app closer to a streaming service than a media player, so out of scope.
+- ProgDVB (×1): **to the Inbox** as ProgDVB (race): A Windows DVB digital TV player and recorder application.
+- QLab (×1): **to the Inbox** as QLab (heisenbug): A macOS show-control app that plays audio and video cues from media files.
+- QuickTime Alternative (×1): **to the Inbox** (judge unsure) as QuickTime Alternative (race): Possibly a Windows QuickTime codec pack or player, but I cannot confirm it is a named player application.
+- SageTV (×1): **to the Inbox** as SageTV (race): A media-center suite with DVR and playback, in the same category as Kodi and XBMC.
+- SonicStage (×1): **to the Inbox** as SonicStage (race): Sony's jukebox application for playing and managing music, with ATRAC device transfer.
+- Sony Connect (×1): **to the Inbox** as Sony Connect Player (heisenbug): Sony's Windows audio player software for its Walkman devices.
+- Squeezelite (×1): **to the Inbox** as Squeezelite (heisenbug): A terminal-based software player that plays audio streams from a Logitech Media Server.
+- Style Jukebox (×1): **to the Inbox** (judge unsure) as Style Jukebox (heisenbug): I do not recognise this as a named audio or video player application.
+- Video Disk Recorder (×1): **to the Inbox** as Video Disk Recorder (race): VDR is a Linux DVB recording and playback application for video.
+- Xawtv (×1): **to the Inbox** as Xawtv (heisenbug): An X11 TV viewer application for playing television video on Unix-like systems.
+- Xwax (×1): **to the Inbox** as xwax (heisenbug): A Linux DJ application that plays audio files and vinyl-controlled playback.

@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "AN/FSQ-32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AN/FSQ-32",
+   "text": "Command, control, and coordination system in California, United States",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AN/FSQ-7": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -15,12 +23,60 @@
    "when": "2026-12-06"
   }
  ],
+ "ASCI Blue Mountain": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ASCI_Blue_Mountain",
+   "text": "ASCI Blue Mountain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASCI Blue Pacific": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ASCI_Blue_Pacific",
+   "text": "ASCI Blue Pacific",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Atlas": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
    "text": "Atlas",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Blitzen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Blitzen_%28computer%29",
+   "text": "SIMD Computer System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bull Gamma 60": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bull_Gamma_60",
+   "text": "Large multi-threaded computer released in 1960",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CDC 6000 series": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CDC_6000_series",
+   "text": "Family of 1960s mainframe computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CDC Cyber": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CDC_Cyber",
+   "text": "Range of mainframe-class supercomputers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CP-PACS": [
@@ -66,6 +122,14 @@
    "source": "https://top500.org/lists/top500/list/1995/06",
    "text": "CM-5/1056,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cray APP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray_APP",
+   "text": "Parallel computer sold by Cray Research from 1992 onwards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -204,6 +268,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cray XMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray_XMS",
+   "text": "1990 minisupercomputer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cray Y-MP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -244,6 +316,14 @@
    "text": "ERA 1103",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FPS AP-120B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FPS_AP-120B",
+   "text": "Pipeline-oriented array processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Fujitsu VP2600/10": [
@@ -310,6 +390,22 @@
    "when": "2026-12-07"
   }
  ],
+ "GRAPE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GRAPE",
+   "text": "GRAPE",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Galeb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Galeb_%28computer%29",
+   "text": "Galeb (computer)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Hitachi S-3800": [
   {
    "source": "https://top500.org/lists/top500/list/1995/06",
@@ -327,6 +423,30 @@
    "source": "https://top500.org/lists/top500/list/1995/06",
    "text": "S-3800/480,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM 7950 Harvest": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_7950_Harvest",
+   "text": "Cryptanalysis computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM Naval Ordnance Research Calculator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_Naval_Ordnance_Research_Calculator",
+   "text": "1950s computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM RS/6000 SP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_RS/6000_SP",
+   "text": "Series of supercomputers by IBM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -359,6 +479,22 @@
    "source": "https://top500.org/lists/top500/list/1995/06",
    "text": "SP2/55,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM System/360 Model 195": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_System/360_Model_195",
+   "text": "High-end IBM computer model from 1970s",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ILLIAC II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ILLIAC_II",
+   "text": "Supercomputer built by the University of Illinois in 1962",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -456,6 +592,14 @@
    "text": "SGI Origin 2000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "STARAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/STARAN",
+   "text": "STARAN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Supertek S-1": [

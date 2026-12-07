@@ -37,11 +37,43 @@
    "when": "2026-12-07"
   }
  ],
+ "C++ AMP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C%2B%2B_AMP",
+   "text": "C++ AMP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Canvas 2D API": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
    "text": "HTML5 Canvas element",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Close to Metal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Close_to_Metal",
+   "text": "Low level GPGPU programming interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Coin3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Coin3D",
+   "text": "Free and open-source graphics API",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Core Animation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Core_Animation",
+   "text": "Animation graphics compositing framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -53,12 +85,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Core OpenGL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Core_OpenGL",
+   "text": "Low-level graphics API for rendering 2D and 3D.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CyberGraphX": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
    "text": "CyberGraphX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "D3DX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D3DX",
+   "text": "High level API library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Direct Graphics Access": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Direct_Graphics_Access",
+   "text": "Direct Graphics Access",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Direct Rendering Infrastructure": [
@@ -75,6 +131,38 @@
    "text": "DirectFB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DirectX 10": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DX10",
+   "text": "Operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DirectX Video Acceleration": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DirectX_Video_Acceleration",
+   "text": "API for hardware video acceleration",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EGL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EGL_%28API%29",
+   "text": "Application programming interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fahrenheit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fahrenheit_%28graphics_API%29",
+   "text": "Unreleased cross-platform graphics API",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GNMX": [
@@ -109,11 +197,27 @@
    "when": "2026-12-07"
   }
  ],
+ "JOGL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_OpenGL",
+   "text": "Wrapper library providing access to OpenGL from Java",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Java 2D": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
    "text": "Java 2D",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Java 3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_3D",
+   "text": "Java 3D graphics API",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -141,11 +245,43 @@
    "when": "2026-12-07"
   }
  ],
+ "M3G": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_3D_Graphics_API",
+   "text": "Mobile 3D Graphics API",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Magnum": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
    "text": "magnum",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Managed DirectX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Managed_DirectX",
+   "text": "API used with Microsoft's .NET platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Matrox Simple Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrox_Simple_Interface",
+   "text": "Matrox Simple Interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Talisman": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Talisman",
+   "text": "Microsoft Talisman",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -163,6 +299,14 @@
    "text": "MiniGLX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "O3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/O3D",
+   "text": "O3D",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Open Inventor": [
@@ -189,6 +333,14 @@
    "when": "2026-12-07"
   }
  ],
+ "OpenGL++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenGL%2B%2B",
+   "text": "Graphics library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PHIGS": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
@@ -202,6 +354,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
    "text": "PSGL",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Quartz": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quartz_%28graphics_layer%29",
+   "text": "Graphics rendering system used in macOS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -237,11 +397,27 @@
    "when": "2026-12-07"
   }
  ],
+ "ROCm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ROCm",
+   "text": "Parallel computing platform: GPGPU libraries and application programming interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RenderMan": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
    "text": "RenderMan aimed at offline rendering for CG films",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RenderMan Interface Specification": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RenderMan_Interface_Specification",
+   "text": "Open API by Pixar Animation Studios",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -297,12 +473,28 @@
    "when": "2026-12-07"
   }
  ],
+ "SceneKit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SceneKit",
+   "text": "3D graphics API from Apple",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Skia": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
    "text": "Skia",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TIGA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Texas_Instruments_Graphics_Architecture",
+   "text": "Computer graphics card and interface standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Thor Vector Graphics": [
@@ -341,11 +533,27 @@
    "when": "2026-12-07"
   }
  ],
+ "VDPAU": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VDPAU",
+   "text": "Royalty-free application programming interface and free and open-source library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "VTK": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
    "text": "VTK",
    "via": "authority-finds.py (graphics-api.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WGL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WGL_%28API%29",
+   "text": "WGL (API)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

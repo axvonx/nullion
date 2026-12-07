@@ -1,4 +1,12 @@
 {
+ "Archetypal analysis": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Archetypal_analysis",
+   "text": "Archetypal analysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bunch–Kaufman factorization": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
@@ -71,6 +79,14 @@
    "when": "2026-12-06"
   }
  ],
+ "K-SVD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/K-SVD",
+   "text": "Dictionary learning algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LDLᵀ": [
   {
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
@@ -108,6 +124,14 @@
    "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
    "text": "LinearAlgebra.LAPACK.gttrf!",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LU reduction": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LU_reduction",
+   "text": "Matrix reduction algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -229,6 +253,14 @@
    "text": "SmithDecomposition",
    "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tomasi–Kanade factorization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tomasi%E2%80%93Kanade_factorization",
+   "text": "Computer vision concept",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "UL decomposition": [

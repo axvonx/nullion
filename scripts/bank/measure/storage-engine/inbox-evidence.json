@@ -1,4 +1,12 @@
 {
+ "Apache Kudu": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apache_Kudu",
+   "text": "Open-source column-oriented data store",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DBM": [
   {
    "source": "https://en.wikipedia.org/wiki/Key%E2%80%93value_database",
@@ -48,12 +56,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Hekaton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hekaton_%28database%29",
+   "text": "Hekaton (database)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ISAM": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "InfinityDB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/InfinityDB",
+   "text": "InfinityDB",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MERGE": [
@@ -86,6 +110,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Perst": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Perst",
+   "text": "Perst",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SEQUENCE": [
   {
    "source": "https://mariadb.com/kb/en/storage-engines/",
@@ -97,6 +129,14 @@
    "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
    "text": "SEQUENCE Storage Engine",
    "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple Sloppy Semantic Database": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Sloppy_Semantic_Database",
+   "text": "Simple Sloppy Semantic Database",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -164,6 +204,22 @@
    "text": "Xodus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "cdb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cdb_%28software%29",
+   "text": "Library for creating and reading constant databases",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "solidDB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SolidDB",
+   "text": "Database management system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "whippet-db": [

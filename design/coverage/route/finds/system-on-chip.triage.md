@@ -1,0 +1,39 @@
+# Universe routing finds: system-on-chip
+
+- AT91CAP (×1): **to the Inbox** as AT91CAP (race): Atmel's customizable ARM7-based microcontroller family combines a CPU with on-chip memory, peripherals and programmable logic.
+- Alpha 21364 (×1): **to the Inbox** (judge unsure) as Alpha 21364 (heisenbug): The EV7 integrates memory controllers and a router with the CPU, but its I/O sits on a separate chip, so membership is unclear.
+- Apple M6 (×1): **to the Inbox** (judge unsure) as Apple M6 (npe): I cannot confirm an Apple M6 has been publicly documented, so membership is uncertain.
+- Atom (×1): **to the Inbox** as Intel Atom (off-by-one): The Intel Atom family includes system-on-chip products such as Bay Trail and Apollo Lake.
+- Azure Sphere (×1): **to the Inbox** (judge unsure) as Azure Sphere (race): Azure Sphere is mainly a secure software platform built around the MediaTek MT3620 chip, so membership is unclear.
+- Baikal CPU (×1): **to the Inbox** as Baikal-T1 (race): The Baikal-T1 from Baikal Electronics is a MIPS-based SoC with DDR controllers and PCIe.
+- DIGIC (×1): **to the Inbox** as DIGIC (leak): Canon's DIGIC image processors are SoCs that combine CPU cores with image-processing and memory subsystems.
+- DS80C390 (×1): **to the Inbox** as DS80C390 (heisenbug): The Dallas/Maxim DS80C390 is an 8051-compatible microcontroller with on-chip memory and peripherals, making it a whole computer on one chip.
+- ELVEES Multicore (×1): **to the Inbox** as ELVEES Multicore (heisenbug): ELVEES Multicore is a Russian family of multicore processor SoCs.
+- Early iPhone systems-on-chip (×1): not an answer: This is a descriptive category phrase, not a named chip or family.
+- Emotion Engine (×1): **to the Inbox** as Emotion Engine (leak): The PlayStation 2's Emotion Engine integrates a CPU with FPU, vector units, DMA and memory interface on one chip.
+- IXP1200 (×1): **to the Inbox** as IXP1200 (race): Intel's IXP1200 network processor integrates a StrongARM core, microengines, memory controllers and PCI on one die.
+- Intel Timna (×1): **to the Inbox** as Intel Timna (heisenbug): Intel's Timna was a documented low-cost SoC design integrating a CPU, memory controller and graphics, though cancelled before release.
+- List of Qualcomm Snapdragon systems on chips (×1): not an answer: This is a Wikipedia list title, not a chip name.
+- MCST-R500S (×1): **to the Inbox** as MCST-R500S (heisenbug): The MCST-R500S is a Russian MCST system-on-chip for embedded use.
+- MSX-Engine (×1): **to the Inbox** as MSX-Engine (heisenbug): ASCII's MSX-Engine chip integrates a Z80-compatible core, video and sound functions on one die.
+- MT6235 (×1): **to the Inbox** as MT6235 (race): MediaTek's MT6235 is a feature-phone SoC combining an ARM core, DSP and baseband functions.
+- MediaGX (×1): **to the Inbox** as MediaGX (race): The 1997 Cyrix/National Semiconductor MediaGX integrated CPU, memory controller and graphics on one chip.
+- Milbeaut (×1): **to the Inbox** as Milbeaut (heisenbug): Socionext's Milbeaut is an image-processing SoC family used in cameras.
+- Milkymist SoC (×1): **to the Inbox** as Milkymist SoC (heisenbug): The open-source Milkymist SoC is a soft-core design built around the LM32 processor for video.
+- Nexperia (×1): not an answer: Nexperia is a semiconductor company brand that mainly makes discrete components, not a named SoC.
+- Nvidia BlueField (×1): **to the Inbox** as NVIDIA BlueField (race): NVIDIA's BlueField is a DPU family that integrates Arm cores with networking and I/O on one chip.
+- Nvidia RTX Spark (×1): **to the Inbox** (judge unsure) as NVIDIA RTX Spark (heisenbug): I cannot confirm a publicly documented chip by this name, so membership is uncertain.
+- PowerQUICC (×1): **to the Inbox** as PowerQUICC (race): Freescale's PowerQUICC family integrates a PowerPC core with communications peripherals and memory interfaces on one chip.
+- QUICC (×1): **to the Inbox** as QUICC (race): Motorola's QUICC (MC68360) integrates a 68000-family CPU with communications processing and peripherals on one chip.
+- Rabbit 2000 (×1): **to the Inbox** as Rabbit 2000 (heisenbug): Rabbit Semiconductor's microprocessor integrates memory control, serial, timer and I/O peripherals on one chip, documented as a microcontroller-class SoC.
+- SiRFstarIII (×1): **to the Inbox** as SiRFstarIII (heisenbug): SiRF's GPS SoC combining an ARM core, correlators, RF and baseband on one die.
+- Single-chip Cloud Computer (×1): **to the Inbox** as Single-chip Cloud Computer (race): Intel's 48-core research SCC chip integrates cores, mesh, memory controllers and I/O on one die.
+- System on a chip (×1): not an answer: This is the generic term itself, not a named chip or family.
+- TILE-Gx (×1): **to the Inbox** as TILE-Gx (race): Tilera's TILE-Gx many-core processor family integrates cores, memory controllers and I/O on one chip.
+- TILE64 (×1): **to the Inbox** as TILE64 (race): Tilera's 64-core TILE64 integrates mesh, memory controllers and I/O on one die.
+- TILEPro64 (×1): **to the Inbox** as TILEPro64 (race): Tilera's 64-core TILEPro64 integrates mesh, memory controllers and I/O on one die.
+- Texas Instruments AR7 (×1): **to the Inbox** as Texas Instruments AR7 (heisenbug): TI's AR7 (Titan) DSL chips integrate a MIPS core with DSL, Ethernet and other subsystems on one chip.
+- Texas Instruments DaVinci (×1): **to the Inbox** as Texas Instruments DaVinci (race): TI's DaVinci family is a line of video SoCs integrating an ARM core, DSP and peripherals.
+- Tolapai (×1): **to the Inbox** as Tolapai (heisenbug): Intel's Tolapai is an SoC for network appliances integrating an Intel core, memory controller and I/O.
+- Vybrid Series (×1): **to the Inbox** as Vybrid (race): NXP's Vybrid is a family of automotive SoCs pairing Cortex-A5 and Cortex-M4 cores with peripherals.
+- Xilleon (×1): **to the Inbox** as Xilleon (heisenbug): AMD's Xilleon is a family of digital TV system-on-chip processors.

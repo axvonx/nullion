@@ -290,3 +290,4 @@ id: code-formatter · domain: languages-tools · status: approved
 - kwonly-transformer (suggested: heisenbug)
 - format-all-the-code | lassik / emacs-format-all-the-code (suggested: leak)
 - nbQA (suggested: race)
+- Pretty Diff (suggested: race)

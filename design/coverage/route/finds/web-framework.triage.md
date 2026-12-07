@@ -1,0 +1,68 @@
+# Universe routing finds: web-framework
+
+- A-Frame (×1): **to the Inbox** as A-Frame (leak): A-Frame is a documented HTML-based framework for building VR and 3D web experiences.
+- ASP.NET AJAX (×1): **to the Inbox** as ASP.NET AJAX (leak): Microsoft's documented AJAX framework for building web applications on ASP.NET.
+- ASP.NET MVC (×1): **to the Inbox** as ASP.NET MVC (npe): Microsoft's documented model-view-controller web framework on ASP.NET.
+- ASP.NET Web Forms (×1): **to the Inbox** as ASP.NET Web Forms (leak): Microsoft's documented event-driven web application framework within ASP.NET.
+- ATL Server (×1): **to the Inbox** as ATL Server (heisenbug): Microsoft's documented C++ library for building web services and HTTP applications.
+- Adobe ColdFusion (×1): **to the Inbox** as Adobe ColdFusion (leak): Adobe's documented CFML application platform for building web applications.
+- Ajax4jsf (×1): **to the Inbox** as Ajax4JSF (heisenbug): A documented JavaServer Faces extension library adding AJAX support to web applications.
+- Apache Axis (×1): **to the Inbox** as Apache Axis (race): Apache's documented Java framework for building SOAP web services.
+- Apache Axis2 (×1): **to the Inbox** as Apache Axis2 (race): Apache's documented Java web services framework, successor to Axis.
+- Apache Beehive (×1): **to the Inbox** as Apache Beehive (heisenbug): An Apache Java web application framework built on Struts and related technologies.
+- Apache CXF (×1): **to the Inbox** as Apache CXF (race): Apache's documented framework for building web services and HTTP services in Java.
+- Apache Cocoon (×1): **to the Inbox** as Apache Cocoon (heisenbug): Apache's documented XML-based framework for building web applications.
+- Apache Flex (×1): **to the Inbox** as Apache Flex (race): Apache's documented framework for building rich web applications on Flash Player.
+- Apache MyFaces (×1): **to the Inbox** as Apache MyFaces (leak): Apache's documented implementation of JavaServer Faces for building web applications.
+- Apache Struts 1 (×1): **to the Inbox** as Apache Struts 1 (leak): The first major version of Apache's documented Java MVC web application framework.
+- ArsDigita Community System (×1): **to the Inbox** as ArsDigita Community System (heisenbug): A documented open-source Tcl-based toolkit and framework for building web applications.
+- Barracuda (×1): **to the Inbox** (judge unsure) as Barracuda (race): Several products share this name and I cannot tell which web framework, if any, is meant.
+- Bistro Framework (×1): **to the Inbox** (judge unsure) as Bistro Framework (race): I do not recognise this as a documented web framework.
+- Blazor (×1): **to the Inbox** as Blazor (leak): Microsoft's documented .NET framework for building interactive web UIs.
+- CGI.pm (×1): **to the Inbox** as CGI.pm (heisenbug): A documented Perl module and framework for building CGI web applications.
+- Canigó (×1): **to the Inbox** as Canigó (heisenbug): A documented Java framework for building web applications, developed in Catalonia.
+- Crypton (×1): **to the Inbox** (judge unsure) as Crypton (race): I am not certain whether this is a documented web framework or another kind of project.
+- Direct Web Remoting (×1): **to the Inbox** as Direct Web Remoting (heisenbug): A documented Java library for AJAX-style remote calls from browser to server.
+- Falcon Framework (×1): the model's name 'Falcon' is already in the bank: A documented Python WSGI/ASGI framework for building HTTP APIs.
+- Fuse Services Framework (×1): **to the Inbox** as Fuse Services Framework (heisenbug): A documented services framework for building web services, based on Apache CXF.
+- Gyroscope (×1): **to the Inbox** (judge unsure) as Gyroscope (race): I do not recognise this as a named web framework, so it needs reviewer checking.
+- Hono.js (×1): **to the Inbox** as Hono (leak): Hono is a small JavaScript web framework for edge runtimes and Node.js.
+- Hoodie (×1): **to the Inbox** as Hoodie (race): Hoodie was an offline-first JavaScript framework for building web apps.
+- Horde (×1): **to the Inbox** as Horde (race): Horde is a PHP application framework used for building web applications such as its groupware suite.
+- ICEfaces (×1): **to the Inbox** as ICEfaces (race): ICEfaces is a Java web framework extending JavaServer Faces with Ajax.
+- IUI (×1): **to the Inbox** as iUI (heisenbug): iUI is a JavaScript framework for building iPhone-style web applications.
+- JHipster (×1): **to the Inbox** as JHipster (leak): JHipster is a generator and framework for full-stack web applications on Spring Boot and Angular or React.
+- Jakarta Faces (×1): **to the Inbox** as Jakarta Faces (leak): Jakarta Faces, formerly JavaServer Faces, is a Java framework for building web user interfaces.
+- Joget Workflow (×1): **to the Inbox** (judge unsure) as Joget Workflow (race): Joget describes itself as a low-code application platform, so whether it counts as a web framework is a judgement call for the reviewer.
+- Kitura (×1): **to the Inbox** as Kitura (race): Kitura is IBM's Swift framework for building web and HTTP server applications.
+- MODX (×1): **to the Inbox** (judge unsure) as MODX (race): MODX is mainly a PHP content management system, so whether it counts as a web framework is a judgement call for the reviewer.
+- Maverick Framework (×1): **to the Inbox** (judge unsure) as Maverick Framework (race): I cannot identify a specific web framework by this name, so it needs reviewer checking.
+- Merb (×1): **to the Inbox** as Merb (heisenbug): Merb was a Ruby web framework that was merged into Rails 3.
+- Microsoft Silverlight (×1): **to the Inbox** (judge unsure) as Microsoft Silverlight (race): Silverlight was a browser plugin runtime for rich internet applications, so whether it counts as a web framework is a judgement call for the reviewer.
+- Mojito (×1): **to the Inbox** as Mojito (heisenbug): Mojito is Yahoo's JavaScript MVC framework for building Node.js and browser web applications.
+- Neos Flow (×1): **to the Inbox** as Neos Flow (heisenbug): Neos Flow is a PHP framework for building web applications.
+- Nodal (×1): **to the Inbox** as Nodal (heisenbug): Nodal is a Node.js MVC web framework.
+- OpenSilver (×1): **to the Inbox** as OpenSilver (heisenbug): OpenSilver is an open-source reimplementation of Silverlight for building web applications with XAML in WebAssembly.
+- OpenUI5 (×1): **to the Inbox** as OpenUI5 (race): OpenUI5 is SAP's open-source JavaScript framework for building enterprise web applications.
+- Oracle Application Development Framework (×1): **to the Inbox** as Oracle Application Development Framework (race): Oracle ADF is a Java EE framework for building web applications.
+- Oracle Application Express (×1): **to the Inbox** as Oracle Application Express (race): Oracle APEX is a framework for building web applications that run on the Oracle Database.
+- Ozone Widget Framework (×1): **to the Inbox** as Ozone Widget Framework (heisenbug): The Ozone Widget Framework is a JavaScript framework for building web application widget dashboards.
+- Perfect (×1): **to the Inbox** as Perfect (heisenbug): Perfect is a Swift framework for server-side web applications.
+- Plack (×1): **to the Inbox** as Plack (heisenbug): Plack is a Perl web application interface and middleware toolkit for building web frameworks and apps.
+- Qcodo (×1): **to the Inbox** as Qcodo (heisenbug): Qcodo is a PHP framework for building web applications.
+- Qooxdoo (×1): **to the Inbox** as qooxdoo (race): JavaScript framework for building rich web applications, documented and published.
+- Quasar Framework (×1): **to the Inbox** as Quasar (leak): Vue-based framework for building responsive web apps and sites.
+- RESTHeart (×1): **to the Inbox** as RESTHeart (race): Java-based REST API server and framework for MongoDB, documented and published.
+- Remote Application Platform (×1): the model's name 'Eclipse RAP' is already in the bank: Eclipse RAP is the Remote Application Platform, an Eclipse framework for building web applications.
+- Seasar (×1): **to the Inbox** as Seasar (heisenbug): Japanese Java framework (Seasar2) for building web applications, documented and published.
+- Servant (×1): **to the Inbox** as Servant (race): Haskell library and framework for defining and serving type-safe web APIs.
+- Spring Web Flow (×1): **to the Inbox** as Spring Web Flow (leak): Spring framework extension for building web application page flows, documented and published.
+- Vapor (×1): **to the Inbox** as Vapor (race): Swift server-side web framework, documented and published.
+- WCF Data Services (×1): **to the Inbox** as WCF Data Services (heisenbug): Microsoft .NET framework for building OData data services over HTTP.
+- WebApp.Net (×1): **to the Inbox** (judge unsure) as WebApp.Net (heisenbug): Name not recognised, so it cannot be confirmed as a real web framework.
+- WebSharper (×1): **to the Inbox** as WebSharper (heisenbug): F# full-stack web framework, documented and published.
+- WebSphere sMash (×1): **to the Inbox** as WebSphere sMash (heisenbug): IBM web application framework, documented and published.
+- Web Dynpro (×1): **to the Inbox** as Web Dynpro (heisenbug): SAP framework for building web application user interfaces, documented and published.
+- Windows Communication Foundation (×1): **to the Inbox** as Windows Communication Foundation (leak): Microsoft .NET framework for building HTTP and service-oriented applications.
+- Wink toolkit (×1): **to the Inbox** as Apache Wink (heisenbug): Apache Wink is a Java toolkit for building REST web services.
+- XML Interface for Network Services (×1): **to the Inbox** as XINS (heisenbug): Apache XINS is a framework for building XML-over-HTTP web services.

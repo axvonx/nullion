@@ -1,0 +1,101 @@
+# Universe routing finds: music-software
+
+- AIVA (×1): **to the Inbox** as AIVA (leak): AI composition software from AIVA Technologies that writes and exports editable scores.
+- Akai MPC (×1): not an answer: Names the MPC hardware sampler and sequencer line, which is hardware.
+- Aoki Lapis (×1): **to the Inbox** (judge unsure) as Aoki Lapis (heisenbug): Not recognised as a music-making program.
+- AutoTune (×1): not an answer: Pitch correction effect plugin, which is out of scope.
+- Auxy: Beat Studio (×1): **to the Inbox** as Auxy Beat Studio (race): Mobile music-making app from Auxy.
+- BandLab Technologies (×1): not an answer: Company name, not a program; its product BandLab is a music app.
+- BeaTunes (×1): not an answer: Music library tagging and organising tool, which does not make music.
+- Big Al (×1): not an answer: Not a named music program.
+- Bloom (×1): **to the Inbox** as Bloom (race): Generative ambient music app by Brian Eno and Peter Chilvers.
+- CLAM (×1): **to the Inbox** (judge unsure) as CLAM (heisenbug): Possibly an audio framework; not confidently a music program.
+- CLever Audio Plug-in (×1): not an answer: Plugin API standard, not a program.
+- Calf Studio Gear (×1): **to the Inbox** (judge unsure) as Calf Studio Gear (race): Linux plugin suite, mostly effects with some instruments; scope unclear.
+- Cheetah Sound Sampler (×1): **to the Inbox** (judge unsure) as Cheetah Sound Sampler (heisenbug): Possibly an early sampler; not confidently identified.
+- Chika (×1): **to the Inbox** (judge unsure) as Chika (heisenbug): Not recognised as a named music program.
+- Cross-platform Audio Creation Tool (×1): **to the Inbox** (judge unsure) as Cross-platform Audio Creation Tool (race): Likely the CAT sound creation tool; not confidently music-making.
+- Cross/CrossDJ (×1): **to the Inbox** as Cross DJ (npe): Mixvibes DJ software for live mixing and performance.
+- DIVA software (×1): **to the Inbox** as Diva (leak): u-he analogue-modelling software synthesizer.
+- DarwinTunes (×1): **to the Inbox** (judge unsure) as DarwinTunes (heisenbug): Evolutionary music generation system; borderline as a music-making program.
+- Delay Lama (×1): not an answer: Not a named music program; appears to be a joke.
+- Digital audio workstation (×1): not an answer: Generic category, not a named program.
+- E-mu Emulator X (×1): **to the Inbox** as E-mu Emulator X (race): E-mu's software sampler and instrument product.
+- Early notation typesetter (×1): **to the Inbox** (judge unsure) as Early notation typesetter (heisenbug): Generic description; may refer to an early typesetter but not identified.
+- Endel (×1): **to the Inbox** (judge unsure) as Endel (race): Adaptive generative sound app; borderline since users do not compose.
+- EyeHarp (×1): **to the Inbox** as EyeHarp (heisenbug): Eye-tracking software musical instrument.
+- FarPlay (×1): **to the Inbox** (judge unsure) as FarPlay (heisenbug): Not recognised as a music program.
+- Final Scratch (×1): **to the Inbox** as Final Scratch (race): Native Instruments' vinyl-control performance software for live DJing and scratching digital audio.
+- Fluxus (×1): not an answer: Fluxus is a graphics-focused creative coding environment and an art movement, not a music-making program.
+- Fronimo (×1): **to the Inbox** as Fronimo (leak): A tablature and notation editor for guitar and lute.
+- Gachapoid (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Gackpoid (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Gig Performer (×1): **to the Inbox** as Gig Performer (race): A live-performance host application for musicians that runs plugins and instruments on stage.
+- Hatsune Miku (×1): not an answer: A VOCALOID voicebank character; the voicebank is voice data used by the Vocaloid program, not the program itself.
+- Hiyama Kiyoteru (×1): **to the Inbox** (judge unsure) as Hiyama Kiyoteru (race): Not recognised as a music program; possibly a voicebank name.
+- IA (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Incredibox (×1): **to the Inbox** as Incredibox (npe): A browser-based music creation app where players layer and sequence beats and loops.
+- JamKazam (×1): **to the Inbox** as JamKazam (leak): Real-time networked audio software for musicians to play and perform together.
+- Kaai Yuki (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Kaito (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Kokone (×1): **to the Inbox** (judge unsure) as Kokone (race): Not confidently identified; possibly a voicebank rather than a program.
+- LANDR (×1): not an answer: Primarily an online mastering and distribution service, not a music-making program.
+- Lily (×1): not an answer: Not a program name; it is a shorthand or voicebank name rather than a distinct music program.
+- LoLa (×1): **to the Inbox** (judge unsure) as LoLa (race): Not confidently identified; may be a low-latency streaming system rather than a music-making program.
+- MUCOM88 (×1): **to the Inbox** as MUCOM88 (heisenbug): A music compiler and sequencing language for the NEC PC-8801 FM sound system.
+- MainStage (×1): **to the Inbox** as MainStage (leak): Apple's live-performance application for musicians, hosting instruments and effects on stage.
+- Megpoid (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Megurine Luka (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Melomics (×1): **to the Inbox** as Melomics (heisenbug): An algorithmic music composition system that generates music by software.
+- Melomics109 (×1): **to the Inbox** as Melomics109 (heisenbug): The composition engine from the Melomics project that generates music by software.
+- Merli (×1): **to the Inbox** (judge unsure) as Merli (race): Not confidently identified; possibly a voicebank rather than a program.
+- Mew (×1): not an answer: A VOCALOID voicebank, which is voice data rather than a program.
+- Microsoft Musical Instruments (×1): **to the Inbox** as Microsoft Musical Instruments (race): A 1990s Windows consumer music composition and playback program from Microsoft.
+- Mixed In Key (×1): not an answer: Mainly a key-detection and tagging tool for DJ libraries, which is library management rather than music-making.
+- ModPlug (×1): the model's name 'ModPlug Tracker' is already in the bank: A well-known music tracker by Olivier Lapicque, later developed into OpenMPT.
+- Music Center for PC (×1): **to the Inbox** (judge unsure) as Music Center for PC (heisenbug): I cannot identify this product with confidence.
+- Music Kit (×1): **to the Inbox** as MusicKit (race): NeXT's MusicKit is a documented music synthesis and sequencing framework.
+- Music sequencer (×1): not an answer: A generic category, not a named program.
+- NSynth (×1): **to the Inbox** as NSynth (race): Google Magenta's neural synthesizer, documented in a paper and released as a music-making tool.
+- Open Music System (×1): not an answer: OMS is a MIDI driver and system layer, which is infrastructure rather than a music program.
+- Patatap (×1): **to the Inbox** as Patatap (race): A browser-based keyboard sound and music toy that produces sounds and music.
+- PetSynth (×1): **to the Inbox** (judge unsure) as PetSynth (heisenbug): I cannot confirm this program exists.
+- Professional Music Driver (×1): **to the Inbox** (judge unsure) as Professional Music Driver (heisenbug): PMD is a PC-98 music driver with composition tools, so it sits on the driver/music-tool boundary.
+- PxTone (×1): **to the Inbox** as PxTone (race): A free Japanese music creation program by Pixel.
+- Rapid Evolution (×1): not an answer: A DJ library and key-management tool, which is library management rather than music-making.
+- RipX (×1): **to the Inbox** as RipX DAW (race): A DAW for stem separation and audio editing by Hit'n'Mix.
+- Roland Cloud (×1): **to the Inbox** (judge unsure) as Roland Cloud (npe): A subscription platform and manager for Roland software instruments, so it is unclear whether it counts as a single program.
+- SF-A2 Miki (×1): **to the Inbox** (judge unsure) as SF-A2 Miki (heisenbug): I cannot identify this name.
+- Sachiko (×1): **to the Inbox** (judge unsure) as Sachiko (heisenbug): I cannot identify this name as a music program.
+- Scala (×1): **to the Inbox** (judge unsure) as Scala (heisenbug): Scala is a microtonal tuning and scale editor, which is borderline between theory tooling and music-making.
+- Scorewriter (×1): **to the Inbox** (judge unsure) as Scorewriter (heisenbug): I cannot confirm a specific notation program by this name.
+- Scratch Live (×1): **to the Inbox** as Serato Scratch Live (leak): A DJ performance program for live scratching and mixing, which counts as live performance.
+- SeeU (×1): not an answer: A Vocaloid voicebank, which is a voice library rather than a program.
+- SimTunes (×1): **to the Inbox** (judge unsure) as SimTunes (heisenbug): I believe this is a Maxis music toy, but I cannot confirm its nature.
+- SoX (×1): not an answer: Sound eXchange is a command-line audio converter and effects tool with no music-making purpose.
+- Sound Recorder (×1): not an answer: A generic Windows audio recorder with no musical purpose.
+- Soundbeam (×1): not an answer: An ultrasonic hardware instrument, which is out of scope.
+- Source-Connect (×1): not an answer: It is a low-latency audio transport for remote sessions, not software for making music.
+- Splice (×1): not an answer: It is mainly a sample and preset marketplace, and samples and packs are out of scope.
+- Suno (×1): **to the Inbox** (judge unsure) as Suno (npe): AI song generator; the scope leaves Suno out pending the owner's ruling.
+- Symphonic Choirs (×1): not an answer: It is a sample library, and libraries are content rather than programs.
+- Synthesia (×1): not an answer: It is a piano-learning app that teaches and does not produce music.
+- TC Works Spark (×1): not an answer: It is an effects plugin, and effect-only plugins are out of scope.
+- The Orchestra (×1): **to the Inbox** (judge unsure) as The Orchestra (leak): The name is too generic to identify a specific music program with confidence.
+- Tone Rion (×1): **to the Inbox** (judge unsure) as Tone Rion (heisenbug): I do not recognise this as a named music program.
+- Total Recorder (×1): not an answer: It captures system audio playback and is not a music-making tool.
+- U-MYX (×1): **to the Inbox** (judge unsure) as U-MYX (heisenbug): I do not recognise this as a named music program.
+- Udio (×1): **to the Inbox** (judge unsure) as Udio (npe): AI song generator; the scope leaves Udio out pending the owner's ruling.
+- Vienna Symphonic Library (×1): not an answer: It is a sample library company, and its sample libraries are content rather than programs.
+- Virtual piano (×1): **to the Inbox** as Virtual Piano (npe): It is a browser-playable software instrument that lets players perform and record music.
+- Vocaloid 2 (×1): **to the Inbox** as Vocaloid 2 (leak): It is Yamaha's singing voice synthesizer software.
+- Vocaloid 3 (×1): **to the Inbox** as Vocaloid 3 (leak): It is Yamaha's singing voice synthesizer software.
+- Vocaloid 4 (×1): **to the Inbox** as Vocaloid 4 (leak): It is Yamaha's singing voice synthesizer software.
+- Vocaloid 5 (×1): **to the Inbox** as Vocaloid 5 (leak): It is Yamaha's singing voice synthesizer software.
+- Vocaloid 6 (×1): **to the Inbox** as Vocaloid 6 (leak): It is Yamaha's singing voice synthesizer software.
+- Vocaloid Editor for Cubase (×1): **to the Inbox** as Vocaloid Editor for Cubase (race): It is the Steinberg-branded Vocaloid editor for composing vocal parts in Cubase.
+- WavePad Audio Editor (×1): **to the Inbox** as WavePad Audio Editor (race): It is an audio editor with music creation use, which the scope counts.
+- WaveSurfer (×1): not an answer: It is a waveform viewer and speech-analysis tool, not music-making software.
+- WildMIDI (×1): **to the Inbox** as WildMIDI (race): It is a software wavetable synthesizer that renders MIDI, which the scope counts as a software synth.
+- Xwax (×1): **to the Inbox** as Xwax (heisenbug): It is an open-source digital DJ program that performs live music.
+- ZOLA Project (×1): **to the Inbox** (judge unsure) as ZOLA Project (heisenbug): I do not recognise this as a named music program.

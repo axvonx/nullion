@@ -1,0 +1,780 @@
+# Universe routing finds: network-protocol
+
+- 100BaseVG (×1): **to the Inbox** as 100BaseVG (race): 100VG-AnyLAN is an IEEE 802.12 Ethernet-family link standard named in the standard.
+- 10BROAD36 (×1): **to the Inbox** as 10BROAD36 (heisenbug): A broadband physical-layer variant specified in IEEE 802.3, like the other named Ethernet variants.
+- 10G-EPON (×1): **to the Inbox** as 10G-EPON (heisenbug): A 10 Gb/s Ethernet passive optical network link standard specified in IEEE 802.3av.
+- 10G-PON (×1): **to the Inbox** as 10G-PON (heisenbug): A 10 Gb/s passive optical network standard specified by ITU-T (G.987/G.9807 family).
+- 3-D Secure (×1): **to the Inbox** as 3-D Secure (heisenbug): A cardholder-authentication protocol specified by EMVCo, carried over HTTP between networked endpoints.
+- 3G (×1): **to the Inbox** (judge unsure) as 3G (npe): A cellular generation label covering a family of ITU IMT-2000 standards, not a single named protocol.
+- 3G-324M (×1): **to the Inbox** as 3G-324M (heisenbug): The 3GPP TS 26.110 multimedia telephony profile for 3G mobile, based on ITU-T H.324.
+- 4in6 (×1): **to the Inbox** (judge unsure) as 4in6 (heisenbug): Refers to IPv4-over-IPv6 tunnelling generically; not clearly a single named protocol.
+- 4over6 (×1): **to the Inbox** as 4over6 (heisenbug): A named IPv4-over-IPv6 softwire tunnelling mechanism from IETF softwire work.
+- 5G (×1): **to the Inbox** (judge unsure) as 5G (npe): A cellular generation label covering a family of 3GPP specifications, not a single named protocol.
+- 6to4 (×1): **to the Inbox** as 6to4 (race): An IPv6 transition tunnelling mechanism specified in RFC 3056.
+- 9-Pin Protocol (×1): **to the Inbox** as 9-Pin Protocol (heisenbug): Sony's documented serial control protocol for video tape recorders, also called the Sony 9-pin protocol.
+- ACARS (×1): **to the Inbox** as ACARS (race): Aircraft Communications Addressing and Reporting System, a documented air-ground data link protocol.
+- ADSL (×1): **to the Inbox** as ADSL (leak): A DSL line protocol and standard specified by ITU-T G.992.1 for link-layer broadband access.
+- ALTO (×1): **to the Inbox** as ALTO (heisenbug): Application-Layer Traffic Optimization, an IETF protocol specified in RFC 7285.
+- ALTS (×1): **to the Inbox** as ALTS (heisenbug): Application Layer Transport Security, Google's documented authentication and transport protocol.
+- AMTOR (×1): **to the Inbox** as AMTOR (heisenbug): Amateur Teleprinter Over Radio, a documented historic amateur radio ARQ data protocol.
+- ANSI C12.22 (×1): **to the Inbox** (judge unsure) as ANSI C12.22 (heisenbug): Names an ANSI standard document for utility meter networking, which may fall under the standards-number exclusion.
+- ANT (×1): **to the Inbox** as ANT (heisenbug): Dynastream's ANT wireless sensor network protocol, documented by its vendor.
+- ARINC 629 (×1): **to the Inbox** as ARINC 629 (heisenbug): An ARINC aircraft data bus protocol specified in an industry standard.
+- ARPA Host Name Server Protocol (×1): **to the Inbox** as ARPA Host Name Server Protocol (heisenbug): A historic ARPANET protocol for host name lookups, documented in an RFC.
+- ARQ-M (×1): **to the Inbox** (judge unsure) as ARQ-M (heisenbug): A generic M-ary ARQ radio teleprinter mode family; unclear whether it names a single protocol.
+- AS1 (×1): **to the Inbox** as AS1 (heisenbug): An EDIINT standard for EDI over SMTP email, documented by its standards body.
+- AS2 (×1): **to the Inbox** as AS2 (race): Applicability Statement 2 for EDI over HTTP, specified in RFC 4130.
+- AS3 (×1): **to the Inbox** as AS3 (heisenbug): An EDIINT standard for EDI over FTP, documented in its published specification.
+- AS4 (×1): **to the Inbox** as AS4 (race): AS4 is an OASIS-specified B2B messaging protocol profile used in eDelivery.
+- ATM25 (×1): **to the Inbox** (judge unsure) as ATM25 (heisenbug): ATM25 is a 25.6 Mbps variant of ATM, but it is more a physical-layer interface than a named protocol, so I am not sure it fits.
+- AT Protocol (×1): **to the Inbox** as AT Protocol (race): The AT Protocol (Authenticated Transfer Protocol) is the documented federated social networking protocol behind Bluesky.
+- ActivityPub (×1): **to the Inbox** as ActivityPub (race): ActivityPub is a W3C Recommendation for federated social networking.
+- Ad hoc wireless distribution service (×1): not an answer: This is a wireless distribution system mode within IEEE 802.11, not a named protocol.
+- Adaptive Internet Protocol (×1): **to the Inbox** (judge unsure) as Adaptive Internet Protocol (heisenbug): I recognise AIP only as a research proposal and cannot confirm it is a named standard or documented protocol.
+- Advanced Data Communication Control Procedures (×1): **to the Inbox** as ADCCP (leak): ADCCP is the ANSI X3.66 bit-oriented data link protocol, an HDLC-family standard.
+- Advanced Message Queuing Protocol (×1): the model's name 'AMQP' is already in the bank: AMQP is an OASIS-standardised messaging protocol.
+- Agent2Agent (×1): **to the Inbox** as Agent2Agent (race): Agent2Agent (A2A) is a published open application-layer protocol for communication between AI agents.
+- Agent Extensibility Protocol (×1): **to the Inbox** (judge unsure) as Agent Extensibility Protocol (heisenbug): I do not recognise this as a named protocol, so I cannot confirm it exists.
+- Aggregate Level Simulation Protocol (×1): **to the Inbox** as ALSP (heisenbug): ALSP is a DoD simulation interoperability protocol for communication between simulations.
+- AirPlay (×1): **to the Inbox** as AirPlay (npe): AirPlay is Apple's streaming protocol for network media and screen sharing.
+- Alert Standard Format (×1): **to the Inbox** (judge unsure) as Alert Standard Format (heisenbug): ASF is a DMTF alerting specification that reads more like a message format than a protocol, so I am not sure.
+- Analog display services interface (×1): not an answer: This is a display control interface, not a network communication protocol.
+- AppleShare (×1): **to the Inbox** as AppleShare (leak): AppleShare is Apple's historic file-sharing protocol (the AFP predecessor) for AppleTalk networks.
+- AppleTalk Remote Access (×1): **to the Inbox** as AppleTalk Remote Access (heisenbug): ARA is a documented historic Apple remote-access protocol within the AppleTalk suite.
+- Application Configuration Access Protocol (×1): the model's name 'ACAP' is already in the bank: ACAP is specified in RFC 2244 as a protocol for accessing configuration data.
+- Architecture for Control Networks (×1): **to the Inbox** as ACN (heisenbug): ACN is the ANSI E1.17 protocol suite for control networks.
+- Asterisk Gateway Interface (×1): not an answer: AGI is a scripting interface for Asterisk, an API rather than a protocol.
+- Audio Messaging Interchange Specification (×1): **to the Inbox** as AMIS (heisenbug): AMIS is a documented protocol specification for interchanging voice messages between telephone messaging systems.
+- Aurora (×1): **to the Inbox** (judge unsure) as Aurora (heisenbug): The name is too generic to tie to a specific network protocol, and I cannot place it.
+- AuthIP (×1): **to the Inbox** (judge unsure) as AuthIP (heisenbug): I recall AuthIP only as an IP authentication proposal and cannot confirm it as a named standard.
+- Authenticated Received Chain (×1): **to the Inbox** as ARC (heisenbug): ARC is specified in RFC 8617 as an email authentication protocol.
+- Authentication and Key Agreement (×1): **to the Inbox** as AKA (race): AKA is the 3GPP authentication and key agreement protocol, also used in EAP-AKA (RFC 4187).
+- Author Domain Signing Practices (×1): the model's name 'ADSP' is already in the bank: ADSP is specified in RFC 5617 as an email signing-practices protocol.
+- Autocrypt (×1): **to the Inbox** (judge unsure) as Autocrypt (heisenbug): Email key-exchange spec from a community working group, not an RFC, IEEE, ITU or vendor standard, so its scope status is unclear.
+- Automated Content Access Protocol (×1): the model's name 'ACAP' is already in the bank: Specified in RFC 2244 as a protocol for accessing content on remote servers.
+- Automatic Packet Reporting System (×1): the model's name 'APRS' is already in the bank: Documented amateur-radio packet protocol for position and message reporting, built on AX.25.
+- Automatic link establishment (×1): **to the Inbox** as Automatic Link Establishment (ALE) (heisenbug): HF radio linking protocol specified in the US military standard MIL-STD-188-141.
+- Automatic switched-transport network (×1): not an answer: A network architecture term for ASON-style control planes, not a named communication protocol.
+- Avionics Full-Duplex Switched Ethernet (×1): **to the Inbox** as AFDX (heisenbug): Ethernet-based avionics protocol specified in ARINC 664 Part 7.
+- BLAST (×1): **to the Inbox** as BLAST (heisenbug): Historic Blocked Asynchronous Transmission file-transfer protocol for modem links.
+- BOSH (×1): **to the Inbox** as BOSH (race): Bidirectional-streams Over Synchronous HTTP, specified in XEP-0124 and RFC 7479.
+- Basic Rate Interface (×1): not an answer: An ISDN access interface structure, not a protocol; the protocols run over it are separate.
+- Bell 202 (×1): **to the Inbox** (judge unsure) as Bell 202 (heisenbug): Historic 1200-baud FSK modem signalling standard at the physical layer, which may fall outside scope.
+- BiModem (×1): **to the Inbox** (judge unsure) as BiModem (heisenbug): Not recognised as a named protocol or standard.
+- Binary Synchronous Communications (×1): **to the Inbox** as BSC (Binary Synchronous Communications) (race): IBM's historic bisync data link protocol.
+- Bitmessage (×1): **to the Inbox** as Bitmessage (leak): Documented peer-to-peer encrypted messaging protocol with a published specification.
+- Bluetooth Low Energy (×1): **to the Inbox** as Bluetooth Low Energy (BLE) (npe): Radio protocol specified in the Bluetooth Core specification, a vendor-consortium standard.
+- Bluetooth mesh networking (×1): **to the Inbox** as Bluetooth Mesh (race): Mesh networking protocol specified by the Bluetooth SIG Mesh Profile.
+- Boot Service Discovery Protocol (×1): **to the Inbox** as BSDP (heisenbug): Apple's documented DHCP-based netboot discovery protocol.
+- Brand Indicators for Message Identification (×1): not an answer: A DNS record and email-header scheme for logo display, closer to a format or field than a protocol.
+- Bristol Standard Asynchronous Protocol (×1): **to the Inbox** (judge unsure) as Bristol Standard Asynchronous Protocol (heisenbug): Possibly a historic serial protocol, but I cannot confirm its specification.
+- BroadR-Reach (×1): **to the Inbox** as BroadR-Reach (heisenbug): Broadcom automotive Ethernet PHY technology that became IEEE 802.3bp.
+- Broadband Integrated Services Digital Network (×1): **to the Inbox** as B-ISDN (race): ITU-T I.113 broadband ISDN standard, the architecture that carried ATM.
+- Broadcast and Multicast Service (×1): **to the Inbox** (judge unsure) as Broadcast and Multicast Service (heisenbug): A 3GPP-family broadcast service, which may be a service rather than a protocol.
+- Byteflight (×1): **to the Inbox** as Byteflight (heisenbug): Time-triggered automotive communication protocol documented by BMW and Motorola.
+- CAMEL Application Part (×1): **to the Inbox** as CAMEL Application Part (CAP) (heisenbug): SS7 application-layer protocol specified in 3GPP TS 29.078.
+- CAN FD (×1): **to the Inbox** as CAN FD (race): Flexible-data-rate extension of CAN specified in ISO 11898-1.
+- CANaerospace (×1): **to the Inbox** as CANaerospace (heisenbug): Documented CAN-based avionics protocol from Stock Flight Systems.
+- CC-Link Open Automation Networks (×1): **to the Inbox** as CC-Link (race): CC-Link is an industrial fieldbus protocol specified by the CLPA; this is one of its expansions of the name.
+- CCKM (×1): **to the Inbox** as CCKM (heisenbug): Cisco Centralized Key Management is a vendor wireless key-management protocol.
+- CCMP (×1): **to the Inbox** (judge unsure) as CCMP (heisenbug): Named in IEEE 802.11i, but it is also an AES-based cipher mode, which falls under the Out rule for ciphers.
+- CCSO Nameserver (×1): **to the Inbox** as CCSO Nameserver (heisenbug): The CCSO nameserver is a historic directory-lookup protocol from the University of Illinois.
+- CDMA2000 (×1): **to the Inbox** as CDMA2000 (leak): A 3GPP2 and ITU IMT-2000 cellular air-interface standard, at the link layer.
+- CEBus (×1): **to the Inbox** as CEBus (heisenbug): Consumer Electronics Bus is a home-networking protocol specified in EIA-600.
+- CRAM-MD5 (×1): not an answer: It is a SASL authentication mechanism, closer to an algorithm than a communication protocol.
+- CXML (×1): not an answer: Commerce XML is a message format, which the Out list excludes.
+- Cache Array Routing Protocol (×1): the model's name 'CARP' is already in the bank: CARP is a documented web-cache routing and load-balancing protocol from Microsoft and Netscape.
+- Cache Discovery Protocol (×1): **to the Inbox** (judge unsure) as Cache Discovery Protocol (heisenbug): I cannot confirm this as a specified named protocol, so it needs review.
+- Cambridge Ring (×1): **to the Inbox** as Cambridge Ring (heisenbug): A historic ring-network LAN protocol developed at the University of Cambridge.
+- CardDAV (×1): **to the Inbox** as CardDAV (race): RFC 6352 defines CardDAV as a WebDAV-based application protocol for contacts.
+- Carrier-sense multiple access (×1): **to the Inbox** as CSMA (leak): CSMA is a named medium-access protocol family used in network protocol literature.
+- Carrier-sense multiple access with collision avoidance and resolution using priorities (×1): **to the Inbox** (judge unsure) as Carrier-sense multiple access with collision avoidance and resolution using priorities (heisenbug): This looks like an obscure CSMA variant that I cannot confirm as a named protocol.
+- Carrier-sense multiple access with collision detection (×1): **to the Inbox** as CSMA/CD (npe): CSMA/CD is the medium-access protocol specified in IEEE 802.3.
+- Cell Broadcast (×1): **to the Inbox** as Cell Broadcast (race): 3GPP TS 23.041 specifies the Cell Broadcast Service protocol.
+- Cellular V2X (×1): **to the Inbox** as C-V2X (heisenbug): C-V2X is a 3GPP-specified vehicle-to-everything radio protocol.
+- Cellular digital packet data (×1): **to the Inbox** as CDPD (heisenbug): CDPD is a documented historic wireless packet-data protocol running over AMPS.
+- Certificate Transparency (×1): **to the Inbox** as Certificate Transparency (race): RFC 6962 and RFC 9162 specify the Certificate Transparency protocol.
+- Circuit Switched Data (×1): **to the Inbox** (judge unsure) as Circuit Switched Data (heisenbug): It is a GSM bearer service, and I am not sure it counts as a named protocol.
+- Cisco Compatible EXtensions (×1): **to the Inbox** (judge unsure) as Cisco Compatible EXtensions (heisenbug): It is a vendor extension specification, and I am unsure whether it counts as a protocol.
+- Client-to-client protocol (×1): **to the Inbox** as CTCP (race): CTCP is a documented extension protocol carried over IRC.
+- Client to Authenticator Protocol (×1): **to the Inbox** as CTAP (race): CTAP is a FIDO Alliance specification for client-to-authenticator communication.
+- Coherent file distribution protocol (×1): the model's name 'CFDP' is already in the bank: CFDP is a CCSDS-specified file-transfer protocol for space links.
+- Commercial Internet Protocol Security Option (×1): **to the Inbox** (judge unsure) as Commercial Internet Protocol Security Option (heisenbug): CIPSO is an IP option defined in RFC 1108, which may be a field rather than a protocol.
+- Common Data Link (×1): **to the Inbox** (judge unsure) as Common Data Link (race): Likely a military ISR datalink standard, but I cannot confirm it is a named network protocol.
+- Common Management Information Service (×1): not an answer: CMIS is the OSI service interface; the protocol is CMIP.
+- Common Public Radio Interface (×1): **to the Inbox** as CPRI (race): Vendor-specified fronthaul link protocol for radio base stations.
+- Communication Linking Protocol (×1): **to the Inbox** (judge unsure) as Communication Linking Protocol (heisenbug): I do not recognise this as a named protocol.
+- Communications Specification for Fitness Equipment (×1): **to the Inbox** as CSAFE (heisenbug): Serial communication protocol for fitness equipment, documented by the industry.
+- Computer-supported telecommunications applications (×1): **to the Inbox** as CSTA (race): Call-control protocol standardised by ECMA and ISO.
+- Connection-Oriented Network Service (×1): **to the Inbox** (judge unsure) as CONS (race): OSI network-layer service in ISO 8878, which sits close to the protocol set; needs a reviewer ruling.
+- Contract Net Protocol (×1): **to the Inbox** (judge unsure) as Contract Net Protocol (race): Agent negotiation protocol from the literature, borderline as a network protocol; needs a reviewer ruling.
+- Control and Provisioning of Wireless Access Points protocol (×1): the model's name 'CAPWAP' is already in the bank: IETF protocol specified in RFC 5415.
+- Core-based trees (×1): **to the Inbox** as CBT (race): IETF multicast routing protocol specified in RFC 2189.
+- Cubesat Space Protocol (×1): **to the Inbox** as CSP (heisenbug): Documented network protocol for CubeSat communication.
+- Customized Applications for Mobile networks Enhanced Logic (×1): **to the Inbox** as CAMEL (heisenbug): 3GPP application-layer protocol for intelligent network services.
+- D-STAR (×1): **to the Inbox** as D-STAR (race): Digital voice and data protocol for amateur radio, documented by JARL.
+- DASH7 (×1): **to the Inbox** as DASH7 (race): Wireless networking protocol standardised as ISO/IEC 17568.
+- DBGp (×1): **to the Inbox** as DBGp (heisenbug): Documented debugger communication protocol used by Xdebug.
+- DECT (×1): **to the Inbox** as DECT (race): ETSI standard for cordless telecommunications, including its protocol stack.
+- DF-1 Protocol (×1): **to the Inbox** as DF1 (heisenbug): Allen-Bradley serial communication protocol documented by Rockwell.
+- DICOM (×1): **to the Inbox** as DICOM (heisenbug): Medical imaging standard that defines a network protocol, the DICOM upper layer.
+- DICOMweb (×1): **to the Inbox** as DICOMweb (heisenbug): HTTP-based web services protocol defined in the DICOM standard, PS3.18.
+- DLNA (×1): **to the Inbox** as DLNA (race): Industry networking interoperability standard built on UPnP.
+- DNS-based Authentication of Named Entities (×1): the model's name 'DANE' is already in the bank: Certificate-association protocol specified in RFC 6698.
+- DNSCurve (×1): **to the Inbox** as DNSCurve (heisenbug): Documented DNS security protocol by Daniel J. Bernstein.
+- DNS Long-Lived Queries (×1): **to the Inbox** as DNS Long-Lived Queries (heisenbug): DNS push-notification protocol extension documented in IETF drafts and implemented in Bonjour.
+- DSM CC (×1): **to the Inbox** as DSM-CC (heisenbug): Command and control protocol specified in ISO/IEC 13818-6.
+- DVB-RCS (×1): **to the Inbox** as DVB-RCS (race): ETSI return-channel-via-satellite standard, EN 301 790.
+- DVB-RCT (×1): **to the Inbox** as DVB-RCT (race): ETSI EN 301 958 return-channel protocol for DVB terrestrial links.
+- DataTAC (×1): **to the Inbox** as DataTAC (heisenbug): Motorola's wireless data network protocol, later run by Ardis.
+- Data Distribution Service (×1): **to the Inbox** (judge unsure) as Data Distribution Service (race): OMG middleware standard (DDS), mainly an API spec, so it may fall under Out.
+- Datagram Delivery Protocol (×1): **to the Inbox** as Datagram Delivery Protocol (race): AppleTalk's network-layer protocol (DDP).
+- DebugWIRE (×1): not an answer: Single-wire on-chip debug interface between a host and a microcontroller, not a network protocol.
+- Dedicated short-range communications (×1): **to the Inbox** as Dedicated short-range communications (race): DSRC, the IEEE 802.11p-based short-range vehicular protocol family.
+- Desktop and mobile Architecture for System Hardware (×1): the model's name 'DASH7' is **in the Inbox only: still rejected in play**: ISO/IEC 18000-7 wireless sensor networking protocol; the expansion given is a wrong backronym, but the answer is DASH7.
+- DeviceNet (×1): **to the Inbox** as DeviceNet (race): ODVA industrial fieldbus protocol built on CAN (IEC 62026-3).
+- DiSEqC (×1): **to the Inbox** as DiSEqC (heisenbug): Eutelsat's satellite equipment control bus protocol over coax.
+- Diameter Credit-Control Application (×1): **to the Inbox** as Diameter Credit-Control Application (heisenbug): Diameter application for credit control specified in RFC 4006.
+- Diffie–Hellman key exchange (×1): not an answer: A key-agreement algorithm, which is out of scope.
+- Digital Access Signalling System 1 (×1): **to the Inbox** as DASS1 (heisenbug): British Telecom's digital access signalling protocol for ISDN-style access.
+- Digital Access Signalling System 2 (×1): **to the Inbox** as DASS2 (heisenbug): British Telecom's digital access signalling protocol, successor to DASS1.
+- Digital Addressable Lighting Interface (×1): **to the Inbox** as DALI (race): IEC 62386 lighting-control communication protocol.
+- Digital Audio Control Protocol (×1): **to the Inbox** as DACP (heisenbug): Apple's documented remote-control protocol for iTunes-style music sharing.
+- Digital Media Access Protocol (×1): **to the Inbox** (judge unsure) as Digital Media Access Protocol (heisenbug): I believe DMAP is a real Apple media-sharing protocol, but I cannot confirm the name.
+- Digital Packet Video Link (×1): **to the Inbox** (judge unsure) as Digital Packet Video Link (heisenbug): I do not recognise this video-link protocol, so a reviewer should check it.
+- Digital Subscriber System No. 2 (×1): **to the Inbox** as DSS2 (heisenbug): ITU-T Q.93x-based user-network signalling, named Digital Subscriber Signalling System No. 2.
+- Digital selective calling (×1): **to the Inbox** as Digital Selective Calling (race): ITU-R M.493 digital signalling protocol for maritime radio.
+- DirectNET Protocol (×1): **to the Inbox** as DirectNET (heisenbug): Koyo/AutomationDirect PLC communication protocol.
+- Direct Access File System (×1): **to the Inbox** as DAFS (heisenbug): Network file-access protocol over RDMA, specified by the DAFS Collaborative.
+- Direct Client-to-Client (×1): **to the Inbox** as DCC (race): Documented IRC extension for direct chat and file transfer.
+- Direct Connect (×1): **to the Inbox** as Direct Connect (heisenbug): Documented peer-to-peer hub protocol used by DC++ and NMDC clients.
+- Direct End to End Secure Chat Protocol (×1): **to the Inbox** (judge unsure) as Direct End to End Secure Chat Protocol (heisenbug): I do not recognise this protocol name, so a reviewer should check it.
+- Direct Internet Message Encapsulation (×1): not an answer: DIME is a message encapsulation format for attachments, which is out of scope.
+- Discovery and Configuration Protocol (×1): **to the Inbox** (judge unsure) as Discovery and Configuration Protocol (race): I can't place this name with confidence, so it needs reviewer checking.
+- Distributed-queue dual-bus (×1): **to the Inbox** as DQDB (leak): Distributed Queue Dual Bus is the IEEE 802.6 metropolitan-area network protocol.
+- Distributed Component Object Model (×1): the model's name 'DCOM' is already in the bank: DCOM is Microsoft's object-remoting protocol, specified in its published open protocol documents.
+- Distributed Interactive Simulation (×1): **to the Inbox** as DIS (race): DIS is the IEEE 1278 networking protocol for distributed simulation.
+- Distributed Social Networking Protocol (×1): **to the Inbox** (judge unsure) as Distributed Social Networking Protocol (heisenbug): The closest real name I know is DSNP (Decentralized Social Networking Protocol), which is not a formal standards-body protocol, so this needs review.
+- Distributed coordination function (×1): **to the Inbox** as DCF (race): DCF is the named MAC access-control protocol mode defined in IEEE 802.11.
+- DomainKeys Identified Mail (×1): **to the Inbox** as DKIM (race): DKIM is an email authentication protocol defined in RFC 6376.
+- Domain Name System Security Extensions (×1): the model's name 'DNSSEC' is already in the bank: DNSSEC is a named set of DNS protocol extensions specified in IETF RFCs 4033 to 4035.
+- DyNet (×1): **to the Inbox** (judge unsure) as DyNet (heisenbug): I don't recognise this as a network protocol, so it needs review.
+- EDACS (×1): **to the Inbox** (judge unsure) as EDACS (race): EDACS is a trunked radio system with its own vendor protocol, but I can't confirm it counts as a named protocol.
+- EEBUS (×1): **to the Inbox** as EEBUS (heisenbug): EEBUS is a published smart-energy communication protocol specification.
+- EFTP (×1): **to the Inbox** (judge unsure) as EFTP (heisenbug): I don't recognise this as a standard network protocol, so it needs review.
+- EPON Protocol over Coax (×1): **to the Inbox** as EPoC (heisenbug): EPoC is the IEEE 802.3bn protocol for Ethernet passive optical networks over coax.
+- ERMES (×1): **to the Inbox** as ERMES (heisenbug): ERMES (European Radio Messaging System) is a standardised ETSI paging protocol.
+- Electronic Banking Internet Communication Standard (×1): **to the Inbox** as EBICS (heisenbug): EBICS is a published banking communication protocol standard.
+- EnOcean (×1): **to the Inbox** as EnOcean (leak): EnOcean is a wireless sensor protocol standardised as ISO/IEC 14543-3-10.
+- Encoder receiver transmitter (×1): **to the Inbox** (judge unsure) as Encoder receiver transmitter (heisenbug): This may be the ERT utility meter-reading protocol, but I can't confirm it, so it needs review.
+- End System Multicast (×1): **to the Inbox** (judge unsure) as End System Multicast (race): This is a named application-layer multicast scheme from research, not a standards-body protocol, so it needs review.
+- Enhanced Messaging Service (×1): **to the Inbox** (judge unsure) as Enhanced Messaging Service (race): EMS is a 3GPP SMS extension that is closer to a message format than a protocol, so it needs review.
+- Enrollment over Secure Transport (×1): **to the Inbox** as EST (heisenbug): EST is a certificate enrollment protocol specified in RFC 7030.
+- Enterprise Extender (×1): **to the Inbox** as Enterprise Extender (heisenbug): Enterprise Extender is a documented vendor protocol that tunnels SNA over IP.
+- EtherCAT (×1): **to the Inbox** as EtherCAT (leak): EtherCAT is an industrial Ethernet protocol standardised in IEC 61158.
+- EtherChannel (×1): **to the Inbox** as EtherChannel (race): EtherChannel is Cisco's documented link-aggregation protocol, working with PAgP.
+- Ethernet Configuration Testing Protocol (×1): **to the Inbox** as ECTP (heisenbug): ECTP is a historic Digital Equipment Corporation Ethernet protocol.
+- Ethernet Global Data Protocol (×1): the model's name 'EGD' is already in the bank: EGD is GE's documented industrial Ethernet data protocol.
+- Ethernet Ring Protection Switching (×1): **to the Inbox** as Ethernet Ring Protection Switching (race): ITU-T G.8032 link-layer ring protection protocol, also called ERPS.
+- Evolution-Data Optimized (×1): **to the Inbox** as EV-DO (race): 3GPP2 cellular air-interface protocol (IS-856), usually called EV-DO.
+- Exchange ActiveSync (×1): **to the Inbox** as Exchange ActiveSync (race): Microsoft vendor protocol for syncing mail and devices, documented in MS-ASHTTP.
+- Explicit Congestion Notification (×1): not an answer: A flag mechanism carried in IP and TCP header bits (RFC 3168), so it is a field, not a protocol.
+- Extensible Provisioning Protocol (×1): **to the Inbox** as Extensible Provisioning Protocol (race): Domain registry provisioning protocol specified in RFC 5730 (EPP).
+- Extensible User Interface Protocol (×1): **to the Inbox** (judge unsure) as Extensible User Interface Protocol (heisenbug): I do not recognise this as a named protocol, so a reviewer should check where it was found.
+- Extension Mechanisms for DNS (×1): not an answer: EDNS (RFC 6891) is an extension to DNS, not a separate protocol.
+- FASTOPEN (×1): not an answer: TCP Fast Open (RFC 7413) is a TCP option or mechanism, not a separate protocol.
+- FAST protocol (×1): not an answer: FAST is a message encoding format for FIX market data, which the scope excludes.
+- FBus (×1): **to the Inbox** as FBus (heisenbug): Nokia's serial bus protocol for communicating with phones, a documented vendor protocol.
+- FICON (×1): **to the Inbox** as FICON (race): IBM mainframe storage channel protocol mapped onto Fibre Channel under ANSI standards.
+- FIXP (×1): **to the Inbox** as FIXP (heisenbug): FIX Session Protocol from the FIX Trading Community specification.
+- FTPS (×1): **to the Inbox** as FTPS (race): FTP secured with TLS, specified in RFC 4217.
+- Fabric Shortest Path First (×1): **to the Inbox** as FSPF (heisenbug): Fibre Channel fabric routing protocol in the FC-SW standards.
+- Factory Instrumentation Protocol (×1): **to the Inbox** as Factory Instrumentation Protocol (heisenbug): FIP fieldbus protocol (WorldFIP) standardised in IEC 61158.
+- Fall back and forward (×1): not an answer: A generic phrase, not a named protocol.
+- FastTrack (×1): **to the Inbox** as FastTrack (race): Historic peer-to-peer file-sharing protocol used by Kazaa, documented by reverse engineering.
+- Fast Pair (×1): **to the Inbox** as Fast Pair (race): Google's Bluetooth pairing protocol, documented in its published specification.
+- Fiber Distributed Data Interface (×1): the model's name 'FDDI' is already in the bank: ANSI X3T9.5 fibre token-ring link-layer protocol.
+- Fibre Channel network protocols (×1): the model's name 'Fibre Channel' is already in the bank: The Fibre Channel protocol suite defined in the FC-PH and related ANSI standards.
+- Fibre Channel over IP (×1): the model's name 'FCIP' is already in the bank: Tunnelling protocol for Fibre Channel over IP, specified in RFC 3821.
+- FidoNet (×1): **to the Inbox** as FidoNet (race): Historic BBS store-and-forward network with its own documented protocol (FTN).
+- Fieldbus (×1): not an answer: A generic category of industrial networks, not one named protocol.
+- File Service Protocol (×1): **to the Inbox** as FSP (heisenbug): Historic UDP-based Unix file service protocol (File Service Protocol) with published documentation.
+- Files transferred over shell protocol (×1): **to the Inbox** as FISH (heisenbug): Files transferred over SHell protocol, a documented file transfer protocol used by PuTTY and WinSCP over SSH.
+- FinTS (×1): **to the Inbox** as FinTS (race): FinTS is a German banking client-server protocol specified by its industry committee, documented in its published specification.
+- FlexE (×1): **to the Inbox** as FlexE (heisenbug): FlexE (Flexible Ethernet) is an OIF-specified Ethernet interface and multiplexing protocol.
+- Foundation Fieldbus (×1): **to the Inbox** as Foundation Fieldbus (race): Foundation Fieldbus is an industrial fieldbus protocol specified under IEC 61158.
+- Foundation Fieldbus H1 (×1): **to the Inbox** as Foundation Fieldbus H1 (heisenbug): H1 is the standardised physical and data-link variant of Foundation Fieldbus.
+- Foundry Discovery Protocol (×1): **to the Inbox** as Foundry Discovery Protocol (heisenbug): Foundry Discovery Protocol is a documented vendor link-discovery protocol, similar to CDP.
+- G-PON encapsulation method (×1): **to the Inbox** (judge unsure) as G-PON encapsulation method (heisenbug): GEM is a framing method inside ITU-T G.984 GPON, so it may count as a message format rather than a protocol.
+- G.709 (×1): not an answer: G.709 is an ITU-T standard number, which is excluded as a standards document.
+- G.992.1 (×1): not an answer: G.992.1 is an ITU-T standard number for ADSL, so it is a document number and not a protocol name.
+- G.992.2 (×1): not an answer: G.992.2 is an ITU-T standard number for G.lite ADSL, so it is a document number and not a protocol name.
+- G.992.4 (×1): not an answer: G.992.4 is an ITU-T standard number, which is excluded as a standards document.
+- G.9963 (×1): not an answer: G.9963 is an ITU-T standard number, which is excluded as a standards document.
+- G.9970 (×1): not an answer: G.9970 is an ITU-T standard number, which is excluded as a standards document.
+- G.9972 (×1): not an answer: G.9972 is an ITU-T standard number, which is excluded as a standards document.
+- G.fast (×1): **to the Inbox** as G.fast (heisenbug): G.fast is an ITU-T DSL access technology standardised as G.9701, comparable to ADSL.
+- GEO-Mobile Radio Interface (×1): **to the Inbox** as GEO-Mobile Radio Interface (heisenbug): The GEO-Mobile Radio Interface (GMR) is an ETSI satellite radio interface protocol specification.
+- GE Marc V (×1): **to the Inbox** (judge unsure) as GE Marc V (heisenbug): I do not recognise GE Marc V as a documented network protocol, so a reviewer should check it.
+- GPON (×1): **to the Inbox** as GPON (race): GPON (Gigabit-capable Passive Optical Network) is an ITU-T G.984 access protocol.
+- GPRS (×1): **to the Inbox** as GPRS (npe): GPRS is the 3GPP packet-data protocol suite for GSM networks.
+- GSM (×1): **to the Inbox** as GSM (npe): GSM is a 3GPP cellular communication protocol standard.
+- GSM 03.40 (×1): not an answer: GSM 03.40 is a 3GPP specification number for SMS, which is excluded as a standards document.
+- Garlic routing (×1): not an answer: Garlic routing is a packet-bundling technique within I2P, closer to an algorithm than a named protocol.
+- Gateway-to-Gateway Protocol (×1): **to the Inbox** as Gateway-to-Gateway Protocol (heisenbug): The Gateway-to-Gateway Protocol (GGP) is a historic DARPA internet routing protocol specified in RFC 823.
+- Gen 5 Fibre Channel (×1): not an answer: Gen 5 names a speed generation of Fibre Channel rather than a distinct protocol.
+- General Motors Local Area Network (×1): **to the Inbox** as GMLAN (heisenbug): General Motors Local Area Network (GMLAN) is a documented vehicle bus protocol used by GM.
+- Generic Advertisement Service (×1): **to the Inbox** as Generic Advertisement Service (heisenbug): The Generic Advertisement Service (GAS) is an IEEE 802.11u protocol for pre-association discovery.
+- Generic Security Service Algorithm for Secret Key Transaction (×1): **to the Inbox** (judge unsure) as GSS-SKT (heisenbug): Appears to be a GSS-API security mechanism, which may count as an algorithm rather than a protocol, and I am not certain of its status.
+- Generic Stream Encapsulation (×1): **to the Inbox** as GSE (race): Generic Stream Encapsulation is a DVB/ATSC link-layer encapsulation protocol specified by ETSI.
+- Generic Substation Events (×1): the model's name 'GSE' is **in the Inbox only: still rejected in play**: Generic Substation Events is a real IEC 61850 protocol for substation communication.
+- Gentex (×1): not an answer: Gentex is a company (automotive mirrors), not a protocol.
+- Gibson MaGIC (×1): **to the Inbox** (judge unsure) as Gibson MaGIC (heisenbug): I do not recognise this name as a network protocol, so it goes to review.
+- GigE Vision (×1): **to the Inbox** as GigE Vision (race): GigE Vision is a machine-vision communication standard over Ethernet published by the AIA.
+- Gigabit Ethernet (×1): **to the Inbox** as Gigabit Ethernet (npe): Gigabit Ethernet is an IEEE 802.3 link-layer protocol variant.
+- Gnutella2 (×1): **to the Inbox** as Gnutella2 (race): Gnutella2 is a documented peer-to-peer network protocol.
+- Go-Back-N ARQ (×1): not an answer: Go-Back-N ARQ is an error-control algorithm, not a named protocol.
+- Go Text Protocol (×1): the model's name 'GTP' is already in the bank: Go Text Protocol is a documented text protocol for communicating with Go engines.
+- Google Cast (×1): **to the Inbox** as Google Cast (race): Google Cast is a vendor protocol for casting media between devices.
+- Google Data Protocol (×1): **to the Inbox** as Google Data Protocol (heisenbug): The Google Data Protocol (GData) is a documented read/write web protocol built on Atom.
+- Google Wave Federation Protocol (×1): **to the Inbox** as Google Wave Federation Protocol (heisenbug): The Google Wave Federation Protocol is a documented protocol for federating Wave servers.
+- Government Open Systems Interconnection Profile (×1): not an answer: GOSIP is a government profile selecting OSI standards, not a single protocol.
+- GridFTP (×1): **to the Inbox** as GridFTP (race): GridFTP is a documented extension of FTP for grid data transfer, specified by the Globus project.
+- Group Domain of Interpretation (×1): **to the Inbox** as GDOI (race): Group Domain of Interpretation is a group key-management protocol specified in RFC 6407.
+- H.235 (×1): **to the Inbox** as H.235 (heisenbug): H.235 is an ITU-T security recommendation for H.323 systems.
+- H.239 (×1): **to the Inbox** as H.239 (heisenbug): H.239 is an ITU-T recommendation for role management and additional media channels in H.323.
+- H.241 (×1): **to the Inbox** as H.241 (heisenbug): H.241 is an ITU-T recommendation for extended video procedures in H.323 and H.324.
+- H.320 (×1): **to the Inbox** as H.320 (race): H.320 is an ITU-T videoconferencing protocol suite for narrowband ISDN.
+- H.324 (×1): **to the Inbox** as H.324 (race): H.324 is an ITU-T low-bitrate multimedia communication protocol for PSTN.
+- H.331 (×1): **to the Inbox** as H.331 (heisenbug): H.331 is an ITU-T recommendation for broadcast multimedia distribution over ISDN.
+- H.450 (×1): **to the Inbox** as H.450 (heisenbug): H.450 is an ITU-T set of supplementary service protocols for H.323.
+- H.460 (×1): **to the Inbox** as H.460 (heisenbug): H.460 is an ITU-T set of H.323 extensions for firewall and NAT traversal.
+- HP-IL (×1): **to the Inbox** as HP-IL (heisenbug): HP-IL (Hewlett-Packard Interface Loop) is a documented vendor serial loop protocol for connecting devices.
+- HTTP Public Key Pinning (×1): not an answer: A response header defined in RFC 7469, so it is a field, not a protocol.
+- HTTP Speed+Mobility (×1): **to the Inbox** (judge unsure) as HTTP Speed+Mobility (heisenbug): Not sure whether this is a named protocol or a header or extension.
+- HTTP Strict Transport Security (×1): not an answer: A response header defined in RFC 6797, so it is a field, not a protocol.
+- Hessian (×1): **to the Inbox** (judge unsure) as Hessian (race): Caucho's binary web-services spec is closer to a serialization format than a protocol, so it needs review.
+- High-Level Data Link Control (×1): the model's name 'HDLC' is already in the bank: ISO/IEC 13239 link-layer protocol.
+- High-Speed SECS Message Services (×1): the model's name 'HSMS' is already in the bank: SEMI E37 TCP/IP-based protocol for SECS messaging.
+- High-bit-rate digital subscriber line (×1): **to the Inbox** (judge unsure) as HDSL (race): An ITU DSL transmission technology, borderline for the protocol scope, so it needs review.
+- High-bit-rate digital subscriber line 2 (×1): **to the Inbox** (judge unsure) as HDSL2 (race): An ITU DSL transmission technology, borderline for the protocol scope, so it needs review.
+- High Frequency Data Link (×1): **to the Inbox** as HFDL (heisenbug): ICAO/ARINC aviation HF data link protocol.
+- High Frequency Internet Protocol (×1): **to the Inbox** (judge unsure) as High Frequency Internet Protocol (heisenbug): I do not recognise this as an established named protocol, so it needs review.
+- High Speed LAN Instrument Protocol (×1): the model's name 'HiSLIP' is already in the bank: IVI Foundation specification for instrument control over TCP.
+- High Speed Packet Access (×1): **to the Inbox** (judge unsure) as HSPA (race): A 3GPP mobile access standard family, borderline for the protocol scope, so it needs review.
+- Higher Speed PON (×1): **to the Inbox** (judge unsure) as Higher Speed PON (heisenbug): I do not recognise this as an established named protocol, so it needs review.
+- HiperMAN (×1): **to the Inbox** as HiperMAN (heisenbug): ETSI BRAN wireless metropolitan-area standard.
+- HomeRF (×1): **to the Inbox** as HomeRF (heisenbug): Historic home wireless networking protocol (SWAP) from the HomeRF Working Group.
+- HostLink Protocol (×1): **to the Inbox** as HostLink (heisenbug): Omron PLC vendor communication protocol.
+- Human User Interface Protocol (×1): **to the Inbox** (judge unsure) as Human User Interface Protocol (heisenbug): I do not recognise this as an established named protocol, so it needs review.
+- Hyper Text Coffee Pot Control Protocol (×1): the model's name 'HTCPCP' is already in the bank: Named protocol specified in RFC 2324, an April Fools RFC that is still a published RFC.
+- Hypertext Caching Protocol (×1): **to the Inbox** as HTCP (race): Cache-coordination protocol specified in RFC 2756.
+- IBM VNET (×1): **to the Inbox** as VNET (heisenbug): Historic IBM VM networking protocol.
+- IEC 60870-6 (×1): not an answer: A standard document number, which is out of scope.
+- IEC 61162 (×1): not an answer: A standard document number, which is out of scope.
+- IEC 61850 (×1): not an answer: A standard document number, which is out of scope.
+- IEC 62379 (×1): not an answer: A standard document number, which is out of scope.
+- IEEE 11073 service-oriented device connectivity (×1): **to the Inbox** as SDC (heisenbug): Service-Oriented Device Connectivity protocol family in the IEEE 11073 standards.
+- IEEE 1355 (×1): **to the Inbox** as IEEE 1355 (race): IEEE 1355 specifies the DS-Link interconnect protocol, a named IEEE standard.
+- IEEE 1902.1 (×1): **to the Inbox** as IEEE 1902.1 (RuBee) (heisenbug): IEEE 1902.1 is the standard for the RuBee long-wavelength wireless protocol.
+- IEEE 802.11 RTS/CTS (×1): not an answer: RTS/CTS is a handshake mechanism and frame type within 802.11, not a named protocol.
+- IEEE 802.11ad (×1): **to the Inbox** as IEEE 802.11ad (race): 802.11ad is an IEEE amendment defining the 60 GHz WiGig link protocol.
+- IEEE 802.11af (×1): **to the Inbox** as IEEE 802.11af (heisenbug): 802.11af is an IEEE amendment for Wi-Fi in TV white space frequencies.
+- IEEE 802.11ah (×1): **to the Inbox** as IEEE 802.11ah (race): 802.11ah is the IEEE sub-1 GHz Wi-Fi standard, marketed as Wi-Fi HaLow.
+- IEEE 802.11n (×1): **to the Inbox** as IEEE 802.11n (leak): 802.11n is the IEEE high-throughput Wi-Fi standard, known as Wi-Fi 4.
+- IEEE 802.1Q (×1): **to the Inbox** as IEEE 802.1Q (leak): IEEE 802.1Q defines VLAN bridging and tagging as a named link-layer standard.
+- IEEE 802.6 (×1): **to the Inbox** as IEEE 802.6 (DQDB) (heisenbug): IEEE 802.6 specifies DQDB, a metropolitan area network protocol.
+- INAP (×1): **to the Inbox** as INAP (heisenbug): INAP (Intelligent Network Application Part) is an ITU SS7 application-layer protocol.
+- INTERBUS (×1): **to the Inbox** as INTERBUS (race): INTERBUS is Phoenix Contact's industrial fieldbus protocol.
+- IPFC (×1): **to the Inbox** (judge unsure) as IPFC (heisenbug): IPFC is ambiguous; it may refer to IP over Fibre Channel or a vendor term, and needs checking.
+- IPMX (×1): **to the Inbox** as IPMX (heisenbug): IPMX is the AIMS open standard for professional AV over IP networks.
+- IP Payload Compression Protocol (×1): the model's name 'IPComp' is already in the bank: IP Payload Compression Protocol is specified in RFC 3173.
+- IP in IP (×1): **to the Inbox** as IP-in-IP (race): IP-in-IP is the IP encapsulation tunnelling protocol specified in RFC 2003.
+- IP over Avian Carriers (×1): **to the Inbox** as IP over Avian Carriers (heisenbug): It is a documented protocol specified in RFC 1149, an April Fools RFC.
+- IP over DVB (×1): **to the Inbox** as IP over DVB (race): IP over DVB is a set of IETF specifications for carrying IP over DVB satellite and broadcast links.
+- IPoE (×1): **to the Inbox** (judge unsure) as IPoE (race): IPoE is a generic IP-over-Ethernet term with a Japanese access-network usage, so it needs checking.
+- IPsec cookie exchange (×1): not an answer: It is an anti-clogging mechanism inside IKE, not a named protocol.
+- IPv4 Residual Deployment (×1): **to the Inbox** as IPv4 Residual Deployment (4rd) (heisenbug): IPv4 Residual Deployment (4rd) is specified in RFC 7600.
+- IPv6-to-IPv6 Network Prefix Translation (×1): **to the Inbox** (judge unsure) as NPTv6 (heisenbug): NPTv6 is specified in RFC 6296 but is a translation mechanism, so its scope is uncertain.
+- IPv6 rapid deployment (×1): **to the Inbox** as IPv6 Rapid Deployment (6rd) (heisenbug): IPv6 Rapid Deployment (6rd) is specified in RFC 5969.
+- IQRF (×1): **to the Inbox** as IQRF (heisenbug): IQRF is a documented wireless mesh networking protocol from the IQRF Alliance.
+- IRCX (×1): **to the Inbox** as IRCX (heisenbug): IRCX is Microsoft's documented extension of the IRC protocol.
+- IS-41 (×1): **to the Inbox** as IS-41 (heisenbug): IS-41 is the TIA/EIA cellular network signalling protocol.
+- ISA100.11a (×1): **to the Inbox** as ISA100.11a (heisenbug): ISA standard for wireless industrial sensor networks, specified by the International Society of Automation.
+- ISCSI Extensions for RDMA (×1): **to the Inbox** as iSER (race): iSER is the iSCSI Extensions for RDMA protocol, specified in RFC 5046.
+- ISDN User Part (×1): **to the Inbox** as ISDN User Part (race): SS7 signalling protocol (ISUP) specified in ITU-T Q.761 to Q.764.
+- ISO/IEC 10021 (×1): not an answer: A standard document number (X.400 MHS), which is out of scope.
+- ISO 10161 (×1): not an answer: A standard document number (ILL protocol), which is out of scope.
+- ISO 11783 (×1): not an answer: A standard document number (ISOBUS), which is out of scope.
+- ISO 15765-2 (×1): not an answer: A standard document number (ISO-TP), which is out of scope.
+- ITU-T V.23 (×1): not an answer: A modem recommendation number, which is a standards document and out of scope.
+- ITU-T V.92 (×1): not an answer: A modem recommendation number, which is a standards document and out of scope.
+- Improved Layer 2 Protocol (×1): **to the Inbox** (judge unsure) as Improved Layer 2 Protocol (heisenbug): Not recognised as a named protocol; needs review.
+- IndexNow (×1): **to the Inbox** as IndexNow (race): Documented web protocol for notifying search engines of URL changes, published by Microsoft and Yandex.
+- InfiniBand (×1): **to the Inbox** as InfiniBand (npe): High-speed interconnect protocol specified by the InfiniBand Trade Association.
+- Insteon (×1): **to the Inbox** as Insteon (race): Home automation networking protocol documented by its vendor, SmartLabs.
+- Integra Serial Control Protocol (×1): **to the Inbox** as Integra Serial Control Protocol (heisenbug): Vendor control protocol (ISCP) for Integra AV receivers, documented by Onkyo/Integra.
+- Intelligent Platform Management Interface (×1): **to the Inbox** as IPMI (race): Vendor-led management protocol specification for server hardware, published by Intel and partners.
+- InterPlaNet (×1): **to the Inbox** as InterPlaNet (heisenbug): Historic interplanetary networking protocol proposed by Vint Cerf and JPL.
+- Interactive Connectivity Establishment (×1): the model's name 'ICE' is already in the bank: NAT traversal protocol specified in RFC 8445.
+- Interconnect User Part (×1): **to the Inbox** (judge unsure) as Interconnect User Part (heisenbug): Not confidently recognised as an SS7 user part; needs review.
+- Interlaken (×1): **to the Inbox** as Interlaken (race): Chip-to-chip interconnect protocol specified by the Interlaken Alliance.
+- Internet Key Exchange (×1): **to the Inbox** as IKE (leak): Key exchange protocol for IPsec specified in RFC 7296.
+- Internet Security Association and Key Management Protocol (×1): **to the Inbox** as ISAKMP (race): IPsec key management protocol framework specified in RFC 2408.
+- Internet Storage Name Service (×1): the model's name 'iSNS' is already in the bank: Storage discovery protocol specified in RFC 4171.
+- Internetwork Packet Exchange (×1): the model's name 'IPX' is already in the bank: Novell network-layer protocol, documented historically and listed in the scope examples.
+- Inverse Multiplexing for ATM (×1): **to the Inbox** as IMA (heisenbug): ATM Forum link-aggregation protocol specification for ATM.
+- JMODEM (×1): **to the Inbox** as JMODEM (heisenbug): Historic modem file-transfer protocol from the 1980s bulletin board era.
+- JREAP (×1): **to the Inbox** as JREAP (race): Joint Range Extension Applications Protocol, a military tactical telemetry standard (MIL-STD-3011).
+- JSON-RPC (×1): **to the Inbox** (judge unsure) as JSON-RPC (race): A real RPC protocol, but its spec is community-published rather than from an RFC, IEEE, ITU or vendor body, so scope membership is unclear.
+- JSON-WSP (×1): **to the Inbox** (judge unsure) as JSON-WSP (heisenbug): I recognise the name as a JSON web-services protocol proposal but cannot confirm its standing or source.
+- JSON Meta Application Protocol (×1): **to the Inbox** as JMAP (race): JMAP, a JSON-based email and data sync protocol specified in RFC 8620.
+- Java Debug Wire Protocol (×1): **to the Inbox** as Java Debug Wire Protocol (race): JDWP, the Java SE debugging protocol specified in Oracle's Java platform documentation.
+- JenNet-IP (×1): **to the Inbox** as JenNet-IP (heisenbug): A vendor wireless mesh networking protocol from Jennic (now NXP) for IPv6 over 802.15.4.
+- Jingle (×1): **to the Inbox** as Jingle (race): An XMPP extension protocol for peer-to-peer media sessions, specified as XEP-0166.
+- Joint Inter-Domain Management (×1): **to the Inbox** as JIDM (heisenbug): A CMIP-based management protocol standardised by ITU-T and ISO.
+- KISS (×1): **to the Inbox** as KISS (heisenbug): The KISS TNC protocol for amateur radio packet links, documented by TAPR.
+- KNX (×1): **to the Inbox** as KNX (race): A building automation communication protocol standardised as ISO/IEC 14543-3.
+- Kerberized Internet Negotiation of Keys (×1): **to the Inbox** as KINK (heisenbug): A key-negotiation protocol for IPsec specified in RFC 4430.
+- Kermit (×1): **to the Inbox** as Kermit (race): A historic file transfer protocol documented by Columbia University.
+- Key Management Interoperability Protocol (×1): **to the Inbox** as KMIP (race): An OASIS standard protocol for communication between key management systems and clients.
+- Knowledge Query and Manipulation Language (×1): not an answer: An agent message language, which is a message format rather than a network protocol.
+- L4S (×1): not an answer: A congestion-control architecture and set of mechanisms, which falls under algorithms rather than a protocol.
+- LAPDm (×1): **to the Inbox** as LAPDm (heisenbug): The GSM radio-interface layer 2 protocol specified in 3GPP TS 44.006.
+- LTE-M (×1): **to the Inbox** (judge unsure) as LTE-M (race): A 3GPP cellular technology, and I cannot tell whether it counts as a protocol under this scope.
+- LTE Advanced (×1): **to the Inbox** (judge unsure) as LTE Advanced (race): A 3GPP cellular standard, and I cannot tell whether it counts as a protocol under this scope.
+- Language Server Protocol (×1): **to the Inbox** as Language Server Protocol (race): Microsoft's published vendor specification for editor-to-language-server communication, usually called LSP.
+- Lemonade Profile (×1): **to the Inbox** (judge unsure) as Lemonade Profile (heisenbug): An IETF profile of IMAP specified in RFC 5438, and I cannot tell whether a profile counts as its own protocol here.
+- Licklider Transmission Protocol (×1): **to the Inbox** as LTP (heisenbug): A delay-tolerant transport protocol specified in RFC 5326.
+- Link 16 (×1): **to the Inbox** as Link 16 (race): A NATO tactical data link protocol specified in MIL-STD-6016 (TADIL-J).
+- Link 22 (×1): **to the Inbox** as Link 22 (heisenbug): A NATO tactical data link standardised in STANAG 5522.
+- Link Access Procedure for Frame Relay (×1): **to the Inbox** as LAPF (heisenbug): A frame relay data link protocol specified in ITU-T Q.922.
+- Link Access Procedure for Modems (×1): **to the Inbox** as LAPM (heisenbug): A modem error-control protocol specified in ITU-T V.42.
+- Link Control Protocol (×1): **to the Inbox** as Link Control Protocol (race): PPP's link-setup control protocol, specified in RFC 1661.
+- Link Layer Discovery Protocol (×1): **to the Inbox** as Link Layer Discovery Protocol (race): LLDP, specified in IEEE 802.1AB.
+- Link Layer Topology Discovery (×1): **to the Inbox** as Link Layer Topology Discovery (heisenbug): LLTD, Microsoft's vendor-specified link-layer mapping protocol.
+- Link access procedure (×1): **to the Inbox** as Link Access Procedure (heisenbug): ITU-T X.25 link-layer protocol family (LAP, LAPB, LAPD).
+- Linkback (×1): **to the Inbox** (judge unsure) as Linkback (heisenbug): Web-mention notification protocol with a community spec; unclear if it meets the standards-source rule.
+- Linked Data Notifications (×1): **to the Inbox** (judge unsure) as Linked Data Notifications (heisenbug): Real W3C notification protocol; W3C is not among the listed standards bodies, so the reviewer should decide.
+- Livewire (×1): **to the Inbox** as Livewire (heisenbug): Axia/Telos proprietary audio-over-IP network protocol.
+- LoRaWAN (×1): **to the Inbox** as LoRaWAN (race): LoRa Alliance specification for LPWAN network communication.
+- Local Interconnect Network (×1): **to the Inbox** as Local Interconnect Network (race): LIN, the automotive serial bus protocol standardised as ISO 17987.
+- Local Mail Transfer Protocol (×1): **to the Inbox** as Local Mail Transfer Protocol (race): LMTP, specified in RFC 2033.
+- Local Management Interface (×1): **to the Inbox** as Local Management Interface (heisenbug): Frame Relay status-signalling protocol, specified in ANSI T1.617 and ITU Q.933.
+- Locator/Identifier Separation Protocol (×1): **to the Inbox** as Locator/Identifier Separation Protocol (race): LISP, specified in RFC 6830.
+- LonWorks (×1): **to the Inbox** as LonWorks (heisenbug): Echelon's control networking protocol (LonTalk, ANSI/EIA-709.1).
+- Long Reach Ethernet (×1): **to the Inbox** (judge unsure) as Long Reach Ethernet (heisenbug): A DSL-based Ethernet PHY technology; unclear whether it counts as a named protocol.
+- Low-energy adaptive clustering hierarchy (×1): **to the Inbox** as LEACH (heisenbug): Documented wireless sensor network routing protocol (Heinzelman et al., 2000).
+- Low Bandwidth X (×1): **to the Inbox** (judge unsure) as Low Bandwidth X (heisenbug): An extension to the X11 protocol; unclear whether it counts as its own protocol.
+- MAVLink (×1): **to the Inbox** as MAVLink (race): Open messaging protocol for drone and ground-station communication.
+- MDC-1200 (×1): **to the Inbox** (judge unsure) as MDC-1200 (heisenbug): Motorola radio signalling protocol; unclear whether it counts as a network protocol.
+- MECHATROLINK (×1): **to the Inbox** as MECHATROLINK (heisenbug): Yaskawa industrial fieldbus, listed in IEC 61158.
+- MIME (×1): not an answer: Multipurpose Internet Mail Extensions is a message format, which is out of scope.
+- MIME Object Security Services (×1): **to the Inbox** (judge unsure) as MIME Object Security Services (heisenbug): RFC 1848 security service for MIME messages; unclear whether it is a protocol or a format.
+- MLAN (×1): **to the Inbox** (judge unsure) as MLAN (heisenbug): I do not recognise a specific MLAN network protocol.
+- MORE protocol (×1): **to the Inbox** (judge unsure) as MORE (heisenbug): Academic opportunistic wireless routing protocol; not clearly in a qualifying standards source.
+- MPEG media transport (×1): **to the Inbox** as MPEG Media Transport (heisenbug): MMT, the ISO/IEC 23008-1 multimedia transport protocol.
+- MPT-1327 (×1): **to the Inbox** as MPT-1327 (heisenbug): UK Home Office trunked radio signalling protocol standard.
+- MTConnect (×1): **to the Inbox** as MTConnect (race): An ANSI-standardised HTTP-based data protocol for manufacturing equipment.
+- Mail-11 (×1): **to the Inbox** as Mail-11 (heisenbug): DEC's historic mail protocol within DECnet.
+- Maintenance Operations Protocol (×1): **to the Inbox** as Maintenance Operations Protocol (heisenbug): DEC's MOP, a DECnet link-level protocol for booting and loading nodes.
+- Management Component Transport Protocol (×1): **to the Inbox** as Management Component Transport Protocol (heisenbug): DMTF's MCTP standard for communication between management components.
+- Manufacturing Automation Protocol (×1): **to the Inbox** as Manufacturing Automation Protocol (race): The OSI-based MAP network protocol for factory automation.
+- Mapping of Address and Port (×1): **to the Inbox** as Mapping of Address and Port (heisenbug): The MAP-E/MAP-T IPv4-over-IPv6 transition protocols specified in IETF RFCs.
+- Matrix (×1): **to the Inbox** as Matrix (race): The open, decentralised communication protocol specified at matrix.org.
+- Matter (×1): **to the Inbox** as Matter (race): The CSA's IP-based smart-home connectivity protocol.
+- Media Dispatch Protocol (×1): **to the Inbox** (judge unsure) as Media Dispatch Protocol (heisenbug): Not recognised as a named network protocol.
+- Media Gateway Control Protocol (×1): **to the Inbox** as Media Gateway Control Protocol (race): MGCP, specified in RFC 3435.
+- Media Object Server (×1): **to the Inbox** (judge unsure) as Media Object Server (heisenbug): Not recognised as a named protocol.
+- Media Transfer Protocol (×1): **to the Inbox** as Media Transfer Protocol (race): Microsoft's MTP for transferring media files to devices over USB.
+- Media gateway control protocol architecture (×1): not an answer: This names the architecture document RFC 2805 rather than a protocol; the protocol is MGCP.
+- MelsecNet (×1): **to the Inbox** as MelsecNet (heisenbug): Mitsubishi's industrial network protocol for its MELSEC controllers.
+- MeshCore (×1): **to the Inbox** as MeshCore (race): An open-source LoRa mesh networking protocol and firmware.
+- Message Handling System (×1): **to the Inbox** as Message Handling System (race): The ITU X.400 MHS store-and-forward messaging standard.
+- Message Oriented Text Interchange Systems (×1): **to the Inbox** as Message Oriented Text Interchange Systems (heisenbug): MOTIS, the ISO 10021 messaging standard that X.400 derives from.
+- Message Session Relay Protocol (×1): **to the Inbox** as Message Session Relay Protocol (heisenbug): MSRP, specified in RFC 4975.
+- Messaging Layer Security (×1): **to the Inbox** as Messaging Layer Security (race): The IETF MLS group key-agreement protocol specified in RFC 9420.
+- MiWi (×1): **to the Inbox** as MiWi (heisenbug): Microchip's wireless networking protocol stack.
+- Micropub (×1): **to the Inbox** as Micropub (race): The W3C recommendation for publishing content over HTTP.
+- Microsoft Media Server (×1): **to the Inbox** as MMS (Microsoft Media Server) (heisenbug): The MMS streaming protocol, whose name is the expansion of Microsoft Media Server.
+- Microsoft Notification Protocol (×1): **to the Inbox** as Microsoft Notification Protocol (race): MSNP, the protocol used by MSN Messenger.
+- Microsoft Point-to-Point Encryption (×1): not an answer: MPPE is an encryption scheme for PPP, which is an algorithm, not a protocol.
+- Military Message Handling System (×1): **to the Inbox** as Military Message Handling System (heisenbug): MMHS, the military X.400 profile in STANAG 4406 and ACP 123.
+- Minger Email Address Verification Protocol (×1): **to the Inbox** (judge unsure) as Minger (race): Appears to be a real email verification protocol, but I cannot confirm its specification source.
+- Minimal Lower Layer Protocol (×1): **to the Inbox** as MLLP (race): HL7 transport framing protocol for healthcare messaging, defined in the HL7 standard.
+- Mioty (×1): **to the Inbox** as Mioty (race): Low-power IoT radio protocol standardized by ETSI as TS 103 357.
+- Miracast (×1): **to the Inbox** as Miracast (race): Wi-Fi Alliance wireless display protocol, a vendor standard.
+- Mix network (×1): not an answer: A general network architecture concept, not a named communication protocol.
+- Mobile Application Part (×1): **to the Inbox** as Mobile Application Part (race): SS7 application-layer protocol (MAP) specified by ITU-T in the Q.7xx series.
+- Mobile Slotted Aloha (×1): not an answer: A medium-access scheme variant from the research literature, closer to an algorithm than a standardized protocol.
+- Mobitex (×1): **to the Inbox** as Mobitex (heisenbug): Documented historic wireless data protocol developed by Ericsson and RAM Mobile Data.
+- Model Context Protocol (×1): **to the Inbox** as Model Context Protocol (race): Open application-layer protocol published by Anthropic (MCP) for communication between AI systems and tools.
+- MulteFire (×1): **to the Inbox** as MulteFire (heisenbug): LTE-based unlicensed wireless protocol specified by the MulteFire Alliance.
+- Multi-Drop Bus / Internal Communication Protocol (×1): **to the Inbox** as Multi-Drop Bus (heisenbug): Vending machine communication protocol (MDB/ICP) specified by NAMA.
+- Multicast Address Dynamic Client Allocation Protocol (×1): **to the Inbox** as MADCAP (heisenbug): Multicast address allocation protocol specified in RFC 2730.
+- Multicast DNS (×1): **to the Inbox** as Multicast DNS (race): Name resolution protocol specified in RFC 6762 (mDNS).
+- Multimedia Messaging Service (×1): **to the Inbox** (judge unsure) as Multimedia Messaging Service (race): OMA messaging service that uses protocols, but it may be read as a service or message format rather than a protocol.
+- Multipath TCP (×1): **to the Inbox** as Multipath TCP (race): TCP extension specified in RFC 8684 (MPTCP).
+- Multiple Access with Collision Avoidance for Wireless (×1): **to the Inbox** as MACAW (heisenbug): Documented wireless MAC protocol from a 1994 SIGCOMM paper.
+- Multiple Registration Protocol (×1): **to the Inbox** as Multiple Registration Protocol (heisenbug): IEEE 802.1ak protocol for registering attributes across bridged networks (MRP).
+- Multiple access with collision avoidance (×1): not an answer: A generic technique category (as in CSMA/CA), not a named protocol.
+- Multiprotocol BGP (×1): **to the Inbox** as Multiprotocol BGP (race): BGP extension specified in RFC 4760 (MP-BGP).
+- Multiprotocol Encapsulation (×1): **to the Inbox** as Multiprotocol Encapsulation (heisenbug): DVB link-layer encapsulation protocol (MPE) specified by ETSI EN 301 192.
+- Multiprotocol Encapsulation over ATM (×1): **to the Inbox** as Multiprotocol Encapsulation over ATM (heisenbug): Encapsulation method for carrying multiple protocols over ATM, specified in RFC 2684.
+- Multipurpose Transaction Protocol (×1): **to the Inbox** (judge unsure) as Multipurpose Transaction Protocol (heisenbug): I do not recognise this protocol and cannot confirm it exists.
+- Myrinet (×1): **to the Inbox** as Myrinet (race): High-speed LAN link and protocol technology from Myricom.
+- NABTS (×1): **to the Inbox** as NABTS (heisenbug): North American Broadcast Teletext Specification, a standardized data broadcast protocol.
+- NACK-Oriented Reliable Multicast (×1): **to the Inbox** as NACK-Oriented Reliable Multicast (heisenbug): Reliable multicast transport protocol specified in RFC 5740 (NORM).
+- NAT64 (×1): **to the Inbox** as NAT64 (race): Stateful IPv6-to-IPv4 translation mechanism specified in RFC 6146.
+- NB-Fi (×1): **to the Inbox** as NB-Fi (heisenbug): Open LPWAN wireless protocol specified by the NB-Fi Alliance.
+- NIS+ (×1): **to the Inbox** (judge unsure) as NIS+ (leak): Sun's directory service that is a successor to NIS; unclear whether it counts as a communication protocol.
+- NMEA 0183 (×1): **to the Inbox** as NMEA 0183 (race): National Marine Electronics Association serial communication standard, usually called a protocol.
+- NMEA 2000 (×1): **to the Inbox** as NMEA 2000 (heisenbug): CAN-bus based marine network protocol standardised as IEC 61162-3.
+- NVMe over TCP (×1): **to the Inbox** as NVMe over TCP (heisenbug): NVMe transport binding specified by NVM Express for carrying NVMe over TCP networks.
+- NWLink (×1): **to the Inbox** (judge unsure) as NWLink (race): Microsoft's IPX/SPX-compatible protocol stack name; may be an implementation rather than a protocol.
+- Narrowband ISDN (×1): **to the Inbox** (judge unsure) as Narrowband ISDN (leak): ITU term for ISDN itself; a network standard rather than a distinct named protocol.
+- National Transportation Communications for Intelligent Transportation System Protocol (×1): **to the Inbox** as NTCIP (heisenbug): US family of standards for communication among intelligent transportation system devices.
+- Near-field communication (×1): **to the Inbox** as NFC (leak): Short-range wireless communication standard specified in ISO/IEC 18092 and ECMA-340.
+- NearLink (×1): **to the Inbox** as NearLink (heisenbug): Short-range wireless communication standard from SparkLink, a Chinese alternative to Bluetooth and Wi-Fi.
+- Netgear Switch Discovery Protocol (×1): **to the Inbox** as Netgear Switch Discovery Protocol (heisenbug): Vendor discovery protocol used by Netgear managed switches (NSDP).
+- Network-based Call Signaling (×1): **to the Inbox** as Network-based Call Signaling (heisenbug): PacketCable call signaling protocol (NCS) for VoIP over cable networks.
+- Network-to-network interface (×1): not an answer: A reference interface type in ITU and ATM specs, not a named protocol.
+- Network Computing System (×1): **to the Inbox** (judge unsure) as Network Computing System (heisenbug): Apollo's historic distributed-computing RPC system; unclear whether it counts as a protocol.
+- Network Control Protocol (×1): **to the Inbox** as Network Control Protocol (race): Historic ARPANET host protocol (NCP), and the PPP NCP family defined in RFC 1661.
+- Network Device Control Protocol (×1): **to the Inbox** (judge unsure) as Network Device Control Protocol (heisenbug): Could not confirm a specific named protocol with this exact name.
+- Network Device Interface (×1): **to the Inbox** as NDI (heisenbug): NewTek's protocol for real-time video over IP networks.
+- Network Information Service (×1): **to the Inbox** (judge unsure) as NIS (npe): Sun's Yellow Pages directory service; unclear whether it counts as a communication protocol.
+- Network News Transfer Protocol (×1): the model's name 'NNTP' is already in the bank: Usenet news transfer protocol specified in RFC 3977.
+- Network block device (×1): **to the Inbox** as NBD (race): Linux network block device protocol for remote block access over TCP.
+- Neuman–Stubblebine protocol (×1): **to the Inbox** as Neuman–Stubblebine protocol (heisenbug): Named authentication and key-distribution protocol from a 1993 paper by Neuman and Stubblebine.
+- New IP (×1): **to the Inbox** (judge unsure) as New IP (race): Huawei's proposed network architecture to the ITU, not a formal standard.
+- Non-access stratum (×1): **to the Inbox** as Non-access stratum (race): 3GPP protocol layer between the UE and core network, specified in TS 24.007 and TS 24.301.
+- OBject EXchange (×1): **to the Inbox** as OBEX (heisenbug): Object exchange protocol used over IrDA and Bluetooth, specified by the IrDA and Bluetooth SIG.
+- OCARI (×1): **to the Inbox** (judge unsure) as OCARI (heisenbug): I do not recognise this as a named network protocol, so it goes to review.
+- OCSP stapling (×1): not an answer: This is a TLS certificate-status technique that uses the OCSP protocol, not a protocol name itself.
+- OMA Device Management (×1): **to the Inbox** as OMA DM (race): OMA Device Management is a specified mobile device management protocol from the Open Mobile Alliance.
+- OMA Instant Messaging and Presence Service (×1): **to the Inbox** as OMA IMPS (heisenbug): IMPS is a specified instant messaging and presence protocol from the Open Mobile Alliance.
+- OMA LWM2M (×1): **to the Inbox** as LwM2M (race): Lightweight M2M is an Open Mobile Alliance device-management protocol for IoT.
+- OPC Unified Architecture (×1): **to the Inbox** as OPC UA (race): OPC UA is an industrial communication protocol standardised as IEC 62541.
+- OPeNDAP (×1): **to the Inbox** as OPeNDAP (heisenbug): OPeNDAP is a documented web-based protocol for remote access to scientific data.
+- OSCAR protocol (×1): **to the Inbox** as OSCAR (race): OSCAR is the documented, reverse-engineered AIM/ICQ instant messaging protocol.
+- OSI protocols (×1): not an answer: This is a collective term for the OSI protocol suite, not a single named protocol.
+- OStatus (×1): **to the Inbox** as OStatus (heisenbug): OStatus is a documented federated social-status protocol family from the W3C community.
+- Oakley protocol (×1): **to the Inbox** as Oakley (heisenbug): Oakley is the key-exchange protocol specified in RFC 2412 and a precursor to IKE.
+- Obfuscated TCP (×1): **to the Inbox** (judge unsure) as Obfuscated TCP (heisenbug): I am not confident this is a named, specified protocol rather than a general obfuscation technique, so it goes to review.
+- Oblivious HTTP (×1): **to the Inbox** as Oblivious HTTP (race): Oblivious HTTP is an application protocol specified in RFC 9458.
+- Off-the-Record Messaging protocol (×1): **to the Inbox** as Off-the-Record Messaging (race): OTR is a documented encrypted instant messaging protocol.
+- Omni-Path (×1): **to the Inbox** (judge unsure) as Omni-Path (heisenbug): Omni-Path is an Intel fabric product name, and I am not sure it counts as a named protocol, so it goes to review.
+- On-Demand Mail Relay (×1): **to the Inbox** as ODMR (heisenbug): ODMR is an SMTP extension protocol specified in RFC 2645.
+- On Demand Routing (×1): **to the Inbox** (judge unsure) as On Demand Routing (heisenbug): I think this is a real routing protocol (ODR), but I cannot confirm its specification, so it goes to review.
+- One-Net (×1): **to the Inbox** as ONE-NET (heisenbug): ONE-NET is an open power-line and wireless home-control communication protocol.
+- OpenMicroBlogging (×1): **to the Inbox** as OpenMicroBlogging (heisenbug): OpenMicroBlogging is a documented open protocol for federated microblogging.
+- OpenPGP (×1): **to the Inbox** as OpenPGP (race): OpenPGP is a message encryption and signing protocol specified in RFC 4880 and RFC 9580.
+- OpenSafety (×1): **to the Inbox** as openSAFETY (heisenbug): openSAFETY is an industrial safety communication protocol standardised in IEC 61784-3.
+- OpenTherm (×1): **to the Inbox** as OpenTherm (heisenbug): OpenTherm is a documented communication protocol between boilers and thermostats.
+- OpenWebNet (×1): **to the Inbox** as OpenWebNet (heisenbug): OpenWebNet is a documented home-automation communication protocol from BTicino.
+- Open Data Protocol (×1): **to the Inbox** as OData (race): OData (Open Data Protocol) is an OASIS-standardised web data protocol.
+- Open Platform Communications (×1): **to the Inbox** as OPC (race): OPC (Open Platform Communications) is an industrial data-exchange protocol family from the OPC Foundation.
+- Open Settlement Protocol (×1): **to the Inbox** as Open Settlement Protocol (race): Real ETSI telecom settlement protocol (OSP), though ETSI is not one of the listed standards bodies.
+- Open Smart Grid Protocol (×1): **to the Inbox** as Open Smart Grid Protocol (race): Real smart-meter communication protocol (OSGP) specified by ETSI TS 103 908.
+- Open Sound Control (×1): **to the Inbox** as Open Sound Control (race): Real network protocol (OSC) for media devices, documented by CNMAT rather than a formal standards body.
+- Open fiber control (×1): **to the Inbox** (judge unsure) as Open fiber control (heisenbug): Not recognised as a named protocol; needs review.
+- Opportunistic Wireless Encryption (×1): **to the Inbox** as Opportunistic Wireless Encryption (race): Real Wi-Fi protocol (OWE) specified in RFC 8110.
+- Opportunity-Driven Multiple Access (×1): **to the Inbox** as Opportunity-Driven Multiple Access (heisenbug): Real radio access protocol (ODMA) specified in 3GPP UMTS standards.
+- Optical transport network (×1): **to the Inbox** as Optical Transport Network (race): Real ITU-T transport protocol/standard (OTN) specified in G.709.
+- Optomux (×1): **to the Inbox** as Optomux (heisenbug): Real vendor serial control protocol from Opto 22.
+- P3P (×1): **to the Inbox** (judge unsure) as P3P (race): Platform for Privacy Preferences is a W3C spec, but it may be a vocabulary rather than a communication protocol; needs review.
+- PACTOR (×1): **to the Inbox** as PACTOR (race): Real amateur-radio data link protocol from SCS.
+- PAROLI (×1): **to the Inbox** (judge unsure) as PAROLI (heisenbug): Not recognised as a named protocol; needs review.
+- PCAP-over-IP (×1): **to the Inbox** (judge unsure) as PCAP-over-IP (heisenbug): Not recognised as a standard protocol name; needs review.
+- PENS (×1): **to the Inbox** (judge unsure) as PENS (heisenbug): Not recognised as a named protocol; needs review.
+- PKI Resource Query Protocol (×1): **to the Inbox** (judge unsure) as PKI Resource Query Protocol (heisenbug): Possibly an IETF-documented protocol (PRQP), but not confirmed; needs review.
+- PLCBUS (×1): **to the Inbox** as PLCBUS (heisenbug): Real powerline control protocol for home automation.
+- POCSAG (×1): **to the Inbox** as POCSAG (race): Real paging protocol standardised by ITU-R.
+- PPPoX (×1): **to the Inbox** as PPPoX (race): Recognised family name for PPP over Ethernet/ATM (PPPoE, RFC 2516; PPPoA).
+- PRIME (×1): **to the Inbox** as PRIME (heisenbug): Real powerline smart-metering protocol (PRIME) with a published standard.
+- PRNET (×1): **to the Inbox** as PRNET (heisenbug): Historic DARPA packet radio network protocol.
+- PROFIenergy (×1): **to the Inbox** as PROFIenergy (heisenbug): Real energy-management profile specified by PI for PROFINET/PROFIBUS.
+- PXE boot (×1): **to the Inbox** as PXE (race): Real network boot protocol (Preboot Execution Environment) specified by Intel.
+- PacketCable (×1): **to the Inbox** (judge unsure) as PacketCable (race): CableLabs spec family rather than a single protocol; needs review.
+- Packet Data Convergence Protocol (×1): **to the Inbox** as Packet Data Convergence Protocol (race): Real 3GPP protocol (PDCP) specified in TS 36.323.
+- Packet assembler/disassembler (×1): not an answer: Names a device function (PAD), not a communication protocol.
+- Packet over SONET/SDH (×1): **to the Inbox** as Packet over SONET/SDH (race): Real link-layer encapsulation (POS) specified in RFC 2615.
+- Parallel Line Internet Protocol (×1): the model's name 'PLIP' is already in the bank: Historic IP link protocol over PC parallel ports.
+- Password Authentication Protocol (×1): the model's name 'PAP' is already in the bank: PPP authentication protocol specified in RFC 1334.
+- Path MTU Discovery (×1): not an answer: A mechanism described in RFC 1191, not a named protocol.
+- PeSIT (×1): **to the Inbox** as PeSIT (heisenbug): French AFNOR file-transfer protocol standard.
+- Peer-to-peer SIP (×1): **to the Inbox** as P2PSIP (heisenbug): IETF peer-to-peer SIP work, specified as RELOAD in RFC 6940.
+- Pfsync (×1): **to the Inbox** as pfsync (heisenbug): OpenBSD protocol that syncs packet-filter state between firewalls.
+- Physical Layer Convergence Protocol (×1): **to the Inbox** as PLCP (race): Physical-layer convergence protocol in IEEE 802.11 and 802.6.
+- Pingback (×1): **to the Inbox** (judge unsure) as Pingback (leak): Blog notification spec over XML-RPC; unsure whether it counts as a protocol.
+- Platform for Internet Content Selection (×1): not an answer: A W3C content-labelling format rather than a communication protocol.
+- PoC radio (×1): **to the Inbox** as PoC (race): OMA push-to-talk over cellular protocol.
+- Point-to-Point Protocol over Ethernet (×1): the model's name 'PPPoE' is already in the bank: Specified in RFC 2516.
+- Point-to-Point Tunneling Protocol (×1): the model's name 'PPTP' is already in the bank: Microsoft tunnelling protocol specified in RFC 2637.
+- Portable Contacts (×1): not an answer: A contact-data format and API spec, not a network protocol.
+- Pragmatic General Multicast (×1): the model's name 'PGM' is already in the bank: Reliable multicast transport specified in RFC 3208.
+- Private Communications Technology (×1): **to the Inbox** as PCT (heisenbug): Historic Microsoft SSL-like security protocol.
+- Proactive network provider participation for P2P (×1): **to the Inbox** as P4P (heisenbug): IETF framework for ISP and P2P cooperation.
+- Profibus (×1): **to the Inbox** as PROFIBUS (race): Industrial fieldbus protocol specified in IEC 61158.
+- Profinet (×1): **to the Inbox** as PROFINET (race): Industrial Ethernet protocol specified in IEC 61158.
+- Protocol for Carrying Authentication for Network Access (×1): **to the Inbox** as PANA (heisenbug): Specified in RFC 5191.
+- Pulse dialing (×1): not an answer: A telephone dialling signal method, not a network protocol.
+- Punter (×1): **to the Inbox** (judge unsure) as Punter (heisenbug): Not recognised as a named protocol; may be a joke.
+- Push-IMAP (×1): **to the Inbox** (judge unsure) as Push-IMAP (heisenbug): Possibly a proposed IMAP extension; not confirmed as a named protocol.
+- Q-LAN (×1): **to the Inbox** (judge unsure) as Q-LAN (heisenbug): Not recognised as a named protocol.
+- Q.931 (×1): **to the Inbox** as Q.931 (race): ITU-T ISDN call-control signalling protocol.
+- QSIG (×1): **to the Inbox** as QSIG (heisenbug): ITU/ECMA PBX signalling protocol.
+- RAPIEnet (×1): **to the Inbox** (judge unsure) as RAPIEnet (heisenbug): Possibly a real industrial Ethernet redundancy protocol, but I can't confirm it.
+- RDMA over Converged Ethernet (×1): **to the Inbox** as RoCE (race): The full name of RoCE, a standardised RDMA-over-Ethernet protocol from the InfiniBand Trade Association.
+- RMI-IIOP (×1): **to the Inbox** as RMI-IIOP (race): Java RMI carried over IIOP, specified by the OMG.
+- RNDIS (×1): **to the Inbox** as RNDIS (race): Remote NDIS, Microsoft's documented USB network-device communication protocol.
+- RP-570 (×1): **to the Inbox** (judge unsure) as RP-570 (heisenbug): I don't recognise this as a named network protocol.
+- RPMsg (×1): **to the Inbox** (judge unsure) as RPMsg (heisenbug): A real messaging protocol (Remote Processor Messaging), but it is inter-processor rather than network communication, so scope is unclear.
+- RSS Cloud (×1): **to the Inbox** as RSS Cloud (race): The rssCloud protocol, a documented extension for pushing RSS update notifications.
+- RSocket (×1): **to the Inbox** as RSocket (race): A documented application-layer reactive streaming protocol specified at rsocket.io.
+- RTP-MIDI (×1): **to the Inbox** as RTP-MIDI (race): The RTP payload format for MIDI, specified in RFC 6295.
+- RTP Control Protocol (×1): the model's name 'RTCP' is already in the bank: The RTP Control Protocol, specified in RFC 3550.
+- RVU protocol (×1): **to the Inbox** (judge unsure) as RVU protocol (heisenbug): I don't recognise this as a named network protocol.
+- Radio Data System (×1): **to the Inbox** as Radio Data System (race): RDS, a standardised (EN 50067) data protocol for FM broadcast signals.
+- Radio Link Control (×1): **to the Inbox** as Radio Link Control (race): RLC, a 3GPP cellular protocol layer specified in TS 36.322.
+- Radio Link Protocol (×1): **to the Inbox** as Radio Link Protocol (race): RLP, a GSM data-link protocol specified by 3GPP (TS 24.022).
+- Radio Resource Control (×1): **to the Inbox** as Radio Resource Control (race): RRC, the 3GPP cellular signalling protocol specified in TS 36.331.
+- Rate Based Satellite Control Protocol (×1): **to the Inbox** (judge unsure) as Rate Based Satellite Control Protocol (heisenbug): I can't confirm that this named satellite control protocol exists.
+- Ravenna (×1): **to the Inbox** (judge unsure) as Ravenna (heisenbug): RAVENNA is a real audio-over-IP network technology, but I'm unsure whether it counts as a protocol.
+- ReFLEX (×1): **to the Inbox** as ReFLEX (heisenbug): Motorola's documented ReFLEX paging protocol.
+- Real-Time Streaming Protocol (×1): the model's name 'RTSP' is already in the bank: RTSP, specified in RFC 2326 and RFC 7826.
+- Real Data Transport (×1): **to the Inbox** as Real Data Transport (heisenbug): RealNetworks' RDT streaming protocol, a documented historic protocol.
+- Realtek Remote Control Protocol (×1): **to the Inbox** as Realtek Remote Control Protocol (heisenbug): Realtek's RRCP, a vendor protocol for managing Realtek-based network switches.
+- Reference Broadcast Infrastructure Synchronization (×1): **to the Inbox** (judge unsure) as Reference Broadcast Infrastructure Synchronization (heisenbug): I can't confirm that this named time-synchronisation protocol exists.
+- Regenerative Satellite Mesh – A (×1): **to the Inbox** as Regenerative Satellite Mesh – A (heisenbug): RSM-A, an ETSI satellite standard (TS 103 129) for DVB-RCS2 networks.
+- Register signaling (×1): not an answer: A generic phrase describing a signalling action, not a named protocol.
+- Remote Operations Service Element protocol (×1): **to the Inbox** as Remote Operations Service Element (heisenbug): ROSE, the ITU-T X.219 OSI application protocol element.
+- Remote direct memory access (×1): **to the Inbox** (judge unsure) as RDMA (race): RDMA is a memory-access technique usually carried over protocols such as iWARP or RoCE, so it is unclear whether it names a protocol.
+- Rendezvous protocol (×1): **to the Inbox** (judge unsure) as Rendezvous (race): The name is generic and could refer to a proprietary messaging system or an old Apple discovery protocol, and I cannot confirm which.
+- Resilient Packet Ring (×1): **to the Inbox** as Resilient Packet Ring (heisenbug): RPR is the IEEE 802.17 layer-2 ring protocol.
+- Rich Communication Services (×1): **to the Inbox** as Rich Communication Services (leak): RCS is a messaging protocol suite specified by GSMA, an industry standards body.
+- Rights Object Acquisition Protocol (×1): **to the Inbox** as Rights Object Acquisition Protocol (heisenbug): ROAP is the OMA DRM protocol for acquiring rights objects.
+- Robust Header Compression (×1): **to the Inbox** as Robust Header Compression (heisenbug): ROHC is an IETF header-compression framework specified in RFC 3095 and RFC 5795.
+- Rtelnet (×1): not an answer: Rtelnet is a remote-login client program, which is out of scope.
+- RuBee (×1): **to the Inbox** as RuBee (heisenbug): RuBee is the IEEE 1902.1 wireless protocol.
+- SCSI RDMA Protocol (×1): **to the Inbox** as SCSI RDMA Protocol (heisenbug): SRP is a T10 (ANSI INCITS) standard protocol for SCSI over RDMA.
+- SDVoE (×1): **to the Inbox** as SDVoE (heisenbug): SDVoE is a vendor-led AV-over-Ethernet protocol.
+- SECIOP (×1): **to the Inbox** as SECIOP (heisenbug): SECIOP is the OMG CORBA Secure Inter-ORB Protocol.
+- SECS-I (×1): **to the Inbox** as SECS-I (heisenbug): SECS-I is the SEMI E4 serial transport for equipment communication.
+- SECS/GEM (×1): **to the Inbox** as SECS/GEM (heisenbug): SECS/GEM is the SEMI equipment communication protocol suite (E5 and E30).
+- SENT (×1): **to the Inbox** as SENT (heisenbug): SENT (Single Edge Nibble Transmission) is the SAE J2716 automotive sensor protocol.
+- SERCOS III (×1): **to the Inbox** as SERCOS III (heisenbug): SERCOS III is the IEC 61158/61784 real-time Ethernet protocol.
+- SERCOS interface (×1): **to the Inbox** as SERCOS interface (heisenbug): SERCOS is the IEC 61491 fibre-optic motion-control protocol, the predecessor of SERCOS III.
+- SIGTRAN (×1): **to the Inbox** (judge unsure) as SIGTRAN (race): SIGTRAN is an IETF working group and protocol family for SS7 over IP, not a single named protocol, so membership is unclear.
+- SIMNET (×1): **to the Inbox** as SIMNET (race): SIMNET was a documented DARPA military simulation networking protocol.
+- SIMPLE (×1): **to the Inbox** as SIMPLE (race): SIMPLE is the IETF SIP-based presence and instant-messaging extension protocol.
+- SITOR (×1): **to the Inbox** as SITOR (heisenbug): SITOR (Simplex Teletype over Radio) is the ITU-R/CCIR 476 radio teleprinter protocol.
+- SMART Multicast (×1): **to the Inbox** (judge unsure) as SMART Multicast (heisenbug): I do not recognise this name as a protocol and cannot verify it.
+- SMODEM (×1): **to the Inbox** (judge unsure) as SMODEM (heisenbug): SMODEM may be a historic modem file-transfer protocol, but I cannot confirm it.
+- SMPTE 2022 (×1): not an answer: SMPTE 2022 is a standard document number, which is out of scope.
+- SMPTE 2110 (×1): not an answer: SMPTE 2110 is a standard document number, which is out of scope.
+- SMS (×1): **to the Inbox** as SMS (npe): SMS is the 3GPP-specified Short Message Service protocol.
+- SMTPS (×1): **to the Inbox** as SMTPS (race): SMTP over implicit TLS, an IANA-registered smtps service defined in RFC 8314.
+- SMTP Authentication (×1): not an answer: This is an SMTP extension (RFC 4954) and a command mechanism, not a separately named protocol.
+- SNADS (×1): **to the Inbox** as SNADS (heisenbug): IBM's SNA Distribution Services, a documented SNA-based store-and-forward application protocol.
+- SOAP-over-UDP (×1): **to the Inbox** as SOAP-over-UDP (heisenbug): A named OASIS SOAP-over-UDP binding used by WS-Discovery.
+- SQRL (×1): **to the Inbox** as SQRL (heisenbug): Secure Quick Reliable Login, a documented login protocol published by Steve Gibson (GRC).
+- SSH File Transfer Protocol (×1): the model's name 'SFTP' is **in the Inbox only: still rejected in play**: The SSH File Transfer Protocol, specified in an IETF secsh draft and commonly called SFTP.
+- SSLIOP (×1): **to the Inbox** as SSLIOP (heisenbug): The SSL inter-ORB protocol, an OMG CORBA standard for IIOP over SSL.
+- STD 8 (×1): not an answer: A standards-document number for Telnet (RFC 854), which is out of scope.
+- STIR/SHAKEN (×1): **to the Inbox** (judge unsure) as STIR/SHAKEN (race): A caller-ID authentication framework built on IETF STIR protocols; unclear whether it counts as a single protocol.
+- STUN (×1): **to the Inbox** as STUN (npe): Session Traversal Utilities for NAT, specified in RFC 8489.
+- SWIM Protocol (×1): **to the Inbox** as SWIM (heisenbug): Scalable Weakly-consistent Infection-style Membership, a gossip membership protocol from a published paper, used in Consul and Serf.
+- SWORD (×1): **to the Inbox** (judge unsure) as SWORD (heisenbug): Possibly the Scalable Wide-area Resource Discovery system, which is not clearly a network protocol.
+- Salmon (×1): **to the Inbox** as Salmon (heisenbug): The Salmon protocol, a published federated comment-notification protocol from the OStatus family.
+- Salted Challenge Response Authentication Mechanism (×1): **to the Inbox** as SCRAM (race): SCRAM, a SASL challenge-response authentication mechanism specified in RFC 5802.
+- Sat-IP (×1): **to the Inbox** as Sat-IP (heisenbug): A satellite-to-IP streaming specification from the Sat-IP industry group, based on DVB standards.
+- Scalable Reliable Multicast (×1): **to the Inbox** as SRM (heisenbug): Scalable Reliable Multicast, a reliable multicast protocol described by Floyd et al.
+- Seamoby (×1): **to the Inbox** (judge unsure) as Seamoby (heisenbug): The name of an IETF working group on seamless mobility; unclear whether it is a protocol name.
+- Search/Retrieve via URL (×1): **to the Inbox** as SRU (heisenbug): Search/Retrieve via URL, a standardized library search protocol that succeeds Z39.50 and is known as SRU.
+- Secure Communications Interoperability Protocol (×1): **to the Inbox** as SCIP (heisenbug): A standardized secure voice and data communications protocol used in government and defence systems.
+- Secure Electronic Transaction (×1): **to the Inbox** as SET (race): SET, a 1997 card-payment security protocol published by Visa and Mastercard.
+- Secure Hypertext Transfer Protocol (×1): the model's name 'S-HTTP' is already in the bank: S-HTTP, a historic secure HTTP variant specified in RFC 2660.
+- Secure Network Programming (×1): **to the Inbox** (judge unsure) as Secure Network Programming (heisenbug): Unclear whether this names a protocol or only an API or library.
+- Secure Real-time Transport Protocol (×1): the model's name 'SRTP' is already in the bank: Secure RTP, specified in RFC 3711.
+- Secure Reliable Transport (×1): **to the Inbox** as SRT (heisenbug): Secure Reliable Transport, an open video transport protocol published by the SRT Alliance.
+- Secure Remote Password protocol (×1): the model's name 'SRP' is already in the bank: Secure Remote Password, a password-authenticated key exchange protocol specified in RFC 2945 and RFC 5054.
+- Secure copy protocol (×1): **to the Inbox** as Secure Copy Protocol (SCP) (npe): SCP is a file-transfer application protocol over SSH, documented in an IETF draft.
+- Selective Repeat ARQ (×1): not an answer: This is an error-control algorithm, a variant of ARQ, not a named communication protocol.
+- Sender ID (×1): **to the Inbox** as Sender ID (heisenbug): Sender ID is an e-mail sender-authentication protocol specified in RFC 4406.
+- Sequenced Packet Exchange (×1): **to the Inbox** as Sequenced Packet Exchange (SPX) (leak): SPX is Novell's transport protocol in the IPX suite.
+- Serial Line Internet Protocol (×1): **to the Inbox** as Serial Line Internet Protocol (SLIP) (leak): SLIP is a link-layer protocol specified in RFC 1055.
+- Serial over LAN (×1): **to the Inbox** as Serial over LAN (SOL) (race): SOL is a protocol defined within the IPMI 2.0 specification.
+- Server-Gated Cryptography (×1): not an answer: SGC is a cryptographic extension mode for SSL/TLS, which falls under ciphers and algorithms.
+- Server-sent events (×1): **to the Inbox** (judge unsure) as Server-Sent Events (race): SSE is a web push technology defined as an HTML Living Standard API and text format, so it may be a message format rather than a protocol.
+- Server Routing Protocol (×1): **to the Inbox** (judge unsure) as Server Routing Protocol (race): I do not recognise this as a named standard protocol and cannot confirm it exists.
+- Service Advertising Protocol (×1): **to the Inbox** as Service Advertising Protocol (SAP) (leak): SAP is Novell's service-discovery protocol in the IPX suite.
+- Service Interface for Real Time Information (×1): **to the Inbox** (judge unsure) as Service Interface for Real Time Information (race): SIRI is a CEN standard for a real-time data service interface, which may be a schema rather than a communication protocol.
+- Service Request Transport Protocol (×1): **to the Inbox** (judge unsure) as Service Request Transport Protocol (heisenbug): I cannot confirm a standard protocol with this exact name; it may be a historic vendor protocol.
+- Service data adaptation protocol (×1): **to the Inbox** as Service Data Adaptation Protocol (SDAP) (race): SDAP is a radio-interface protocol layer specified in 3GPP TS 37.324.
+- Session Announcement Protocol (×1): **to the Inbox** as Session Announcement Protocol (SAP) (race): SAP is specified in RFC 2974 for announcing multicast sessions.
+- Session Description Protocol (×1): **to the Inbox** (judge unsure) as Session Description Protocol (SDP) (npe): SDP is specified in RFC 4566 but is a session description format carried by other protocols, which the scope excludes; the reviewer should decide.
+- Short Message Peer-to-Peer (×1): **to the Inbox** as Short Message Peer-to-Peer (SMPP) (race): SMPP is a documented messaging protocol specification widely used for SMS gateways.
+- Signal Protocol (×1): **to the Inbox** as Signal Protocol (npe): The Signal Protocol is a documented end-to-end messaging protocol specified by Open Whisper Systems.
+- Signaling System No. 5 (×1): **to the Inbox** as Signaling System No. 5 (SS5) (race): SS5 is an ITU-T telephone signalling system protocol.
+- Signaling System No. 6 (×1): **to the Inbox** as Signaling System No. 6 (SS6) (race): SS6 is an ITU-T telephone signalling system protocol.
+- Signalling Connection Control Part (×1): **to the Inbox** as Signalling Connection Control Part (SCCP) (race): SCCP is an ITU-T SS7 protocol layer specified in the Q.711 to Q.716 series.
+- Signalling System R2 (×1): **to the Inbox** as Signalling System R2 (R2) (race): R2 is an ITU-T multifrequency telephone signalling protocol in the Q.400 series.
+- Simple Common Gateway Interface (×1): **to the Inbox** as Simple Common Gateway Interface (SCGI) (race): SCGI is a documented protocol between web servers and application processes.
+- Simple Gateway Control Protocol (×1): **to the Inbox** as Simple Gateway Control Protocol (SGCP) (race): SGCP is specified in RFC 2705 for media gateway control.
+- Simple Key-Management for Internet Protocol (×1): **to the Inbox** as Simple Key-Management for Internet Protocol (SKIP) (race): SKIP is a documented historic key-management protocol for IP.
+- Simple Mail Access Protocol (×1): **to the Inbox** (judge unsure) as Simple Mail Access Protocol (heisenbug): I do not recognise this as a named mail protocol; IMAP's history uses similar names but I cannot confirm this one.
+- Simple Protocol for Independent Computing Environments (×1): **to the Inbox** as SPICE (race): SPICE is Qumranet's (now Red Hat's) documented remote-display protocol, named by this expansion.
+- Simple Symmetric Transport Protocol (×1): **to the Inbox** (judge unsure) as Simple Symmetric Transport Protocol (race): Unfamiliar expansion; it may be a real transport proposal, but I cannot confirm it, and SSTP usually means Microsoft's tunnelling protocol.
+- Simultaneous Authentication of Equals (×1): **to the Inbox** as SAE (race): SAE is the WPA3 handshake protocol specified in IEEE 802.11.
+- Single Wire Protocol (×1): **to the Inbox** as SWP (heisenbug): SWP is the ETSI-specified single-wire link between NFC controllers and SIM cards.
+- Skinny Client Control Protocol (×1): the model's name 'SCCP' is already in the bank: SCCP is Cisco's documented VoIP signalling protocol, known as Skinny.
+- Skype protocol (×1): not an answer: Skype's proprietary, reverse-engineered protocol is not a named standard, and 'Skype' is an application.
+- Softwire (×1): **to the Inbox** (judge unsure) as Softwire (race): IETF softwire is a tunnelling framework or working group rather than a single named protocol, so I am unsure how the reviewer should judge it.
+- SpaceWire (×1): **to the Inbox** as SpaceWire (heisenbug): SpaceWire is the ECSS-standardised onboard spacecraft data-handling network protocol.
+- Spanning Tree Protocol (×1): **to the Inbox** as Spanning Tree Protocol (npe): Spanning Tree Protocol is specified in IEEE 802.1D.
+- Specific Area Message Encoding (×1): not an answer: SAME is a message encoding format for weather and alert broadcasts, which is out of scope.
+- Standard Commands for Programmable Instruments (×1): not an answer: SCPI is a command syntax carried over other transports, so it counts as a message format, which is out of scope.
+- Stop-and-wait ARQ (×1): not an answer: This is a generic error-control algorithm, not a named protocol.
+- Stream Control Transmission Protocol (×1): the model's name 'SCTP' is already in the bank: SCTP is the transport protocol specified in RFC 4960.
+- Stream Reservation Protocol (×1): the model's name 'SRP' is already in the bank: SRP is the IEEE 802.1Qat stream reservation protocol for AVB.
+- Subnetwork Access Protocol (×1): not an answer: SNAP is an encapsulation header defined in IEEE 802, so it counts as a field or format, which is out of scope.
+- Sun RPC (×1): **to the Inbox** as Sun RPC (race): Sun RPC, also called ONC RPC, is specified in RFC 5531.
+- SwIPe (×1): **to the Inbox** as SwIPe (heisenbug): SwIPe is a historic IP-layer security protocol documented by Ioannidis and Blaze.
+- Switch56 (×1): not an answer: Switched 56 is a telephony service, not a communication protocol.
+- Switched Multi-megabit Data Service (×1): **to the Inbox** as SMDS (heisenbug): SMDS is a Bellcore-specified historic WAN protocol and service.
+- SyncML (×1): **to the Inbox** as SyncML (race): SyncML is the Open Mobile Alliance's data synchronisation protocol.
+- Synchronous Data Link Control (×1): the model's name 'SDLC' is already in the bank: SDLC is IBM's historic synchronous link-layer protocol, the forerunner of HDLC.
+- Synchronous Ethernet (×1): **to the Inbox** (judge unsure) as Synchronous Ethernet (race): SyncE is an ITU-T timing-distribution standard rather than a communication protocol, though the reviewer may see it differently.
+- Synchronous optical networking (×1): **to the Inbox** as SONET (race): SONET is the ANSI/ITU synchronous optical transport standard, known by this expansion.
+- Synchronous transmit-receive (×1): **to the Inbox** (judge unsure) as Synchronous transmit-receive (race): I do not recognise this as a named protocol and cannot confirm it exists.
+- SynqNet (×1): **to the Inbox** as SynqNet (heisenbug): SynqNet is an Ethernet-based motion-control network protocol.
+- T.120 (×1): **to the Inbox** as T.120 (heisenbug): ITU-T T.120 is a data-conferencing protocol suite.
+- T.37 (×1): **to the Inbox** as T.37 (heisenbug): ITU-T T.37 is the store-and-forward Internet fax protocol.
+- T/TCP (×1): **to the Inbox** as T/TCP (race): TCP transaction extension specified in RFC 1644.
+- TADIL-J (×1): **to the Inbox** as TADIL-J (heisenbug): Military tactical data link protocol documented in MIL-STD-6016.
+- TALQ Protocol (×1): **to the Inbox** as TALQ (heisenbug): TALQ is a published consortium standard for outdoor lighting control networks.
+- TCN Protocol (×1): **to the Inbox** as TCN (heisenbug): Train Communication Network protocol specified in IEC 61375.
+- TCP Fast Open (×1): not an answer: A TCP option/extension (RFC 7413), not a separate protocol.
+- TDLS (×1): **to the Inbox** as TDLS (heisenbug): Tunneled Direct Link Setup, an IEEE 802.11z protocol.
+- TETRAPOL (×1): **to the Inbox** as TETRAPOL (heisenbug): Digital TDMA private mobile radio protocol with a published specification.
+- TLS-SRP (×1): not an answer: A TLS key-exchange method and cipher suite (RFC 5054), which is out of scope.
+- TOC protocol (×1): **to the Inbox** as TOC (race): AOL Instant Messenger's Talk to Oscar text protocol, historically documented.
+- TPEG (×1): **to the Inbox** (judge unsure) as TPEG (heisenbug): Traffic and travel information standard that is mainly a message format, so scope is unclear.
+- TR-069 (×1): **to the Inbox** as TR-069 (heisenbug): Broadband Forum CPE WAN Management Protocol.
+- TSIG (×1): not an answer: A DNS transaction-signing mechanism (RFC 2845), not a standalone protocol.
+- TTEthernet (×1): **to the Inbox** as TTEthernet (heisenbug): Time-Triggered Ethernet, specified by SAE AS6802.
+- TTP/A (×1): **to the Inbox** as TTP/A (heisenbug): Time-Triggered Protocol for sensor and actuator networks.
+- Tabular Data Stream (×1): **to the Inbox** as Tabular Data Stream (race): Client-server database protocol documented by Microsoft (MS-TDS).
+- Tcpcrypt (×1): **to the Inbox** as tcpcrypt (heisenbug): Opportunistic encryption protocol for TCP with a published specification.
+- TeleFinder (×1): not an answer: A remote-control software product, not a protocol.
+- Telephone User Part (×1): **to the Inbox** as Telephone User Part (heisenbug): SS7 user part specified in ITU-T Q.721 to Q.725.
+- Telephone number mapping (×1): not an answer: A DNS-based number-to-URI mapping system (ENUM, RFC 6116), not a protocol.
+- Teletex (×1): **to the Inbox** as Teletex (race): Historic ITU-T T.61 teletex communication service.
+- Temporal Key Integrity Protocol (×1): **to the Inbox** as TKIP (race): IEEE 802.11i wireless encryption protocol.
+- Terminal Identifier – Address Resolution Protocol (×1): **to the Inbox** as TARP (heisenbug): ANSI T1.220 protocol, Target Identifier Address Resolution Protocol; the guessed expansion is off.
+- Text over IP (×1): **to the Inbox** (judge unsure) as Text over IP (heisenbug): Could be real-time text over IP (RFC 4103), which is a payload format rather than a protocol.
+- Third Party Control Protocol (×1): **to the Inbox** (judge unsure) as Third Party Control Protocol (race): I cannot confirm a standard or documented protocol by this name.
+- Thread (×1): **to the Inbox** as Thread (leak): Thread is a named IPv6-based mesh networking protocol specified by the Thread Group.
+- Time Independent Escape Sequence (×1): **to the Inbox** (judge unsure) as Time Independent Escape Sequence (heisenbug): I cannot identify a communication protocol by this name.
+- Time Slotted Channel Hopping (×1): **to the Inbox** as TSCH (heisenbug): TSCH is a named MAC mode in IEEE 802.15.4e.
+- Token Binding (×1): **to the Inbox** as Token Binding (race): Token Binding is an IETF protocol specified in RFCs 8471 to 8473.
+- Token bus network (×1): **to the Inbox** as Token bus (leak): Token bus is a named LAN access protocol in IEEE 802.4.
+- Tox (×1): **to the Inbox** as Tox (heisenbug): Tox is a documented peer-to-peer messaging protocol with a published specification.
+- Trackback (×1): **to the Inbox** as Trackback (leak): Trackback is a documented blog notification protocol published in 2002 by Six Apart.
+- Transaction Capabilities Application Part (×1): the model's name 'TCAP' is already in the bank: TCAP is a named SS7 application-layer protocol specified in ITU-T Q.771 to Q.775.
+- Transaction Protocol Data Unit (×1): not an answer: A TPDU is a message unit within a protocol, not a protocol itself.
+- Transparent Inter-process Communication (×1): the model's name 'TIPC' is already in the bank: TIPC is a named cluster communication protocol implemented in the Linux kernel.
+- Transport Layer Security Channel ID (×1): not an answer: Channel ID is a TLS extension, which is a field within TLS rather than a standalone protocol.
+- Traversal Using Relays around NAT (×1): the model's name 'TURN' is already in the bank: TURN is a named NAT traversal protocol specified in RFC 5766.
+- Trimble ASCII Interface Protocol (×1): **to the Inbox** as TAIP (heisenbug): TAIP is a vendor-documented GPS receiver communication protocol from Trimble.
+- UDP-Lite (×1): **to the Inbox** as UDP-Lite (race): UDP-Lite is a transport protocol specified in RFC 3828.
+- USSD Gateway (×1): not an answer: A USSD gateway is a server or system that speaks the protocol, not the protocol itself.
+- UnAPI (×1): **to the Inbox** as UnAPI (heisenbug): UnAPI is a documented HTTP-based web protocol for retrieving metadata from repositories.
+- Uni-DSL (×1): **to the Inbox** (judge unsure) as Uni-DSL (heisenbug): I am not certain whether this is a named communication protocol or only a DSL product or variant.
+- Unidirectional Lightweight Encapsulation (×1): **to the Inbox** as ULE (heisenbug): ULE is a link-layer encapsulation protocol specified in RFC 4326.
+- Unified Diagnostic Services (×1): **to the Inbox** as UDS (race): UDS is a named automotive diagnostic protocol specified in ISO 14229.
+- Universal powerline bus (×1): **to the Inbox** as Universal Powerline Bus (heisenbug): UPB is a named powerline control protocol documented by its vendor.
+- Unstructured Supplementary Service Data (×1): **to the Inbox** as USSD (race): USSD is a named GSM signalling protocol for session-based messaging.
+- User Location Service (×1): **to the Inbox** (judge unsure) as User Location Service (heisenbug): I cannot tell whether this names a protocol or only a service.
+- V5 interface (×1): **to the Inbox** as V5 interface (heisenbug): V5 is a named access-network interface protocol specified by ETSI in EN 300 324.
+- VDSL (×1): **to the Inbox** as VDSL (npe): VDSL is a named DSL transmission standard specified in ITU-T G.993.1.
+- VHF Data Link (×1): **to the Inbox** as VHF Data Link (VDL) (race): Aviation datalink protocol family specified in ICAO standards.
+- VISCA (×1): **to the Inbox** as VISCA (race): Sony's vendor protocol for controlling cameras, usable over serial and IP.
+- VPIM (×1): **to the Inbox** as VPIM (heisenbug): Voice Profile for Internet Mail, an SMTP-based protocol profile specified in RFCs 2421 and 2423.
+- VQP (×1): **to the Inbox** as VQP (heisenbug): Cisco's VLAN Query Protocol, used with VMPS for dynamic VLAN assignment.
+- VRPN (×1): **to the Inbox** (judge unsure) as VRPN (heisenbug): Virtual Reality Peripheral Network is mainly described as a library, and it is unclear whether it counts as a protocol.
+- Van Jacobson TCP/IP Header Compression (×1): not an answer: A header compression algorithm from RFC 1144, not a named communication protocol.
+- Vehicle Area Network (×1): not an answer: A generic description of in-vehicle networks, not a specific named protocol.
+- Very Simple Control Protocol (×1): **to the Inbox** as VSCP (heisenbug): Documented open home-automation control protocol, the full name of VSCP.
+- VideoOverIP (×1): not an answer: A generic marketing phrase for video over IP, not a named protocol.
+- Video Disk Control Protocol (×1): **to the Inbox** as VDCP (heisenbug): Video Disk Control Protocol (VDCP), a documented protocol for controlling video servers.
+- Virtual Cluster Switching (×1): not an answer: A vendor fabric feature name rather than a named communication protocol.
+- Virtual Link Trunking (×1): not an answer: A link-aggregation feature name rather than a named communication protocol.
+- VoATM (×1): not an answer: A generic term for voice over ATM, not a single named protocol.
+- VoFR (×1): not an answer: A generic term for voice over Frame Relay, not a single named protocol.
+- Vouch by Reference (×1): **to the Inbox** (judge unsure) as Vouch by Reference (heisenbug): Not recognised with confidence as a named protocol.
+- WISPr (×1): **to the Inbox** as WISPr (race): Wireless Internet Service Provider roaming protocol specified by the Wi-Fi Alliance.
+- WLAN Authentication and Privacy Infrastructure (×1): **to the Inbox** as WAPI (race): WLAN Authentication and Privacy Infrastructure, a Chinese national wireless security standard (GB 15629.11).
+- WS-Discovery (×1): **to the Inbox** as WS-Discovery (heisenbug): OASIS standard protocol for multicast discovery of web services.
+- WS-Federation (×1): **to the Inbox** as WS-Federation (heisenbug): OASIS web services protocol for identity federation.
+- WS-Management (×1): **to the Inbox** as WS-Management (heisenbug): DMTF protocol (WS-Man) for management over SOAP.
+- WS-Reliability (×1): **to the Inbox** as WS-Reliability (heisenbug): OASIS specification for reliable SOAP messaging.
+- WS-ReliableMessaging (×1): **to the Inbox** as WS-ReliableMessaging (heisenbug): OASIS protocol for reliable message delivery between web services.
+- WS-SecureConversation (×1): **to the Inbox** as WS-SecureConversation (heisenbug): OASIS WS-* protocol for establishing secure message exchange sessions.
+- WS-Security (×1): **to the Inbox** (judge unsure) as WS-Security (leak): Mainly a SOAP message security extension, so it may count as a message format rather than a protocol.
+- WS-Transaction (×1): **to the Inbox** as WS-Transaction (heisenbug): OASIS WS-* protocol for coordinating distributed transactions.
+- WS-Trust (×1): **to the Inbox** as WS-Trust (race): OASIS web-services standard defining the message exchanges for security token issuance and validation.
+- Wake-on-LAN (×1): **to the Inbox** as Wake-on-LAN (race): Named Ethernet wake-up protocol specified in an AMD/Intel-published standard.
+- WaveLAN (×1): **to the Inbox** as WaveLAN (heisenbug): Historic vendor (NCR/AT&T) wireless LAN protocol and precursor to IEEE 802.11.
+- Weave (×1): **to the Inbox** (judge unsure) as Weave (heisenbug): Unclear whether this names a network protocol; possibly Mozilla's former Firefox Sync protocol.
+- WebRTC (×1): **to the Inbox** as WebRTC (race): IETF/W3C standard suite for real-time peer-to-peer communication in browsers.
+- WebSub (×1): **to the Inbox** as WebSub (heisenbug): W3C Recommendation for publish-subscribe notification between web resources.
+- Web Application Open Platform Interface (×1): **to the Inbox** (judge unsure) as Web Application Open Platform Interface (heisenbug): Not recognised as a specific named protocol; may be a regional or vendor spec.
+- Web Calendar Access Protocol (×1): **to the Inbox** (judge unsure) as Web Calendar Access Protocol (heisenbug): Possibly a historic Sun/Oracle calendar protocol (WCAP), but not confidently recognised.
+- Web Map Service (×1): **to the Inbox** as Web Map Service (heisenbug): OGC standard (WMS) defining an HTTP request protocol for map images.
+- Web Map Tile Service (×1): **to the Inbox** as Web Map Tile Service (heisenbug): OGC standard (WMTS) defining an HTTP protocol for map tiles.
+- Web Proxy Auto-Discovery Protocol (×1): **to the Inbox** as Web Proxy Auto-Discovery Protocol (race): IETF-drafted protocol (WPAD) for clients to locate proxy configuration.
+- Web Services for Remote Portlets (×1): **to the Inbox** as Web Services for Remote Portlets (heisenbug): OASIS standard (WSRP) for invoking remote portlets over web services.
+- Web Single Sign-On Metadata Exchange Protocol (×1): **to the Inbox** (judge unsure) as Web Single Sign-On Metadata Exchange Protocol (heisenbug): Plausibly a real web-services SSO metadata protocol, but the exact standard is not recognised.
+- Webmention (×1): **to the Inbox** as Webmention (heisenbug): W3C Recommendation for notifying linked sites of mentions over HTTP.
+- Weightless (×1): **to the Inbox** as Weightless (heisenbug): Named low-power wide-area IoT wireless standard with a published specification.
+- Wf-XML (×1): **to the Inbox** (judge unsure) as Wf-XML (heisenbug): Workflow Management Coalition web-services interface spec; unsure whether it counts as a protocol rather than a message format.
+- White Rabbit Project (×1): **to the Inbox** as White Rabbit (heisenbug): CERN sub-nanosecond timing protocol built on Ethernet and PTP.
+- Wi-Fi 7 (×1): not an answer: Marketing generation name for IEEE 802.11be, not itself a named protocol.
+- Wi-Fi Direct (×1): **to the Inbox** as Wi-Fi Direct (race): Wi-Fi Alliance peer-to-peer wireless protocol specification.
+- Wi-Fi Protected Access (×1): **to the Inbox** as Wi-Fi Protected Access (race): Wi-Fi Alliance security protocol (WPA) succeeding WEP.
+- Wi-Fi Protected Setup (×1): **to the Inbox** as Wi-Fi Protected Setup (race): Wi-Fi Alliance device-provisioning protocol (WPS).
+- WiGig (×1): **to the Inbox** as WiGig (race): Wi-Fi Alliance 60 GHz wireless protocol specification, based on IEEE 802.11ad.
+- Wideband Networking Waveform (×1): **to the Inbox** as Wideband Networking Waveform (heisenbug): US military wideband radio networking waveform (WNW) protocol.
+- Wired Equivalent Privacy (×1): **to the Inbox** as Wired Equivalent Privacy (npe): IEEE 802.11 security protocol (WEP), widely known and documented.
+- WirelessHART (×1): **to the Inbox** as WirelessHART (race): IEC 62591 industrial wireless mesh protocol.
+- Wireless Communications Transfer Protocol (×1): **to the Inbox** as WCTP (race): WCTP is a published paging and messaging protocol standard.
+- Wireless Datagram Protocol (×1): **to the Inbox** as WDP (race): WDP is the datagram layer of the WAP protocol stack.
+- Wireless Transport Layer Security (×1): **to the Inbox** as WTLS (race): WTLS is the WAP security protocol derived from TLS.
+- Wireless USB (×1): **to the Inbox** as Wireless USB (race): Wireless USB (WUSB) is a USB-IF specified wireless link protocol.
+- Wireless Village (×1): **to the Inbox** as Wireless Village (heisenbug): Wireless Village is an Open Mobile Alliance instant messaging and presence protocol standard.
+- Wireless transaction protocol (×1): **to the Inbox** as WTP (race): WTP is the transaction layer protocol of the WAP stack.
+- X.1035 (×1): not an answer: X.1035 is an ITU-T standard document number, not a protocol name.
+- X.28 (×1): **to the Inbox** as X.28 (heisenbug): X.28 is the ITU-T protocol for PAD terminal command control.
+- X.445 (×1): **to the Inbox** (judge unsure) as X.445 (heisenbug): Unsure what X.445 specifies; it may be an ITU-T recommendation number rather than a protocol name.
+- X.500 (×1): not an answer: X.500 is an ITU-T directory standard series and a standard number, not a protocol name.
+- X10 (×1): **to the Inbox** as X10 (race): X10 is a published powerline and RF home automation protocol.
+- X10 Wireless Technology (×1): **to the Inbox** as X10 Wireless Technology (heisenbug): X10 Wireless Technology is the RF variant of the X10 home automation protocol family.
+- XAP Home Automation protocol (×1): **to the Inbox** as xAP (heisenbug): xAP is an open home automation protocol.
+- XCP (×1): **to the Inbox** as XCP (race): XCP (ASAM MCD-1 XCP) is a standardized automotive measurement and calibration protocol.
+- XKMS (×1): **to the Inbox** as XKMS (heisenbug): XKMS is the W3C XML Key Management Specification protocol.
+- XML Configuration Access Protocol (×1): **to the Inbox** as XCAP (heisenbug): XCAP is specified in IETF RFC 4825.
+- XML for Analysis (×1): **to the Inbox** as XMLA (heisenbug): XMLA is Microsoft's SOAP-based protocol for OLAP data access.
+- XMODEM (×1): **to the Inbox** as XMODEM (race): XMODEM is a historic file transfer protocol for serial links.
+- XPL Protocol (×1): **to the Inbox** as xPL (heisenbug): xPL is an open home automation messaging protocol.
+- X Window System core protocol (×1): **to the Inbox** as X11 protocol (race): The X Window System core protocol is the X11 network protocol.
+- YMODEM (×1): **to the Inbox** as YMODEM (race): YMODEM is a historic batch file transfer protocol derived from XMODEM.
+- Yggdrasil (×1): **to the Inbox** (judge unsure) as Yggdrasil (heisenbug): Yggdrasil is an experimental overlay network project, but I am unsure whether it counts as a documented protocol.
+- ZHLS-GF (×1): **to the Inbox** (judge unsure) as ZHLS-GF (heisenbug): ZHLS-GF appears to be a research ad hoc routing protocol, but I cannot confirm it.
+- ZRTP (×1): **to the Inbox** as ZRTP (race): ZRTP is the key agreement protocol for SRTP specified in IETF RFC 6189.
+- Zebra Media Access Control (×1): **to the Inbox** (judge unsure) as Zebra Media Access Control (heisenbug): I do not recognise this as a named protocol and cannot confirm it exists.
+- Zephyr (×1): **to the Inbox** (judge unsure) as Zephyr (race): Zephyr is an RTOS, and the MIT Zephyr notification system had its own protocol, so it is unclear whether this counts.
+- Zeta-TCP (×1): not an answer: It is a TCP variant or congestion-control algorithm, which the scope puts out of bounds.
+- Zigbee (×1): **to the Inbox** as Zigbee (npe): Zigbee is a named wireless networking protocol specified by the Zigbee Alliance on top of IEEE 802.15.4.

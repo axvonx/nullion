@@ -150,3 +150,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - mq-bridge (suggested: heisenbug)
 - Straw (suggested: heisenbug)
 - yasdb (suggested: heisenbug)
+- Apama (suggested: race)
+- MOA (Massive Online Analysis) | Massive Online Analysis (suggested: heisenbug)
+- Tremor (suggested: heisenbug)
+- Truviso (suggested: heisenbug)

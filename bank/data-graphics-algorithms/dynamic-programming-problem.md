@@ -101,3 +101,5 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Shortest path (suggested: npe)
 - Wrapping (suggested: race)
 - Fibonacci numbers | fib (suggested: npe)
+- Interval scheduling (suggested: race)
+- Multiple subset sum (suggested: heisenbug)

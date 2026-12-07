@@ -1,0 +1,26 @@
+# Universe routing finds: gpu-microarchitecture
+
+- AMD Horus (×1): **to the Inbox** (judge unsure) as AMD Horus (heisenbug): I cannot confirm Horus as a named AMD GPU architecture, so it goes to review.
+- AMD Instinct (×1): not an answer: Instinct is a data-centre accelerator product brand, not an architecture name.
+- GeForce 3 series (×1): not an answer: A product series name; the underlying architecture is NV20.
+- GeForce 400 series (×1): not an answer: A product series name; the architecture is Fermi.
+- GeForce 6 series (×1): not an answer: A product series name; the underlying architecture is NV40.
+- GeForce 7 series (×1): not an answer: A product series name; the underlying architecture is G70-era.
+- GeForce FX series (×1): not an answer: A product series name; the underlying architecture is NV30.
+- Intel GMA (×1): not an answer: Graphics Media Accelerator is a marketing brand covering integrated graphics, not a named microarchitecture.
+- Mali-400 MP (×1): not an answer: A product name; the architecture family is Utgard.
+- Matrox G200 (×1): not an answer: A single chip and product name, not a named architecture generation.
+- Matrox Parhelia (×1): not an answer: A single chip and product name, not an architecture generation.
+- PICA200 (×1): **to the Inbox** as PICA200 (heisenbug): The named GPU design in the Nintendo 3DS, from the PICA family by DMP.
+- Radeon HD 8000 series (×1): not an answer: A product series name; the underlying architecture is GCN.
+- Radeon R100 series (×1): the model's name 'Radeon R100' is already in the bank: The R100 generation is an explicitly listed legacy Radeon architecture.
+- Radeon R200 series (×1): the model's name 'Radeon R200' is already in the bank: The R200 generation is an explicitly listed legacy Radeon architecture.
+- Radeon R300 series (×1): the model's name 'Radeon R300' is already in the bank: The R300 generation is an explicitly listed legacy Radeon architecture.
+- Radeon R430 (×1): not an answer: A single chip die codename, which the scope excludes.
+- Radeon RX Vega series (×1): not an answer: A product series name; Vega is the architecture.
+- Radeon X1000 series (×1): not an answer: A product series name; the architecture is R500.
+- Radeon X800 series (×1): not an answer: A product series name; the architecture is R420.
+- RealityEngine (×1): **to the Inbox** as RealityEngine (heisenbug): SGI's named graphics subsystem architecture for its high-end workstations.
+- S3 Savage (×1): **to the Inbox** as S3 Savage (race): A named S3 graphics architecture family (Savage3D, Savage4, Savage2000).
+- S3 ViRGE (×1): **to the Inbox** as S3 ViRGE (race): A named S3 graphics architecture family (ViRGE, ViRGE/DX, ViRGE/GX).
+- SiS 300 (×1): not an answer: A chipset and product series name, not an architecture generation.

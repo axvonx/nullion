@@ -69,3 +69,8 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 
 ## Inbox
 - Tracing garbage collection (suggested: leak)
+- Automatic Reference Counting (suggested: npe)
+- Boehm–Demers–Weiser garbage collector | Boehm garbage collector (suggested: race)
+- Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector (suggested: leak)
+- Garbage-First (G1) collector | Garbage-first collector (suggested: race)
+- Mark-compact algorithm (suggested: npe)

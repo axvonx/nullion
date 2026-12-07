@@ -1,0 +1,138 @@
+# Universe routing finds: search-engine
+
+- Aardvark (×1): not an answer: Aardvark was a social question-answering service, not a web search engine.
+- Akwan Information Technologies (×1): **to the Inbox** (judge unsure) as Akwan Information Technologies (heisenbug): Company name I cannot confirm as a named search engine.
+- Am I in Porn? (×1): not an answer: A joke or novelty site, not a search engine.
+- Amatomu (×1): **to the Inbox** (judge unsure) as Amatomu (heisenbug): I cannot confirm this as a named web search engine.
+- Anna's Archive (×1): not an answer: A search front end for shadow-library collections, not an index of the public web.
+- AppleSearch (×1): **to the Inbox** (judge unsure) as AppleSearch (heisenbug): I cannot confirm a named web search engine by this name.
+- Ark (×1): not an answer: Generic name with no known web search engine behind it.
+- Astalavista.box.sk (×1): **to the Inbox** as Astalavista (race): Astalavista was a well-known web search engine for warez and cracks, hosted at box.sk.
+- BTJunkie (×1): not an answer: A BitTorrent index that searches torrents, not the public web.
+- Barnebys (×1): **to the Inbox** as Barnebys (heisenbug): Barnebys is a vertical search engine aggregating art and antiques auction listings.
+- BiblioQuest (×1): **to the Inbox** (judge unsure) as BiblioQuest (heisenbug): I cannot confirm this as a named search engine.
+- Bing Mobile (×1): the model's name 'Bing' is already in the bank: Bing Mobile is the mobile front end of the Bing web search engine.
+- Blogdex (×1): **to the Inbox** as Blogdex (race): Blogdex was an MIT blog search engine from 2001 that indexed weblogs.
+- BookFinder.com (×1): **to the Inbox** as BookFinder.com (race): BookFinder.com is a vertical search engine for book listings across many sellers.
+- Bustripping (×1): not an answer: Not a search engine.
+- ChaCha (×1): **to the Inbox** as ChaCha (race): ChaCha was a human-assisted web search service active from about 2006 to 2013.
+- Cheapflights (×1): **to the Inbox** as Cheapflights (race): Cheapflights is a flight search engine that queries airline and booking sites under its own name.
+- ChemRefer (×1): **to the Inbox** (judge unsure) as ChemRefer (heisenbug): I cannot confirm this as a named search engine.
+- Chorki (×1): not an answer: A streaming video service, not a search engine.
+- Citebase (×1): **to the Inbox** as Citebase (heisenbug): Citebase was an academic search engine for scholarly articles, developed at Southampton.
+- Clicker.com (×1): **to the Inbox** (judge unsure) as Clicker.com (heisenbug): I cannot confirm this as a named web search engine.
+- Consensus (×1): **to the Inbox** as Consensus (race): Consensus is a vertical search engine that answers questions from scientific papers.
+- Cue (×1): **to the Inbox** (judge unsure) as Cue (heisenbug): The name is ambiguous and I cannot confirm a web search engine by it.
+- Dandelon.com (×1): **to the Inbox** (judge unsure) as Dandelon.com (heisenbug): I cannot confirm this as a named search engine.
+- Daybees Search (×1): **to the Inbox** (judge unsure) as Daybees Search (heisenbug): I cannot confirm this as a named search engine.
+- Dragonfly (×1): **to the Inbox** (judge unsure) as Dragonfly (heisenbug): I can't confirm a web search engine by this name; it also matches unrelated software such as Redis-compatible stores and Opera's developer tools.
+- ERowz (×1): **to the Inbox** (judge unsure) as ERowz (heisenbug): I don't recognise this as a named search engine.
+- ETBLAST (×1): **to the Inbox** as eTBLAST (race): eTBLAST is a text-similarity search engine over biomedical literature, a vertical search engine.
+- Ecocho (×1): **to the Inbox** (judge unsure) as Ecocho (heisenbug): I don't recognise this as a named search engine.
+- EconBiz (×1): **to the Inbox** as EconBiz (race): EconBiz is a vertical search engine for economics literature run by ZBW.
+- Egerin (×1): **to the Inbox** (judge unsure) as Egerin (heisenbug): I don't recognise this as a named search engine.
+- Elephind (×1): **to the Inbox** as Elephind (heisenbug): Elephind was a web search engine focused on news and social media content.
+- Eniro.se (×1): **to the Inbox** as Eniro (race): Eniro is a Swedish web search engine and directory.
+- Ex.plode.us (×1): **to the Inbox** (judge unsure) as Ex.plode.us (heisenbug): I can't confirm this as a named search engine.
+- Facebook Graph Search (×1): not an answer: It searches content inside one website (Facebook), which is in the Out list as built-in site search.
+- FilesTube (×1): **to the Inbox** as FilesTube (heisenbug): FilesTube was a vertical web search engine for files hosted on the web.
+- FlightsFinder.com (×1): not an answer: It is a flight comparison service that queries airline fare data, not a web search engine.
+- Genspark (×1): **to the Inbox** as Genspark (race): Genspark is an AI-driven search engine that answers queries from web search results.
+- Globrix (×1): not an answer: It is a property listings portal, not a web search engine.
+- GoTo (×1): **to the Inbox** as GoTo (leak): GoTo.com was a late-1990s pay-per-click web search engine, later renamed Overture.
+- Google Flights (×1): not an answer: It searches airline fare and schedule data rather than an index of the public web.
+- Google Music Search (×1): **to the Inbox** as Google Music Search (race): It was a defunct Google vertical search engine for music on the web.
+- Google Search Appliance (×1): not an answer: It is enterprise hardware for site and intranet search, which is in the Out list.
+- Google Squared (×1): **to the Inbox** as Google Squared (heisenbug): Google Squared was a defunct Google search experiment that answered queries with web-derived tables.
+- Gooya (×1): **to the Inbox** as Gooya (heisenbug): Gooya is a Persian-language web search engine.
+- Gopili (×1): **to the Inbox** (judge unsure) as Gopili (heisenbug): I can't confirm this as a named search engine.
+- Grub (×1): not an answer: Grub was a distributed web crawler that fed search engines and did not answer queries, which is in the Out list.
+- Halalgoogling (×1): **to the Inbox** (judge unsure) as Halalgoogling (heisenbug): I'm not certain this is a named search engine.
+- Hitta.se (×1): **to the Inbox** (judge unsure) as Hitta.se (heisenbug): It appears to be a Swedish directory for people and businesses, which may not count as a web search engine.
+- Hoppit (×1): **to the Inbox** (judge unsure) as Hoppit (heisenbug): I don't recognise this as a named search engine.
+- Iconfinder (×1): not an answer: An icon marketplace with its own catalogue search, not a web search engine.
+- Indian Kanoon (×1): **to the Inbox** as Indian Kanoon (race): A vertical search engine for Indian court judgments and legal documents.
+- Istorrent (×1): **to the Inbox** (judge unsure) as Istorrent (heisenbug): I cannot confirm this as a named search engine.
+- JOOBLE (×1): **to the Inbox** as Jooble (race): A well-known job search engine that aggregates listings from across the web.
+- JetRadar (×1): **to the Inbox** as JetRadar (race): A flight metasearch front end that queries airline and booking sources and shows merged results.
+- Jinni (×1): **to the Inbox** as Jinni (heisenbug): A semantic movie search engine launched around 2008.
+- Jurn (×1): **to the Inbox** (judge unsure) as Jurn (heisenbug): I cannot confirm this as a named search engine.
+- Just Hear It (×1): **to the Inbox** (judge unsure) as Just Hear It (heisenbug): I cannot confirm this as a named music search engine.
+- Knowledge Engine (×1): **to the Inbox** (judge unsure) as Knowledge Engine (heisenbug): This reads as a generic phrase rather than a named web search engine, and I cannot confirm it.
+- Kotobank (×1): not an answer: A Japanese dictionary and encyclopedia reference site, not a web search engine.
+- Liligo.com (×1): **to the Inbox** as Liligo (heisenbug): A travel metasearch engine for flights and hotels that queries other booking sites.
+- Live Search Academic (×1): **to the Inbox** as Live Search Academic (heisenbug): Microsoft's defunct academic vertical search engine from the late 2000s.
+- Macroglossa Visual Search (×1): **to the Inbox** (judge unsure) as Macroglossa Visual Search (heisenbug): I cannot confirm this as a named search engine.
+- Masterseek (×1): **to the Inbox** (judge unsure) as Masterseek (heisenbug): I cannot confirm this as a named search engine.
+- Mefeedia.com (×1): **to the Inbox** as Mefeedia (heisenbug): A video search engine that indexed web video.
+- Microsoft Live Labs Deepfish (×1): **to the Inbox** (judge unsure) as Deepfish (heisenbug): A Microsoft Live Labs search prototype that I cannot confirm as a web search engine.
+- MnoGoSearch (×1): not an answer: Search server software for building site or intranet search, which is out of scope.
+- Movie Review Query Engine (×1): **to the Inbox** as MRQE (heisenbug): A vertical search engine for movie reviews across the web, known as MRQE.
+- Ms. Dewey (×1): not an answer: A Bing promotional search interface rather than its own search engine.
+- Munax (×1): **to the Inbox** (judge unsure) as Munax (heisenbug): I cannot confirm this as a named search engine.
+- Najdi! (×1): the model's name 'Najdi.si' is already in the bank: A regional Slovenian web search engine.
+- Nestoria (×1): **to the Inbox** as Nestoria (race): A property search engine that aggregates real-estate listings from many sites.
+- OAIster (×1): **to the Inbox** as OAIster (heisenbug): An academic search engine over open-access repositories, originally built at the University of Michigan.
+- Octopart (×1): **to the Inbox** as Octopart (heisenbug): A vertical search engine for electronic parts that indexes distributor inventories.
+- Olé (×1): **to the Inbox** (judge unsure) as Olé (heisenbug): I cannot confirm this as a named search engine; it may be a newspaper name.
+- OpenSearch (×1): not an answer: It is a full-text search server and fork of Elasticsearch, which is out of scope.
+- Outline of Google (×1): not an answer: It is an article title about Google, not a search engine.
+- PimEyes (×1): **to the Inbox** as PimEyes (race): It is a face-recognition search engine that indexes images from the public web.
+- Polycola (×1): **to the Inbox** (judge unsure) as Polycola (heisenbug): I do not recognise this as a web search engine.
+- Pricesearcher (×1): **to the Inbox** (judge unsure) as Pricesearcher (heisenbug): It is a price comparison site, and I cannot tell whether it counts as a web search engine.
+- Priceza (×1): **to the Inbox** (judge unsure) as Priceza (heisenbug): It is a shopping price comparison service, and I cannot tell whether it counts as a web search engine.
+- Quixey (×1): not an answer: It was a search engine for apps and app functions, not for the public web.
+- RARBG (×1): not an answer: It is a torrent site, not a search engine.
+- Reegle (×1): **to the Inbox** (judge unsure) as Reegle (heisenbug): It may be a clean-energy vertical search portal, but I cannot confirm it.
+- Regator (×1): **to the Inbox** (judge unsure) as Regator (heisenbug): I do not recognise this as a named web search engine.
+- Rent.com (×1): not an answer: It is a rental listings website, not a search engine.
+- Rollyo (×1): **to the Inbox** as Rollyo (race): It was a defunct search engine that let users query a chosen set of sites through its own front end.
+- Rome2Rio (×1): not an answer: It is a travel route computation engine that does not search the web.
+- RushmoreDrive (×1): **to the Inbox** (judge unsure) as RushmoreDrive (heisenbug): I do not recognise this as a web search engine.
+- ScientificCommons (×1): **to the Inbox** as ScientificCommons (heisenbug): It is an academic search engine for scientific papers on the web.
+- Scitopia (×1): **to the Inbox** as Scitopia (heisenbug): It is a federated search engine for scientific literature.
+- Scour Inc. (×1): **to the Inbox** as Scour (heisenbug): Scour was a defunct media search engine that indexed web content.
+- Scout (×1): **to the Inbox** (judge unsure) as Scout (heisenbug): The name is too generic for me to identify a specific web search engine.
+- SearchFox (×1): **to the Inbox** (judge unsure) as SearchFox (heisenbug): I do not recognise this as a named web search engine.
+- Searchers (×1): not an answer: It is a generic word, not a named search engine.
+- Sherlock (×1): **to the Inbox** as Sherlock (heisenbug): Apple's Sherlock was a Mac search front end that queried web search engines.
+- Simpli (×1): **to the Inbox** as Simpli (heisenbug): Simpli was a defunct web search engine.
+- Sphinx (×1): not an answer: Sphinx is a full-text search server, which is out of scope.
+- Spock (×1): **to the Inbox** as Spock (race): Spock is a people search engine that indexes profiles from the public web.
+- Sputnik (×1): **to the Inbox** as Sputnik (race): Sputnik was a Russian web search engine.
+- Stock in the Channel (×1): **to the Inbox** (judge unsure) as Stock in the Channel (heisenbug): I do not recognise this as a web search engine.
+- TEK search engine (×1): **to the Inbox** (judge unsure) as TEK search engine (heisenbug): I do not recognise this as a named web search engine.
+- TREX search engine (×1): **to the Inbox** (judge unsure) as TREX search engine (heisenbug): I do not recognise this as a named web search engine.
+- Tenor (×1): **to the Inbox** as Tenor (race): Tenor is a GIF search engine that indexes animated GIFs, a vertical search service.
+- Terrier (×1): not an answer: Terrier is an open-source information retrieval toolkit used to build search, so it is a library and out of scope.
+- TheFind.com (×1): **to the Inbox** as TheFind (race): TheFind was a shopping search engine, a vertical search product.
+- Theneeds (×1): **to the Inbox** (judge unsure) as Theneeds (heisenbug): I do not recognise this as a named search engine.
+- TicketIQ (×1): **to the Inbox** as TicketIQ (heisenbug): TicketIQ was a ticket search and price comparison engine, a vertical search service.
+- Torrent Project (×1): **to the Inbox** as Torrent Project (race): The Torrent Project was a search engine that indexed torrent files.
+- Trip (×1): **to the Inbox** as Trip (heisenbug): Trip (Trip Database) is a clinical evidence search engine, a vertical search service.
+- Trovit (×1): **to the Inbox** as Trovit (heisenbug): Trovit is a vertical search engine for classified ads such as cars, homes and jobs.
+- Truveo (×1): **to the Inbox** as Truveo (race): Truveo was a video search engine, a vertical search service that is now defunct.
+- Tunebot (×1): **to the Inbox** as Tunebot (heisenbug): Tunebot was a music search engine, a vertical search service.
+- Twenga (×1): **to the Inbox** as Twenga (race): Twenga was a shopping search and price comparison engine, a vertical search service.
+- Twing (×1): **to the Inbox** (judge unsure) as Twing (heisenbug): I do not recognise this as a named search engine.
+- VTap (×1): **to the Inbox** (judge unsure) as VTap (heisenbug): I do not recognise this as a named search engine.
+- VuFind (×1): not an answer: VuFind is library discovery software built on Solr, a search front end for catalogues rather than a web search engine, so it is out of scope.
+- WDYL (×1): **to the Inbox** (judge unsure) as WDYL (heisenbug): I do not recognise this as a named search engine.
+- Wanderu Inc. (×1): **to the Inbox** as Wanderu (heisenbug): Wanderu is a travel search engine for bus and train routes, a vertical search service.
+- Wego.com (×1): **to the Inbox** as Wego (heisenbug): Wego is a travel metasearch engine that shows merged results under its own name.
+- Whole Travel (×1): **to the Inbox** (judge unsure) as Whole Travel (heisenbug): I do not recognise this as a named search engine.
+- Wine-Searcher (×1): **to the Inbox** as Wine-Searcher (heisenbug): Wine-Searcher is a vertical search engine for finding wine prices and listings.
+- WolframAlpha (×1): not an answer: Wolfram Alpha is a computation engine that does not search the web, so it is explicitly out of scope.
+- WorldWideScience (×1): **to the Inbox** as WorldWideScience (heisenbug): WorldWideScience is a federated vertical search engine for scientific databases.
+- Yahoo! Inc. (×1): the model's name 'Yahoo' is already in the bank: Yahoo Search is a well-known general web search engine, though the guess names the company.
+- Yahoo Inc. (×1): not an answer: This is the company's name, not the name of a search engine.
+- Yahoo Site Explorer (×1): not an answer: A webmaster tool for backlinks and indexed pages, not a free-text search engine.
+- Yamli (×1): not an answer: An Arabic transliteration and input tool, not a web search engine.
+- Yasni (×1): **to the Inbox** as Yasni (race): A people search engine that queries the web for person names.
+- Yongzin (×1): **to the Inbox** (judge unsure) as Yongzin (heisenbug): I do not recognise this as a search engine.
+- Yooz (×1): **to the Inbox** (judge unsure) as Yooz (heisenbug): I do not recognise this name.
+- YouTube Instant (×1): not an answer: A search feature built into one website (YouTube), which is out of scope.
+- YourBittorrent (×1): **to the Inbox** (judge unsure) as YourBittorrent (heisenbug): A torrent-index search site whose scope is unclear against the web-index rule.
+- Zanran (×1): **to the Inbox** as Zanran (heisenbug): A vertical search engine for numerical data and graphs found on the web.
+- Zettair (×1): not an answer: A full-text search server and library, which is out of scope.
+- Zuula (×1): **to the Inbox** as Zuula (heisenbug): A web search engine from the early 2000s.

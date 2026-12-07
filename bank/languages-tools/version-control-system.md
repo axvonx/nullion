@@ -89,3 +89,9 @@ id: version-control-system · domain: languages-tools · status: approved
 ## Inbox
 - IBM Rational Team Concert (suggested: race)
 - Jamison (suggested: heisenbug)
+- Cogito (suggested: heisenbug)
+- IBM Configuration Management Version Control (suggested: race)
+- OSTree (suggested: heisenbug)
+- Vault (suggested: race)
+- VisualSVN (suggested: race)
+- VisualSVN Server (suggested: race)

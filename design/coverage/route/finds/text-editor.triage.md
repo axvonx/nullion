@@ -1,0 +1,44 @@
+# Universe routing finds: text-editor
+
+- 010 Editor (×1): not an answer: A real program, but it is a hex and binary editor, which is out of scope.
+- Aptana (×1): not an answer: An Eclipse-based web IDE, which is out of scope.
+- Atari Assembler Editor (×1): **to the Inbox** as Atari Assembler Editor (race): A historical Atari 8-bit cartridge whose main job is editing assembly source text.
+- Bravo (×1): not an answer: Xerox PARC's WYSIWYG document editor, a word processor, which is out of scope.
+- CANDE (×1): **to the Inbox** (judge unsure) as CANDE (heisenbug): A Unisys MCP interactive environment that includes source editing, but I cannot tell whether editing is its main purpose.
+- CKEditor (×1): not an answer: A web rich-text editor component library, which is out of scope.
+- CSS HTML Validator (×1): **to the Inbox** (judge unsure) as CSS HTML Validator (heisenbug): Mainly a web validation and authoring tool rather than a plain-text editor, though I am not certain.
+- CoffeeCup HTML Editor (×1): **to the Inbox** as CoffeeCup HTML Editor (race): A Windows HTML source code editor whose main job is editing text files.
+- Electric Pencil (×1): not an answer: An early microcomputer word processor, which is out of scope.
+- Enter TeX (×1): **to the Inbox** (judge unsure) as Enter TeX (heisenbug): I do not recognise this as a named TeX editor, so it needs review.
+- Etherpad (×1): not an answer: A collaborative web editing service, which is out of scope.
+- Expensive Typewriter (×1): not an answer: A word processor, which is out of scope.
+- Gummi (×1): **to the Inbox** as Gummi (race): A Linux LaTeX editor whose main job is editing plain TeX source files.
+- HoTMetaL (×1): not an answer: SoftQuad's WYSIWYG HTML editor, which is out of scope.
+- Hypertext Editing System (×1): **to the Inbox** (judge unsure) as Hypertext Editing System (heisenbug): Brown University's early hypertext document system, and it is unclear whether it counts as a text editor.
+- IA Writer (×1): **to the Inbox** as iA Writer (race): A distraction-free plain-text and Markdown editor, so its main purpose is editing text files.
+- Keynote (×1): not an answer: Apple's presentation software, which is out of scope.
+- Kile (×1): **to the Inbox** as Kile (race): A KDE LaTeX source editor whose main job is editing TeX text files.
+- Kupu (×1): not an answer: A Plone WYSIWYG editor component, which is out of scope.
+- Macromedia HomeSite (×1): **to the Inbox** as Macromedia HomeSite (leak): A Windows HTML text editor focused on code editing rather than WYSIWYG.
+- Microsoft Expression Web (×1): not an answer: A WYSIWYG web designer, which is out of scope.
+- Microsoft Script Editor (×1): **to the Inbox** (judge unsure) as Microsoft Script Editor (heisenbug): A Microsoft scripting tool bundled with Office, and I am not sure it is mainly a text editor.
+- Mozilla Skywriter (×1): **to the Inbox** as Skywriter (heisenbug): Mozilla Labs' in-browser code editor, formerly Bespin, whose main job is editing text.
+- Obsidian (×1): not an answer: A note-taking and knowledge app, which is out of scope.
+- Overleaf (×1): not an answer: An online LaTeX editing service, which is out of scope.
+- Oxygen XML Editor (×1): not an answer: A structured-data XML editor and IDE-like tool, which the scope excludes.
+- QOwnNotes (×1): not an answer: A note-taking and knowledge app, which the scope excludes.
+- Spacemacs (×1): not an answer: An Emacs configuration distribution, which the scope excludes.
+- Sysedit (×1): **to the Inbox** as Sysedit (race): A Windows 3.x and 9x utility whose main purpose is editing plain-text system files such as WIN.INI and SYSTEM.INI.
+- TeXShop (×1): **to the Inbox** (judge unsure) as TeXShop (race): A macOS LaTeX source editor with typesetting, sitting on the boundary between a source editor and an IDE.
+- TeXnicCenter (×1): **to the Inbox** (judge unsure) as TeXnicCenter (race): A Windows LaTeX source editor with build tooling, sitting on the boundary between a source editor and an IDE.
+- TeXstudio (×1): **to the Inbox** (judge unsure) as TeXstudio (race): A LaTeX editor with build and preview features, sitting on the boundary between a source editor and an IDE.
+- TeXworks (×1): **to the Inbox** (judge unsure) as TeXworks (race): A minimal LaTeX source editor bundled with TeX Live, sitting on the boundary between a source editor and an IDE.
+- Texmaker (×1): **to the Inbox** (judge unsure) as Texmaker (race): A cross-platform LaTeX editor with build and preview features, sitting on the boundary between a source editor and an IDE.
+- Text editor (×1): not an answer: A generic category phrase, not a named program.
+- The Most Dangerous Writing App (×1): not an answer: A browser-based prose writing app and joke, not a plain-text file editor.
+- Ulysses (×1): not an answer: A markdown writing app with a library database, closer to a note or word-processing app.
+- WinShell (×1): not an answer: A Windows shell and file-manager replacement, not a text editor.
+- WordStar (×1): not an answer: A word processor, which the scope excludes.
+- Write! (×1): **to the Inbox** (judge unsure) as Write! (heisenbug): I do not recognise this as a named text editor, so it goes to review.
+- XML Notepad (×1): not an answer: A structured-data XML editor with a tree view, which the scope excludes.
+- Zettlr (×1): not an answer: A markdown note-taking and academic writing app, which the scope excludes.

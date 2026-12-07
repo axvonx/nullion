@@ -31,12 +31,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Burke–Fisher error repair": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Burke%E2%80%93Fisher_error_repair",
+   "text": "Burke–Fisher error repair",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Canonical LR(1) parser": [
   {
    "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
    "text": "Canonical LR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Data-oriented parsing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Data-oriented_parsing",
+   "text": "Data-oriented parsing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GLL": [
@@ -202,6 +218,14 @@
    "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
    "text": "Scannerless generalized-LR parsing",
    "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Scannerless parsing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scannerless_parsing",
+   "text": "Algorithm that combines tokenization and parsing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

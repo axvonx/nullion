@@ -102,3 +102,5 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ) | HIP_R_8F_E5M2_FNUZ (suggested: heisenbug)
 - Largenum (suggested: heisenbug)
 - s10e5 | s10e5 C++ class (suggested: race)
+- Binary Integer Decimal (suggested: race)
+- IEEE 854-1987 (suggested: race)

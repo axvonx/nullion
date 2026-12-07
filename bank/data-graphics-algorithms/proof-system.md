@@ -105,3 +105,8 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Modulo Zero (suggested: heisenbug)
 - PLONK (suggested: leak)
 - RISC Zero (suggested: race)
+- ACL2 (suggested: leak)
+- LEGO (suggested: race)
+- Logic of Computable Functions (LCF) | Logic of Computable Functions (suggested: race)
+- Prototype Verification System (PVS) | Prototype Verification System (suggested: leak)
+- Twelf (suggested: race)

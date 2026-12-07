@@ -1,0 +1,127 @@
+# Universe routing finds: operating-system
+
+- /e/ (×1): the model's name '/e/OS' is already in the bank: A degoogled, privacy-focused complete mobile OS forked from Android.
+- 4MLinux (×1): not an answer: An individual Linux distribution, which the scope puts out of bounds.
+- AIDA/Web (×1): **to the Inbox** (judge unsure) as AIDA/Web (heisenbug): Not sure whether this is a real operating system or a product name.
+- Aleph kernel (×1): **to the Inbox** (judge unsure) as Aleph kernel (heisenbug): Not sure whether this names a real OS or standalone kernel.
+- BioLinux (×1): not an answer: A Linux distribution for bioinformatics, which the scope puts out of bounds.
+- BlankOn Linux (×1): not an answer: An individual Linux distribution, which the scope puts out of bounds.
+- CEO (×1): not an answer: A job title, not an operating system.
+- CLIP OS (×1): not an answer: A hardened Linux distribution, which the scope puts out of bounds.
+- Caldera Smallfoot (×1): not an answer: A small Linux distribution, which the scope puts out of bounds.
+- Chakra (×1): not an answer: A KDE-based Linux distribution, which the scope puts out of bounds.
+- Cisco IOS XR (×1): **to the Inbox** as Cisco IOS XR (race): A complete network operating system for Cisco routers, built on a QNX microkernel.
+- CloudLinux OS (×1): not an answer: A Linux distribution for shared hosting, which the scope puts out of bounds.
+- Cloud (×1): not an answer: Generic word, not a named operating system or kernel.
+- Convergent Linux Platform (×1): **to the Inbox** (judge unsure) as Convergent Linux Platform (race): Possibly a Convergent Technologies or vendor Linux product, but I cannot confirm it.
+- DOS/360 and successors (×1): the model's name 'DOS/360' is already in the bank: IBM's historical batch OS for the System/360 family; the 'and successors' wording names the same family.
+- DOS XL (×1): **to the Inbox** as DOS XL (race): Atari's disk operating system for the 8-bit XL/XE computers.
+- DeskMate (×1): not an answer: Tandy's integrated productivity environment running on MS-DOS, not a complete OS.
+- Dropline GNOME (×1): not an answer: A Slackware-based distribution, and distributions are out of scope.
+- E2 Linux (×1): **to the Inbox** (judge unsure) as E2 Linux (race): I do not recognise this as a named Linux system, so I cannot tell.
+- EXEC 2 (×1): the model's name 'EXEC II' is already in the bank: Univac's historical operating system for the UNIVAC 1100 series, also called EXEC II.
+- Edubuntu (×1): not an answer: An Ubuntu flavour, which is a distribution and out of scope.
+- EndeavourOS (×1): not an answer: An Arch-based Linux distribution, and distributions are out of scope.
+- Enterprise Storage OS (×1): **to the Inbox** (judge unsure) as Enterprise Storage OS (race): Possibly a storage vendor's appliance OS, but I cannot identify it.
+- EyeOS (×1): not an answer: A web-based desktop and office suite that runs in a browser, not a complete OS.
+- Fedora Linux release history (×1): not an answer: Page text naming a release history; the family Fedora is a distribution, which is out of scope.
+- FreePBX Distro (×1): not an answer: A telephony Linux distribution, and individual distributions are out of scope.
+- GEM (×1): not an answer: A graphical shell that runs on DOS or TOS rather than a complete OS, and shells are out of scope.
+- Garuda Linux (×1): not an answer: A Linux distribution, and individual distributions are out of scope.
+- Glide OS (×1): **to the Inbox** (judge unsure) as Glide OS (race): Unfamiliar name; I cannot confirm whether it is a complete OS.
+- Goobuntu (×1): not an answer: Google's internal Ubuntu-based distribution, and distributions are out of scope.
+- HarmonyOS 5 (×1): not an answer: A release of the HarmonyOS family, and releases are out of scope.
+- HarmonyOS version history (×1): not an answer: Page text about a family's releases, not an OS name.
+- History of CP/CMS (×1): not an answer: Page text, not an OS name.
+- History of RISC OS (×1): not an answer: Page text, not an OS name.
+- IBM LAN Server (×1): **to the Inbox** (judge unsure) as IBM LAN Server (race): A network OS layered on OS/2; unclear whether it counts as a complete OS.
+- IBM Remote Access Computing (×1): **to the Inbox** (judge unsure) as IBM Remote Access Computing (heisenbug): Unrecognised product name; I cannot tell whether it is an OS.
+- ICL Direct Machine Environment (×1): **to the Inbox** as ICL Direct Machine Environment (heisenbug): The operating system for ICL 2900-series mainframes.
+- IOS 10 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 11 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 12 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 13 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 14 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 18 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 26 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 5 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 7 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS 9 (×1): not an answer: A release of iOS, and releases are out of scope.
+- IOS version history (×1): not an answer: Page text about a family's releases, not an OS name.
+- IPadOS 13 (×1): not an answer: A release of iPadOS, and releases are out of scope.
+- IPhone OS 1 (×1): not an answer: An early release of iOS, and releases are out of scope.
+- IPhone OS 2 (×1): not an answer: A single release of the iPhone OS family, and the scope rules out individual releases.
+- IPhone OS 3 (×1): not an answer: A single release of the iPhone OS family, and the scope rules out individual releases.
+- ITRON project (×1): **to the Inbox** as ITRON (race): ITRON is a named real-time OS specification family with real kernel implementations, which experts call an RTOS.
+- IodéOS (×1): not an answer: A custom Android-based ROM distribution, and the scope rules out distributions.
+- Junos OS (×1): **to the Inbox** as Junos OS (race): Juniper's network operating system, a complete OS running on routers and switches.
+- KanjiTalk (×1): not an answer: A Japanese localisation build of classic Mac OS, which the scope treats as a build of the family.
+- Kerrighed (×1): **to the Inbox** as Kerrighed (heisenbug): A named research single-system-image cluster OS built as a Linux-based kernel.
+- Kodachi OS (×1): not an answer: A privacy-focused Linux distribution, and the scope rules out distributions.
+- Koozali SME Server (×1): not an answer: A server Linux distribution, and the scope rules out distributions.
+- Language-based system (×1): not an answer: A generic design concept rather than a named operating system.
+- LinHES (×1): not an answer: A Linux distribution for home entertainment, and the scope rules out distributions.
+- Linux-libre (×1): **to the Inbox** as Linux-libre (race): A named free-software fork of the Linux kernel with non-free blobs removed, so it is a kernel.
+- Linux Caixa Mágica (×1): not an answer: A Portuguese Linux distribution, and the scope rules out distributions.
+- Linuxcare (×1): not an answer: A Linux support company, not an operating system.
+- Lubuntu (×1): not an answer: An Ubuntu flavour distribution, and the scope rules out distributions.
+- MAX (×1): **to the Inbox** (judge unsure) as MAX (heisenbug): The bare name is ambiguous and I cannot tell which OS, if any, is meant.
+- MOSIX (×1): **to the Inbox** as MOSIX (heisenbug): A named Linux-kernel-based cluster OS project from the Hebrew University of Jerusalem.
+- MacOS Golden Gate (×1): not an answer: A single release of Mac OS, and the scope rules out individual releases.
+- MacOS version history (×1): not an answer: A list of releases rather than a named operating system.
+- Mac OS nanokernel (×1): not an answer: A kernel-level subsystem of classic Mac OS, which the scope rules out.
+- Mac operating systems (×1): not an answer: A generic category, not a named operating system.
+- Management system (×1): not an answer: A generic term, not a named operating system.
+- Manjaro (×1): not an answer: An Arch-based Linux distribution, and the scope rules out distributions.
+- Mbed (×1): **to the Inbox** as Mbed OS (race): Arm's named embedded real-time OS, usually called Mbed OS.
+- Meiko Scientific (×1): not an answer: A computer company, not an operating system.
+- Mer (×1): not an answer: Mer is a Linux distribution base, and individual distributions are out of scope.
+- Meta Horizon OS version history (×1): not an answer: This is a page title, not the name of an operating system.
+- MicroEmpix (×1): **to the Inbox** (judge unsure) as MicroEmpix (heisenbug): I do not recognise this name as an operating system.
+- Mobian (×1): not an answer: Mobian is a Debian-based distribution, and individual distributions are out of scope.
+- Mongoose OS (×1): **to the Inbox** as Mongoose OS (race): Mongoose OS is an IoT operating system for microcontrollers from Cesanta.
+- Morphix Chameleon (×1): not an answer: Morphix Chameleon is a Linux distribution, and distributions are out of scope.
+- Musix GNU+Linux (×1): not an answer: MusiX GNU+Linux is a Debian-derived distribution, and distributions are out of scope.
+- Mythbuntu (×1): not an answer: Mythbuntu is an Ubuntu flavour, and individual distributions are out of scope.
+- ND-COSMOS (×1): **to the Inbox** as ND-COSMOS (heisenbug): ND-COSMOS is a historical Japanese mainframe operating system for ND computers.
+- Nero Linux (×1): not an answer: Nero Linux is a Linux distribution, and distributions are out of scope.
+- OSEK (×1): **to the Inbox** as OSEK (heisenbug): OSEK/VDX defines and implements real-time operating systems for automotive use.
+- Omarchy (×1): not an answer: Omarchy is an Arch Linux-based distribution setup, and distributions are out of scope.
+- Openfiler (×1): not an answer: Openfiler is a Linux-based NAS distribution, and distributions are out of scope.
+- Outline of Ubuntu (×1): not an answer: This is a Wikipedia article title, not an operating system name.
+- Outline of iOS (×1): not an answer: This is a Wikipedia article title, not an operating system name.
+- PDP-8 4K Disk Monitor System (×1): **to the Inbox** (judge unsure) as PDP-8 4K Disk Monitor System (heisenbug): This may be a historical DEC PDP-8 monitor, but I cannot confirm the name.
+- PSXLinux (×1): not an answer: PSXLinux is a Linux port for the PlayStation, which is a build and therefore out of scope.
+- PacBSD (×1): not an answer: PacBSD is a BSD-based distribution, and distributions are out of scope.
+- PearC (×1): not an answer: PearC is a Linux distribution, and distributions are out of scope.
+- Peppermint OS (×1): not an answer: Peppermint OS is a Linux distribution, and distributions are out of scope.
+- Personal NetWare (×1): not an answer: Personal NetWare was a networking product that ran on DOS, so it is a tool on an OS rather than an OS.
+- Pintos (×1): **to the Inbox** as Pintos (heisenbug): Pintos is a teaching operating system kernel developed at Stanford.
+- Pop! OS (×1): not an answer: Pop!_OS is a Ubuntu-based distribution, and distributions are out of scope.
+- RPL (×1): not an answer: RPL is HP's calculator programming language, not an operating system.
+- RTLinux (×1): **to the Inbox** as RTLinux (race): RTLinux is a hard real-time kernel that runs Linux as a preemptible task.
+- RUNT Linux (×1): not an answer: An individual Linux distribution, which the scope puts out of bounds (name the family, not the release).
+- Resident monitor (×1): not an answer: A generic early batch-system concept, not a named operating system.
+- Security Onion (×1): not an answer: A Linux distribution for security monitoring, which is out of scope.
+- Smartmovie (×1): **to the Inbox** (judge unsure) as Smartmovie (heisenbug): Not recognised as a known operating system or kernel.
+- SparkyLinux (×1): not an answer: A Linux distribution, which is out of scope.
+- Subgraph (×1): not an answer: A security-focused Linux distribution, which is out of scope.
+- Sunwah – PearL Linux (×1): not an answer: A Linux distribution, which is out of scope.
+- TRON project (×1): the model's name 'TRON' is already in the bank: The TRON project produced the ITRON and T-Kernel real-time operating system families.
+- TSS (×1): **to the Inbox** (judge unsure) as TSS (race): Ambiguous abbreviation that could mean TSS/360 or TSS/8, so it cannot be resolved as typed.
+- TinyLinux (×1): not an answer: A small Linux distribution or project, which is out of scope.
+- Ultimate Boot CD (×1): not an answer: A bootable repair toolkit, not an operating system.
+- Unraid (×1): **to the Inbox** as Unraid (race): Unraid is a named NAS operating system product sold as its own OS, not a release of another family.
+- VP/MS (×1): **to the Inbox** (judge unsure) as VP/MS (heisenbug): Possibly an IBM virtual machine operating system, but not confidently identified.
+- Virtual Object System (×1): **to the Inbox** (judge unsure) as Virtual Object System (heisenbug): Possibly the expansion of VOS (Stratus VOS), but the name is not confidently identified.
+- Windows 10 Mobile version history (×1): not an answer: A release history of one Windows edition, which is out of scope.
+- Windows 11 version history (×1): not an answer: A release history of one Windows version, which is out of scope.
+- Windows 2.x (×1): not an answer: A specific Windows release, which is out of scope.
+- Windows 9x (×1): not an answer: A group of specific Windows releases, not a distinct operating system name.
+- Windows HPC Server 2008 (×1): not an answer: A specific Windows Server release and edition, which is out of scope.
+- Windows MultiPoint Server (×1): not an answer: A Windows Server edition rather than a standalone operating system, which is out of scope.
+- Windows NT 3.x (×1): not an answer: A specific Windows NT version, which is out of scope.
+- Windows Server (×1): **to the Inbox** as Windows Server (npe): Windows Server is a named server operating system product line from Microsoft.
+- XigmaNAS (×1): not an answer: A NAS distribution, which is out of scope.
+- YouOS (×1): **to the Inbox** (judge unsure) as YouOS (heisenbug): Known as a browser-based web desktop, and unsure whether it counts as a complete operating system.
+- Zenwalk (×1): not an answer: A Linux distribution, which is out of scope.

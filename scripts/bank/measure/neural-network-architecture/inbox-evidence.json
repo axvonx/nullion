@@ -14,6 +14,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CoDi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CoDi",
+   "text": "Cellular automaton model for spiking neural networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Committee machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
@@ -58,6 +66,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DeepFace": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DeepFace",
+   "text": "Deep learning facial recognition system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Dehaene–Changeux model": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -71,6 +87,22 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Detection Transformer (DETR)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Detection_Transformer",
+   "text": "Detection Transformer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Diffusion model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Diffusion_model",
+   "text": "Technique for the generative modeling of a continuous probability distribution",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Extension neural network": [
@@ -88,11 +120,27 @@
    "when": "2026-12-06"
   }
  ],
+ "FaceNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FaceNet",
+   "text": "Facial recognition system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fast weights": [
   {
    "source": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
    "text": "fast weights",
    "via": "authority-finds.py (neural-network-architecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Flow-based generative model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Flow-based_generative_model",
+   "text": "Statistical model used in machine learning",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -186,6 +234,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Latent diffusion model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Latent_diffusion_model",
+   "text": "Diffusion model over latent embedding space",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Leabra": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -216,6 +272,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LipNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LipNet",
+   "text": "Deep learning model for audio-visual speech recognition",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Liquid neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -230,6 +294,54 @@
    "text": "McCulloch–Pitts neurons",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mixture of experts": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mixture_of_experts",
+   "text": "Machine learning technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NETtalk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NETtalk_%28artificial_neural_network%29",
+   "text": "Artificial neural network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Neural field": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Neural_field",
+   "text": "Type of artificial neural network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Neural modeling fields": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Neural_modeling_fields",
+   "text": "Neural modeling fields",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Neural operators": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Neural_operators",
+   "text": "Machine learning framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Neural radiance field (NeRF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Neural_radiance_field",
+   "text": "3D reconstruction technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Neuro-fuzzy": [
@@ -276,6 +388,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PVLV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PVLV",
+   "text": "PVLV",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Pulse-coupled neural network": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -304,6 +424,14 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RAMnets": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAMnets",
+   "text": "RAMnets",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Reservoir computing": [
@@ -373,6 +501,38 @@
    "when": "2026-12-07"
   }
  ],
+ "State space model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/State_space_model_%28deep_learning%29",
+   "text": "Type of neural network in deep learning",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "StyleGAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/StyleGAN",
+   "text": "Novel generative adversarial network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "T5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/T5_%28language_model%29",
+   "text": "Series of large language models developed by Google AI",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TabPFN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TabPFN",
+   "text": "AI Foundation model for tabular data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Time-aware LSTM": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
@@ -401,6 +561,46 @@
    "under": "Wikipedia Category:Artificial neural networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Unorganised machine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unorganized_machine",
+   "text": "Unorganized machine",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VALL-E": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VALL-E",
+   "text": "Speech synthesis software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Word2Vec": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Word2Vec",
+   "text": "Models used to produce word embeddings",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XLNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XLNet",
+   "text": "Large language model developed by Google AI",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "YOLO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/You_Only_Look_Once",
+   "text": "Object detection system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "convolutional neural network": [

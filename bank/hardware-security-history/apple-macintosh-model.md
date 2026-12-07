@@ -254,3 +254,5 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 - iBook G3 Snow 14-inch | iBook G3 "Snow" 14 (suggested: race)
 - iMac (Aluminum) (suggested: leak)
 - iMac G3 (Slot Loading) (suggested: leak)
+- 12-inch MacBook (suggested: race)
+- Outrigger Macintosh (suggested: heisenbug)

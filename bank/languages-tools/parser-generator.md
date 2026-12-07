@@ -166,3 +166,5 @@ id: parser-generator · domain: languages-tools · status: approved
 - lrparsing | https://pypi.org/project/lrparsing/ (suggested: race)
 - peg.rkt (suggested: heisenbug)
 - xtc (suggested: heisenbug)
+- Camlp4 (suggested: race)
+- Regulus Grammar Compiler (suggested: heisenbug)

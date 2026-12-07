@@ -1,0 +1,102 @@
+# Universe routing finds: file-sharing
+
+- 4shared (×1): not an answer: Centralized web file-hosting and storage service, which the scope puts out as cloud storage.
+- Academic Torrents (×1): **to the Inbox** as Academic Torrents (race): A BitTorrent-based peer-to-peer distribution network for academic datasets.
+- AirDrop (×1): **to the Inbox** as AirDrop (npe): Apple's proprietary peer-to-peer file-transfer protocol over Wi-Fi and Bluetooth.
+- Air Sharing (×1): not an answer: iOS file-manager app that connects to servers over FTP, WebDAV and SMB, not a peer-to-peer network.
+- Alluvium (×1): **to the Inbox** (judge unsure) as Alluvium (race): Possibly a peer-to-peer sharing program, but I cannot confirm it.
+- AnoNet (×1): **to the Inbox** (judge unsure) as AnoNet (race): Possibly an anonymous peer-to-peer sharing network, but I cannot confirm it.
+- Anonymous P2P (×1): not an answer: A generic descriptor for anonymous peer-to-peer systems, not a named network or program.
+- Avalanche (×1): **to the Inbox** (judge unsure) as Avalanche (race): Possibly a named peer-to-peer file-sharing system, but I cannot confirm it.
+- BayFiles (×1): not an answer: Web file-hosting and cloud storage service, which is out of scope.
+- BitTorious (×1): not an answer: A torrent tracker or site rather than a network, protocol or client.
+- Bitflu (×1): **to the Inbox** as Bitflu (race): A multi-protocol peer-to-peer client that speaks BitTorrent.
+- Bump (×1): **to the Inbox** as Bump (race): A proximity-based phone app that shares files peer-to-peer between devices.
+- Chomikuj.pl (×1): not an answer: Centralized Polish file-hosting and storage service, which is out as cloud storage.
+- Copyparty (×1): not an answer: Self-hosted client-server file server, not a peer-to-peer network.
+- Cuevana (×1): not an answer: A video streaming website, not a file-sharing network or program.
+- Demonoid (×1): not an answer: A torrent index and community site rather than a network, protocol or client.
+- Didiom (×1): **to the Inbox** (judge unsure) as Didiom (heisenbug): I do not recognise this as a file-sharing network or program.
+- Direct Client-to-Client (×1): the model's name 'Direct Connect' is already in the bank: The expansion of DC, the Direct Connect peer-to-peer network and protocol.
+- Distributed Universal Number Discovery (×1): not an answer: DUNDi, a telephony number-lookup protocol, not a file-sharing system.
+- Drop.io (×1): not an answer: Client-server web file-sharing service, not peer-to-peer.
+- DropSend (×1): not an answer: Client-server file-transfer service, not peer-to-peer.
+- EX.UA (×1): not an answer: Centralized file-hosting site, which the scope puts out as cloud storage.
+- EXeem (×1): **to the Inbox** (judge unsure) as EXeem (race): Possibly a peer-to-peer file-sharing network, but I cannot confirm it.
+- Ed2k URI scheme (×1): not an answer: A link format name, which the scope treats as a protocol message or config name, not a network.
+- El Paquete Semanal (×1): not an answer: A weekly offline data package distributed by hand, not a peer-to-peer network or program.
+- ExtraTorrent (×1): not an answer: A torrent index website, not a network, protocol or client.
+- Figshare (×1): not an answer: A research data repository service, not a P2P network.
+- FileServe (×1): not an answer: A centralized file-hosting service, like cloud storage.
+- FileSonic (×1): not an answer: A centralized file-hosting service, like cloud storage.
+- File Service Protocol (×1): **to the Inbox** (judge unsure) as File Service Protocol (heisenbug): I cannot identify this as a named P2P protocol or program.
+- File eXchange Protocol (×1): not an answer: FXP is a client-server FTP transfer method, which is out of scope.
+- Firefox Send (×1): not an answer: A Mozilla web file-transfer service, server-based rather than P2P.
+- Free Haven Project (×1): **to the Inbox** as Freehaven (heisenbug): Freehaven is a research P2P anonymous file storage and publishing system.
+- Funshion (×1): not an answer: A video streaming platform rather than a file-sharing network.
+- GigaTribe (×1): **to the Inbox** as GigaTribe (race): GigaTribe is a private peer-to-peer file-sharing client.
+- Hightail (×1): not an answer: A cloud file-transfer and storage service, which is out of scope.
+- Hotfile (×1): not an answer: A centralized file-hosting service, like cloud storage.
+- I2hub (×1): **to the Inbox** as I2hub (heisenbug): I2hub is a file-sharing hub network running over I2P.
+- Interlnk (×1): **to the Inbox** (judge unsure) as Interlnk (heisenbug): I cannot identify this as a named file-sharing network or program.
+- IsoHunt (×1): not an answer: A torrent search website, not a network, protocol or client.
+- JMule (×1): **to the Inbox** as JMule (heisenbug): JMule is a Java client for the eDonkey/eD2k and Kad networks.
+- JXTA (×1): **to the Inbox** as JXTA (race): JXTA is a named peer-to-peer protocol and framework.
+- Jingle (×1): not an answer: An XMPP signalling extension for peer sessions, not a file-sharing network or client.
+- Karagarga (×1): not an answer: A private torrent tracker site, which is out of scope.
+- Library Genesis (×1): not an answer: An online library and file-hosting site, not a P2P network.
+- Local Peer Discovery (×1): not an answer: A BitTorrent protocol feature name, which is out of scope.
+- MEGAlink (×1): not an answer: A link format for a cloud storage service, which is out of scope.
+- MVGroup (×1): **to the Inbox** (judge unsure) as MVGroup (heisenbug): I cannot confidently identify this as a named file-sharing network or program.
+- Magic Wormhole (×1): **to the Inbox** as Magic Wormhole (leak): Magic Wormhole is a named peer-to-peer file-transfer program.
+- Magnet URI scheme (×1): not an answer: A link format and generic term, which is out of scope.
+- Mega (×1): not an answer: MEGA is a cloud storage service, which the scope excludes.
+- Megaupload (×1): not an answer: Megaupload was a centralized one-click file-hosting site, not a P2P network, protocol or client.
+- Nearby Share (×1): **to the Inbox** (judge unsure) as Nearby Share (race): Google's device-to-device proximity transfer feature is P2P-like, but it is a built-in OS feature and may not count as a sharing network or program.
+- Netsukuku (×1): not an answer: Netsukuku is a decentralized mesh routing network project, not a file-sharing system.
+- NewsLeecher (×1): **to the Inbox** (judge unsure) as NewsLeecher (race): NewsLeecher is a Usenet binary downloader, a client-server newsreader rather than P2P, so it may fall under the scope's client-server exclusion.
+- Nextcloud (×1): not an answer: Nextcloud is a self-hosted cloud storage and sync service, which the scope excludes.
+- Nyaa Torrents (×1): not an answer: Nyaa is a torrent index website, closer to a tracker hostname or per-instance name than to a network, protocol or client.
+- OneSwarm (×1): **to the Inbox** as OneSwarm (race): OneSwarm was a research P2P file-sharing client and protocol from the University of Washington.
+- Ono (×1): **to the Inbox** as Ono (heisenbug): Ono was a BitTorrent peer-selection plugin for Azureus/Vuze, a named P2P project.
+- Openload (×1): not an answer: Openload was a centralized file-hosting and video streaming service, not a P2P network or client.
+- OurTunes (×1): **to the Inbox** (judge unsure) as OurTunes (heisenbug): OurTunes is a music-sharing program I cannot confirm as a P2P network or client.
+- OwnCloud (×1): not an answer: ownCloud is a self-hosted cloud storage service, which the scope excludes.
+- PPS.tv (×1): **to the Inbox** as PPStream (race): PPStream (PPS.tv) was a Chinese P2P streaming client, a named P2P program.
+- Peer Distributed Transfer Protocol (×1): **to the Inbox** as Peer Distributed Transfer Protocol (heisenbug): PDTP (MS-PDTP) is Microsoft's P2P content-distribution protocol used by BranchCache.
+- Peer Name Resolution Protocol (×1): **to the Inbox** as Peer Name Resolution Protocol (heisenbug): PNRP is Microsoft's P2P name-resolution protocol used by Windows peer networking.
+- PirateBox (×1): **to the Inbox** as PirateBox (race): PirateBox is an offline, wifi-based peer file-sharing system.
+- Proactive network provider participation for P2P (×1): **to the Inbox** as PROPPER (heisenbug): PROPPER is the IETF protocol framework for ISP-P2P traffic cooperation.
+- Pydio (×1): not an answer: Pydio is a self-hosted client-server file sharing and sync platform, which falls under the cloud storage and sync exclusion.
+- Qtrax (×1): **to the Inbox** as Qtrax (race): Qtrax was a licensed P2P music file-sharing program from the 2000s.
+- Quick Share (×1): **to the Inbox** as Quick Share (leak): Quick Share is Google's direct device-to-device P2P file-sharing program.
+- RARBG (×1): not an answer: RARBG was a torrent indexing website, not a network, protocol or client.
+- Radar.net (×1): **to the Inbox** (judge unsure) as Radar.net (heisenbug): I cannot confirm this name as a file-sharing network, protocol or client.
+- RapidShare (×1): not an answer: RapidShare was a client-server one-click file hosting service, not a P2P network.
+- Remote File Sharing (×1): not an answer: Remote File Sharing is a client-server Unix network filesystem, not a P2P network.
+- RuTracker.org (×1): not an answer: RuTracker.org is a torrent tracker website, a per-instance hostname rather than a network, protocol or client.
+- SHAREit (×1): **to the Inbox** as SHAREit (npe): SHAREit is a widely used phone-to-phone file-sharing program that transfers files directly between devices.
+- Samba (×1): not an answer: Samba is a client-server SMB file-sharing implementation, which the scope puts out unless used as a P2P network.
+- SendThisFile (×1): **to the Inbox** (judge unsure) as SendThisFile (heisenbug): I cannot confirm whether SendThisFile is a P2P sharing program or a server-based upload service.
+- Server Message Block (×1): not an answer: SMB is a client-server network file-sharing protocol, which is out of scope.
+- Share (×1): not an answer: Share is a generic word, not a named network or program.
+- SkyGrabber (×1): **to the Inbox** (judge unsure) as SkyGrabber (heisenbug): I do not recognise SkyGrabber well enough to tell whether it is a file-sharing program.
+- Smash (×1): **to the Inbox** (judge unsure) as Smash (heisenbug): I cannot tell whether Smash names a specific file-sharing program or is just a generic word.
+- Spotnet (×1): **to the Inbox** as Spotnet (heisenbug): Spotnet is a decentralised file-sharing system that runs over Usenet.
+- Spots (×1): **to the Inbox** (judge unsure) as Spots (heisenbug): I cannot tell whether Spots names a specific file-sharing network or program.
+- Suprnova.org (×1): not an answer: Suprnova.org was a torrent index website, and site or tracker names are out of scope.
+- T411 (×1): not an answer: T411 was a torrent tracker website, and tracker sites are out of scope.
+- TOPS (×1): not an answer: TOPS does not name a P2P or file-sharing network or program that I know of.
+- The Circle (×1): **to the Inbox** (judge unsure) as The Circle (heisenbug): I cannot confirm whether The Circle is a P2P file-sharing program.
+- The Pirate Bay (×1): not an answer: The Pirate Bay is a torrent index website and tracker, not a network, protocol or client, so it is out of scope.
+- TitanFile (×1): not an answer: TitanFile is a secure client-server file transfer service, not a P2P network.
+- UDP tracker (×1): not an answer: A UDP tracker is a generic protocol component rather than a named network or program.
+- VeryCD (×1): **to the Inbox** as VeryCD (race): VeryCD was a Chinese eDonkey/eMule P2P portal and client.
+- WeTransfer (×1): not an answer: WeTransfer is a cloud-based file transfer service, which is out of scope.
+- Windows Meeting Space (×1): not an answer: Windows Meeting Space was a collaboration tool, not a file-sharing network or program.
+- XCOM Data Transport (×1): **to the Inbox** (judge unsure) as XCOM Data Transport (heisenbug): I cannot tell whether XCOM Data Transport is a P2P sharing program or a general transfer tool.
+- XMule (×1): **to the Inbox** as XMule (race): XMule is a named fork of the eMule eDonkey client, which the scope includes.
+- YaCy (×1): not an answer: YaCy is a P2P web search engine, not a file-sharing network.
+- YouTorrent (×1): **to the Inbox** (judge unsure) as YouTorrent (heisenbug): I cannot tell whether YouTorrent is a file-sharing client or a torrent-related website.
+- Zapya (×1): **to the Inbox** as Zapya (leak): Zapya is a file-sharing app that transfers files directly between devices over local links.
+- Zona (×1): **to the Inbox** (judge unsure) as Zona (heisenbug): I cannot tell whether Zona is a file-sharing program or a media website.

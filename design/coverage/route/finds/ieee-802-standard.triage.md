@@ -1,0 +1,21 @@
+# Universe routing finds: ieee-802-standard
+
+- IEEE 802 (×1): **to the Inbox** as IEEE 802 (npe): The IEEE 802 LAN/MAN family standard (Overview and Architecture) that defines the 802.x family.
+- IEEE 802.11d-2001 (×1): the model's name '802.11d' is already in the bank: 802.11 amendment for regulatory domain (country) information.
+- IEEE 802.11e-2005 (×1): the model's name '802.11e' is already in the bank: 802.11 QoS amendment underlying WMM.
+- IEEE 802.11h-2003 (×1): the model's name '802.11h' is already in the bank: 802.11 amendment for 5 GHz spectrum management (DFS and TPC).
+- IEEE 802.11i-2004 (×1): the model's name '802.11i' is already in the bank: 802.11 security amendment defining WPA2, listed in scope.
+- IEEE 802.11j-2004 (×1): the model's name '802.11j' is already in the bank: 802.11 amendment extending operation to the 4.9-5 GHz band for Japan.
+- IEEE 802.11k-2008 (×1): the model's name '802.11k' is already in the bank: 802.11 amendment for radio resource measurement.
+- IEEE 802.11mc (×1): the model's name '802.11mc' is already in the bank: 802.11 maintenance task group whose work produced the 802.11-2016 revision.
+- IEEE 802.11r-2008 (×1): the model's name '802.11r' is already in the bank: 802.11 amendment for fast BSS transition (Fast Transition).
+- IEEE 802.11v-2011 (×1): the model's name '802.11v' is already in the bank: 802.11 amendment for wireless network management.
+- IEEE 802.11w-2009 (×1): the model's name '802.11w' is already in the bank: 802.11 amendment for protected management frames.
+- IEEE 802.11y-2008 (×1): the model's name '802.11y' is already in the bank: 802.11 amendment for 3650-3700 MHz operation in the US.
+- IEEE 802.15.4a (×1): the model's name '802.15.4a' is already in the bank: 802.15.4 amendment adding alternate PHYs (UWB and CSS).
+- IEEE 802.1ag (×1): the model's name '802.1ag' is already in the bank: 802.1 amendment for Connectivity Fault Management (CFM).
+- IEEE 802.1ah (×1): the model's name '802.1ah' is already in the bank: 802.1 amendment defining Provider Backbone Bridges (PBB).
+- IEEE 802.1aq (×1): the model's name '802.1aq' is already in the bank: 802.1 amendment defining Shortest Path Bridging (SPB).
+- ISO/IEC 8802-5 (×1): **to the Inbox** as ISO/IEC 8802-5 (heisenbug): ISO/IEC adoption of IEEE 802.5 token ring.
+- StarLAN (×1): **to the Inbox** as StarLAN (race): The 1BASE5 StarLAN physical layer, specified in IEEE 802.3 clause 12.
+- Wi-Fi 8 (×1): not an answer: Wi-Fi generation branding, like the out-of-scope Wi-Fi 6E branding.

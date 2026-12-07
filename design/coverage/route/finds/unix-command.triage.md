@@ -1,0 +1,69 @@
+# Universe routing finds: unix-command
+
+- Aplay (×1): **to the Inbox** as aplay (race): ALSA audio player utility named in its man page, shipped in the standard Linux alsa-utils toolset.
+- Apropos (×1): **to the Inbox** as apropos (leak): Searches man page descriptions; part of man-db and BSD base.
+- Arping (×1): **to the Inbox** as arping (race): ARP ping tool in the iputils network toolset.
+- As (×1): not an answer: Assembler, which is out of scope.
+- Badblocks (×1): **to the Inbox** as badblocks (heisenbug): Disk surface-scan tool shipped with e2fsprogs, a standard Linux filesystem toolset.
+- Berkeley Yacc (×1): not an answer: Parser generator, which is out of scope.
+- Bioctl (×1): **to the Inbox** as bioctl (heisenbug): RAID and bio device management tool in OpenBSD base.
+- Chsh (×1): **to the Inbox** as chsh (race): Changes a user's login shell; standard in util-linux and BSD userland.
+- Clear (×1): **to the Inbox** as clear (npe): Clears the terminal screen; standard in ncurses and BSD/Unix toolsets.
+- Cron (×1): not an answer: Names the cron daemon, which is out of scope (crontab is the user tool).
+- Crypt (×1): **to the Inbox** as crypt (heisenbug): Historical Unix file encryption command from Version 7 Unix.
+- Cu (×1): **to the Inbox** as cu (heisenbug): Historical UUCP serial/remote call command, shipped in BSD and Unix toolsets.
+- Ddrescue (×1): not an answer: GNU ddrescue is a third-party recovery tool outside the standard Unix toolsets.
+- Dig (×1): **to the Inbox** as dig (race): DNS lookup client from the BIND utilities, standard on Unix-like systems.
+- Doas (×1): **to the Inbox** as doas (race): Privilege-escalation command in OpenBSD base.
+- Dot (×1): not an answer: Graphviz layout tool, a third-party package outside standard Unix toolsets.
+- Dsw (×1): **to the Inbox** (judge unsure) as Dsw (heisenbug): Not recognised as a Unix command; needs review.
+- Dump (×1): **to the Inbox** as dump (heisenbug): Filesystem backup tool with restore, in BSD and e2fsprogs toolsets.
+- Eqn (×1): **to the Inbox** as eqn (heisenbug): Equation typesetting preprocessor for troff, from the historical Unix documentation toolchain.
+- Flex (×1): not an answer: Lexer generator, which is out of scope.
+- GNU Screen (×1): not an answer: Terminal multiplexer that is third-party relative to the standard Unix toolsets.
+- Graph (×1): **to the Inbox** (judge unsure) as Graph (heisenbug): Possibly a historical plotting command, but not confirmed; needs review.
+- Groff (×1): **to the Inbox** as groff (heisenbug): GNU troff document formatting driver, named in its man page in the Unix troff tradition.
+- Hash (×1): not an answer: Shell builtin with no standalone program.
+- Hdparm (×1): **to the Inbox** as hdparm (race): Disk drive parameter tool shipped in standard Linux toolsets.
+- History (×1): not an answer: A shell builtin (bash/zsh) with no standalone program, so it is out of scope.
+- Ifconfig (×1): **to the Inbox** as ifconfig (npe): Standard network interface configuration tool named in its man page, listed in the scope's networking sub-kind.
+- Info (×1): **to the Inbox** as info (race): GNU info documentation reader, a standalone Unix program named in its man page.
+- Iostat (×1): **to the Inbox** as iostat (leak): Standard I/O statistics reporting tool named in its man page, shipped on Linux, BSD and Solaris.
+- Lastlog (×1): **to the Inbox** as lastlog (race): util-linux tool that reports each user's last login, named in its man page.
+- Lsof (×1): **to the Inbox** as lsof (leak): Process and open-file inspection tool named in the scope's examples and its man page.
+- Lspci (×1): **to the Inbox** as lspci (heisenbug): Real PCI device listing command from pciutils, a standard Linux system tool named in its man page.
+- Makedepend (×1): **to the Inbox** as makedepend (heisenbug): Real X.org build utility that generates make dependencies, named in its man page.
+- Modprobe (×1): **to the Inbox** as modprobe (race): Standard Linux kernel module loading command named in its man page.
+- Mpstat (×1): **to the Inbox** as mpstat (race): sysstat processor statistics reporting tool named in its man page.
+- Ncdu (×1): not an answer: Third-party NCurses disk usage tool outside any standard Unix toolset.
+- Netcat (×1): **to the Inbox** as netcat (leak): Standard networking client and tool (nc) named in its man page.
+- Nroff (×1): **to the Inbox** as nroff (race): Standard text formatter from the troff suite, named in its man page on Unix-like systems.
+- Objdump (×1): **to the Inbox** as objdump (race): Real GNU binutils tool that displays object file contents, named in its man page.
+- Open (×1): not an answer: A macOS-specific launcher outside any standard Unix toolset.
+- Par (×1): not an answer: Third-party text reformatter outside any standard Unix toolset.
+- Pgrep (×1): **to the Inbox** as pgrep (race): Process search tool from procps and BSD userland, named in its man page.
+- Ping (×1): **to the Inbox** as ping (npe): Standard networking tool named in its man page, listed in the scope's networking sub-kind.
+- Pkg-config (×1): not an answer: Development helper from freedesktop.org, outside the standard Unix toolsets.
+- Pmset (×1): not an answer: Apple-specific power management command outside any standard Unix toolset.
+- Portsnap (×1): **to the Inbox** as portsnap (heisenbug): FreeBSD base system tool for fetching the ports tree, named in its man page.
+- Pstree (×1): **to the Inbox** as pstree (race): Process tree display command from psmisc and BSD systems, named in its man page.
+- Rdate (×1): **to the Inbox** as rdate (heisenbug): Standard network time setting command on BSD and Linux, named in its man page.
+- Read (×1): not an answer: A shell builtin with no standalone program, so it is out of scope.
+- Refer (×1): **to the Inbox** as refer (heisenbug): Groff bibliography preprocessor, a standard Unix text tool named in its man page.
+- Remote Shell (×1): **to the Inbox** as rsh (leak): rsh is the historical BSD remote shell client, named in its man page.
+- Route (×1): **to the Inbox** as route (leak): route manipulates the kernel routing table and is named in BSD and net-tools man pages.
+- Sar (×1): **to the Inbox** as sar (heisenbug): sar is the standard system activity reporter shipped with sysstat on Unix-like systems.
+- Speak (×1): **to the Inbox** (judge unsure) as Speak (heisenbug): I cannot confirm a standard Unix command named speak, so it goes to review.
+- Spell (×1): **to the Inbox** as spell (heisenbug): spell is the historical Unix spelling checker, present in BSD usr.bin and Version 7 Unix.
+- Ssh-keygen (×1): **to the Inbox** as ssh-keygen (race): ssh-keygen is the OpenSSH key generation tool, shipped on Unix-like systems and named in its man page.
+- Sysctl (×1): **to the Inbox** as sysctl (race): sysctl reads and sets kernel parameters and is named in BSD and Linux man pages.
+- Tc (×1): **to the Inbox** as tc (heisenbug): tc configures Linux traffic control and is named in its iproute2 man page.
+- Tcpdump (×1): **to the Inbox** as tcpdump (leak): tcpdump captures and displays network packets and is named in its man page on Unix-like systems.
+- Tnftp (×1): **to the Inbox** as tnftp (heisenbug): tnftp is the enhanced NetBSD ftp client, a real program named in its man page.
+- Tree (×1): not an answer: tree is a third-party directory lister, not part of a standard Unix toolset.
+- True and false (×1): **to the Inbox** as true and false (npe): true and false are both standard shell utilities that also ship as standalone programs.
+- Vipw (×1): **to the Inbox** as vipw (heisenbug): vipw edits the password file safely and is named in BSD and shadow-utils man pages.
+- Watch (×1): **to the Inbox** as watch (leak): watch runs a command repeatedly and shows its output, named in the procps man page.
+- Xinit (×1): **to the Inbox** as xinit (heisenbug): xinit starts the X Window System server and is named in the X.Org man page on Unix-like systems.
+- Xrdb (×1): **to the Inbox** as xrdb (heisenbug): xrdb loads X resource databases and is named in the X.Org man page.
+- Xwd (×1): **to the Inbox** as xwd (heisenbug): xwd dumps X window contents to a file and is named in the X.Org man page.

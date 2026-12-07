@@ -1,0 +1,43 @@
+# Universe routing finds: video-game-console
+
+- APF Imagination Machine (×1): not an answer: It was a home computer, which the scope puts out of bounds.
+- AirConsole (×1): not an answer: It is a browser and TV gaming platform that uses phones as controllers, not a standalone console.
+- Amstrad Mega PC (×1): not an answer: It is a PC, which is out of scope.
+- Analogue 3D (×1): not an answer: It is an FPGA clone of the Nintendo 64, which the Out list excludes.
+- Analogue Nt (×1): not an answer: It is an FPGA clone of the NES, which the Out list excludes.
+- Analogue Nt Mini (×1): not an answer: It is an FPGA clone of the NES, which the Out list excludes.
+- Analogue Pocket (×1): not an answer: The Out list names it directly as an FPGA clone.
+- ApeXtreme (×1): **to the Inbox** (judge unsure) as ApeXtreme (heisenbug): I cannot place this name as a console, so it goes to a reviewer.
+- Atari 2600+ (×1): **to the Inbox** as Atari 2600+ (race): It is a real 2023 Atari home console, a modern variant of the 2600.
+- Atari 2600 hardware (×1): the model's name 'Atari 2600' is already in the bank: It names the Atari 2600 console, and 'hardware' is filler, so it duplicates that answer.
+- BBC Bridge Companion (×1): not an answer: It is bridge card-game software for the BBC Micro, not a console.
+- Coleco Gemini (×1): **to the Inbox** as Coleco Gemini (race): It is a real Coleco home console from 1982, an Atari 2600-compatible system.
+- Coleco Telstar series (×1): the model's name 'Coleco Telstar' is already in the bank: The Coleco Telstar series is a set of dedicated home consoles, named in the Examples list.
+- Elektor TV Games Computer (×1): **to the Inbox** as Elektor TV Games Computer (heisenbug): It is a real Dutch home TV game system from Elektor, though very obscure.
+- L-Zone (×1): **to the Inbox** (judge unsure) as L-Zone (heisenbug): I do not recognise this as a console name, so it goes to a reviewer.
+- LeapPad Explorer (×1): not an answer: It is a children's learning tablet, and tablets are out of scope.
+- Mega Kid MK-1000 (×1): **to the Inbox** (judge unsure) as Mega Kid MK-1000 (heisenbug): I cannot confirm this as a console, so it goes to a reviewer.
+- MoMA Eve (×1): **to the Inbox** (judge unsure) as MoMA Eve (heisenbug): I do not recognise this name, so it goes to a reviewer.
+- N-Joypad (×1): not an answer: It is a French video-game magazine, not a console.
+- Nintendo Entertainment System models (×1): the model's name 'Nintendo Entertainment System' is already in the bank: It names the NES console, and 'models' only refers to its variants.
+- OMNI Entertainment System (×1): **to the Inbox** (judge unsure) as OMNI Entertainment System (heisenbug): I cannot confirm this as a console, so it goes to a reviewer.
+- PC-50x family (×1): not an answer: It refers to a family of PCs, which are out of scope.
+- PlayStation 2 technical specifications (×1): not an answer: It is a specification document, not the name of a console.
+- PlayStation 3 models (×1): the model's name 'PlayStation 3' is already in the bank: It names the PlayStation 3 console, and 'models' only refers to its variants.
+- PlayStation 3 technical specifications (×1): not an answer: It is a specification document, not the name of a console.
+- PlayStation Portable hardware (×1): the model's name 'PlayStation Portable' is already in the bank: Sony's handheld home console, counted by its own name with the 'hardware' suffix ignored.
+- Plug-&-Play TV Games (×1): **to the Inbox** (judge unsure) as Plug-&-Play TV Games (heisenbug): Likely a Jakks-style plug-and-play dedicated TV game unit, but I cannot confirm this exact product name.
+- Power Player Super Joy III (×1): **to the Inbox** (judge unsure) as Power Player Super Joy III (heisenbug): I do not recognise this name and cannot tell whether it is a console or a controller.
+- Razer Edge (×1): not an answer: An Android gaming tablet that runs PC-style games, so it falls under the PC-based handheld exclusion.
+- RetroN (×1): not an answer: Hyperkin's RetroN line is FPGA-based cartridge-playing hardware, which the scope excludes as an FPGA clone.
+- Retro Duo (×1): **to the Inbox** (judge unsure) as Retro Duo (heisenbug): I do not recognise this as a specific console and it may be an FPGA or mini clone.
+- Sega Gopher (×1): not an answer: I know of no Sega console by this name, so it is not a real instance.
+- Super Nt (×1): not an answer: Hyperkin's Super NT is an NES-compatible FPGA-style clone, which the scope excludes.
+- Super Pocket (×1): not an answer: An Analogue FPGA handheld, which the scope excludes as an FPGA clone.
+- TeraDrive (×1): **to the Inbox** as TeraDrive (race): Sega's Japan-only Mega Drive and PC hybrid home console, which counts as a home console.
+- Terminator 2 (×1): not an answer: A film and its game titles, which the scope excludes.
+- Toio (×1): not an answer: Sony's toy robot and cube system, not a video game console.
+- Video Pinball series (×1): not an answer: A game title series, which the scope excludes.
+- XGameStation series (×1): **to the Inbox** (judge unsure) as XGameStation series (heisenbug): I cannot confirm whether this is a real console line or a clone brand.
+- ZX Touch (×1): **to the Inbox** (judge unsure) as ZX Touch (heisenbug): I do not recognise this name and it may be a home computer, which is out of scope.
+- Zemmix (×1): **to the Inbox** (judge unsure) as Zemmix (heisenbug): Possibly a Master System-style clone console, but I cannot confirm it.

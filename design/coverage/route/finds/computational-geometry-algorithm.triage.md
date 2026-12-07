@@ -1,0 +1,49 @@
+# Universe routing finds: computational-geometry-algorithm
+
+- Alpha shape (×1): not an answer: Names a geometric object, not a method, which the scope excludes.
+- Binary space partitioning (×1): not an answer: Names a data structure (BSP tree), which the scope excludes.
+- Boustrophedon cell decomposition (×1): **to the Inbox** as Boustrophedon cell decomposition (race): A named polygon cell-decomposition method from Choset and Pignon for robotic coverage path planning.
+- Bresenham's line algorithm (×1): not an answer: A raster algorithm, which the scope excludes.
+- Catmull–Clark subdivision surface (×1): **to the Inbox** as Catmull–Clark subdivision (leak): A named mesh subdivision method from Catmull and Clark, in the same family as the listed curve subdivision.
+- Closest pair of points problem (×1): not an answer: Names a problem rather than a method, though classic divide-and-conquer solutions exist.
+- Constrained Delaunay triangulation (×1): not an answer: Names an object without a method, which the scope excludes.
+- Convex layers (×1): **to the Inbox** (judge unsure) as Convex layers (race): Usually names an object (onion layers), though Chazelle's peeling algorithm is also called this in the literature.
+- Convex volume approximation (×1): **to the Inbox** (judge unsure) as Convex volume approximation (heisenbug): I do not recognise this as a named method.
+- Delaunay refinement (×1): **to the Inbox** as Delaunay refinement (race): A named mesh refinement method family covering Ruppert's and Chew's algorithms.
+- Delaunay triangulation (×1): not an answer: Names an object without a method, which the scope excludes.
+- Digital Morse theory (×1): **to the Inbox** (judge unsure) as Digital Morse theory (heisenbug): Primarily a topological theory on grids, not clearly a named algorithm.
+- Digital differential analyzer (×1): not an answer: A raster line-drawing algorithm, which the scope excludes.
+- Discrete skeleton evolution (×1): **to the Inbox** (judge unsure) as Discrete skeleton evolution (heisenbug): Likely a named shape skeletonization method (Bai and Latecki), but its geometric scope is unclear.
+- Dubins path (×1): **to the Inbox** (judge unsure) as Dubins path (race): Robotics path result that may name an object (a path) rather than a method.
+- Euclidean minimum spanning tree (×1): not an answer: Names an object, not a method.
+- Grassfire transform (×1): **to the Inbox** (judge unsure) as Grassfire transform (race): A wavefront medial-axis method, but it may be treated as a raster distance-transform technique.
+- Greedy triangulation (×1): **to the Inbox** as Greedy triangulation (race): A named point-set triangulation method that inserts edges greedily by length.
+- Greiner–Hormann clipping algorithm (×1): **to the Inbox** as Greiner–Hormann clipping (leak): A named polygon clipping method from Greiner and Hormann.
+- Iterative closest point (×1): **to the Inbox** as Iterative closest point (leak): A named point-cloud registration method from Besl and McKay and Chen and Medioni.
+- Jump flooding algorithm (×1): **to the Inbox** as Jump flooding algorithm (race): A named GPU method by Rong and Tan for approximate Voronoi and distance-field computation.
+- Kinetic Euclidean minimum spanning tree (×1): **to the Inbox** (judge unsure) as Kinetic Euclidean minimum spanning tree (heisenbug): Plausibly a named kinetic data structure from the Basch–Guibas line of work, but I cannot confirm it.
+- Kinetic closest pair (×1): **to the Inbox** (judge unsure) as Kinetic closest pair (heisenbug): Plausibly a named kinetic data structure from the Basch–Guibas line of work, but I cannot confirm it.
+- Kinetic convex hull (×1): **to the Inbox** (judge unsure) as Kinetic convex hull (heisenbug): Plausibly a named kinetic maintenance method from Basch, Guibas and Hershberger, but I cannot confirm it.
+- Kinetic smallest enclosing disk (×1): **to the Inbox** (judge unsure) as Kinetic smallest enclosing disk (heisenbug): Plausibly a named kinetic method from the Basch–Guibas line of work, but I cannot confirm it.
+- Largest empty rectangle (×1): not an answer: Names a problem rather than a method, so it is not accepted.
+- Line drawing algorithm (×1): not an answer: Raster algorithm, which is out of scope.
+- Line–sphere intersection (×1): not an answer: A plain intersection test or formula, not a named algorithm.
+- Local convex hull (×1): **to the Inbox** (judge unsure) as Local convex hull (heisenbug): Not recognised as a named method; could be a term from the literature, so it goes to review.
+- Loop subdivision surface (×1): **to the Inbox** as Loop subdivision (leak): Named mesh subdivision scheme (Charles Loop, 1987) used in graphics.
+- Mesh parameterization (×1): not an answer: A problem class covering many methods, not one named algorithm.
+- Midpoint circle algorithm (×1): not an answer: Raster algorithm, which is out of scope.
+- Minimum-diameter spanning tree (×1): not an answer: Names a geometric object or problem without a method.
+- Minimum bounding box (×1): not an answer: Names an object without a method.
+- Minimum bounding box algorithms (×1): not an answer: A generic category, not one named method.
+- Multiple line segment intersection (×1): not an answer: A generic problem name; the named method is Bentley–Ottmann.
+- Newest vertex bisection (×1): **to the Inbox** as Newest vertex bisection (heisenbug): Named triangulation refinement method (Mitchell) for adaptive meshes.
+- Painter's algorithm (×1): not an answer: Hidden-surface rendering method, which is out of scope.
+- Pitteway triangulation (×1): **to the Inbox** (judge unsure) as Pitteway triangulation (heisenbug): Not recognised as a named triangulation method; goes to review.
+- Progressive meshes (×1): **to the Inbox** as Progressive meshes (leak): Named mesh simplification and refinement method (Hoppe, 1996).
+- Rectilinear minimum spanning tree (×1): not an answer: Names an object or problem without a method.
+- Shoelace formula (×1): not an answer: A formula, which is out of scope.
+- Straight skeleton (×1): not an answer: Names a geometric object without a method.
+- Tutte embedding (×1): **to the Inbox** as Tutte embedding (heisenbug): Named barycentric planar embedding method (Tutte, 1963) used in mesh parameterization.
+- Watchman route problem (×1): not an answer: Names a problem rather than a method.
+- Weiler–Atherton clipping algorithm (×1): the model's name 'Weiler–Atherton' is already in the bank: Named polygon clipping algorithm by Weiler and Atherton.
+- Well-separated pair decomposition (×1): **to the Inbox** as Well-separated pair decomposition (heisenbug): Named point-set decomposition method (Callahan and Kosaraju).

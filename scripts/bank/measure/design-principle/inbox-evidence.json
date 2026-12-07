@@ -27,12 +27,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Behavioral subtyping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Behavioral_subtyping",
+   "text": "Behavioral subtyping",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Boy Scout Rule": [
   {
    "source": "https://java-design-patterns.com/principles",
    "text": "Boy-Scout Rule",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Codd's 12 rules": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Codd%27s_12_rules",
+   "text": "Relational database design",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Coupling and Cohesion": [
@@ -47,6 +63,14 @@
    "text": "Coupling And Cohesion",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Crash-only software": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Crash-only_software",
+   "text": "Computer programs that handles failure by restarting",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DRY": [
@@ -69,6 +93,14 @@
    "text": "Keep things DRY",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Design by contract": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Design_by_contract",
+   "text": "Approach for designing software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Deutsch limit": [
@@ -137,6 +169,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Fundamental theorem of software engineering": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_software_engineering",
+   "text": "General principle for managing complexity through abstraction",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GRASP": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
@@ -178,6 +218,14 @@
    "text": "Cohesion",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Horton principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Horton_principle",
+   "text": "Design rule for cryptographic systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Local-first software": [
@@ -259,6 +307,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Open implementation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_implementation",
+   "text": "Open implementation in computer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Principle of deferred decision": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Principle_of_deferred_decision",
+   "text": "Principle of deferred decision",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Privilege separation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Privilege_separation",
+   "text": "Privilege separation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rule of Three": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
@@ -299,6 +371,54 @@
    "text": "Separation of mechanism and policy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Service abstraction": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_abstraction",
+   "text": "Design principle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service autonomy principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_autonomy_principle",
+   "text": "Service autonomy principle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service composability principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_composability_principle",
+   "text": "Computing design principle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service granularity principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_granularity_principle",
+   "text": "Aspect of software design",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service reusability principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_reusability_principle",
+   "text": "Service reusability principle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service statelessness principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_statelessness_principle",
+   "text": "Service statelessness principle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Tesler's law": [

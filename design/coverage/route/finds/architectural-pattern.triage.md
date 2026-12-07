@@ -1,0 +1,46 @@
+# Universe routing finds: architectural-pattern
+
+- ANSI-SPARC Architecture (×1): **to the Inbox** as ANSI-SPARC architecture (race): A named three-schema database system architecture from the 1970s literature.
+- Broker pattern (×1): **to the Inbox** as Broker (race): Named system-level pattern in POSA, closely related to the broker topology.
+- Bulkhead pattern (×1): the model's name 'Bulkhead' is **in the Inbox only: still rejected in play**: Named distributed-systems resilience pattern that splits a system into isolated components, catalogued in cloud architecture references.
+- Collaboration-oriented architecture (×1): **to the Inbox** (judge unsure) as Collaboration-oriented architecture (heisenbug): I cannot confirm this as an established named architecture in the literature.
+- Component-based Scalable Logical Architecture (×1): **to the Inbox** as Component-based Scalable Logical Architecture (heisenbug): Named business-application architecture (CSLA) from Lhotka's literature and docs.
+- Data, context and interaction (×1): **to the Inbox** as Data, Context and Interaction (heisenbug): Named architectural paradigm (DCI) from Reenskaug and Coplien's literature.
+- Data mapper pattern (×1): not an answer: A persistence-layer design pattern from Fowler's catalogue, scoped to mapping within a class or layer rather than system shape.
+- Database-centric architecture (×1): **to the Inbox** as Database-centric architecture (race): Named system architecture style in the architecture-styles literature where the database is the central integration point.
+- Domain inventory pattern (×1): **to the Inbox** as Domain inventory (heisenbug): Named SOA design pattern in Erl's SOA pattern catalogue.
+- Enterprise inventory pattern (×1): **to the Inbox** as Enterprise inventory (heisenbug): Named SOA design pattern in Erl's SOA pattern catalogue.
+- Federated architecture (×1): **to the Inbox** (judge unsure) as Federated architecture (race): The term is used loosely and I cannot confirm it as a single established named pattern.
+- Front controller (×1): **to the Inbox** as Front controller (race): Named web-application structuring pattern in the J2EE pattern catalogue.
+- Hierarchical control system (×1): **to the Inbox** as Hierarchical control system (heisenbug): Named control architecture (e.g. NIST RCS) in robotics and automation literature.
+- Hybrid transactional/analytical processing (×1): **to the Inbox** as Hybrid transactional/analytical processing (heisenbug): Named data-processing architecture (HTAP) in industry reference literature.
+- Inbox and outbox pattern (×1): **to the Inbox** as Transactional inbox and outbox (race): Named messaging pattern in microservices catalogues such as Richardson's Patterns of Microservices.
+- JAMstack (×1): **to the Inbox** as JAMstack (leak): Named web architecture style in common use across web-development references.
+- JSP model 1 architecture (×1): **to the Inbox** as JSP Model 1 architecture (heisenbug): Named web architecture from Sun's JSP design guidance.
+- JSP model 2 architecture (×1): **to the Inbox** as JSP Model 2 architecture (race): Named MVC-style web architecture from Sun's JSP design guidance.
+- Layer (×1): not an answer: Generic word that names no pattern on its own.
+- Layered system (×1): the model's name 'Layered architecture' is already in the bank: Alias for the layered architectural style in scope.
+- Messaging pattern (×1): not an answer: Too generic to name a specific architectural pattern on its own.
+- Monolithic application (×1): the model's name 'Monolithic architecture' is already in the bank: Alias for the monolith architecture listed in scope.
+- Monolithic system (×1): the model's name 'Monolithic architecture' is already in the bank: Alias for the monolith architecture listed in scope.
+- Naked objects (×1): **to the Inbox** as Naked Objects (heisenbug): Named architectural pattern from Pawson's literature and framework docs.
+- Node graph architecture (×1): **to the Inbox** (judge unsure) as Node graph architecture (heisenbug): I do not recognise this as a named architecture.
+- Polyglot persistence (×1): **to the Inbox** as Polyglot persistence (race): Fowler's named data-architecture pattern for using several storage technologies within one system.
+- Real-time Control System (×1): not an answer: A generic class of system, not a named architectural pattern.
+- Resource-oriented architecture (×1): **to the Inbox** as Resource-oriented architecture (race): Named REST-style architecture from Richardson and Ruby's RESTful web services literature.
+- Resource-oriented computing (×1): **to the Inbox** (judge unsure) as Resource-oriented computing (heisenbug): Probably an alias of resource-oriented architecture, but I cannot confirm it is an established name.
+- Rich client platform (×1): not an answer: A category of application framework or platform (e.g. Eclipse RCP), not a pattern.
+- Service layer (×1): **to the Inbox** as Service layer (npe): Fowler's Service Layer pattern from Patterns of Enterprise Application Architecture.
+- Service layer pattern (×1): the model's name 'Service layer' is **in the Inbox only: still rejected in play**: Fowler's Service Layer pattern from Patterns of Enterprise Application Architecture.
+- Service normalization pattern (×1): **to the Inbox** (judge unsure) as Service normalization pattern (heisenbug): I do not recognise this as a named architectural pattern.
+- Sidecar proxy (×1): **to the Inbox** as Sidecar proxy (race): Named deployment pattern in cloud design references and service-mesh architectures.
+- Single Table Inheritance (×1): not an answer: A class-level data-mapping pattern from PoEAA, not a system-level architecture.
+- Software bus (×1): **to the Inbox** (judge unsure) as Software bus (race): Used in the literature for a messaging architecture, but I cannot confirm it as a named pattern.
+- Subsumption architecture (×1): **to the Inbox** as Subsumption architecture (heisenbug): Brooks's named behaviour-based robot control architecture.
+- System prevalence (×1): **to the Inbox** as System prevalence (heisenbug): Named architecture behind the Prevayler project, keeping state in memory and logging commands.
+- Three-layer architecture (×1): **to the Inbox** as Three-layer architecture (npe): Alias of the layered (three-tier) architecture style.
+- Unidirectional data flow (×1): **to the Inbox** as Unidirectional data flow (race): Named front-end architecture pattern (Flux, Redux) describing one-way data flow between components.
+- Web-oriented architecture (×1): **to the Inbox** as Web-oriented architecture (heisenbug): Named architecture style (WOA) from the web-services literature.
+- Windows DNA (×1): **to the Inbox** as Windows DNA (race): Microsoft's named multi-tier reference architecture.
+- XRX (×1): **to the Inbox** as XRX (heisenbug): Named web architecture combining XForms, REST and XQuery.
+- Zero trust architecture (×1): **to the Inbox** as Zero trust architecture (race): Named reference architecture in NIST SP 800-207.

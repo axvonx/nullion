@@ -43,6 +43,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AntennaPod": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AntennaPod",
+   "text": "Podcast app for Android",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ArcSoft TotalMedia Theatre": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -65,12 +73,28 @@
    "when": "2026-12-07"
   }
  ],
+ "CinePlayer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CinePlayer",
+   "text": "Media player for Digital Cinema Package",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CorePlayer": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
    "text": "CorePlayer",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cortado": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cortado_%28software%29",
+   "text": "Java applet for streaming media playback in web browsers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Creative MediaSource": [
@@ -187,6 +211,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Electric Jukebox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electric_Jukebox",
+   "text": "Digital media player",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EyeTV": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -199,6 +231,22 @@
    "text": "EyeTV",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Freemake Music Box": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Freemake_Music_Box",
+   "text": "Software app by Ellora Assets Corporation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gnash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnash_%28software%29",
+   "text": "Media player for playing SWF files",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "InterActual Player": [
@@ -277,6 +325,14 @@
    "source": "https://en.wikipedia.org/wiki/Category:Media_players",
    "text": "Juice Box",
    "via": "authority-finds.py (media-player.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MX Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MX_Player",
+   "text": "Indian video streaming platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -372,6 +428,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ModPlug Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ModPlug",
+   "text": "Topics referred to by the same term",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Movies & TV": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -408,6 +472,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Music": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Music_%28Xperia%29",
+   "text": "Audio player software by Sony",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Music MiniPlayer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Music_MiniPlayer",
+   "text": "Music player application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Musicolet": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -430,12 +510,52 @@
    "when": "2026-12-06"
   }
  ],
+ "OverDrive Media Console": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OverDrive_Media_Console",
+   "text": "Media player developed by OverDrive, Inc",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Plex Media Player": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
    "text": "Plex Media Player",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ProgDVB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ProgDVB",
+   "text": "ProgDVB",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QLab": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QLab",
+   "text": "Multimedia software for live performances",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QuickTime Alternative": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QuickTime_Alternative",
+   "text": "QuickTime Alternative",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SageTV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SageTV",
+   "text": "Open-source media center application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sayonara Player": [
@@ -446,12 +566,52 @@
    "when": "2026-12-06"
   }
  ],
+ "SonicStage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SonicStage",
+   "text": "Sony music management software (2001–09)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sony Connect Player": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sony_Connect",
+   "text": "Series of software products by Sony",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Squeezelite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Squeezelite",
+   "text": "Streaming audio software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Style Jukebox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Style_Jukebox",
+   "text": "Former Hi-fi high-resolution audio cloud music streaming and storage player",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TotalMedia Theatre": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
    "text": "TotalMedia Theatre",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Video Disk Recorder": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Video_Disk_Recorder",
+   "text": "Open-source application for Linux",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Wax": [
@@ -527,6 +687,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Xawtv": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xawtv",
+   "text": "Xawtv",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "aplay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aplay",
+   "text": "Aplay",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "doubleTwist": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -574,6 +750,14 @@
    "under": "Wikipedia Category:Linux media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xwax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xwax",
+   "text": "Open source vinyl emulation software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

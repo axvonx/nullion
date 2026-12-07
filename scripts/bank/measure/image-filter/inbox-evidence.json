@@ -1,10 +1,34 @@
 {
+ "BM3D": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Block-matching_and_3D_filtering",
+   "text": "Algorithm for noise reduction in images",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CIELAB transform": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "COSFIRE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/COSFIRE",
+   "text": "Trainable filter for computer vision",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Census transform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Census_transform",
+   "text": "Census transform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Deriche edge detector": [
@@ -20,6 +44,14 @@
    "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
    "text": "skimage.filters.rank.entropy",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FXAA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fast_approximate_anti-aliasing",
+   "text": "Anti-aliasing algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -63,6 +95,14 @@
    "when": "2026-12-06"
   }
  ],
+ "General mn-type image filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General_mn-type_image_filter",
+   "text": "General mn-type image filter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Haralick edge detector": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
@@ -85,6 +125,22 @@
    "text": "hessian",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Homomorphic filtering": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Homomorphic_filtering",
+   "text": "Homomorphic filtering",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Huang's algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Huang%27s_algorithm",
+   "text": "Huang's algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Hysteresis thresholding": [
@@ -124,6 +180,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Line integral convolution": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Line_integral_convolution",
+   "text": "Method for visualizing vector fields",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Log-Gabor filter": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
@@ -148,6 +212,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Mean shift": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mean_shift",
+   "text": "Mathematical technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mean shift filtering": [
   {
    "source": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html",
@@ -169,6 +241,22 @@
    "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
    "text": "modal",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Optimum \"L\" filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Optimum_%22L%22_filter",
+   "text": "Optimum \"L\" filter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Oriented energy filters": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oriented_energy_filters",
+   "text": "Oriented energy filters",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -202,6 +290,14 @@
    "text": "prewitt_h",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Quadrature filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quadrature_filter",
+   "text": "Quadrature filter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Rank filter": [
@@ -306,11 +402,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Steerable filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Steerable_filter",
+   "text": "Image processing filter that can be rotated to any orientation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Structure tensor": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
    "text": "Structure tensor Generalized structure tensor",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wiener deconvolution": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wiener_deconvolution",
+   "text": "Type of filter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -365,6 +477,14 @@
    "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
    "text": "skimage.filters.rank.equalize",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "hqx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hqx_%28algorithm%29",
+   "text": "Hqx (algorithm)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

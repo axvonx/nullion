@@ -1,4 +1,12 @@
 {
+ "Alternating step generator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alternating_step_generator",
+   "text": "Form of pseudorandom number generator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Complementary multiply-with-carry": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
@@ -44,6 +52,14 @@
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
    "text": "gsl_rng_gfsr4",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generalized inversive congruential generator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generalized_inversive_congruential_pseudorandom_numbers",
+   "text": "Generalized inversive congruential pseudorandom numbers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -93,6 +109,14 @@
    "text": "Maximally periodic reciprocals",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Maximum-length sequence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Maximum-length_sequence",
+   "text": "Type of pseudorandom binary sequence",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Mersenne Twister": [
@@ -146,6 +170,14 @@
    "text": "Park-Miller generator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pseudorandom binary sequence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pseudorandom_binary_sequence",
+   "text": "Seemingly random, difficult to predict bit stream created by a deterministic algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RANLUX": [
@@ -202,6 +234,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Summation generator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Summation_generator",
+   "text": "Summation generator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TT800": [
   {
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
@@ -223,6 +263,14 @@
    "source": "https://www.gnu.org/software/gsl/doc/html/rng.html",
    "text": "gsl_rng_vax",
    "via": "authority-finds.py (pseudorandom-number-generator.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vector inversion generator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vector_inversion_generator",
+   "text": "Vector inversion generator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

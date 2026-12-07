@@ -104,3 +104,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - singular value decomposition (gesdd) | LinearAlgebra.LAPACK.gesdd! (suggested: race)
 - LU decomposition (tridiagonal) | LinearAlgebra.LAPACK.gttrf! (suggested: heisenbug)
 - LQ factorization | LinearAlgebra.LQ (suggested: race)
+- Archetypal analysis (suggested: race)
+- K-SVD (suggested: race)
+- LU reduction (suggested: race)
+- Tomasi–Kanade factorization (suggested: heisenbug)

@@ -1,0 +1,24 @@
+# Universe routing finds: portable-media-player
+
+- Cowon D2 (×1): not an answer: A single model of Cowon's player line, and individual models are out of scope.
+- Cowon S9 (×1): not an answer: A single model of Cowon's player line, and individual models are out of scope.
+- Data Discman (×1): not an answer: A Discman-branded device whose main job was reading data and e-books, not playing media.
+- IPod+HP (×1): **to the Inbox** as iPod+HP (race): HP-branded iPod line sold as its own variant of the iPod family.
+- Meizu M3 Music Card (×1): not an answer: A model name within Meizu's M3 series, and individual models are out of scope.
+- Meizu M6 miniPlayer (×1): not an answer: A model name, and individual models are out of scope.
+- Neuros Technology (×1): not an answer: A company name with no single named player line, and bare brand names are out of scope.
+- Notel (×1): **to the Inbox** (judge unsure) as Notel (heisenbug): I do not recognise this as a portable media player.
+- Play-Yan (×1): **to the Inbox** (judge unsure) as Play-Yan (heisenbug): I do not recognise this as a named portable media player line.
+- Playaway (×1): **to the Inbox** as Playaway (race): Findaway's Playaway is a dedicated pre-loaded audiobook player line.
+- Pocket Disc (×1): **to the Inbox** (judge unsure) as Pocket Disc (heisenbug): I do not recognise this as a named portable media player line.
+- Pocket Rockers (×1): **to the Inbox** (judge unsure) as Pocket Rockers (heisenbug): I do not recognise this as a named portable media player line.
+- Raon Digital (×1): not an answer: A company name, and bare brand names are out of scope.
+- Samsung P2 (×1): not an answer: Looks like a model designation (YP-P2) rather than a named product line.
+- Samsung Pebble (×1): **to the Inbox** as Samsung Pebble (race): Samsung sold the Pebble as a named flash MP3 player line.
+- Samsung T10 (×1): not an answer: A model designation, and individual models are out of scope.
+- Samsung Yepp U series (×1): **to the Inbox** as Samsung Yepp U Series (race): A sub-line of the Samsung Yepp player family.
+- Sony CLIÉ UX Series (×1): not an answer: A PDA line, not a dedicated portable media player.
+- Sony Rolly (×1): **to the Inbox** (judge unsure) as Sony Rolly (heisenbug): I do not recognise this as a named portable media player line.
+- Stereobelt (×1): **to the Inbox** (judge unsure) as Stereobelt (heisenbug): I do not recognise this as a named portable media player line.
+- Technics SL-J2 (×1): not an answer: A model designation, and individual models are out of scope.
+- VideoNow (×1): **to the Inbox** as VideoNow (race): Hasbro's VideoNow was a named line of portable video players.

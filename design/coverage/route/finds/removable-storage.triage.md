@@ -1,0 +1,143 @@
+# Universe routing finds: removable-storage
+
+- +D (×1): not an answer: A Spectrum disk interface, which is drive hardware, not a removable medium format.
+- 8-track cartridge (×1): not an answer: A magnetic tape cartridge, and tape is out of scope.
+- 8 mm video format (×1): not an answer: Video8 is a magnetic tape format, which is out of scope.
+- 9-track tape (×1): not an answer: Magnetic tape, which is out of scope.
+- ADAT (×1): not an answer: Alesis ADAT is a tape-based multitrack recording format, which is out of scope.
+- Advanced Digital Recording (×1): **to the Inbox** (judge unsure) as Advanced Digital Recording (heisenbug): I cannot identify this as a named disc or cartridge format.
+- Advanced Intelligent Tape (×1): not an answer: Sony AIT is a magnetic tape format, which is out of scope.
+- ArVid (×1): **to the Inbox** (judge unsure) as ArVid (heisenbug): I cannot confidently identify this as a disc or cartridge medium.
+- Astron Card (×1): **to the Inbox** (judge unsure) as Astron Card (heisenbug): I do not recognise this as a removable disc or cartridge medium.
+- Bee Card (×1): **to the Inbox** (judge unsure) as Bee Card (heisenbug): I do not recognise this as a removable disc or cartridge medium, and it may be a memory card.
+- Blu-ray Disc recordable (×1): the model's name 'BD-R' is already in the bank: BD-R is the recordable Blu-ray Disc format, an optical disc standard named in scope.
+- Blue Book (×1): **to the Inbox** as Blue Book (race): The Blue Book is the standard for CD-Extra, an optical disc format.
+- CD-i Ready (×1): **to the Inbox** as CD-i Ready (race): CD-i Ready is a hybrid optical disc format that works in CD-i players.
+- CDVD (×1): not an answer: A generic shorthand for optical discs, not a named standard, product or format.
+- CDVU+ (×1): **to the Inbox** (judge unsure) as CDVU+ (heisenbug): I do not recognise this as a named disc format.
+- CFexpress (×1): not an answer: A flash memory card, which is out of scope.
+- Cantata 700 (×1): **to the Inbox** (judge unsure) as Cantata 700 (heisenbug): I do not recognise this as a disc or cartridge medium.
+- Capacitance Electronic Disc (×1): **to the Inbox** as Capacitance Electronic Disc (CED) (heisenbug): CED was RCA's videodisc format, a disc medium named in full.
+- Cassette (×1): not an answer: An audio cassette is magnetic tape, which is out of scope.
+- Cassette tape (×1): not an answer: Magnetic tape, which is out of scope.
+- Code (×1): not an answer: Not a storage medium format.
+- Commodore 1581 (×1): **to the Inbox** (judge unsure) as Commodore 1581 (heisenbug): This names a Commodore drive; its 3.5-inch disk format is at most borderline and I cannot confirm it.
+- Commodore Datasette (×1): not an answer: A cassette tape drive, which is out of scope.
+- CompactFlash (×1): not an answer: A flash memory card, which is out of scope.
+- Compact Disc Digital Audio (×1): **to the Inbox** as Compact Disc Digital Audio (CD-DA) (npe): CD-DA is the standard name for the audio CD, an optical disc format.
+- Compressed audio optical disc (×1): not an answer: A generic description of a disc type, not a named format.
+- Cruzer Enterprise (×1): not an answer: A SanDisk USB flash drive product, which is out of scope as flash memory.
+- D-3 (×1): not an answer: Sony's D-3 is a digital videotape format, which is tape and out of scope.
+- D-VHS (×1): not an answer: A JVC digital videotape format, which is tape and out of scope.
+- D6 HDTV VTR (×1): not an answer: A professional digital videotape recorder format, which is tape and out of scope.
+- DC-International (×1): **to the Inbox** (judge unsure) as DC-International (race): I am not certain of this format, though it appears to be a digital cassette, which is tape and out of scope.
+- DC100 (×1): not an answer: A QIC-style data tape cartridge, which is tape and out of scope.
+- DECtape (×1): not an answer: A Digital Equipment Corporation magnetic tape format, which is tape and out of scope.
+- DVD+R DS (×1): **to the Inbox** as DVD+R DS (npe): The double-sided DVD+R recordable disc format, a named DVD variant.
+- DVD-D (×1): **to the Inbox** (judge unsure) as DVD-D (race): I do not recognise this as a named DVD format, so it needs review.
+- DVD-R DS (×1): **to the Inbox** as DVD-R DS (npe): The double-sided DVD-R recordable disc format, a named DVD variant.
+- DVD card (×1): not an answer: Not a named format; it is a generic phrase.
+- DVD recordable (×1): not an answer: A generic class of DVD media rather than a single named format.
+- DVDplus (×1): **to the Inbox** (judge unsure) as DVDplus (npe): An informal form of the DVD+ family name, unclear whether it denotes a specific format.
+- Data8 (×1): not an answer: Sony's Data8 is an 8mm digital data tape, which is tape and out of scope.
+- Data Storage Technology (×1): not an answer: A generic phrase, not a named format.
+- Digital-S (×1): not an answer: JVC's Digital-S is a videotape format, which is tape and out of scope.
+- Digital Audio Stationary Head (×1): not an answer: DASH is a digital audio tape format, which is tape and out of scope.
+- Digital Audio Tape (×1): not an answer: DAT is a magnetic tape format, which is out of scope.
+- Digital Compact Cassette (×1): not an answer: DCC is a magnetic tape cassette format, which is out of scope.
+- Digital Data Storage (×1): not an answer: DDS is a tape format, which is out of scope, and this is a generic phrase.
+- Digital Linear Tape (×1): not an answer: DLT is a magnetic tape format, which is out of scope.
+- Digital Tape Format (×1): not an answer: A generic tape description, which is out of scope.
+- Digital Tape Recording System (×1): not an answer: A generic tape description, which is out of scope.
+- Digital cassettes (×1): not an answer: A generic tape description, which is out of scope.
+- Ditto (×1): not an answer: Ditto was an Iomega tape cartridge format, and tape is out of scope.
+- Double-sided disk (×1): **to the Inbox** (judge unsure) as Double-sided disk (npe): It describes a floppy disk variant rather than a named standard or product, so the reviewer should decide.
+- Endless tape cartridge (×1): not an answer: A continuous-loop tape cartridge is magnetic tape, which is out of scope.
+- Exatron Stringy Floppy (×1): not an answer: It was a continuous-loop cassette tape storage system, and tape is out of scope.
+- Fidelipac (×1): not an answer: Fidelipac is an endless-loop broadcast tape cartridge, and tape is out of scope.
+- Flash drive (×1): not an answer: USB flash drives are flash memory, which is out of scope.
+- Floppy disk variants (×1): not an answer: This is a generic category rather than a single named format.
+- Gray Audograph (×1): **to the Inbox** as Gray Audograph (heisenbug): The Gray Audograph dictation system used a removable magnetic disc, a format in scope.
+- HDCAM (×1): not an answer: HDCAM is a Sony videotape format, and tape is out of scope.
+- HDV (×1): not an answer: HDV is a tape-based video format, and tape is out of scope.
+- High Fidelity Pure Audio (×1): **to the Inbox** (judge unsure) as High Fidelity Pure Audio (heisenbug): I cannot confirm whether this is a disc format or a non-disc audio spec.
+- Holographic Versatile Card (×1): **to the Inbox** (judge unsure) as Holographic Versatile Card (heisenbug): It is an optical card rather than a disc or cartridge, and I cannot confirm its exact medium form.
+- HuCard (×1): not an answer: HuCard is a PC Engine ROM cartridge built on memory chips, which is out of scope.
+- Hybrid disc (×1): **to the Inbox** (judge unsure) as Hybrid disc (race): It may be a generic term for a hybrid optical or magnetic disc rather than a named format.
+- IBM 2321 Data Cell (×1): not an answer: The Data Cell used magnetic tape strips, which is out of scope.
+- IBM 3480 family (×1): not an answer: The 3480 family is a magnetic tape cartridge format, which is out of scope.
+- IBM 3590 (×1): not an answer: The IBM 3590 is a magnetic tape cartridge format, which is out of scope.
+- IBM 3592 (×1): not an answer: The IBM 3592 is a magnetic tape cartridge format, which is out of scope.
+- IBM 7-track (×1): not an answer: 7-track is a magnetic tape recording format, which is out of scope.
+- IBM 7340 (×1): not an answer: The IBM 7340 Hypertape drive used magnetic tape, which is out of scope.
+- IBM Magstar MP 3570 (×1): not an answer: The Magstar MP 3570 is a magnetic tape cartridge drive, which is out of scope.
+- IBM cassette tape (×1): not an answer: Cassette tape is magnetic tape, which is out of scope.
+- ISO 13490 (×1): not an answer: ISO 13490 is a CD-ROM filesystem standard, and filesystems are out of scope.
+- IVDR (×1): **to the Inbox** (judge unsure) as IVDR (heisenbug): I do not recognise this name well enough to confirm it is an optical disc format.
+- JEIDA memory card (×1): not an answer: A JEIDA memory card is a memory chip card, which is out of scope.
+- Kansas City standard (×1): not an answer: Kansas City standard is an audio cassette tape format, and tape is out of scope.
+- LS-R (×1): **to the Inbox** (judge unsure) as LS-R (heisenbug): I do not recognise this as a named removable disc format.
+- LV-ROM (×1): **to the Inbox** as LV-ROM (race): Pioneer's LaserVision ROM is a read-only optical disc format built on the LaserDisc medium.
+- Laserfilm (×1): **to the Inbox** (judge unsure) as Laserfilm (heisenbug): I am not certain whether Laserfilm is a named optical disc format.
+- Linear Tape-Open (×1): not an answer: Linear Tape-Open (LTO) is magnetic tape, which is out of scope.
+- MSD Super Disk (×1): **to the Inbox** (judge unsure) as MSD Super Disk (heisenbug): I do not recognise this name as a known disc format.
+- Magnetic-tape data storage (×1): not an answer: This is a generic description of magnetic tape, which is out of scope.
+- Magnetic tape (×1): not an answer: Magnetic tape is tape rather than disc, so it is out of scope.
+- Memory Stick (×1): not an answer: Memory Stick is flash memory media, which is out of scope.
+- Memory card (×1): not an answer: This generic term refers to flash or memory chip media, which is out of scope.
+- MicroMV (×1): not an answer: MicroMV is a tape camcorder format, and tape is out of scope.
+- Microcassette (×1): not an answer: Microcassette is a magnetic tape format, which is out of scope.
+- Microdrive (×1): not an answer: IBM's Microdrive is a miniature hard disk, and hard disks are out of scope.
+- Microsoft Tape Format (×1): not an answer: Microsoft Tape Format is a tape backup format, which is out of scope.
+- Miniature Card (×1): not an answer: Miniature Card is a memory card format, which is out of scope.
+- Mixed-mode CD (×1): **to the Inbox** as Mixed-mode CD (npe): A mixed-mode CD is a named CD variant that combines data and audio tracks on one disc.
+- MultiMediaCard (×1): not an answer: MultiMediaCard is flash memory media, which is out of scope.
+- Music Screeners (×1): **to the Inbox** (judge unsure) as Music Screeners (heisenbug): I do not recognise this name well enough to say whether it is a disc format.
+- NCR CRAM (×1): **to the Inbox** (judge unsure) as NCR CRAM (heisenbug): I believe this was a removable disk cartridge, but I am not certain enough to confirm membership.
+- Nano Memory (×1): not an answer: Nano Memory is a memory chip technology, which is out of scope.
+- Nintendo 64 Game Pak (×1): not an answer: The Nintendo 64 Game Pak is a ROM cartridge, which is memory chip media and out of scope.
+- Nintendo Game Card (×1): not an answer: The Nintendo Game Card is a ROM chip cartridge, which is memory chip media and out of scope.
+- Nintendo optical discs (×1): **to the Inbox** (judge unsure) as Nintendo optical discs (leak): This is a generic reference to Nintendo's disc products rather than one named format, so I cannot tell which is meant.
+- Optical tape (×1): not an answer: Optical tape is a tape medium rather than a disc, so it is out of scope.
+- P2 (×1): not an answer: Panasonic P2 is a flash memory card format, which is out of scope.
+- PMCD (×1): **to the Inbox** (judge unsure) as PMCD (heisenbug): I do not recognise this name as a disc or cartridge format, so it goes to review.
+- ProDigi (×1): **to the Inbox** (judge unsure) as ProDigi (heisenbug): I do not recognise this name as a known storage format, so it goes to review.
+- Punched tape (×1): not an answer: Paper tape is a tape medium, not a disc or cartridge disk.
+- Quarter-inch cartridge (×1): not an answer: QIC is a magnetic tape cartridge, which is out of scope.
+- RCA tape cartridge (×1): not an answer: This is a magnetic tape cartridge, which is out of scope.
+- RDX (×1): **to the Inbox** as RDX (race): RDX is a removable disk cartridge system, named as a product format.
+- RK05 (×1): **to the Inbox** as RK05 (heisenbug): The RK05 is a DEC removable disk pack, a named removable disk format.
+- RL01/RL02 (×1): **to the Inbox** as RL01/RL02 (heisenbug): The RL01 and RL02 are DEC removable disk cartridges, named as product formats.
+- ROM cartridge (×1): not an answer: A ROM cartridge is a memory chip, which is out of scope.
+- Rotronics Wafadrive (×1): not an answer: The Wafadrive used a continuous tape wafer, which is tape and out of scope.
+- S-VHS (×1): not an answer: S-VHS is a video tape format, which is out of scope.
+- SD Blu-ray (×1): **to the Inbox** (judge unsure) as SD Blu-ray (heisenbug): I cannot tell whether this is a recognised Blu-ray variant or a mix-up, so it goes to review.
+- SD card (×1): not an answer: An SD card is flash memory, which is out of scope.
+- Sabamobil (×1): **to the Inbox** (judge unsure) as Sabamobil (heisenbug): I do not recognise this name as a storage format, so it goes to review.
+- Scalable Linear Recording (×1): **to the Inbox** (judge unsure) as Scalable Linear Recording (heisenbug): I cannot tell whether this is a disc or tape format, so it goes to review.
+- Sega Card (×1): not an answer: The Sega Card is a ROM cartridge, which is a memory chip and out of scope.
+- Shaped compact disc (×1): **to the Inbox** (judge unsure) as Shaped compact disc (race): This describes a novelty-shaped CD rather than a named format, so it goes to review.
+- SmartMedia (×1): not an answer: SmartMedia is flash memory, which is out of scope.
+- Stereo-Pak (×1): not an answer: Stereo-Pak is the 8-track tape cartridge, which is out of scope.
+- SxS (×1): not an answer: SxS is a flash memory card format, which is out of scope.
+- TX-2 Tape System (×1): not an answer: This is a tape system, which is out of scope.
+- Tapete (×1): not an answer: This is not a recognised disc or cartridge format; it is a German word for wallpaper.
+- Television Electronic Disc (×1): **to the Inbox** as Television Electronic Disc (leak): This is the RCA SelectaVision CED, a named video disc format.
+- Thor-CD (×1): **to the Inbox** (judge unsure) as Thor-CD (heisenbug): I do not recognise this name as a known disc format, so it goes to review.
+- Touch memory (×1): not an answer: Touch memory is a memory chip in a case, which is out of scope.
+- Travan (×1): not an answer: Travan is a magnetic tape cartridge format, which the scope excludes.
+- Triton Quick Disk Drive (×1): **to the Inbox** (judge unsure) as Triton Quick Disk Drive (race): It names a drive rather than a medium, and I cannot verify the product.
+- USB flash drive (×1): not an answer: USB flash drives are flash memory, which the scope excludes.
+- V-Cord (×1): **to the Inbox** (judge unsure) as V-Cord (race): I do not recognise this as a disc or cartridge medium, so I cannot confirm it.
+- VMU (×1): not an answer: Sega's Visual Memory Unit is flash memory, which the scope excludes.
+- VXA (×1): not an answer: VXA is an Ecrix magnetic tape format, which the scope excludes.
+- Versatile Multilayer Disc (×1): **to the Inbox** as Versatile Multilayer Disc (race): VMD is a named high-capacity optical disc format.
+- Video 2000 (×1): not an answer: Video 2000 is a magnetic video cassette tape format, not a disc.
+- Video Cassette Recording (×1): not an answer: VCR refers to magnetic videotape, which is not a disc.
+- Videodisc (×1): **to the Inbox** as Videodisc (leak): Videodisc names the analog optical disc family that includes LaserDisc, which is in scope.
+- White Book (×1): **to the Inbox** as White Book (heisenbug): The White Book is the standard for Video CD, which is listed in scope.
+- XD-Picture Card (×1): not an answer: XD-Picture Card is flash memory, which the scope excludes.
+- XDCAM (×1): **to the Inbox** as XDCAM (race): XDCAM is Sony's optical disc camcorder format built on Professional Disc.
+- XQD card (×1): not an answer: XQD cards are flash memory, which the scope excludes.
+- ZX Microdrive (×1): not an answer: The ZX Microdrive uses tape-loop cartridges, not discs.
+- Zip drive (×1): the model's name 'Zip' is already in the bank: The guess names the Zip removable cartridge disk format, which is in scope.

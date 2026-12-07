@@ -1,4 +1,12 @@
 {
+ "Automatic mutual exclusion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Automatic_mutual_exclusion",
+   "text": "Parallel computing paradigm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Code locking": [
   {
    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
@@ -15,11 +23,59 @@
    "when": "2026-12-07"
   }
  ],
+ "Distributed lock manager": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_lock_manager",
+   "text": "Distributed lock manager",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Double-checked locking": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Double-checked_locking",
+   "text": "Software design pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Double-ended synchronization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Double-ended_synchronization",
+   "text": "Synchronization control scheme",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Funnel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Funnel_%28concurrent_computing%29",
+   "text": "Synchronization primitive used in kernel development",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Hardware Spinlock Framework": [
   {
    "source": "https://docs.kernel.org/locking/index.html",
    "text": "Hardware Spinlock Framework",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Index locking": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Index_locking",
+   "text": "Index locking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ricart–Agrawala algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ricart%E2%80%93Agrawala_algorithm",
+   "text": "Algorithm for mutual exclusion on a distributed system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -36,6 +92,14 @@
    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
    "text": "Sleeping locks",
    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Suzuki–Kasami algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Suzuki%E2%80%93Kasami_algorithm",
+   "text": "Suzuki–Kasami algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

@@ -1,0 +1,21 @@
+# Universe routing finds: web-attack
+
+- ClickFix (×1): not an answer: A social-engineering lure that tricks users into running commands, which the scope excludes.
+- Cross-application scripting (×1): **to the Inbox** (judge unsure) as Cross-application scripting (heisenbug): Possibly a named scripting attack class, but I cannot confirm it is a web attack under the scope's sources.
+- Denial-of-service attack (×1): not an answer: A generic attack that is not web-specific, which the scope excludes.
+- Great Cannon (×1): not an answer: A named state-operated traffic-injection tool and campaign, which the scope excludes as a campaign or tool.
+- HTTP Flood (×1): **to the Inbox** as HTTP flood (npe): A named HTTP-layer denial-of-service attack class that is web-specific.
+- In-session phishing (×1): not an answer: A phishing variant, and the scope excludes phishing and social engineering.
+- Kazakhstan man-in-the-middle attack (×1): not an answer: A named national incident rather than a kind of attack, and man-in-the-middle is generic.
+- Log4Shell (×1): not an answer: A named CVE, which the scope excludes as a single vulnerability.
+- Malvertising (×1): not an answer: Malware delivery through ad networks, which is not one of the scope's web-attack kinds.
+- Mass assignment vulnerability (×1): the model's name 'Mass assignment' is already in the bank: OWASP names it, but it is framed as a vulnerability rather than an attack kind, so the scope is unclear.
+- Path traversal attack (×1): the model's name 'Path traversal' is already in the bank: A listed traversal attack in the scope's Sub-kinds.
+- Pharming (×1): **to the Inbox** (judge unsure) as Pharming (leak): A named redirection attack that is often web-related, but it is mainly DNS-level, so its scope membership is uncertain.
+- Pixel stealing attack (×1): **to the Inbox** as Pixel stealing attack (heisenbug): A named cross-origin side-channel attack in the XS-Leaks family that targets browsers.
+- Semantic URL attack (×1): **to the Inbox** (judge unsure) as Semantic URL attack (heisenbug): I recognise the name only vaguely and cannot confirm it is a named web attack class.
+- Session poisoning (×1): **to the Inbox** (judge unsure) as Session poisoning (heisenbug): I cannot identify a standard named web attack by this name.
+- Slow DoS attack (×1): **to the Inbox** as Slow DoS attack (race): Slow HTTP denial-of-service attacks such as Slowloris are a named web attack class.
+- Spoofed URL (×1): not an answer: An unnamed description rather than a named attack.
+- Web threat (×1): not an answer: A generic category rather than a named attack.
+- Website defacement (×1): **to the Inbox** as Website defacement (npe): A named kind of attack on websites that experts use as a category.

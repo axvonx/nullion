@@ -69,3 +69,4 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 
 ## Inbox
 - Sweep line algorithm (suggested: npe)
+- Rotating calipers (suggested: race)

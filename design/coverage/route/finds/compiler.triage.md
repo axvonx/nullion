@@ -1,0 +1,52 @@
+# Universe routing finds: compiler
+
+- A-0 System (×1): **to the Inbox** as A-0 System (race): Grace Hopper's A-0, one of the earliest compilers, translated mathematical notation into machine code.
+- Accelerated Linear Algebra (×1): **to the Inbox** as XLA (leak): XLA (Accelerated Linear Algebra) is a compiler for TensorFlow and JAX that emits native code.
+- Atari Pascal (×1): **to the Inbox** (judge unsure) as Atari Pascal (heisenbug): I cannot confirm a named Atari Pascal compiler.
+- Borland C++ (×1): **to the Inbox** as Borland C++ (leak): Borland C++ was a commercial C and C++ compiler for DOS and Windows.
+- Clipper (×1): **to the Inbox** as Clipper (race): Clipper was a compiler that translated xBase/dBase source into executable object code.
+- CodeSynthesis XSD (×1): not an answer: XSD generates C++ from XML Schema, which is a schema language rather than a programming language.
+- Compiler (×1): not an answer: This is the generic word for the category, not a named program.
+- Cranelift (×1): **to the Inbox** as Cranelift (race): Cranelift is a code-generator backend for Wasmtime and Rust that compiles IR to machine code.
+- DAP FORTRAN (×1): **to the Inbox** (judge unsure) as DAP FORTRAN (heisenbug): I cannot identify a named DAP FORTRAN compiler.
+- Deep Blue C (×1): **to the Inbox** as Deep Blue C (race): Deep Blue C was a historical C compiler for MS-DOS.
+- Elements (×1): **to the Inbox** (judge unsure) as Elements (heisenbug): The name is too generic to confirm as a specific compiler.
+- Esbuild (×1): **to the Inbox** as esbuild (race): esbuild is a Go-based JavaScript and TypeScript transpiler and bundler that translates source to JavaScript.
+- Excelsior JET (×1): **to the Inbox** as Excelsior JET (race): Excelsior JET is an ahead-of-time compiler that turns Java bytecode into native executables.
+- GNU Prolog (×1): **to the Inbox** as GNU Prolog (race): GNU Prolog includes a native-code compiler for Prolog as part of the gprolog system.
+- Gauche (×1): **to the Inbox** (judge unsure) as Gauche (heisenbug): Gauche is a Scheme system that is primarily an interpreter, and I am unsure how it fits the scope.
+- HLSL2GLSL (×1): **to the Inbox** as HLSL2GLSL (heisenbug): HLSL2GLSL is a source-to-source translator that converts HLSL shader code to GLSL.
+- Harmony Compiler (×1): **to the Inbox** (judge unsure) as Harmony Compiler (heisenbug): I cannot confirm a named Harmony compiler.
+- Hugs (×1): not an answer: Hugs is a Haskell interpreter, which is out of scope because it runs code without translating it.
+- IBM XL C/C++ Compilers (×1): **to the Inbox** as IBM XL C/C++ Compilers (race): IBM XL C/C++ is a family of commercial native-code compilers from IBM.
+- IP Pascal (×1): **to the Inbox** (judge unsure) as IP Pascal (heisenbug): I cannot confirm a named IP Pascal compiler.
+- Icarus Verilog (×1): **to the Inbox** as Icarus Verilog (heisenbug): Icarus Verilog (iverilog) compiles Verilog HDL source into a form run by its VVP engine.
+- Impulse C (×1): **to the Inbox** as Impulse C (race): Impulse C is a C-based compiler that targets FPGA hardware through HDL generation.
+- JAL (×1): **to the Inbox** as JAL (heisenbug): JAL (Just Another Language) is a compiler for PIC microcontrollers.
+- JRT Pascal (×1): **to the Inbox** (judge unsure) as JRT Pascal (heisenbug): I cannot confidently confirm a named JRT Pascal compiler.
+- KOMPILER (×1): **to the Inbox** (judge unsure) as KOMPILER (heisenbug): I cannot identify a named compiler with this name.
+- Laning and Zierler system (×1): **to the Inbox** as Laning and Zierler system (heisenbug): An early algebraic compiler for MIT's Whirlwind computer, described in the 1950s literature.
+- LuaJIT (×1): **to the Inbox** (judge unsure) as LuaJIT (leak): A Lua implementation whose JIT compilation is its main feature, so it sits between the excluded runtime-JIT category and a standalone compiler.
+- Microsoft Phoenix (×1): not an answer: Phoenix is a compiler back-end infrastructure framework, which the scope excludes as a library or infrastructure.
+- Norcroft C compiler (×1): **to the Inbox** as Norcroft C compiler (race): Acorn's historical C compiler for ARM and earlier Acorn systems.
+- ORCA/Modula-2 (×1): **to the Inbox** as ORCA/Modula-2 (heisenbug): A Modula-2 compiler for the Apple IIGS, part of the ORCA development system.
+- PACT (×1): **to the Inbox** (judge unsure) as PACT (heisenbug): I recall a Berkeley PACT compiler project from the 1970s and 1980s but cannot confirm the details, and the name is ambiguous.
+- Pascal/MT+ (×1): **to the Inbox** as Pascal/MT+ (heisenbug): A historical CP/M Pascal compiler sold by Digital Research.
+- PascalABC.NET (×1): **to the Inbox** as PascalABC.NET (race): A Pascal compiler targeting the .NET platform.
+- PlaidML (×1): **to the Inbox** as PlaidML (race): A tensor compiler that translates its Tile language into GPU and accelerator code.
+- Pugs (×1): not an answer: The Haskell Perl 6 implementation is primarily an interpreter, which the scope excludes.
+- RPCGEN (×1): **to the Inbox** (judge unsure) as RPCGEN (leak): A stub generator that emits C from RPC interface files, which may or may not fall under the compiler scope.
+- Ragel (×1): **to the Inbox** (judge unsure) as Ragel (leak): A state-machine compiler that emits C and other code, which may be treated as a parser generator and therefore excluded.
+- Rakudo (×1): **to the Inbox** as Rakudo (race): The main compiler for the Raku language, which targets the MoarVM runtime.
+- Regulus Grammar Compiler (×1): **to the Inbox** (judge unsure) as Regulus Grammar Compiler (heisenbug): A research system that compiles grammars into speech-recognition language models, and whether that counts as translating a programming language is unclear.
+- Shc (×1): **to the Inbox** as shc (heisenbug): A shell script compiler that turns scripts into binaries.
+- TDM-GCC (×1): **to the Inbox** as TDM-GCC (leak): A Windows distribution of the GCC compiler toolchain.
+- TenDRA Compiler (×1): **to the Inbox** as TenDRA Compiler (heisenbug): A C and C++ compiler project with a distinctive architecture.
+- Triton (×1): **to the Inbox** as Triton (race): OpenAI's compiler for GPU kernels written in a Python-embedded language.
+- Turbo51 (×1): **to the Inbox** (judge unsure) as Turbo51 (heisenbug): I believe this is an 8051 C compiler, but I cannot confirm it.
+- Turbo Assembler (×1): not an answer: Borland's TASM is an assembler, and assemblers as a class are out of scope.
+- VAX Common Lisp (×1): **to the Inbox** as VAX Common Lisp (heisenbug): DEC's historical Common Lisp implementation for VAX, which compiled code to native machine code.
+- Visual J++ (×1): **to the Inbox** as Visual J++ (race): Microsoft's Java development environment, which included a Java compiler.
+- WATFIV (×1): **to the Inbox** as WATFIV (heisenbug): The University of Waterloo's historical FORTRAN IV compiler.
+- Z88DK (×1): **to the Inbox** as Z88DK (heisenbug): A C cross-compiler toolkit for Z80 and related processors.
+- ZBasic (×1): **to the Inbox** (judge unsure) as ZBasic (heisenbug): I believe this is a BASIC compiler for Z80 systems, but I cannot confirm it.

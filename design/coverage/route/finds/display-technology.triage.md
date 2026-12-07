@@ -1,0 +1,65 @@
+# Universe routing finds: display-technology
+
+- 32K resolution (×1): not an answer: A resolution, which is out of scope.
+- 375-line television system (×1): not an answer: A scan-line broadcast standard, not a display technology.
+- 3D display (×1): not an answer: A generic product category, not a named technology.
+- 576i (×1): not an answer: A scan format and resolution, which is out of scope.
+- 7JP4 (×1): **to the Inbox** (judge unsure) as 7JP4 (race): Appears to be a CRT tube type designation, which is a product rather than a technology, and I cannot verify it.
+- AMD FreeSync (×1): not an answer: A refresh-rate sync feature, which is out of scope.
+- Active shutter 3D system (×1): **to the Inbox** as Active shutter 3D (race): A named stereoscopic method where the display alternates eye images, used on CRT and LCD screens.
+- Alternate lighting of surfaces (×1): **to the Inbox** as Alternate Lighting of Surfaces (heisenbug): Pioneer's ALiS plasma panel addressing technology, a named gas-discharge display.
+- Aluminized screen (×1): not an answer: A CRT screen component feature, not a named display technology.
+- Aperture grille (×1): **to the Inbox** as Aperture grille (race): A named CRT colour-selection technology used in Trinitron-style tubes.
+- Bionic contact lens (×1): not an answer: A product concept rather than a named display technology.
+- Calligraphic projection (×1): **to the Inbox** as Calligraphic projection (heisenbug): A named vector-style projection display used in flight simulators.
+- Diamond Vision (×1): **to the Inbox** as Diamond Vision (race): Mitsubishi's name for large LED video display technology, used as a family name for LED walls.
+- Digital Fine Contrast (×1): not an answer: A picture-enhancement marketing feature, not a display technology.
+- Digital planar holography (×1): **to the Inbox** (judge unsure) as Digital planar holography (race): Likely a holographic display method, but I cannot confirm it is a named technology.
+- Displair (×1): **to the Inbox** (judge unsure) as Displair (heisenbug): Possibly an aerial display system, but I do not recognise it well enough to confirm.
+- Enhanced-definition television (×1): not an answer: A broadcast quality standard (EDTV), which is out of scope.
+- FD Trinitron/WEGA (×1): **to the Inbox** as FD Trinitron (race): Sony's Trinitron aperture-grille CRT technology, here named by a product family.
+- Field-induced polymer electroluminescent technology (×1): **to the Inbox** as Field-induced polymer electroluminescent (heisenbug): A named electroluminescent panel technology (FPEL).
+- Field-sequential color system (×1): **to the Inbox** as Field-sequential color (race): A named colour-generation method used in displays such as DLP and LCoS projectors and early CRTs.
+- Fixed-pixel display (×1): not an answer: A generic category describing displays, not a named technology.
+- Flat-panel display (×1): not an answer: A generic category, not a named technology.
+- Flexible display (×1): not an answer: A generic property of displays, not a named technology.
+- Focus-plus-context screen (×1): not an answer: A user-interface visualisation concept, not a display technology.
+- HR3D (×1): **to the Inbox** (judge unsure) as HR3D (heisenbug): Possibly a 3D display technique, but I cannot confirm it is a named technology.
+- IZ3D (×1): **to the Inbox** (judge unsure) as IZ3D (race): Brand of 3D monitors; unclear whether the name denotes a display technology or a product.
+- Iconorama (×1): **to the Inbox** (judge unsure) as Iconorama (heisenbug): Name not recognised as a display technology.
+- InTru3D (×1): **to the Inbox** (judge unsure) as InTru3D (heisenbug): Brand of 3D display system; not sure it names a distinct technology.
+- Infitec (×1): **to the Inbox** as Infitec (heisenbug): Named wavelength-multiplexing 3D projection technology using interference filters.
+- Intel Display Power Saving Technology (×1): not an answer: Backlight power-saving feature, not a technology that makes the image.
+- LED film (×1): **to the Inbox** as LED film (race): Transparent LED display technology, akin to LED video walls.
+- LED wallpaper (×1): **to the Inbox** as LED wallpaper (race): Product-family name for thin flexible LED display panels, akin to LED video walls.
+- Laser projector (×1): not an answer: A projector is a finished product, and laser is only a light source.
+- Liquid Fidelity (×1): **to the Inbox** (judge unsure) as Liquid Fidelity (heisenbug): Name not recognised as a display technology.
+- Low-temperature polycrystalline silicon (×1): **to the Inbox** as Low-temperature polycrystalline silicon (heisenbug): LTPS is a named TFT backplane technology for LCD and OLED panels.
+- Mechanical television (×1): **to the Inbox** as Mechanical television (leak): Historical Nipkow-disc scanning display technology.
+- Micromirror device (×1): the model's name 'Digital micromirror device' is already in the bank: The DMD imaging chip behind DLP projection.
+- Multi-primary color display (×1): **to the Inbox** as Multi-primary color display (heisenbug): Named class of panels using more than three colour primaries.
+- Multiplexed display (×1): not an answer: Generic driving scheme, not a named display technology.
+- Nxtpaper (×1): **to the Inbox** as NXTPAPER (heisenbug): TCL's marketing name for a reflective, paper-like LCD display technology.
+- Oxide thin-film transistor (×1): **to the Inbox** as Oxide thin-film transistor (heisenbug): Oxide TFT (IGZO-type) backplane technology used in display panels.
+- Parallax barrier (×1): **to the Inbox** as Parallax barrier (leak): Autostereoscopic display technique using a barrier layer.
+- PenTile matrix family (×1): the model's name 'PenTile' is **in the Inbox only: still rejected in play**: Samsung's named OLED subpixel-layout technology family.
+- Perovskite light-emitting diode (×1): **to the Inbox** as Perovskite light-emitting diode (heisenbug): Emerging emissive display technology (PeLED).
+- Polarized 3D system (×1): **to the Inbox** as Polarized 3D system (race): Named stereoscopic display method using polarising filters.
+- Privacy-enhanced computer display (×1): not an answer: Generic description of privacy filters, not a named display technology.
+- Quattron (×1): **to the Inbox** as Quattron (heisenbug): Sharp's named four-subpixel LCD technology.
+- RealD 3D (×1): **to the Inbox** as RealD 3D (heisenbug): Named polarised 3D projection system family.
+- Rear-projection television (×1): not an answer: A finished television product, not a technology.
+- SELF-SCAN (×1): the model's name 'Self-scan panel' is already in the bank: Burroughs self-scanning gas-discharge display panel.
+- Scophony (×1): **to the Inbox** as Scophony (race): Scophony was a 1930s British mechanical-optical television projection system, a named display technology.
+- See-through display (×1): not an answer: A generic description of a transparent display class, not a named technology.
+- Semigraphics (×1): not an answer: A character-based graphics technique using block characters, not a display technology.
+- SmartSlab (×1): **to the Inbox** (judge unsure) as SmartSlab (heisenbug): I do not recognise this as a display technology name.
+- Spinning mirror system (×1): not an answer: A generic description of a scanning mechanism, not a named display technology.
+- Super fine TFT (×1): **to the Inbox** as Super Fine TFT (race): A Japanese marketing name for a TFT-LCD panel, a variant of the in-scope TFT-LCD technology.
+- TXGA (×1): not an answer: A display resolution standard, which is out of scope.
+- Telechrome (×1): **to the Inbox** (judge unsure) as Telechrome (race): Possibly a flat-panel CRT company or product line, but I cannot confirm it names a technology.
+- Text display (×1): not an answer: A generic description of a character display, not a named technology.
+- TouchLight (×1): not an answer: A Microsoft Research projection-and-touch system, which is a product and touch-input system rather than a display technology.
+- Triniscope (×1): **to the Inbox** (judge unsure) as Triniscope (heisenbug): I cannot confirm this as a named display technology.
+- Variable refresh rate (×1): not an answer: A sync feature (like G-Sync or FreeSync), which is out of scope.
+- Vector monitor (×1): **to the Inbox** as Vector display (leak): A vector (calligraphic) display is a named CRT drawing technique used in the in-scope vacuum-tube family.

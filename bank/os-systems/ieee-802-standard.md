@@ -430,3 +430,6 @@ id: ieee-802-standard · domain: os-systems · status: approved
 - dd (suggested: heisenbug)
 - IEEE 802.21 (Media Independent Handover) | media-independent handover (suggested: race)
 - IEEE 802.3.2-2019 | 802.3.2-2019 (suggested: race)
+- IEEE 802 (suggested: npe)
+- ISO/IEC 8802-5 (suggested: heisenbug)
+- StarLAN (suggested: race)

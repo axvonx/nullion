@@ -116,3 +116,4 @@ id: documentation-generator · domain: languages-tools · status: approved
 - SourceKitten | sourcekitten 1 (suggested: heisenbug)
 - swagger-oss | swagger-oss 2 (suggested: heisenbug)
 - xyd (suggested: heisenbug)
+- Mkd (suggested: race)

@@ -23,12 +23,28 @@
    "when": "2026-12-06"
   }
  ],
+ "AIDA/Web": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AIDA/Web",
+   "text": "Operating System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AUSAM": [
   {
    "source": "https://www.tuhs.org/UnixTree",
    "text": "AUSAM",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Aleph kernel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aleph_kernel",
+   "text": "Discontinued operating system kernel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "BBN V6 with TCP/IP": [
@@ -67,6 +83,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Cisco IOS XR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cisco_IOS_XR",
+   "text": "Operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Convergent Linux Platform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Convergent_Linux_Platform",
+   "text": "Convergent Linux Platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Corvus Concept": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -89,6 +121,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DOS XL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DOS_XL",
+   "text": "Disk operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DPCX": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -103,6 +143,14 @@
    "text": "Caldera OpenDOS 7.01",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "E2 Linux": [
+  {
+   "source": "https://en.wikipedia.org/wiki/E2_Linux",
+   "text": "Linux distribution",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "EDX (Event Driven Executive)": [
@@ -141,6 +189,14 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Enterprise Storage OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enterprise_Storage_OS",
+   "text": "Linux distribution",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Epoch": [
@@ -188,6 +244,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Glide OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Glide_OS",
+   "text": "Web desktop",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HT-11": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -218,6 +282,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM LAN Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_LAN_Server",
+   "text": "Operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IBM PC DOS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -232,11 +304,35 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM Remote Access Computing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_Remote_Access_Computing",
+   "text": "Operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IBM System/3 DMS": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ICL Direct Machine Environment": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ICL_Direct_Machine_Environment",
+   "text": "Computing mainframe environment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ITRON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ITRON_project",
+   "text": "Japanese real-time operating system standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IX/370": [
@@ -255,12 +351,36 @@
    "when": "2026-12-07"
   }
  ],
+ "Junos OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Junos_OS",
+   "text": "Real-time operating system (RTOS) software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kerrighed": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kerrighed",
+   "text": "Clustering system for Linux",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kronos": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "Kronos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Linux-libre": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Linux-libre",
+   "text": "Version of the Linux kernel without proprietary code",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MAI Basic Four": [
@@ -278,11 +398,27 @@
    "when": "2026-12-06"
   }
  ],
+ "MAX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MAX_%28operating_system%29",
+   "text": "Spanish Linux distribution",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MERLIN": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MOSIX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOSIX",
+   "text": "Distributed operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Managarm": [
@@ -293,12 +429,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Mbed OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mbed",
+   "text": "Hardware platform and operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Micrium OS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "Micrium OS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MicroEmpix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MicroEmpix",
+   "text": "Operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Minix": [
@@ -319,6 +471,14 @@
    "text": "Minix 2.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mongoose OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mongoose_OS",
+   "text": "Mongoose OS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MontaVista Linux": [
@@ -342,6 +502,14 @@
    "text": "MontaVista Mobilinux",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ND-COSMOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ND-COSMOS",
+   "text": "ND-COSMOS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NestOS": [
@@ -391,6 +559,14 @@
    "when": "2026-12-06"
   }
  ],
+ "OSEK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OSEK",
+   "text": "Specifications for embedded operating systems within automotives",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PDP-11 3+2": [
   {
    "source": "https://www.tuhs.org/UnixTree",
@@ -407,6 +583,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PDP-8 4K Disk Monitor System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PDP-8_4K_Disk_Monitor_System",
+   "text": "Early computer operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Pink": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -415,12 +599,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Pintos": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pintos_%28operating_system%29",
+   "text": "Simple instructional operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RCA TSOS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
    "text": "RCA TSOS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RTLinux": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RTLinux",
+   "text": "Real-time operating system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Research Unix": [
@@ -528,6 +728,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Smartmovie": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Smartmovie",
+   "text": "Operating System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Solaris": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -564,6 +772,14 @@
    "text": "TI-RTOS Kernel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TSS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TSS_%28operating_system%29",
+   "text": "1960s timesharing system for IBM mainframes",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "UNIX Program Generic Issue 3": [
@@ -618,6 +834,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Unraid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unraid",
+   "text": "Linux-based operating system for network-attached storage",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "V7M": [
   {
    "source": "https://www.tuhs.org/UnixTree",
@@ -642,6 +866,14 @@
    "when": "2026-12-06"
   }
  ],
+ "VP/MS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VP/MS",
+   "text": "VP/MS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Version 6 Unix": [
   {
    "source": "https://github.com/dspinellis/unix-history-repo",
@@ -654,6 +886,22 @@
    "text": "UNIX Time-Sharing System v6 MINI-UNIX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Virtual Object System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_Object_System",
+   "text": "Virtual Object System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Windows Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Windows_Server",
+   "text": "Group of server operating systems by Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Xerox Star": [
@@ -669,6 +917,14 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "YouOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/YouOS",
+   "text": "Computer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "nsys kernel": [

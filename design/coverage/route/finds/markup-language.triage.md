@@ -1,0 +1,73 @@
+# Universe routing finds: markup-language
+
+- AnIML (×1): **to the Inbox** as AnIML (heisenbug): Analytical Information Markup Language, a named XML vocabulary for analytical chemistry data.
+- BeerXML (×1): **to the Inbox** as BeerXML (heisenbug): A named XML vocabulary for brewing recipe data.
+- Call Control eXtensible Markup Language (×1): **to the Inbox** as CCXML (heisenbug): W3C standard XML-based markup for telephony call control.
+- ChordPro (×1): **to the Inbox** as ChordPro (race): Named plain-text markup for songs and chord sheets, using directives and delimiters, with a published spec.
+- Citation Style Language (×1): not an answer: XML-based style description language for citation formatting, closer to a stylesheet or transform language, which is out of scope.
+- ColdFusion Markup Language (×1): not an answer: Tag-based server-side programming and templating language, which is out of scope.
+- Commodity product Markup Language (×1): **to the Inbox** (judge unsure) as Commodity Product Markup Language (race): I cannot confirm this named XML vocabulary, so it goes to review.
+- Common Alerting Protocol (×1): **to the Inbox** as Common Alerting Protocol (race): OASIS-standardised XML vocabulary (CAP) for emergency alerts.
+- Compiled Wireless Markup Language (×1): **to the Inbox** (judge unsure) as Compiled Wireless Markup Language (heisenbug): I cannot confirm a named language by this name in the WAP/WML family, so it goes to review.
+- Digital Forensics XML (×1): **to the Inbox** as DFXML (heisenbug): A named XML schema vocabulary for digital forensics tool output.
+- Ecological Metadata Language (×1): **to the Inbox** as EML (heisenbug): A named XML-based metadata standard for ecological data.
+- Edge Side Includes (×1): **to the Inbox** as Edge Side Includes (race): Named tag-based markup (ESI) with a published specification for edge caching of page fragments.
+- Election Markup Language (×1): the model's name 'EML' is **in the Inbox only: still rejected in play**: OASIS XML standard for election data, a named XML vocabulary.
+- Electronic Commerce Modeling Language (×1): **to the Inbox** (judge unsure) as Electronic Commerce Modeling Language (heisenbug): I cannot confirm whether this named XML-based standard counts as markup, so it goes to review.
+- Extensible Configuration Checklist Description Format (×1): **to the Inbox** as XCCDF (heisenbug): NIST XML vocabulary for security configuration checklists, with its own name.
+- FicML (×1): **to the Inbox** (judge unsure) as FicML (heisenbug): I do not recognise this name, so it goes to review.
+- Fuzzy markup language (×1): **to the Inbox** as Fuzzy Markup Language (heisenbug): IEEE 1855 defines FML, an XML-based markup language for fuzzy systems.
+- GIFT (×1): not an answer: Moodle's plain-text question import format is a data interchange format, not a markup language.
+- GXL (×1): **to the Inbox** as GXL (heisenbug): Graph eXchange Language, a named XML vocabulary for graphs.
+- H-feed (×1): not an answer: A microformat convention of class names on HTML, not a language with its own markup.
+- HAtom (×1): not an answer: A microformat convention of class names on HTML, not a language with its own markup.
+- IMS VDEX (×1): **to the Inbox** as IMS VDEX (heisenbug): IMS Vocabulary Definition Exchange, a named XML vocabulary standard.
+- IPTC 7901 (×1): **to the Inbox** (judge unsure) as IPTC 7901 (heisenbug): I cannot tell whether this news-exchange standard counts as markup, so it goes to review.
+- ISO-TimeML (×1): **to the Inbox** as ISO-TimeML (heisenbug): ISO 24617-1 TimeML, an XML-based markup language for temporal annotation.
+- Interscript (×1): **to the Inbox** (judge unsure) as Interscript (heisenbug): I cannot confirm this as a named markup language, so it goes to review.
+- Java Speech Markup Language (×1): **to the Inbox** as JSML (race): Sun's XML-based markup for speech synthesis in the Java Speech API.
+- Job Submission Description Language (×1): **to the Inbox** as JSDL (heisenbug): OGF XML vocabulary for describing grid job submissions, an In XML vocabulary.
+- JsonML (×1): not an answer: A JSON-based serialization of markup, so it is a data format and Out.
+- MARIA XML (×1): **to the Inbox** as MARIA XML (heisenbug): XML-based user interface description language for interactive applications.
+- MSCML (×1): **to the Inbox** as MSCML (heisenbug): Media Server Control Markup Language, an XML vocabulary defined in RFC 5022.
+- Modular Chemical Descriptor Language (×1): **to the Inbox** as MCDL (heisenbug): XML-based chemistry markup language with its own name.
+- Natural Language Semantics Markup Language (×1): **to the Inbox** as NLSML (heisenbug): XML-based markup for speech recognition results, specified in RFC 6787.
+- NeuroML (×1): **to the Inbox** as NeuroML (heisenbug): XML-based markup for describing neuroscience models, with a published schema.
+- Page Interchange Language (×1): **to the Inbox** (judge unsure) as Page Interchange Language (heisenbug): Not recognised as a named markup language.
+- Petri Net Markup Language (×1): **to the Inbox** as PNML (race): XML-based interchange format for Petri nets, standardised as ISO/IEC 15909-2.
+- PhyloXML (×1): **to the Inbox** as PhyloXML (heisenbug): XML vocabulary for phylogenetic trees, used in bioinformatics tools.
+- Pronunciation Lexicon Specification (×1): **to the Inbox** as PLS (heisenbug): W3C XML-based markup for pronunciation lexicons.
+- QML (×1): **to the Inbox** (judge unsure) as QML (race): Qt's declarative UI language is usually treated as a programming or UI language, not markup, and the expansion is uncertain.
+- RDFa (×1): **to the Inbox** as RDFa (race): W3C markup syntax for embedding RDF in HTML and XML attributes.
+- ReGIS (×1): not an answer: A terminal graphics command set, not a markup notation for text.
+- Resource Directory Description Language (×1): **to the Inbox** as RDDL (heisenbug): XHTML-based markup for describing XML namespace resources.
+- Rich Text Format Directory (×1): **to the Inbox** (judge unsure) as RTFD (race): Apple's RTF Directory bundle format, which contains RTF markup but is a package format, so the scope is uncertain.
+- SABLE (×1): **to the Inbox** as SABLE (race): An XML-based text-to-speech markup, a predecessor of SSML.
+- SAML 1.1 (×1): **to the Inbox** as SAML (race): Security Assertion Markup Language, an XML-based framework; 1.1 is a version of the parent.
+- SAML 2.0 (×1): the model's name 'SAML' is **in the Inbox only: still rejected in play**: Security Assertion Markup Language, an XML-based framework; 2.0 is a version of the parent.
+- SCXML (×1): **to the Inbox** as SCXML (race): W3C State Chart XML, an XML vocabulary for state machines.
+- SXML (×1): not an answer: An S-expression serialization of XML for Scheme, which is a data representation and Out.
+- Service Provisioning Markup Language (×1): **to the Inbox** as SPML (race): OASIS XML-based markup for provisioning requests.
+- Simple HTML Ontology Extensions (×1): **to the Inbox** as SHOE (heisenbug): 1990s markup extension embedding ontology data in HTML.
+- Strategy Markup Language (×1): **to the Inbox** (judge unsure) as Strategy Markup Language (heisenbug): Not recognised as a named markup language.
+- Structured Product Labeling (×1): **to the Inbox** as SPL (heisenbug): HL7 SPL is an XML-based document standard for FDA drug labels, an XML vocabulary with its own name.
+- TeXML (×1): **to the Inbox** as TeXML (heisenbug): TeXML is a named XML-based markup syntax for TeX documents.
+- Timed Text Markup Language (×1): **to the Inbox** as TTML (race): TTML is a W3C XML-based markup language for timed text and captions.
+- TrigML (×1): **to the Inbox** (judge unsure) as TrigML (heisenbug): I do not recognise this as a named markup language and cannot confirm it exists.
+- VTML (×1): **to the Inbox** as VTML (heisenbug): VTML (Virtual Tour Markup Language) is a named XML-based markup language for virtual tours.
+- WTVML (×1): **to the Inbox** (judge unsure) as WTVML (heisenbug): I do not recognise this name and cannot confirm it as a markup language.
+- WXXM (×1): **to the Inbox** as WXXM (heisenbug): WXXM (Weather Exchange XML Model) is a named XML vocabulary for aviation weather data.
+- Web Application Description Language (×1): **to the Inbox** as WADL (heisenbug): WADL is a named XML vocabulary for describing web services, which counts as an XML vocabulary under the scope.
+- Web Services Description Language (×1): **to the Inbox** as WSDL (race): WSDL is a named W3C XML vocabulary for describing web services.
+- Well-known text representation of coordinate reference systems (×1): not an answer: WKT is a plain-text keyword notation for coordinate systems, not a markup language.
+- Well-known text representation of geometry (×1): not an answer: WKT geometry is a plain-text data serialization, not a markup language.
+- Wellsite information transfer standard markup language (×1): **to the Inbox** as WITSML (heisenbug): WITSML is a named XML-based oilfield data standard that is a markup language by its own name.
+- XACML (×1): **to the Inbox** as XACML (heisenbug): XACML (eXtensible Access Control Markup Language) is a named OASIS XML vocabulary.
+- XHTML+MathML+SVG (×1): the model's name 'XHTML' is already in the bank: This is a profile of XHTML, and flavours count as their parent language.
+- XHTML+RDFa (×1): the model's name 'XHTML' is already in the bank: This is a profile of XHTML with RDFa attributes, and flavours count as their parent language.
+- XHTML+Voice (×1): the model's name 'XHTML' is already in the bank: X+V is a multimodal profile of XHTML, and flavours count as their parent language.
+- XHTML Mobile Profile (×1): the model's name 'XHTML' is already in the bank: XHTML Mobile Profile is a subset profile of XHTML, and flavours count as their parent language.
+- XML Events (×1): **to the Inbox** as XML Events (heisenbug): XML Events is a named W3C XML vocabulary for declaring event handling.
+- XSL (×1): **to the Inbox** (judge unsure) as XSL (race): XSL is an ambiguous family name, with XSLT out of scope and XSL-FO a possible markup vocabulary.
+- Xml:tm (×1): **to the Inbox** (judge unsure) as Xml:tm (heisenbug): I do not recognise this name well enough to confirm it as a markup language.
+- XrML (×1): **to the Inbox** as XrML (heisenbug): XrML (eXtensible rights Markup Language) is a named XML-based rights expression language.

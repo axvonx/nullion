@@ -1,4 +1,12 @@
 {
+ "3270 emulator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3270_emulator",
+   "text": "Terminal emulator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AbsoluteTelnet": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_terminal_emulators",
@@ -29,6 +37,14 @@
    "when": "2026-12-07"
   }
  ],
+ "AlphaCom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AlphaCom",
+   "text": "Computer terminal emulator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AnderShell 3000": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -53,6 +69,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CBterm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CBterm",
+   "text": "Computer emulation software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ConsoleZ": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -74,6 +98,14 @@
    "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
    "text": "https://gitlab.com/cubocore/coreapps/coreterminal",
    "via": "authority-finds.py (terminal-emulator.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Crosstalk Mk.4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Crosstalk_Mk.4",
+   "text": "PC telecommunications, terminal emulation, file transfer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -242,6 +274,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Minicom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Minicom",
+   "text": "Terminal emulator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Moro": [
   {
    "source": "https://github.com/cdleon/awesome-terminals",
@@ -310,6 +350,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Relay Gold": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Relay_Gold",
+   "text": "Terminal emulator software program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Shell In A Box": [
   {
    "source": "https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators",
@@ -332,6 +380,14 @@
    "text": "TN3270 Plus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Terminal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Terminal_%28macOS%29",
+   "text": "Default macOS terminal emulator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Termite": [
@@ -428,6 +484,14 @@
    "text": "wetty",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WinComm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WinComm",
+   "text": "Terminal emulator program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "a-Shell": [

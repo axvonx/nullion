@@ -1,0 +1,50 @@
+# Universe routing finds: graph-algorithm
+
+- Amnesiac flooding (×1): **to the Inbox** as Amnesiac flooding (race): Hussak and Trehan's distributed flooding algorithm over a graph, named in the literature, though its output is broadcast termination rather than a classic path or tree.
+- Anytime A* (×1): **to the Inbox** as Anytime A* (race): A well-known anytime variant of the A* shortest-path search.
+- Auction algorithm (×1): **to the Inbox** as Auction algorithm (race): Bertsekas's auction algorithm computes a matching for the assignment problem on a bipartite graph.
+- BMRST (×1): **to the Inbox** (judge unsure) as BMRST (heisenbug): I do not recognise this as a named spanning-tree algorithm and cannot confirm the expansion.
+- Betweenness centrality (×1): not an answer: This is a graph measure, not a named algorithm; Brandes' algorithm is the algorithm that computes it.
+- Capacitated minimum spanning tree (×1): not an answer: This is a problem formulation without a single named algorithm.
+- Chinese postman problem (×1): not an answer: This is a problem, not a named algorithm, and the scope excludes problems without a named algorithm.
+- Collaborative diffusion (×1): **to the Inbox** (judge unsure) as Collaborative diffusion (heisenbug): I cannot identify this as a named graph algorithm.
+- Component detection algorithm (×1): not an answer: This is a generic description of connected-components labelling, not a named algorithm.
+- Constrained Shortest Path First (×1): **to the Inbox** as Constrained Shortest Path First (race): CSPF is a named constraint-based shortest-path routing algorithm used in MPLS traffic engineering.
+- Context-free language reachability (×1): **to the Inbox** (judge unsure) as Context-free language reachability (heisenbug): This is a problem formulation from program analysis, and I cannot confirm a single named algorithm behind it.
+- Distributed minimum spanning tree (×1): **to the Inbox** as Gallager–Humblet–Spira algorithm (race): This describes the GHS distributed algorithm for computing a minimum spanning tree.
+- Expected linear time MST algorithm (×1): **to the Inbox** as Karger–Klein–Tarjan algorithm (heisenbug): This describes the randomised linear-expected-time MST algorithm of Karger, Klein and Tarjan.
+- External memory graph traversal (×1): not an answer: This is a generic class of techniques rather than one named algorithm.
+- Force-directed graph drawing (×1): not an answer: This is a layout family whose output is a drawing, which the scope excludes.
+- Graph Coarsening Algorithm (×1): not an answer: This is a generic description, not a named algorithm.
+- Heavy-light decomposition (×1): not an answer: This is a tree-decomposition technique for path queries, and the scope counts only named algorithms that compute the listed outputs.
+- Hoshen–Kopelman algorithm (×1): **to the Inbox** as Hoshen–Kopelman algorithm (heisenbug): This is the Hoshen and Kopelman cluster-labelling algorithm for connected components on lattice graphs.
+- Image foresting transform (×1): **to the Inbox** as Image foresting transform (heisenbug): Falcão et al.'s framework computes optimum-path forests on image graphs.
+- Interval coloring (×1): not an answer: This is a graph colouring problem, which the scope excludes.
+- Junction tree algorithm (×1): not an answer: This is an inference method for graphical models, and its output is not a graph property, path, tree, flow or matching.
+- K-minimum spanning tree (×1): not an answer: This is a problem variant without a single named algorithm.
+- Katz centrality (×1): not an answer: This is a graph measure, not a named algorithm.
+- Kernighan–Lin algorithm (×1): not an answer: This is a graph-partitioning heuristic, and partitioning is not among the scope's output types.
+- Kleene's algorithm (×1): **to the Inbox** (judge unsure) as Kleene's algorithm (heisenbug): It converts automata to regular expressions, which is not a listed graph output, and its graph-algorithm status is unclear.
+- Label propagation algorithm (×1): **to the Inbox** as Label propagation algorithm (leak): Raghavan et al.'s community-detection algorithm on graphs, a named Louvain-style method.
+- Lee algorithm (×1): **to the Inbox** as Lee's algorithm (race): Lee's 1961 grid maze-routing algorithm, a wavefront BFS shortest-path method on graphs.
+- Left-right planarity test (×1): **to the Inbox** as Left-right planarity test (heisenbug): Brandes' left-right planarity testing algorithm, a named graph-property algorithm.
+- Lifelong Planning A* (×1): **to the Inbox** as Lifelong Planning A* (race): Koenig, Likhachev and Furcy's incremental shortest-path algorithm (LPA*).
+- MCS algorithm (×1): **to the Inbox** as Maximum cardinality search (heisenbug): Tarjan and Yannakakis' maximum cardinality search ordering, a named graph algorithm (MCS also names a maximum common subgraph method).
+- MENTOR routing algorithm (×1): **to the Inbox** (judge unsure) as MENTOR routing algorithm (heisenbug): Possibly a named multicast tree-routing heuristic, but I cannot confirm it.
+- MaMF (×1): **to the Inbox** (judge unsure) as MaMF (heisenbug): I do not recognise this name as a graph algorithm.
+- Mega-Merger (×1): **to the Inbox** (judge unsure) as Mega-Merger (heisenbug): Possibly a distributed spanning-tree merging scheme, but I cannot confirm it.
+- Minimum-diameter spanning tree (×1): not an answer: A problem name with no single named algorithm.
+- Minimum cut (×1): not an answer: A generic problem; the named algorithms (e.g. Stoer-Wagner) are the answers, not this term.
+- Minimum k-cut (×1): not an answer: A problem name, not a named algorithm.
+- Minimum mean weight cycle (×1): not an answer: A problem name; Karp's algorithm is the named method.
+- Minimum routing cost spanning tree (×1): not an answer: A problem name, not a named algorithm.
+- Modular decomposition (×1): not an answer: A graph decomposition concept rather than a named algorithm.
+- Out-of-kilter algorithm (×1): **to the Inbox** as Out-of-kilter algorithm (race): Fulkerson's min-cost circulation algorithm for flow networks.
+- Parallel all-pairs shortest path algorithm (×1): not an answer: A generic category, not a specific named algorithm.
+- Parallel single-source shortest path algorithm (×1): not an answer: A generic category, not a specific named algorithm.
+- Pathfinding (×1): not an answer: A generic term, not a named algorithm.
+- Planarization (×1): not an answer: A generic technique, not a named algorithm.
+- SALSA algorithm (×1): **to the Inbox** as SALSA (heisenbug): Lempel and Moran's Stochastic Approach for Link-Structure Analysis, a graph ranking algorithm.
+- Steiner tree problem (×1): not an answer: A problem name; Kou-Markowsky-Berman is a named algorithm for it, not the problem itself.
+- Wavefront expansion algorithm (×1): not an answer: A generic description of BFS-style expansion, not a named algorithm.
+- Widest path problem (×1): not an answer: A problem name, not a named algorithm.

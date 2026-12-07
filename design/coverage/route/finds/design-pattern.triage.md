@@ -1,0 +1,24 @@
+# Universe routing finds: design-pattern
+
+- Balking pattern (×1): the model's name 'Balking' is already in the bank: Named concurrency pattern in Pattern-Oriented Software Architecture Vol. 2 (Schmidt et al.).
+- Binding properties pattern (×1): **to the Inbox** (judge unsure) as Binding Properties (race): Not recognised as a named pattern in standard catalogues; cannot verify.
+- Business delegate pattern (×1): the model's name 'Business Delegate' is already in the bank: Named Core J2EE pattern (Alur, Crupi, Malks).
+- Canonical protocol pattern (×1): **to the Inbox** (judge unsure) as Canonical Protocol (race): Possibly a named integration pattern, but I cannot confirm the source.
+- Circuit breaker design pattern (×1): the model's name 'Circuit Breaker' is already in the bank: Named resilience pattern from Michael Nygard's Release It!.
+- Composite entity pattern (×1): the model's name 'Composite Entity' is already in the bank: Named Core J2EE pattern (Alur, Crupi, Malks).
+- Concurrency pattern (×1): not an answer: A broad category of patterns, not a specific named pattern.
+- Hierarchical model–view–controller (×1): **to the Inbox** as Hierarchical Model–View–Controller (leak): Named HMVC pattern from the pattern literature (Hillside catalogue).
+- Identity map pattern (×1): the model's name 'Identity Map' is already in the bank: Named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Immutable interface (×1): **to the Inbox** (judge unsure) as Immutable Interface (race): Possibly a design idiom, but I cannot confirm it as a named pattern.
+- Intercepting filter pattern (×1): the model's name 'Intercepting Filter' is already in the bank: Named Core J2EE pattern (Alur, Crupi, Malks).
+- Interceptor pattern (×1): the model's name 'Interceptor' is already in the bank: Named pattern in POSA2 (Schmidt et al.).
+- Join-pattern (×1): **to the Inbox** (judge unsure) as Join pattern (race): Join patterns appear in join-calculus literature, but I am unsure whether it is a named design pattern in the required sense.
+- Logic centralization pattern (×1): **to the Inbox** (judge unsure) as Logic Centralization (race): Not recognised as a named pattern; cannot verify.
+- Object pool pattern (×1): the model's name 'Object Pool' is already in the bank: Named creational/resource pattern widely documented in the literature.
+- Post/Redirect/Get (×1): **to the Inbox** as Post/Redirect/Get (race): Named web design pattern documented in standard references, though not strictly OO.
+- Proactor pattern (×1): the model's name 'Proactor' is already in the bank: Named pattern in POSA2 (Schmidt et al.).
+- Reactor pattern (×1): the model's name 'Reactor' is already in the bank: Named pattern in POSA2 (Schmidt et al.).
+- Service locator pattern (×1): the model's name 'Service Locator' is already in the bank: Named Core J2EE pattern (Alur, Crupi, Malks).
+- Skeleton (×1): **to the Inbox** (judge unsure) as Skeleton (race): A term for a stub counterpart in RPC; not clearly a named design pattern.
+- Specification pattern (×1): the model's name 'Specification' is already in the bank: Named pattern from Evans and Fowler's domain-driven design work.
+- Target–action (×1): **to the Inbox** as Target–Action (leak): Named Cocoa design pattern documented in Apple's developer references.

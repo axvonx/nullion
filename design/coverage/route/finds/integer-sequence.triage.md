@@ -1,0 +1,50 @@
+# Universe routing finds: integer-sequence
+
+- Cabtaxi number (×1): **to the Inbox** as Cabtaxi number (heisenbug): Named OEIS sequence of numbers expressible as a sum of two positive cubes in a given number of ways.
+- Catalan's triangle (×1): **to the Inbox** as Catalan's triangle (race): Named ballot-number triangle whose entries, read by rows, form a standard integer sequence.
+- Catalan pseudoprime (×1): **to the Inbox** (judge unsure) as Catalan pseudoprime (race): Not confident this is a standard named sequence with a fixed definition.
+- Centered polyhedral number (×1): **to the Inbox** as Centered polyhedral number (race): Named family of figurate numbers (centered cube, octahedral and similar), each with a defined integer sequence.
+- Central binomial coefficient (×1): **to the Inbox** as Central binomial coefficient (leak): Named sequence C(2n, n) with a definite rule, cataloged as OEIS A000984.
+- Chen prime (×1): **to the Inbox** as Chen prime (race): Named set of primes p where p+2 is prime or semiprime, from Chen's theorem, listed in increasing order.
+- Coordination sequence (×1): not an answer: Generic term for a per-graph or per-lattice count, not a specific named sequence.
+- Cousin prime (×1): **to the Inbox** as Cousin prime (leak): Named prime pairs differing by 4, a standard sequence in the OEIS (A023200).
+- Cunningham chain (×1): **to the Inbox** as Cunningham chain (race): Named chain of primes where each term is twice the previous plus one, with a definite recurrence.
+- Divisor summatory function (×1): **to the Inbox** as Divisor summatory function (race): Named sequence of partial sums of the divisor function d(k), OEIS A006218.
+- Erdős–Nicolas number (×1): **to the Inbox** as Erdős–Nicolas number (heisenbug): Named integers n that equal a sum of some of their own divisors in more than one way, from Erdős and Nicolas.
+- Ergodic sequence (×1): not an answer: Generic term for a dynamical-systems property, usually real-valued, not a named integer sequence.
+- Fibonacci word (×1): **to the Inbox** as Fibonacci word (race): Named sequence of 0s and 1s defined by a morphism, standard in the OEIS (A003849).
+- Full reptend prime (×1): **to the Inbox** as Full reptend prime (heisenbug): Named primes p for which 10 is a primitive root mod p, OEIS A001913.
+- Fuss–Catalan number (×1): **to the Inbox** as Fuss–Catalan number (heisenbug): Named generalization of the Catalan numbers, a standard family of integer sequences.
+- Granville number (×1): **to the Inbox** (judge unsure) as Granville number (heisenbug): Not confident this is a standard named integer sequence with a fixed definition.
+- Harmonic prime (×1): **to the Inbox** as Harmonic prime (heisenbug): Named primes p dividing the numerator of the harmonic number H(p-1), OEIS A092101.
+- Industrial-grade prime (×1): not an answer: Informal term for a probable prime that passes tests, not a fixed named sequence.
+- JPL sequence (×1): **to the Inbox** (judge unsure) as JPL sequence (heisenbug): Not recognised as a named integer sequence, so it cannot be confirmed.
+- Langford pairing (×1): **to the Inbox** as Langford pairing (heisenbug): Named combinatorial sequence from Langford's problem, with counts cataloged in the OEIS (A014552).
+- List of Mersenne primes and perfect numbers (×1): not an answer: Page title covering two separate sets, not a single named sequence.
+- List of prime numbers (×1): the model's name 'Prime numbers' is already in the bank: Refers to the primes in increasing order, which the scope accepts.
+- Mertens function (×1): **to the Inbox** as Mertens function (leak): Named sequence of partial sums of the Möbius function, OEIS A002321.
+- Newman–Shanks–Williams prime (×1): **to the Inbox** as Newman–Shanks–Williams prime (heisenbug): Named primes among the Newman–Shanks–Williams numbers, a recurrence-defined sequence.
+- Pierpont prime (×1): **to the Inbox** as Pierpont prime (heisenbug): Named primes of the form 2^u·3^v + 1, a standard integer sequence (OEIS A005109).
+- Pillai sequence (×1): **to the Inbox** as Pillai sequence (race): Values of Pillai's arithmetical function P(n) = sum of gcd(k,n) for k=1..n, catalogued in OEIS.
+- Prüfer sequence (×1): not an answer: It is an encoding of a single labelled tree, not a canonical integer sequence indexed by n.
+- Pythagorean prime (×1): **to the Inbox** as Pythagorean primes (race): Primes p ≡ 1 (mod 4), the sums-of-two-squares primes, listed in OEIS.
+- Ramanujan prime (×1): the model's name 'Ramanujan primes' is already in the bank: The n-th Ramanujan prime, a named prime-counting sequence in OEIS.
+- Safe and Sophie Germain primes (×1): **to the Inbox** as Safe and Sophie Germain primes (leak): Both named prime sequences (safe primes and Sophie Germain primes) are standard OEIS entries.
+- Schröder–Hipparchus number (×1): the model's name 'Schröder–Hipparchus numbers' is already in the bank: The little Schröder numbers, also called Schröder–Hipparchus numbers, are in OEIS (A001003).
+- Sexy primes (×1): **to the Inbox** as Sexy primes (leak): Primes p where p+6 is also prime, a named sequence in OEIS.
+- Sidon sequence (×1): **to the Inbox** as Sidon sequence (race): An integer sequence whose pairwise sums are all distinct, with a standard greedy sequence in OEIS.
+- Sign sequence (×1): **to the Inbox** (judge unsure) as Sign sequence (heisenbug): I do not recognise this as a specific named integer sequence, so it needs review.
+- Sparsely totient number (×1): the model's name 'Sparsely totient numbers' is already in the bank: A named class of integers defined via Euler's totient function, listed in the literature and OEIS.
+- Square-difference-free set (×1): **to the Inbox** as Square-difference-free set (race): A greedily enumerated integer set with no two elements differing by a square, studied in the literature (Sárközy) and OEIS.
+- Stern prime (×1): **to the Inbox** as Stern primes (heisenbug): Primes that first appear in Stern's diatomic sequence, listed in OEIS (A042978).
+- SuperPrime (×1): **to the Inbox** as Super-primes (race): The primes with prime index, p(p(n)), a named sequence in OEIS (A006450).
+- Superincreasing sequence (×1): not an answer: It names a class of sequences defined by a property, not one specific named integer sequence.
+- Taxicab number (×1): **to the Inbox** as Taxicab numbers (leak): The Hardy–Ramanujan taxicab numbers, the least numbers expressible as sums of two cubes in n ways, are in OEIS (A011541).
+- Toothpick sequence (×1): **to the Inbox** as Toothpick sequence (race): A named sequence counting toothpicks in a planar growth process, in OEIS (A139250).
+- Wagstaff prime (×1): the model's name 'Wagstaff primes' is already in the bank: Primes of the form (2^q+1)/3 with prime q, a named sequence in OEIS.
+- Wedderburn–Etherington number (×1): the model's name 'Wedderburn–Etherington numbers' is already in the bank: Counts unlabelled rooted binary trees, a named sequence in OEIS (A001190).
+- Wieferich prime (×1): the model's name 'Wieferich primes' is already in the bank: Primes p with p² dividing 2^(p−1) − 1, a named sequence in OEIS (A001220).
+- Williams number (×1): **to the Inbox** (judge unsure) as Williams number (heisenbug): I am not sure this is a standard named integer sequence rather than a loose label for Williams-form numbers.
+- Wilson prime (×1): the model's name 'Wilson primes' is already in the bank: Primes p with p² dividing (p−1)! + 1, a named sequence in OEIS (A007540).
+- Wolstenholme prime (×1): the model's name 'Wolstenholme primes' is already in the bank: Named and rule-defined, but no examples are known, so whether it counts as a sequence is unclear.
+- Šindel sequence (×1): **to the Inbox** (judge unsure) as Šindel sequence (heisenbug): I do not recognise this name well enough to confirm it is a standard named integer sequence.

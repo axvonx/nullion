@@ -1,4 +1,20 @@
 {
+ "AOL Hometown": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AOL_Hometown",
+   "text": "Former web hosting service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AceMedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AceMedia",
+   "text": "Content Management Software Package",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Acquia": [
   {
    "source": "unknown",
@@ -49,6 +65,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Angelfire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Angelfire",
+   "text": "Website hosting service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bloomreach Experience Manager": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
@@ -82,6 +106,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Business Catalyst": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Business_Catalyst",
+   "text": "Business Catalyst",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ButterCMS": [
@@ -163,6 +195,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Diaryland": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Diaryland",
+   "text": "Online diary, early blogging platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Directus": [
   {
    "source": "model memory",
@@ -223,6 +263,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FatWire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FatWire",
+   "text": "FatWire",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Flok": [
   {
    "source": "https://www.wikipedia.org/wiki/Category:Content_management_systems",
@@ -252,6 +300,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HUBzero": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HUBzero",
+   "text": "Open source software platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Habari": [
@@ -338,6 +394,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Maneno": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Maneno",
+   "text": "Blogging application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Medusa": [
   {
    "source": "unknown",
@@ -350,6 +414,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Microsoft FrontPage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_FrontPage",
+   "text": "Website editing and administration tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Microsoft SharePoint": [
@@ -378,6 +450,14 @@
    "text": "Midgard CMS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MindTouch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MindTouch",
+   "text": "MindTouch",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Mintlify": [
@@ -409,6 +489,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Nuxeo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nuxeo",
+   "text": "Content management system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Nuxeo EP": [
@@ -531,12 +619,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Posterous": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Posterous",
+   "text": "Simple blogging platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Prismic": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Quark Publishing Platform NextGen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quark_Publishing_Platform_NextGen",
+   "text": "Quark Publishing Platform NextGen",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Read the Docs": [
@@ -552,6 +656,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Readymag": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Readymag",
+   "text": "American website development company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SDL Tridion": [
@@ -646,6 +758,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Squidoo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Squidoo",
+   "text": "Revenue-sharing article-writing site",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Statamic": [
   {
    "source": "model memory",
@@ -734,6 +854,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Viaweb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Viaweb",
+   "text": "Defunct e-commerce store",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Volusion": [
   {
    "source": "unknown",
@@ -741,11 +869,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Vox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vox_%28blogging_platform%29",
+   "text": "Former Internet blogging service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WebPlus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WebPlus",
+   "text": "Website design program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Windows Live Spaces": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Windows_Live_Spaces",
+   "text": "Former blogging website from Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WriteFreely": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XMLNuke": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XMLNuke",
+   "text": "XMLNuke",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Zotonic": [
@@ -761,6 +921,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iWeb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IWeb",
+   "text": "HTML editor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "phpWebLog": [

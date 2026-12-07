@@ -1132,3 +1132,4 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 - PREFETCHI Instruction prefetch (suggested: heisenbug)
 - REP MONTMUL2 (suggested: heisenbug)
 - REP XRNG2 (suggested: heisenbug)
+- FCMOV (suggested: leak)

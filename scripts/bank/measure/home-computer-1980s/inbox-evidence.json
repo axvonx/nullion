@@ -1,9 +1,41 @@
 {
+ "AS-1000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AS-1000",
+   "text": "Brazilian Sinclair ZX81 clone",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Aamber Pegasus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aamber_Pegasus",
+   "text": "Home computer first produced in New Zealand",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Actrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Actrix_%28computer%29",
+   "text": "Early personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Alphatronic PC": [
   {
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
    "text": "Review of Alphatronic PC",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Amico 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amico_2000",
+   "text": "6502-based computer from Italy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -13,6 +45,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Amstrad NC100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amstrad_NC100",
+   "text": "Notebook computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Apple II": [
@@ -29,6 +69,14 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Aster CT-80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aster_CT-80",
+   "text": "1982 personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Atari 130XE": [
@@ -99,6 +147,54 @@
    "when": "2026-12-06"
   }
  ],
+ "CP-200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CP-200",
+   "text": "Brazilian home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CP-500": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CP-500",
+   "text": "Brazilian home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Canon Cat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Canon_Cat",
+   "text": "Desktop computer by Canon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Canon V-20": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Canon_V-20",
+   "text": "Microcomputer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Canon X-07": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Canon_X-07",
+   "text": "Early personal computer made by Canon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Casio PV-7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Casio_PV-7",
+   "text": "MSX home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cobra 1": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
@@ -133,6 +229,14 @@
    "text": "Colour Genie",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Commodore LCD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Commodore_LCD",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Commodore SuperPET": [
@@ -179,6 +283,14 @@
    "text": "Cortex",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "D8000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D8000",
+   "text": "Personal computer manufactured in Brazil in 1980",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DAI Personal Computer": [
@@ -239,12 +351,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Dimension 68000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dimension_68000",
+   "text": "Microcomputer introduced by the Micro Craft Corporation in 1983",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dynacom MX1600": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynacom_MX1600",
+   "text": "8-bit home computer produced in Brazil",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "E'Lite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/E%27Lite",
+   "text": "1982 microcomputer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EDUC-8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EDUC-8",
+   "text": "Early Australian hobby computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EXL 100": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "EXL 100",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Educator 64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Educator_64",
+   "text": "Computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Electronika BK-0010/BK-0011": [
@@ -306,6 +458,14 @@
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
    "text": "Explorer/85",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FM-8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FM-8",
+   "text": "Personal Computer by Fujitsu",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -371,12 +531,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Gorenje Dialog": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gorenje_Dialog",
+   "text": "1980s microcomputer system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Gradiente Expert": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "Gradiente Expert",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Great Wall 0520CH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Great_Wall_0520CH",
+   "text": "Computer developed in China",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Grundy NewBrain": [
@@ -412,6 +588,38 @@
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "Heath ET-100 8088 trainer",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hector_%28microcomputer%29",
+   "text": "Series of microcomputers produced in France in the early 1980s",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hitachi Flora Prius": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hitachi_Flora_Prius",
+   "text": "Hitachi Flora Prius",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hobby ZR-84": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hobby_ZR-84",
+   "text": "1984 home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM JX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_JX",
+   "text": "IBM PC model released in 1984",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -505,6 +713,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Juku E5101": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Juku_E5101",
+   "text": "Juku E5101",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "KC 85": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -577,6 +793,30 @@
    "when": "2026-12-06"
   }
  ],
+ "LZ Color 64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LZ_Color_64",
+   "text": "8-bit home computer produced in Brazil",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lambda 8300": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lambda_8300",
+   "text": "Sinclair ZX81 clone from Lambda Electronics Limited of Hong Kong",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Laser 128": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Laser_128",
+   "text": "Apple II clone",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Laser 200": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
@@ -613,11 +853,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Lola 8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lola_8",
+   "text": "Computer developed by the Ivo Lola Ribar Institute",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MAX Machine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MAX_Machine",
+   "text": "1982 home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MAŤO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MA%C5%A4O",
+   "text": "8-bit personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MSX2+": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
    "text": "MSX2+/TurboR",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MUPID": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MUPID",
+   "text": "1981 home computer and videotex terminal",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -659,6 +931,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Max-80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Max-80",
+   "text": "1982 personal computer by Lobo Systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Memotech MTX500": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -679,6 +959,14 @@
    "text": "Mera-Elzab Meritum",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Micro-80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Micro-80",
+   "text": "Computer in the Soviet Union",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Micro-Professor MPF-I": [
@@ -737,6 +1025,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Microdigital TK-3000 IIe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TK-3000_IIe",
+   "text": "TK-3000 IIe",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MikroMikko": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
@@ -758,6 +1054,22 @@
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
    "text": "Lucas Logic Systems NASCOM 3",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NDR Klein-Computer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NDR-Klein-Computer",
+   "text": "NDR-Klein-Computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NE-Z80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NE-Z80",
+   "text": "Brazilian homebuilt computer clone of the Sinclair ZX80, introduced in late 1981",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -799,6 +1111,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NMS 8250": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NMS-8250",
+   "text": "Professional MSX 2 home computer by Philips",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Newbrain": [
   {
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
@@ -833,6 +1153,14 @@
    "text": "Oric Atmos",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Orion-128": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Orion-128",
+   "text": "Soviet DIY home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PC-6000 series": [
@@ -879,6 +1207,22 @@
    "text": "PMD 85",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PV-2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PV-2000",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Panasonic FS-A1WSX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Panasonic_FS-A1WSX",
+   "text": "Panasonic FS-A1WSX",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Panasonic JR-100": [
@@ -947,6 +1291,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Philips NMS 1205": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_NMS-1205",
+   "text": "Philips NMS-1205",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Philips NMS 8220": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_NMS_8220",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Philips NMS 8245": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_NMS_8245",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Philips NMS 8280": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_NMS_8280",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Philips P2000": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
@@ -967,6 +1343,30 @@
    "text": "P2000T",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Philips VG 8000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_VG_8000",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Philips VG 8230": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_VG-8230",
+   "text": "Personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Philips VG 8235": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Philips_VG-8235",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Philips VG5000": [
@@ -1029,6 +1429,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pravetz 82": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pravetz_82",
+   "text": "Bulgarian model of personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Pravetz 8D": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -1056,6 +1464,14 @@
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
    "text": "Radio-86RK",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ringo R470": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ringo_R470",
+   "text": "Brazilian Sinclair ZX81 clone",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1103,6 +1519,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SAPI-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SAPI-1",
+   "text": "Computer released in Czechoslovakia in 1980",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Salora Fellow": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
@@ -1131,6 +1555,14 @@
    "text": "SPC-1000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sanyo PHC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sanyo_PHC",
+   "text": "Microcomputer series",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sanyo PHC-10": [
@@ -1203,6 +1635,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Sharp QT-8B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sharp_QT-8B",
+   "text": "Sharp QT-8B",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shin-ei Companion FY-2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shin-ei_Companion_FY-2",
+   "text": "Shin-ei Companion FY-2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sinclair PC200": [
   {
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
@@ -1219,6 +1667,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Sistema 700": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sistema_700",
+   "text": "Brazilian microcomputer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Solution 16": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Solution_16",
+   "text": "Brazilian personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sony SMC-70": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
@@ -1227,12 +1691,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Sord IS-11": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sord_IS-11",
+   "text": "Sord IS-11",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sord M23P": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sord_M23P",
+   "text": "Sord M23P",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sord Micro Ace": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "MicroAce",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Specialist": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Specialist_%28computer%29",
+   "text": "Home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Spectravideo SV-328": [
@@ -1271,12 +1759,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Spectravideo SVI-838": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SVI-838",
+   "text": "Microcomputer produced by Spectravideo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TIM-011": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "TIM-011",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "TIM-600": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TIM-600",
+   "text": "1987 personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TK80": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TK80",
+   "text": "ZX80 clone made by Microdigital Eletrônica in 1981",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TK82": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TK82",
+   "text": "ZX80 clone made by Microdigital Eletrônica in 1981",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TK82C": [
@@ -1287,12 +1807,36 @@
    "when": "2026-12-06"
   }
  ],
+ "TK83": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TK83",
+   "text": "ZX81 clone made by Microdigital Eletrônica in 1983",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TK85": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TK85",
+   "text": "ZX81 clone made by Microdigital Eletrônica in 1983",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TK90X": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "TK90X",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TK95": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TK95",
+   "text": "Brazilian ZX Spectrum clone made in 1986 by Microdigital Electrônica",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TRS-80 Color Computer": [
@@ -1319,6 +1863,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TRS-80 Model 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TRS-80_Model_4",
+   "text": "1983 personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TX8000": [
   {
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
@@ -1333,6 +1885,14 @@
    "text": "Technosys",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Tekpix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tekpix",
+   "text": "Product from the Brazilian company Tecnomania",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Telmac TMC-600": [
@@ -1415,6 +1975,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Thomson TO7/70": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thomson_TO7/70",
+   "text": "1984 French computer model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Thomson TO8": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
@@ -1423,12 +1991,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Thomson TO9": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thomson_TO9",
+   "text": "1985 French computer model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Thomson TO9+": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers_by_video_hardware",
    "text": "TO9+",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Thorn EMI Liberator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thorn_EMI_Liberator",
+   "text": "Thorn EMI Liberator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Tiki 100": [
@@ -1499,11 +2083,67 @@
    "when": "2026-12-06"
   }
  ],
+ "Toshiba Pasopia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Toshiba_Pasopia",
+   "text": "Computer system by Toshiba",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Toshiba Pasopia 5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Toshiba_Pasopia_5",
+   "text": "Home computer released in 1984",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Toshiba Pasopia 7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Toshiba_Pasopia_7",
+   "text": "1983 8-bit computer from Toshiba",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Toshiba Pasopia IQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Toshiba_Pasopia_IQ",
+   "text": "Series of MSX compatible machines released by Toshiba",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Transam Triton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Transam_Triton",
+   "text": "British 8-bit computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Triumph-Adler Alphatronic PC": [
   {
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
    "text": "Triumph Adler Alphatronic PC",
    "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UKNC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UKNC",
+   "text": "Soviet home and educational computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UT-88": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UT-88",
+   "text": "1989 Russian home computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1541,6 +2181,14 @@
    "text": "VTech Laser 310",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Varix VC 50": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Varix_VC_50",
+   "text": "8-bit home computer produced in Brazil",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Vector-06C": [
@@ -1589,6 +2237,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Vila Velebita": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vila_Velebita",
+   "text": "Vila Velebita",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "West PC-800": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -1627,6 +2283,14 @@
    "text": "Spectrum 16K/48K",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zenith Eazy PC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zenith_Eazy_PC",
+   "text": "All-in-one IBM PC compatible computer (1987–1990)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "epocalc": [

@@ -1,0 +1,51 @@
+# Universe routing finds: filesystem
+
+- Alluxio (×1): not an answer: Distributed data-orchestration layer, which is out of scope as a network/distributed filesystem.
+- Archivemount (×1): not an answer: A FUSE tool for mounting archives, not a filesystem implementation.
+- Aufs (×1): not an answer: A union/stacking layer, which is explicitly out of scope.
+- BeeGFS (×1): not an answer: A parallel distributed filesystem, which is out of scope.
+- COM Structured Storage (×1): not an answer: A compound-file container format for OLE documents, not a mounted filesystem.
+- CacheFS (×1): **to the Inbox** as CacheFS (race): Solaris CacheFS is a named, mountable caching filesystem with an on-disk store.
+- Captive NTFS (×1): **to the Inbox** as Captive NTFS (race): A user-space implementation of the NTFS filesystem for Linux and macOS.
+- CloudStore (×1): not an answer: A distributed filesystem (formerly KFS), which is out of scope.
+- CrossDOS (×1): **to the Inbox** as CrossDOS (heisenbug): A historic Linux/Unix filesystem driver for reading and writing DOS disks.
+- Design rule for Camera File system (×1): not an answer: This is the DCF file-naming specification, not a filesystem implementation.
+- Direct Access File System (×1): not an answer: DAFS is a network filesystem protocol, which is out of scope.
+- Extended file system (×1): **to the Inbox** as Extended file system (leak): The ext filesystem, the first filesystem for Linux, used in the early Linux kernel.
+- FAT filesystem and Linux (×1): not an answer: A documentation page title, not the name of a filesystem.
+- FTPDrive (×1): not an answer: A tool that exposes FTP servers as drives, which is network access and out of scope.
+- FTPFS (×1): not an answer: A network filesystem over FTP, which is out of scope.
+- FatFs (×1): **to the Inbox** as FatFs (race): ChaN's FatFs is a named FAT filesystem implementation for embedded systems.
+- Filesystem in Userspace (×1): not an answer: FUSE is a userspace framework, which is explicitly out of scope.
+- GVfs (×1): not an answer: The GNOME virtual filesystem layer, a desktop abstraction that is out of scope.
+- Gfarm file system (×1): not an answer: A grid distributed filesystem, which is out of scope.
+- Global Storage Architecture (×1): **to the Inbox** (judge unsure) as Global Storage Architecture (heisenbug): I do not recognise this as a named filesystem, so it goes to review.
+- Google File System (×1): not an answer: A distributed filesystem, which is out of scope.
+- IBM SAN File System (×1): not an answer: A shared-disk distributed filesystem, which is out of scope.
+- IBM Scale-out File Services (×1): not an answer: A network file-serving service, which is out of scope.
+- IBRIX Fusion (×1): not an answer: A distributed network filesystem, which is out of scope.
+- InterMezzo (×1): not an answer: A distributed, replicated network filesystem, which is out of scope.
+- InterPlanetary File System (×1): not an answer: IPFS is a distributed content-addressed network filesystem, which the Out list excludes.
+- Linear Tape File System (×1): **to the Inbox** as Linear Tape File System (race): LTFS is a real IBM tape filesystem implementation recorded in Wikipedia's comparison list.
+- LizardFS (×1): not an answer: LizardFS is a distributed network filesystem, which is out of scope.
+- Log-structured file system (×1): not an answer: This is a generic design category, not a named implementation.
+- MapR FS (×1): not an answer: MapR FS is a distributed cluster filesystem, which is out of scope.
+- Moose File System (×1): not an answer: MooseFS is a distributed network filesystem, which is out of scope.
+- Multi Protocol File System (×1): **to the Inbox** (judge unsure) as Multi Protocol File System (heisenbug): I do not recognise this as a specific named filesystem implementation.
+- Newcastle Connection (×1): not an answer: It is a network file-access layer for Unix, which is out of scope as a distributed filesystem.
+- Novell Storage Services (×1): **to the Inbox** as Novell Storage Services (race): NSS is a real on-disk filesystem used on NetWare and Linux.
+- ObjectiveFS (×1): not an answer: ObjectiveFS is a POSIX filesystem backed by cloud object storage, which is network-based and out of scope.
+- OneFS distributed file system (×1): not an answer: OneFS is a distributed cluster filesystem, which is out of scope.
+- Oracle ZFS (×1): the model's name 'ZFS' is already in the bank: Oracle ZFS is the ZFS filesystem implementation.
+- PUFFS (×1): not an answer: PUFFS is a userspace filesystem framework in the FUSE-like stacking category, which is out of scope.
+- Parallel Virtual File System (×1): not an answer: PVFS is a distributed parallel filesystem, which is out of scope.
+- Professional File System (×1): **to the Inbox** as Professional File System (race): PFS is a real historic Amiga disk filesystem.
+- Quantcast File System (×1): not an answer: QFS is a distributed filesystem, which is out of scope.
+- RozoFS (×1): not an answer: RozoFS is a distributed storage filesystem, which is out of scope.
+- SSHFS (×1): not an answer: SSHFS is a network filesystem explicitly listed as Out.
+- Semantic file system (×1): **to the Inbox** as Semantic File System (heisenbug): The Semantic File System was a named research implementation from MIT.
+- Tagsistant (×1): **to the Inbox** (judge unsure) as Tagsistant (heisenbug): It is a FUSE-based tag filesystem, which may fall under the Out stacking-layer rule, and I cannot tell.
+- Tahoe-LAFS (×1): not an answer: Tahoe-LAFS is a distributed storage system, which is out of scope.
+- The Circle (×1): not an answer: This is a novel title, not a filesystem.
+- VDA-FS (×1): **to the Inbox** (judge unsure) as VDA-FS (heisenbug): I do not recognise this name as a filesystem.
+- XtreemFS (×1): not an answer: XtreemFS is a distributed filesystem, which is out of scope.

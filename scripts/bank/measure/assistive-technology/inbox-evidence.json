@@ -1,10 +1,42 @@
 {
+ "911 Tapping Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/911_Tapping_Protocol",
+   "text": "Means by which those hard of hearing can utilize 9-1-1",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "95Reader": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "95Reader",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Accessaphone": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Accessaphone",
+   "text": "Disability software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AlterEgo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AlterEgo",
+   "text": "Speech device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Argus II retinal prosthesis": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Argus_retinal_prosthesis",
+   "text": "Electronic retinal implant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Audio description": [
@@ -80,12 +112,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Automatik Text Reader": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Automatik_Text_Reader",
+   "text": "Text-to-speech add-on for Firefox",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Balabolka": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "Balabolka from Ilya Morozov",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Be My Eyes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Be_My_Eyes",
+   "text": "Danish mobile app",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ChromeVox": [
@@ -189,6 +237,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Dragon Dictation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dragon_Dictation",
+   "text": "Speech recognition application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Easy Chirp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Easy_Chirp",
+   "text": "Assistive technology for Twitter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Enable Reader Professional Speech System": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -211,6 +275,14 @@
    "text": "EnVision",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EyeHarp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EyeHarp",
+   "text": "Electronic musical instrument",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Forbrain": [
@@ -243,6 +315,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IBM Home Page Reader": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_Home_Page_Reader",
+   "text": "IBM web browser designed for the blind",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IBM ViaVoice": [
   {
    "source": "model memory",
@@ -271,6 +351,22 @@
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
    "text": "JORDY",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LOMAK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LOMAK",
+   "text": "Assistive technology device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Leachim": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leachim",
+   "text": "Synthetic speech device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -319,6 +415,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "Microsoft Narrator",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Open Interface North America": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Interface_North_America",
+   "text": "Software provider",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -456,6 +560,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Seeing AI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Seeing_AI",
+   "text": "Artificial intelligence designed for the visually impared",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Simply Talker": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -470,6 +582,30 @@
    "text": "Smart Hal",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Soundhawk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Soundhawk",
+   "text": "Soundhawk",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Speakable Items": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Speakable_items",
+   "text": "Computer speech recognition feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Speechify": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Speechify",
+   "text": "Text-to-speech app",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Spoken": [
@@ -549,6 +685,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Tapete": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tapete",
+   "text": "Audio cassette format for audiobooks for the blind",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tazti": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -617,6 +761,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Total Conversation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Total_conversation",
+   "text": "Telecommunications accessibility standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Ultra Hal TTS Reader from Zabaware": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -663,12 +815,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Virtual Magnifying Glass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_Magnifying_Glass",
+   "text": "Open source screen magnifying tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Voice Finger": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Voice_Finger",
+   "text": "Software tool for mouse control through speech recognition",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "VoiceView": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "VoiceView",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WIMATS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WIMATS",
+   "text": "Braille script application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "WinVision": [
@@ -709,6 +885,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Xbox Adaptive Controller": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xbox_Adaptive_Controller",
+   "text": "Video game controller designed by Microsoft for people with disabilities",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "accessiBe": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
@@ -722,6 +906,22 @@
    "under": "Wikipedia Category:Assistive technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "eSight": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ESight",
+   "text": "Brand of electronic eyewear",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eSpeak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ESpeak",
+   "text": "Compact, open-source, software speech synthesizer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "environmental control unit": [

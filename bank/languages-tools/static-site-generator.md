@@ -391,3 +391,4 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Umi | umijs (suggested: leak)
 - Farvardin (suggested: race)
 - Feinstaub (suggested: heisenbug)
+- Apache Doxia | Doxia (suggested: race)

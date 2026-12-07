@@ -153,6 +153,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lane": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lane_%28hash_function%29",
+   "text": "Cryptographic hash function",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Lookup2": [
   {
    "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
@@ -310,6 +318,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Nilsimsa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nilsimsa",
+   "text": "Anti-spam hashing algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OSDB hash": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_hash_functions",
@@ -412,6 +428,14 @@
    "text": "t1ha2_stream",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UUHash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UUHash",
+   "text": "Hash algorithm on the FastTrack network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "VHASH-32": [

@@ -1,0 +1,32 @@
+# Universe routing finds: graphics-api
+
+- C++ AMP (×1): **to the Inbox** as C++ AMP (leak): Microsoft's C++ Accelerated Massive Parallelism is a GPU compute programming interface.
+- Close to Metal (×1): **to the Inbox** as Close to Metal (heisenbug): AMD's early low-level GPU interface (2006), the precursor to its Stream/compute work.
+- Coin3D (×1): **to the Inbox** as Coin3D (heisenbug): A scene-graph 3D graphics API (an Open Inventor implementation) that issues OpenGL rendering commands.
+- Core Animation (×1): **to the Inbox** as Core Animation (race): Apple's GPU-accelerated compositing and animation framework for macOS and iOS.
+- Core OpenGL (×1): **to the Inbox** as Core OpenGL (race): Apple's CGL, the OpenGL implementation interface for macOS.
+- D3DX (×1): **to the Inbox** as D3DX (leak): The D3DX utility library extending the Direct3D API.
+- DX10 (×1): **to the Inbox** as DirectX 10 (npe): Direct3D 10, Microsoft's DirectX 10 graphics API.
+- DirectX Video Acceleration (×1): **to the Inbox** as DirectX Video Acceleration (race): DXVA, Microsoft's API for GPU-accelerated video decoding.
+- Direct Graphics Access (×1): **to the Inbox** as Direct Graphics Access (heisenbug): DGA, an X11 extension giving applications direct access to the framebuffer.
+- EGL (×1): **to the Inbox** as EGL (leak): Khronos's native platform interface binding OpenGL ES and OpenVG to windowing systems.
+- Fahrenheit (×1): **to the Inbox** as Fahrenheit (heisenbug): The Microsoft/SGI Fahrenheit graphics API project from the late 1990s.
+- Graphics Device Interface (×1): the model's name 'GDI' is already in the bank: Windows' Graphics Device Interface, the 2D graphics API.
+- Graphics device interface (×1): the model's name 'GDI' is already in the bank: Windows' Graphics Device Interface, the 2D graphics API.
+- Java 3D (×1): **to the Inbox** as Java 3D (leak): Sun's Java scene-graph 3D API that renders through OpenGL or Direct3D.
+- Java OpenGL (×1): **to the Inbox** as JOGL (race): JOGL, the Java bindings for OpenGL.
+- Managed DirectX (×1): **to the Inbox** as Managed DirectX (heisenbug): Microsoft's .NET managed wrapper for the DirectX API.
+- Matrox Simple Interface (×1): **to the Inbox** as Matrox Simple Interface (heisenbug): Matrox's 1990s 3D graphics API, known as MSI.
+- Microsoft Chrome (×1): not an answer: Chrome is not a graphics programming interface; it is not a Microsoft graphics API.
+- Microsoft Talisman (×1): **to the Inbox** as Microsoft Talisman (heisenbug): Microsoft's 1990s Talisman graphics architecture and API project.
+- Mobile 3D Graphics API (×1): **to the Inbox** as M3G (race): M3G (JSR-184), the Java ME mobile 3D graphics API.
+- O3D (×1): **to the Inbox** as O3D (heisenbug): Google's JavaScript 3D graphics API built on Direct3D and OpenGL.
+- OpenGL++ (×1): **to the Inbox** (judge unsure) as OpenGL++ (heisenbug): I cannot confirm that a named OpenGL++ API exists, so it needs review.
+- Quartz (×1): **to the Inbox** as Quartz (leak): Apple's Quartz 2D graphics engine and compositor on macOS.
+- ROCm (×1): **to the Inbox** as ROCm (leak): AMD's open GPU compute platform, which exposes compute through HIP.
+- Reality Lab (×1): not an answer: Reality Labs is a Meta division, not a graphics programming interface.
+- RenderMan Interface Specification (×1): **to the Inbox** (judge unsure) as RenderMan Interface Specification (race): Pixar's scene-description interface for offline renderers, predating GPU command APIs, so it is borderline on the GPU criterion.
+- SceneKit (×1): **to the Inbox** as SceneKit (leak): Apple's high-level 3D scene graph framework that renders through Metal or OpenGL.
+- Texas Instruments Graphics Architecture (×1): **to the Inbox** as TIGA (heisenbug): TI's graphics interface for its TMS34010/34020 graphics processors, used in Windows display drivers.
+- VDPAU (×1): **to the Inbox** as VDPAU (race): Video Decode and Presentation API for Unix, which issues GPU-accelerated video decode and presentation commands, mainly on NVIDIA hardware.
+- WGL (×1): **to the Inbox** as WGL (leak): The Windows binding API that connects OpenGL to the Windows window system and creates GL contexts.

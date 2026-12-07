@@ -409,6 +409,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DRG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_raster_graphic",
+   "text": "Digital raster graphic",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DjVu": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -441,6 +449,14 @@
    "under": "Wikipedia Category:Computer file formats (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Drawfile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Drawn_File",
+   "text": "Drawn File",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Drawoble": [
@@ -568,6 +584,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FXG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FXG",
+   "text": "FXG",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fuji Xerox ART-EX": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -597,6 +621,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.g3pix.g3fc",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GeoTIFF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoTIFF",
+   "text": "Georefence standard for TIFF file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -664,6 +696,22 @@
    "text": "HVIF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ICER": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ICER_%28file_format%29",
+   "text": "Image compression file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ICS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_Cytometry_Standard",
+   "text": "Image Cytometry Standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IEF": [
@@ -927,6 +975,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MBM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MBM_%28file_format%29",
+   "text": "MBM (file format)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MNG": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -953,6 +1009,14 @@
    "text": "MPO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MRC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MRC_%28file_format%29",
+   "text": "MRC (file format)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MRW": [
@@ -1012,6 +1076,14 @@
    "text": "vnd.ms-modi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MrSID": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MrSID",
+   "text": "Image file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NAPLPS": [
@@ -1099,6 +1171,14 @@
    "text": "ORF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OTA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OTA_bitmap",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "OpenDocument Graphics": [
@@ -1383,6 +1463,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/vnd.sealed.png",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Segmented Hyper Graphics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Segmented_Hyper_Graphics",
+   "text": "Computer image file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

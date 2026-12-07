@@ -950,3 +950,4 @@ id: rust-crate · domain: languages-tools · status: approved
 - concat (suggested: heisenbug)
 - crate‑downloads (suggested: heisenbug)
 - gitignore (suggested: race)
+- Polars (suggested: leak)

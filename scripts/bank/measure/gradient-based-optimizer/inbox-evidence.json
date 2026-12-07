@@ -71,6 +71,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Method of moving asymptotes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Method_of_moving_asymptotes",
+   "text": "Optimization algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MoMo-Adam": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
@@ -126,11 +134,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Quickprop": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quickprop",
+   "text": "Algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RMSProp": [
   {
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
    "text": "ApplyCenteredRMSProp",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Random coordinate descent": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Random_coordinate_descent",
+   "text": "Optimization algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -161,6 +185,22 @@
    "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
    "text": "sdca_optimizer",
    "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Stochastic gradient Langevin dynamics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stochastic_gradient_Langevin_dynamics",
+   "text": "Optimization and sampling technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Subgradient method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Subgradient_method",
+   "text": "Concept in convex optimization mathematics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

@@ -132,3 +132,4 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Residual Quantization with Implicit Neural Codebooks (suggested: heisenbug)
 - Scalable Nearest Neighbor Search with Compact Codes (suggested: race)
 - Unsupervised Online Hashing with Multi-Bit Quantization (suggested: heisenbug)
+- PatchMatch (suggested: race)

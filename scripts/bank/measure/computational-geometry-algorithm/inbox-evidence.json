@@ -31,12 +31,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Boustrophedon cell decomposition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Boustrophedon_cell_decomposition",
+   "text": "Boustrophedon cell decomposition",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Catmull–Clark subdivision": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Catmull%E2%80%93Clark_subdivision_surface",
+   "text": "Technique in 3D computer graphics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cohen–Sutherland algorithm": [
   {
    "source": "model memory",
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Convex layers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Convex_layers",
+   "text": "Convex layers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Convex volume approximation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Convex_volume_approximation",
+   "text": "Convex volume approximation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Delaunay refinement": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Delaunay_refinement",
+   "text": "Algorithms for mesh generation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Morse theory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Morse_theory",
+   "text": "Digital adaptation of continuum Morse theory for scalar volume data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Discrete skeleton evolution": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Discrete_skeleton_evolution",
+   "text": "Discrete skeleton evolution",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dubins path": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dubins_path",
+   "text": "Shortest path with bounded turning radius",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Dynamic convex hull": [
@@ -75,6 +139,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Grassfire transform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Grassfire_transform",
+   "text": "Grassfire transform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Greedy triangulation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Greedy_triangulation",
+   "text": "Greedy triangulation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Greiner–Hormann clipping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Greiner%E2%80%93Hormann_clipping_algorithm",
+   "text": "Algorithm in computer graphics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Half-plane intersection": [
   {
    "source": "https://en.wikipedia.org/wiki/Convex_hull_algorithms",
@@ -88,6 +176,22 @@
    "source": "https://en.wikipedia.org/wiki/List_of_combinatorial_computational_geometry_topics",
    "text": "Ham sandwich problem",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Iterative closest point": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Iterative_closest_point",
+   "text": "Algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jump flooding algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Jump_flooding_algorithm",
+   "text": "Class of algorithms used for computing distance-related functions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -113,6 +217,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Kinetic Euclidean minimum spanning tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_Euclidean_minimum_spanning_tree",
+   "text": "Kinetic Euclidean minimum spanning tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kinetic Shape Partition": [
   {
    "source": "https://doc.cgal.org/latest/Manual/packages.html",
@@ -126,6 +238,30 @@
    "source": "https://doc.cgal.org/latest/Manual/packages.html",
    "text": "cgal:ol-kinetic-reconstruction-26b",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic closest pair": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_closest_pair",
+   "text": "Kinetic data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic convex hull": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_convex_hull",
+   "text": "Kinetic convex hull",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic smallest enclosing disk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_smallest_enclosing_disk",
+   "text": "Kinetic smallest enclosing disk",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -158,6 +294,22 @@
    "source": "https://doc.cgal.org/latest/Manual/packages.html",
    "text": "2D Inscribed k-gon as part of Polygon demo",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Local convex hull": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_convex_hull",
+   "text": "Local convex hull",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Loop subdivision": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Loop_subdivision_surface",
+   "text": "Subdivision surface derived from a triangular mesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -206,6 +358,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Newest vertex bisection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Newest_vertex_bisection",
+   "text": "Newest vertex bisection",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Nicholl–Lee–Nicholl algorithm": [
   {
    "source": "model memory",
@@ -244,6 +404,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Pitteway triangulation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pitteway_triangulation",
+   "text": "Pitteway triangulation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Point in polygon": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
@@ -276,6 +444,14 @@
    "source": "https://doc.cgal.org/latest/Manual/packages.html",
    "text": "cgal:pmp-boolop-26b",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Progressive meshes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Progressive_meshes",
+   "text": "Technique used in dynamic level of detail",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -326,6 +502,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Tutte embedding": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tutte_embedding",
+   "text": "Planar graph drawn by relaxing springs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Vatti clipping": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
@@ -341,6 +525,14 @@
    "under": "Wikipedia Category:Computer graphics algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Well-separated pair decomposition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Well-separated_pair_decomposition",
+   "text": "Well-separated pair decomposition",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "k-nearest neighbors algorithm": [

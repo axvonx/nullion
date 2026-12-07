@@ -82,6 +82,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Counterfactual quantum computation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Counterfactual_quantum_computation",
+   "text": "Method of inferring the results of a computation without running a quantum computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DQC1": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -96,6 +104,14 @@
    "text": "Element distinctness problem",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Feynman's algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Feynman%27s_algorithm",
+   "text": "Feynman's algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Gaussian Boson Sampling": [
@@ -313,6 +329,14 @@
    "source": "https://arxiv.org/html/2407.05178v1",
    "text": "QSVD Q. Singular-Value Decomposition",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Quantum annealing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quantum_annealing",
+   "text": "Quantum physics-based metaheuristic for optimization problems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

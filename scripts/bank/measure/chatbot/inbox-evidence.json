@@ -1,10 +1,34 @@
 {
+ "AI Mode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AI_Mode",
+   "text": "AI feature of Google Search",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Agent Ruby": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Agent_Ruby",
+   "text": "Interactive work by Lynn Hershman Leeson",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Agentforce": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Albert One": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Albert_One",
+   "text": "Chatbot created by Robby Garner",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Alexaphone": [
@@ -33,6 +57,20 @@
    "text": "AliGenie",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Alice AI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alice_AI",
+   "text": "Russian intelligent personal assistant software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Alice_AI_%28AI_model_family%29",
+   "text": "AI chatbot developed by Yandex",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Amazon Q Business": [
@@ -65,12 +103,28 @@
    "when": "2026-12-06"
   }
  ],
+ "BINA48": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BINA48",
+   "text": "Robotic face combined with the chatbot functionalities",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "BlackBerry Assistant": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
    "text": "BlackBerry Assistant",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BonziBuddy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BonziBuddy",
+   "text": "Former freeware desktop assistant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Braina": [
@@ -218,6 +272,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Claude Mythos": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Claude_Mythos",
+   "text": "Large language model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cluely": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cluely",
+   "text": "American AI assistant company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Devin AI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Devin_AI",
+   "text": "AI digital assistant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DoNotPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DoNotPay",
+   "text": "Legal technology chatbot",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Duer": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
@@ -226,12 +312,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Ed": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ed_%28chatbot%29",
+   "text": "Chatbot developed by the Los Angeles Unified School District",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Einstein Bots": [
   {
    "source": "model memory",
    "under": "memory.json (?)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ElliQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ElliQ",
+   "text": "AI-powered companion robot",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Evi": [
@@ -246,6 +348,22 @@
    "text": "Evi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fred": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fred_%28chatbot%29",
+   "text": "Fred (chatbot)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fred the Webmate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fred_the_Webmate",
+   "text": "1998 chatbot",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "FreeHAL": [
@@ -334,6 +452,14 @@
    "text": "Google Now",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HKChat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HKChat",
+   "text": "Large language model-based chatbot",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Harvey": [
@@ -453,6 +579,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Kirobo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kirobo",
+   "text": "Japanese robot astronaut",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Knowledge Navigator": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
@@ -461,12 +595,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Kruti": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kruti",
+   "text": "AI agent developed by Ola Krutrim",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kuki AI": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
    "text": "Kuki",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LaMDA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LaMDA",
+   "text": "Google large language models family",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Lenny": [
@@ -494,6 +644,14 @@
    "under": "Wikipedia Category:Chatbots (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Lenovo Smart Assistant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lenovo_Smart_Assistant",
+   "text": "Voice-enabled smart speaker developed by Lenovo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Lumo": [
@@ -606,6 +764,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Muse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Muse_%28AI_agent%29",
+   "text": "AI agent developed by Meta Platforms",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Muse Glimmer": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -627,6 +793,14 @@
    "under": "Wikipedia Category:Chatbots (article titles)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Musio": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Musio",
+   "text": "Social robot designed by AKA Intelligence",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "My Friend Cayla": [
@@ -727,6 +901,14 @@
    "when": "2026-12-06"
   }
  ],
+ "OpenEvidence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenEvidence",
+   "text": "Medical information platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OpenVoiceOS": [
   {
    "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
@@ -749,6 +931,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Prody Parrot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Prody_Parrot",
+   "text": "Desktop assistant software created by Mindmaker",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Qwen": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -761,6 +951,14 @@
    "text": "Qwen",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rabbit R1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rabbit_r1",
+   "text": "AI-based personal assistant device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Rhasspy": [
@@ -817,6 +1015,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Talkie": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Talkie_%28language_model%29",
+   "text": "Language model of pre-1931 English",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tencent Yuanbao": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -836,6 +1042,14 @@
    "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
    "text": "The Digital Village",
    "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tmall Genie": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tmall_Genie",
+   "text": "Tmall Genie",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -888,6 +1102,30 @@
    "text": "Vlingo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Voice Mate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Voice_Mate",
+   "text": "Personal assistant and knowledge navigator software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Xiaoi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xiao-i",
+   "text": "Chinese cognitive artificial intelligence enterprise",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Xiaowei": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xiaowei",
+   "text": "Virtual assistant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

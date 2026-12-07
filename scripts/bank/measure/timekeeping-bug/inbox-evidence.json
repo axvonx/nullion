@@ -31,6 +31,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Japanese calendar era bug": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Japanese_calendar_era_bug",
+   "text": "Computer bug",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Lotus 1-2-3": [
   {
    "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
@@ -85,12 +93,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Year 2007 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Year_2007_problem",
+   "text": "Timekeeping issue in some countries",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Year 2010 problem": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Year 2011 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Year_2011_problem",
+   "text": "Computer dating problem in Taiwan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Year 2100 problem": [

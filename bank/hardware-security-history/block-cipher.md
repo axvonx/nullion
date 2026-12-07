@@ -125,3 +125,12 @@ id: block-cipher · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Khufu
   note: Ralph Merkle's 1989 fast software block cipher with key-dependent S-boxes.
+
+## Inbox
+- Common Scrambling Algorithm (suggested: race)
+- Intel Cascade Cipher (suggested: heisenbug)
+- Iraqi block cipher (suggested: heisenbug)
+- Khufu and Khafre (suggested: race)
+- PC1 cipher (suggested: heisenbug)
+- S-1 block cipher (suggested: heisenbug)
+- SDES (suggested: race)

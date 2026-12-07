@@ -118,3 +118,12 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Lommel-Seeliger
   note: A lunar-surface reflectance law from 1887 that games still borrow.
+
+## Inbox
+- Bidirectional texture function (suggested: race)
+- Cube mapping (suggested: npe)
+- Schlick's approximation (suggested: race)
+- Shader lamps (suggested: heisenbug)
+- Spectral rendering (suggested: race)
+- Sphere mapping (suggested: race)
+- Texture mapping (suggested: off-by-one)

@@ -1,0 +1,29 @@
+# Universe routing finds: cms
+
+- AOL Hometown (×1): **to the Inbox** as AOL Hometown (race): AOL's free hosted site builder and web publishing service from the late 1990s and 2000s.
+- AceMedia (×1): **to the Inbox** (judge unsure) as AceMedia (heisenbug): Not recognised as a CMS or website builder; needs review.
+- Angelfire (×1): **to the Inbox** (judge unsure) as Angelfire (heisenbug): Mainly a free web hosting service with an editor, which is out of scope; needs review.
+- Business Catalyst (×1): **to the Inbox** as Business Catalyst (race): Adobe's hosted website builder and content management service.
+- Diaryland (×1): **to the Inbox** as Diaryland (heisenbug): Hosted diary and blog publishing service, accepted as a hosted blogging service.
+- Elementor (×1): not an answer: A WordPress page builder plugin, and plugins are out of scope.
+- FatWire (×1): **to the Inbox** as FatWire (heisenbug): Enterprise web content management product, later Oracle WebCenter Sites.
+- HUBzero (×1): **to the Inbox** (judge unsure) as HUBzero (race): Possibly a science-gateway CMS; needs reviewer check.
+- IPDirector (×1): not an answer: A media asset management product, which is out of scope.
+- IWeb (×1): **to the Inbox** as iWeb (race): Apple's consumer website builder application, sold from 2006 to 2011.
+- Maneno (×1): **to the Inbox** (judge unsure) as Maneno (heisenbug): Not recognised as a named CMS; needs review.
+- Microsoft FrontPage (×1): **to the Inbox** as Microsoft FrontPage (npe): Microsoft's WYSIWYG website builder and editor, widely used in the 1990s and 2000s.
+- MindTouch (×1): **to the Inbox** as MindTouch (heisenbug): Knowledge-base and documentation publishing platform, which is accepted.
+- Nuxeo (×1): **to the Inbox** (judge unsure) as Nuxeo (heisenbug): Enterprise content platform that may fall under DAM or ECM and is out; needs review.
+- Odoo (×1): not an answer: An ERP suite whose website module is not a standalone CMS.
+- Posterous (×1): **to the Inbox** as Posterous (race): Hosted blogging service, active 2008 to 2013.
+- Quark Publishing Platform NextGen (×1): **to the Inbox** as Quark Publishing Platform NextGen (heisenbug): Quark's enterprise content management and publishing platform.
+- Readymag (×1): **to the Inbox** as Readymag (heisenbug): Hosted no-code website builder for interactive pages.
+- SpringCM (×1): not an answer: A document management and contract platform, which is out of scope.
+- Squidoo (×1): **to the Inbox** as Squidoo (race): Hosted publishing platform for user-built pages, known as lenses.
+- Txt.fyi (×1): not an answer: A plain-text hosting site, not a content management system or builder.
+- Viaweb (×1): **to the Inbox** as Viaweb (heisenbug): Early online store builder, later became Yahoo Store.
+- Vox (×1): **to the Inbox** as Vox (race): Hosted blogging platform run by Six Apart.
+- WebPlus (×1): **to the Inbox** as WebPlus (race): Serif's desktop website builder.
+- Windows Live Spaces (×1): **to the Inbox** as Windows Live Spaces (leak): Microsoft's hosted blogging and personal site service, later renamed.
+- XMLNuke (×1): **to the Inbox** as XMLNuke (race): XMLNuke is an open-source .NET XML-based portal and content management framework that publishes website content.
+- Xerox DocuShare (×1): not an answer: DocuShare is an enterprise document management system, not a website content manager, which the scope excludes.

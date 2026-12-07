@@ -1,0 +1,244 @@
+# Universe routing finds: social-network
+
+- 23snaps (×1): **to the Inbox** (judge unsure) as 23snaps (heisenbug): I don't recognise this name well enough to confirm it is a social network.
+- 3FUN (×1): **to the Inbox** (judge unsure) as 3FUN (heisenbug): I can't confirm this as a named social network.
+- 43 Things (×1): **to the Inbox** as 43 Things (race): A goal-sharing social network where users kept profiles and connected with other users.
+- Abjjad (×1): **to the Inbox** (judge unsure) as Abjjad (heisenbug): I can't confirm this as a named social network.
+- Ablo (×1): **to the Inbox** (judge unsure) as Ablo (heisenbug): I can't confirm this as a named social network.
+- Act.IL (×1): **to the Inbox** (judge unsure) as Act.IL (heisenbug): I can't confirm this as a named social network.
+- After School (×1): **to the Inbox** (judge unsure) as After School (race): There may be a student social app of this name, but I can't confirm its scope.
+- Airtime.com (×1): **to the Inbox** as Airtime (race): A live video social network with user profiles and friend connections.
+- Allrecipes (×1): not an answer: A recipe website whose core is recipes, not a profile and connection graph.
+- Amen (×1): **to the Inbox** (judge unsure) as Amen (heisenbug): I can't confirm this as a named social network.
+- Amunzi (×1): **to the Inbox** (judge unsure) as Amunzi (heisenbug): I can't confirm this as a named social network.
+- Animal Crossing Plaza (×1): not an answer: A game feature inside a video game, not a social network service.
+- Anonplus (×1): **to the Inbox** (judge unsure) as Anonplus (heisenbug): I can't confirm this as a named social network.
+- Are.na (×1): **to the Inbox** as Are.na (race): A platform with user profiles and follows where people share and connect around content.
+- Avatars United (×1): **to the Inbox** (judge unsure) as Avatars United (heisenbug): I can't confirm this as a named social network.
+- Avsim.com (×1): not an answer: A flight simulation community forum site, which is forum software territory.
+- Baidu Tieba (×1): not an answer: A forum-style bulletin-board community, which falls under the forum exclusion.
+- Bainu (×1): **to the Inbox** (judge unsure) as Bainu (heisenbug): I can't confirm this as a named social network.
+- Bale Messenger (×1): not an answer: A messaging-only app with no profile graph or feed, which is out of scope.
+- Bandmix (×1): **to the Inbox** as Bandmix (race): A music social network where bands and fans had profiles and connected.
+- Beli (×1): **to the Inbox** as Beli (race): A food-review social app with user profiles, friends and a shared feed.
+- Beme (×1): **to the Inbox** as Beme (race): A short-video social app with user profiles and follower connections.
+- Biip.no (×1): **to the Inbox** (judge unsure) as Biip.no (race): This may be a Norwegian social network, but I can't confirm its details.
+- Blink (×1): **to the Inbox** (judge unsure) as Blink (heisenbug): Several services share this name and I can't tell which, if any, is a social network.
+- Blippy (×1): **to the Inbox** as Blippy (heisenbug): A social network for sharing and following purchases, with user profiles and connections.
+- Bolt (×1): **to the Inbox** (judge unsure) as Bolt (race): Unclear which app is meant; I can't confirm it is a profile-and-connection social network.
+- BookLikes (×1): **to the Inbox** as BookLikes (race): A book-lovers social network with profiles and follows, now defunct.
+- Bottlenotes (×1): **to the Inbox** as Bottlenotes (heisenbug): A wine-focused social network with profiles and friend connections.
+- Bragster (×1): **to the Inbox** as Bragster (heisenbug): A late-2000s social networking site for sharing personal achievements.
+- Bumble (×1): not an answer: Primarily a dating app whose connections are matches, not a general social network.
+- CUNY Academic Commons (×1): **to the Inbox** as CUNY Academic Commons (heisenbug): An academic social network with member profiles, follows and groups, built on BuddyPress.
+- Call of Duty: Elite (×1): **to the Inbox** as Call of Duty: Elite (heisenbug): Activision's game-linked social network and community platform for Call of Duty players.
+- Candid (×1): **to the Inbox** (judge unsure) as Candid (heisenbug): Not sure which social app this refers to, so I can't confirm it.
+- Cherry Blossoms (×1): **to the Inbox** (judge unsure) as Cherry Blossoms (heisenbug): Not recognised as a specific social network, so I can't confirm it.
+- ChickClick (×1): **to the Inbox** as ChickClick (heisenbug): A web-era women's community site with member profiles and blogs.
+- Chime.in (×1): **to the Inbox** (judge unsure) as Chime.in (race): A commenting and community platform, but I'm not sure it fits a profile-graph network.
+- Circalit (×1): **to the Inbox** (judge unsure) as Circalit (heisenbug): Not recognised well enough to tell whether it was a social network.
+- ClaimID (×1): **to the Inbox** (judge unsure) as ClaimID (heisenbug): An online identity and profile-linking service, unclear whether it counts as a social network.
+- Clapper (×1): **to the Inbox** (judge unsure) as Clapper (heisenbug): Not recognised well enough to tell whether it was a social network.
+- Classical Lounge (×1): **to the Inbox** (judge unsure) as Classical Lounge (heisenbug): Not recognised well enough to tell whether it was a social network.
+- ComicSpace (×1): **to the Inbox** as ComicSpace (heisenbug): A social networking site for comic creators and readers with profiles and friends.
+- Coub (×1): **to the Inbox** as Coub (race): A looping-video sharing platform with user profiles and follows.
+- Co–Star (×1): not an answer: An astrology app whose social features are secondary, not a social network.
+- Cults (×1): **to the Inbox** (judge unsure) as Cults (heisenbug): Ambiguous name, and I can't confirm a specific social network by this name.
+- Culture Inside (×1): **to the Inbox** (judge unsure) as Culture Inside (heisenbug): Not recognised, so I can't tell whether it was a social network.
+- Cyn.in (×1): **to the Inbox** (judge unsure) as Cyn.in (heisenbug): Possibly an Indian social network, but I can't confirm it.
+- DOWN (×1): **to the Inbox** (judge unsure) as DOWN (heisenbug): Ambiguous, and it may be a hangout or dating app rather than a social network.
+- DateMySchool (×1): **to the Inbox** as DateMySchool (heisenbug): A defunct social and dating site for high school students with profiles and friends.
+- Diary-X (×1): **to the Inbox** as Diary-X (heisenbug): A early-2000s social diary network with user profiles and friend links.
+- Digg (×1): **to the Inbox** as Digg (leak): A social news site with user profiles and follows, widely known as a social network.
+- Dipdive (×1): **to the Inbox** (judge unsure) as Dipdive (heisenbug): Unrecognised name; cannot confirm it is a social network.
+- Display (×1): not an answer: Generic word, not a social network.
+- Dispo (×1): **to the Inbox** (judge unsure) as Dispo (race): Possibly a friend-based disposable-photo sharing app, but not confirmed as a social network.
+- DontStayIn (×1): **to the Inbox** (judge unsure) as DontStayIn (heisenbug): Unrecognised name; cannot confirm it is a social network.
+- ECRUSH (×1): **to the Inbox** (judge unsure) as ECRUSH (race): Possibly a crush-matching social app on Facebook, but unconfirmed as a network.
+- Eitaa (×1): not an answer: Messaging app, which is out of scope.
+- Ekşi Sözlük (×1): not an answer: Turkish forum-style dictionary, which is out of scope as forum software.
+- Elfster (×1): not an answer: Gift-exchange site, not a social network.
+- Emojli (×1): **to the Inbox** (judge unsure) as Emojli (heisenbug): Unrecognised name; cannot confirm it is a social network.
+- Empire.Kred (×1): not an answer: Influence-scoring service, not a social network.
+- English, baby! (×1): not an answer: Phrase, not a social network.
+- Everloop (×1): **to the Inbox** (judge unsure) as Everloop (race): Possibly a small social network, but unconfirmed.
+- Eyegroove (×1): **to the Inbox** (judge unsure) as Eyegroove (race): Possibly a music-sharing social site with profiles, but unconfirmed.
+- FabSwingers (×1): **to the Inbox** as FabSwingers (race): Real adult social networking site with profiles and member connections.
+- Face-pic (×1): **to the Inbox** (judge unsure) as Face-pic (heisenbug): Unrecognised name; cannot confirm it is a social network.
+- FaceGlat (×1): **to the Inbox** (judge unsure) as FaceGlat (heisenbug): Unrecognised name; possibly a niche social network, unconfirmed.
+- FaceKoo (×1): **to the Inbox** (judge unsure) as FaceKoo (heisenbug): Possibly a Hong Kong social networking site, unconfirmed.
+- Faces (×1): **to the Inbox** (judge unsure) as Faces (heisenbug): Generic name; cannot tell whether it is a social network.
+- FanCentro (×1): **to the Inbox** (judge unsure) as FanCentro (heisenbug): Possibly a fan-community platform, unconfirmed as a social network.
+- Firefly (×1): **to the Inbox** (judge unsure) as Firefly (race): Possibly an early community site with profiles, but ambiguous with other products.
+- FitFinder (×1): **to the Inbox** (judge unsure) as FitFinder (heisenbug): Unrecognised name; cannot confirm it is a social network.
+- Fitlads (×1): **to the Inbox** (judge unsure) as Fitlads (heisenbug): Unrecognised name; cannot confirm it is a social network.
+- Flickchart (×1): not an answer: Movie-ranking site, not primarily a social network.
+- FlyLady (×1): not an answer: Housekeeping support community, not a social network.
+- Focus.com (×1): not an answer: Search engine, not a social network.
+- Food.com (×1): not an answer: Recipe site with community features, not a social network service.
+- Foursquare City Guide (×1): the model's name 'Foursquare' is already in the bank: Early name for the location-based social network Foursquare, with user profiles and friend links.
+- GameCrush (×1): **to the Inbox** as GameCrush (heisenbug): Early gamers' dating and social profile site with user connections.
+- Game Center (×1): **to the Inbox** as Game Center (race): Apple's gaming social network with profiles and friend lists.
+- Game Jolt (×1): **to the Inbox** as Game Jolt (race): Game-hosting community with user profiles, follows and a social feed.
+- Gay.com (×1): **to the Inbox** as Gay.com (heisenbug): Early LGBT social network from PlanetOut with profiles and connections.
+- Gaylactic Network (×1): **to the Inbox** as Gaylactic Network (heisenbug): Early LGBT social network with member profiles and friend links.
+- Gays.com (×1): **to the Inbox** (judge unsure) as Gays.com (heisenbug): Possibly an alternate domain or variant of Gay.com, which I cannot confirm.
+- Geomium (×1): **to the Inbox** (judge unsure) as Geomium (heisenbug): Not recognised as a social network.
+- GetBack (×1): **to the Inbox** (judge unsure) as GetBack (heisenbug): Not recognised as a social network.
+- Gingerbeer (×1): not an answer: A drink, not a social network.
+- Google Friend Connect (×1): not an answer: A widget for adding social features to websites, not a standalone network.
+- Google Lively (×1): **to the Inbox** as Google Lively (race): Google's 2008 social virtual world with avatars, rooms and friend links.
+- Group (×1): not an answer: A generic word, not a named service.
+- Gurl.com (×1): **to the Inbox** (judge unsure) as Gurl.com (heisenbug): Early girls' community site, unclear whether it had a profile graph.
+- Harringay Online (×1): **to the Inbox** (judge unsure) as Harringay Online (heisenbug): Local community site, unclear whether it had a profile graph.
+- HealthBoards (×1): not an answer: A health message board, which is forum software rather than a social network.
+- HealthUnlocked (×1): **to the Inbox** as HealthUnlocked (race): Health-focused social network with member profiles and connections.
+- Homeis (×1): **to the Inbox** (judge unsure) as Homeis (heisenbug): Not recognised as a social network.
+- Hospitality Club (×1): **to the Inbox** as Hospitality Club (heisenbug): Early hospitality networking site with member profiles and connections.
+- Hot or Not (×1): **to the Inbox** as Hot or Not (npe): Well-known rating and social site with user profiles and connections.
+- HumHub (×1): not an answer: Social network-building software, which is a platform engine rather than a service.
+- IFunny (×1): **to the Inbox** as iFunny (race): Meme-sharing social app with user profiles and followers.
+- IGap (×1): not an answer: A messaging app, which is out of scope.
+- IRC-Galleria (×1): **to the Inbox** as IRC-Galleria (heisenbug): Finnish image-sharing community with user profiles and friend links.
+- IdeaPlane (×1): **to the Inbox** (judge unsure) as IdeaPlane (heisenbug): I do not recognise this as a social network.
+- Ideapod (×1): **to the Inbox** (judge unsure) as Ideapod (heisenbug): I do not recognise this as a social network.
+- Imzy (×1): **to the Inbox** (judge unsure) as Imzy (heisenbug): A defunct community platform, but it may be forum-like, which is out of scope.
+- Inspire (×1): **to the Inbox** (judge unsure) as Inspire (heisenbug): The name is too generic to identify a specific social network.
+- Intuic (×1): **to the Inbox** (judge unsure) as Intuic (heisenbug): I do not recognise this as a social network.
+- Jumo (×1): **to the Inbox** as Jumo (heisenbug): Jumo was a social network for connecting people to causes and social good.
+- KILTR (×1): **to the Inbox** (judge unsure) as KILTR (heisenbug): I have a vague sense of a creative social network by this name but cannot confirm it.
+- Kibu.com (×1): **to the Inbox** as Kibu (heisenbug): Kibu was a teen-focused social networking site with profiles and friends.
+- Knetwit (×1): **to the Inbox** (judge unsure) as Knetwit (heisenbug): I cannot confirm this as a social network.
+- Koinup (×1): **to the Inbox** (judge unsure) as Koinup (heisenbug): I cannot confirm this as a social network.
+- Koprol (×1): **to the Inbox** as Koprol (heisenbug): Koprol was a location-based social network with user profiles and connections.
+- Kumu (×1): **to the Inbox** as Kumu (race): Kumu is a live-streaming social video platform with profiles and followers.
+- Lang-8.com (×1): **to the Inbox** as Lang-8 (heisenbug): Lang-8 was a language-learning social network with profiles and connections.
+- Lex (×1): **to the Inbox** (judge unsure) as Lex (heisenbug): The name is too generic and I cannot confirm a social network by this name.
+- Litsy (×1): **to the Inbox** as Litsy (heisenbug): Litsy is a book-focused social network with profiles and follows.
+- Loops (×1): **to the Inbox** (judge unsure) as Loops (heisenbug): The name is too generic and I cannot confirm a social network by this name.
+- Lost Zombies (×1): **to the Inbox** (judge unsure) as Lost Zombies (heisenbug): I cannot tell whether this is a social network or a game.
+- Lulu (×1): **to the Inbox** as Lulu (race): Lulu was a women's review social network with profiles and connections.
+- Lunchclub (×1): **to the Inbox** as Lunchclub (heisenbug): Lunchclub is a professional networking service that connects members with profiles.
+- MEETin (×1): **to the Inbox** (judge unsure) as MEETin (heisenbug): I cannot confirm this as a social network.
+- MSN Groups (×1): not an answer: This is a group feature of MSN, and groups inside a network are out of scope.
+- Magnet.me (×1): **to the Inbox** (judge unsure) as Magnet.me (heisenbug): I cannot confirm this as a social network.
+- Makeoutclub.com (×1): the model's name 'MakeOutClub' is already in the bank: MakeOutClub was a social networking site with profiles and friend connections.
+- Mamba (×1): **to the Inbox** as Mamba (heisenbug): Mamba was a Russian social and dating network with profiles and connections.
+- Manjam.com (×1): **to the Inbox** (judge unsure) as Manjam.com (heisenbug): I cannot confirm this as a social network.
+- MapHook (×1): **to the Inbox** (judge unsure) as MapHook (heisenbug): I do not recognise this as a social network, so it goes to review.
+- MapWith.Us (×1): **to the Inbox** (judge unsure) as MapWith.Us (heisenbug): I do not recognise this as a social network, so it goes to review.
+- MassRoots (×1): **to the Inbox** as MassRoots (race): MassRoots was a US social network for cannabis users, launched around 2013 and later defunct.
+- Matmice (×1): **to the Inbox** (judge unsure) as Matmice (heisenbug): I do not recognise this as a social network, so it goes to review.
+- MemeStreams (×1): **to the Inbox** (judge unsure) as MemeStreams (heisenbug): I do not recognise this as a social network, so it goes to review.
+- MiGente.com (×1): the model's name 'MiGente' is already in the bank: MiGente.com was a Latino-focused social network from the early web era.
+- Migme (×1): **to the Inbox** as Migme (race): Migme was an Asian mobile social network with profiles and a feed, built on the mig33 platform.
+- Miitomo (×1): **to the Inbox** as Miitomo (race): Miitomo was a Nintendo social app with Mii avatars, friend connections and shared content.
+- MilSuite (×1): **to the Inbox** (judge unsure) as MilSuite (heisenbug): I believe this was a US military social platform, but I cannot confirm it, so it goes to review.
+- Mivasocial (×1): **to the Inbox** (judge unsure) as Mivasocial (heisenbug): I do not recognise this as a social network, so it goes to review.
+- Moj (×1): **to the Inbox** as Moj (race): Moj is an Indian short-video social app with profiles and follows.
+- MyMFB (×1): **to the Inbox** (judge unsure) as MyMFB (heisenbug): I do not recognise this as a social network, so it goes to review.
+- MyRobots (×1): **to the Inbox** as MyRobots (heisenbug): MyRobots was a social network for robotics enthusiasts with profiles and connections.
+- MyScienceWork (×1): **to the Inbox** as MyScienceWork (heisenbug): MyScienceWork is an academic social network for researchers, with profiles and connections.
+- Natter (×1): **to the Inbox** (judge unsure) as Natter (heisenbug): I do not recognise this as a social network, so it goes to review.
+- Nearby (×1): not an answer: This is a generic word and not a named social network; it is only a feature name in other services.
+- Neighbors (×1): **to the Inbox** (judge unsure) as Neighbors (heisenbug): This may be the Ring neighbourhood app, but I cannot confirm it is a social network, so it goes to review.
+- Netropolitan Club (×1): **to the Inbox** (judge unsure) as Netropolitan Club (heisenbug): I do not recognise this as a social network, so it goes to review.
+- Nice (×1): **to the Inbox** (judge unsure) as Nice (heisenbug): I do not recognise this as a named social network, so it goes to review.
+- Odigo Messenger (×1): not an answer: Odigo was an instant-messaging service with no profile graph or feed, so it is out of scope.
+- OfficeArrow (×1): **to the Inbox** (judge unsure) as OfficeArrow (heisenbug): I do not recognise this as a social network, so it goes to review.
+- Ogle app (×1): **to the Inbox** (judge unsure) as Ogle app (heisenbug): I do not recognise this as a social network, so it goes to review.
+- OpenAutonomy (×1): **to the Inbox** (judge unsure) as OpenAutonomy (heisenbug): I do not recognise this as a social network, so it goes to review.
+- Opinion Space (×1): not an answer: Opinion Space is a research and survey platform for collecting public opinion, not a social network.
+- PLUN.ASIA (×1): **to the Inbox** (judge unsure) as PLUN.ASIA (heisenbug): I do not recognise this as a social network, so it goes to review.
+- PODSnet (×1): **to the Inbox** (judge unsure) as PODSnet (heisenbug): I can't confirm a podcast-focused social network by this name, so it goes to review.
+- Paktor (×1): **to the Inbox** as Paktor (race): Real social discovery app with user profiles and connections, mainly in Asia.
+- Peanut App (×1): **to the Inbox** as Peanut (race): Real social app with profiles and friend connections for mothers.
+- PicDial (×1): **to the Inbox** (judge unsure) as PicDial (heisenbug): I don't recognise this service well enough to judge it, so it goes to review.
+- Piictu (×1): **to the Inbox** as Piictu (heisenbug): Real photo-sharing social network with user profiles and follows, active around 2009.
+- Ping.fm (×1): not an answer: A status-posting aggregator for other networks, with no profile graph of its own.
+- Pixiv (×1): **to the Inbox** as pixiv (race): Japanese illustration community with user profiles and follows, a media-sharing network.
+- Planet Cancer (×1): **to the Inbox** (judge unsure) as Planet Cancer (heisenbug): I think it was a patient community site, but I can't confirm it's a social network, so it goes to review.
+- Playnormous (×1): not an answer: A game developer company, not a social network service.
+- Plus+ (×1): **to the Inbox** (judge unsure) as Plus+ (heisenbug): I can't identify a specific social network under this name, so it goes to review.
+- Polyvore (×1): **to the Inbox** as Polyvore (race): Fashion-collage social community with user profiles and follows, defunct since 2017.
+- Poupéegirl (×1): **to the Inbox** (judge unsure) as Poupéegirl (heisenbug): I don't recognise this service, so it goes to review.
+- Pray.com (×1): not an answer: A prayer and meditation app whose core is content, not a user connection graph.
+- Prequel (×1): **to the Inbox** (judge unsure) as Prequel (heisenbug): I'm not sure whether this app has a profile and connection graph, so it goes to review.
+- PureVolume (×1): **to the Inbox** as PureVolume (race): Music-focused social network with artist profiles and friend links, popular in the 2000s.
+- QuarantineChat (×1): not an answer: A messaging-only chat app with no profile graph or feed.
+- Quepasa (×1): **to the Inbox** as Quepasa (heisenbug): Early Latin American social network with user profiles and connections.
+- QuickRing (×1): **to the Inbox** (judge unsure) as QuickRing (heisenbug): I can't place this service well enough to judge it, so it goes to review.
+- Qype (×1): **to the Inbox** as Qype (heisenbug): Location-based review community with user profiles and friend links.
+- RareConnect (×1): **to the Inbox** (judge unsure) as RareConnect (heisenbug): A rare-disease patient community platform, which may or may not count as a social network, so it goes to review.
+- Reddit (×1): not an answer: The scope's out-ruling excludes Reddit as a forum engine.
+- Rentboy.com (×1): not an answer: An escort advertising site, not a social network.
+- RingID (×1): **to the Inbox** (judge unsure) as RingID (heisenbug): I think it is a social app, but I can't confirm its profile and connection features, so it goes to review.
+- RockLive (×1): **to the Inbox** (judge unsure) as RockLive (heisenbug): I don't recognise this service, so it goes to review.
+- Rock City Club (×1): **to the Inbox** (judge unsure) as Rock City Club (heisenbug): I can't identify this as a social network, so it goes to review.
+- Romeo (×1): **to the Inbox** (judge unsure) as Romeo (race): Could be a gay social/dating app of that name, but I cannot confirm it, and it is also a Shakespeare character.
+- Room for PlayStation Portable (×1): **to the Inbox** (judge unsure) as Room for PlayStation Portable (heisenbug): I cannot identify a PSP social network by this name, so it goes to review.
+- Rounds (×1): not an answer: Rounds is a group video-chat app, closer to messaging than a profile-and-connection network.
+- Rubika (×1): not an answer: Rubika is an Iranian messaging app, which is out of scope as messaging-only.
+- Rupture (×1): **to the Inbox** (judge unsure) as Rupture (heisenbug): I cannot identify a social network by this name.
+- Secret (×1): **to the Inbox** as Secret (race): Secret (2014–2015) was an anonymous social app that connected users through their contacts and friends-of-friends.
+- Secure Scuttlebutt (×1): **to the Inbox** as Secure Scuttlebutt (heisenbug): A decentralised follow-based social network known by its own name, though it also names a protocol.
+- SettleForLove (×1): **to the Inbox** (judge unsure) as SettleForLove (heisenbug): I cannot confirm a social network by this name.
+- Shabbat.com (×1): **to the Inbox** (judge unsure) as Shabbat.com (heisenbug): I cannot confirm whether a Jewish community site by this name existed as a social network.
+- Sharesome (×1): **to the Inbox** (judge unsure) as Sharesome (heisenbug): I cannot confirm a social network by this name.
+- Shiftgig (×1): not an answer: Shiftgig is a gig-work and shift-booking marketplace, not a social network.
+- Shooting People (×1): **to the Inbox** as Shooting People (heisenbug): A UK film-industry networking site where filmmakers keep profiles and connect with each other.
+- Sidechat (×1): **to the Inbox** as Sidechat (race): An anonymous college social network with profiles-free community feeds and campus-based connections.
+- Simply Local (×1): **to the Inbox** (judge unsure) as Simply Local (heisenbug): I cannot identify a social network by this name.
+- Skout (×1): **to the Inbox** as Skout (race): A location-based social and dating app with user profiles, launched in 2007.
+- Smule (×1): **to the Inbox** as Smule (leak): A social music app with user profiles and follower connections around sung and played performances.
+- Snapette (×1): **to the Inbox** (judge unsure) as Snapette (heisenbug): I believe this was a fashion social site, but I cannot confirm it.
+- Snooth (×1): **to the Inbox** as Snooth (heisenbug): A wine social network with user profiles, reviews and connections between members.
+- Socialcam (×1): **to the Inbox** as Socialcam (leak): A social video-sharing network with user profiles and follows, launched in 2011 and later acquired by Autodesk.
+- Socialthing (×1): **to the Inbox** (judge unsure) as Socialthing (heisenbug): I cannot confirm a social network by this name.
+- Soroush Plus (×1): not an answer: Soroush Plus is an Iranian messaging app, which is out of scope as messaging-only.
+- Soul (×1): **to the Inbox** (judge unsure) as Soul (npe): A Korean social app of this name may exist, but I cannot confirm it, and the name is generic.
+- SoundClick (×1): **to the Inbox** as SoundClick (heisenbug): A music social network where independent artists keep profiles and build fan connections.
+- Spire (×1): **to the Inbox** (judge unsure) as Spire (heisenbug): Spire is best known as a health tracker, and I cannot confirm a social network by this name.
+- Spool (×1): **to the Inbox** (judge unsure) as Spool (heisenbug): I cannot confirm a social network by this name.
+- Spoon Radio (×1): **to the Inbox** as Spoon Radio (race): A live-audio social app with user profiles and follows, so it fits a user graph.
+- Starbright World (×1): **to the Inbox** as Starbright World (heisenbug): A early-2000s online community for seriously ill children with member profiles and connections.
+- StockTwits (×1): **to the Inbox** as StockTwits (leak): A finance-focused social network built on follows and posts.
+- Streamzoo (×1): **to the Inbox** as Streamzoo (heisenbug): A mobile photo and video sharing social network from the 2010s.
+- Switter (×1): **to the Inbox** as Switter (heisenbug): A 2018 Twitter-style social network launched as an alternative for adult-industry users.
+- TV Time (×1): **to the Inbox** as TV Time (race): A TV-tracking app with profiles and a follow-based social graph.
+- Tal Canal (×1): **to the Inbox** (judge unsure) as Tal Canal (heisenbug): I do not recognise this name as a social network.
+- Talkbiznow (×1): **to the Inbox** (judge unsure) as Talkbiznow (heisenbug): I think this was a business networking site, but I cannot confirm it.
+- Tbh (×1): **to the Inbox** as tbh (heisenbug): A friend-graph polling app with anonymous polls shared among contacts.
+- Tea Party Community (×1): **to the Inbox** (judge unsure) as Tea Party Community (heisenbug): I believe this was a Ning-based political network, but I cannot confirm it.
+- TermWiki (×1): not an answer: A terminology wiki for translators, not a social network service.
+- The League (×1): **to the Inbox** (judge unsure) as The League (race): A dating app; it is unclear whether dating apps count as social networks.
+- Timeline of LiveJournal (×1): not an answer: This is a page about LiveJournal, not a service.
+- Togetherville (×1): **to the Inbox** as Togetherville (heisenbug): A Disney-backed kids' social network from about 2008 to 2011.
+- Tout (×1): **to the Inbox** (judge unsure) as Tout (race): I recall a short-video social app named Tout, but I cannot confirm its social graph.
+- Triller Inc. (×1): not an answer: This is a company name, not a service.
+- Trilulilu (×1): **to the Inbox** as Trilulilu (heisenbug): A Romanian photo and social networking site.
+- Trusera (×1): **to the Inbox** (judge unsure) as Trusera (heisenbug): I do not reliably recognise this as a social network.
+- Tsuita (×1): **to the Inbox** (judge unsure) as Tsuita (heisenbug): I think this was a Japanese social network, but I cannot confirm it.
+- Twister (×1): **to the Inbox** as Twister (heisenbug): A decentralised peer-to-peer microblogging social network.
+- TwitCasting (×1): **to the Inbox** as TwitCasting (race): A Japanese live-streaming service built on a follow graph of users.
+- Universe (×1): **to the Inbox** (judge unsure) as Universe (heisenbug): The name is ambiguous, and I cannot tell which service is meant.
+- UpScrolled (×1): **to the Inbox** (judge unsure) as UpScrolled (heisenbug): I do not recognise this name.
+- VRChat (×1): **to the Inbox** as VRChat (race): A social VR platform with user profiles and friend connections.
+- VTime XR (×1): **to the Inbox** (judge unsure) as VTime XR (heisenbug): I do not recognise this name.
+- Vokle (×1): **to the Inbox** (judge unsure) as Vokle (heisenbug): I do not recognise this as a social networking service, so it needs review.
+- VoxWeb (×1): **to the Inbox** (judge unsure) as VoxWeb (heisenbug): I do not recognise this as a social networking service, so it needs review.
+- WeChat (×1): **to the Inbox** as WeChat (npe): Its Moments feed and contact graph make it a social network despite its messaging reputation.
+- WebChat Broadcasting System (×1): **to the Inbox** (judge unsure) as WebChat Broadcasting System (heisenbug): I do not recognise this as a named social networking service, so it needs review.
+- Weibo Corporation (×1): not an answer: This is a company name rather than the Weibo service, which is out of scope.
+- Where I've Been (×1): **to the Inbox** (judge unsure) as Where I've Been (heisenbug): I do not recognise this as a social networking service, so it needs review.
+- Woo Media (×1): **to the Inbox** (judge unsure) as Woo Media (heisenbug): I do not recognise this as a social networking service, so it needs review.
+- Woozworld (×1): **to the Inbox** as Woozworld (heisenbug): A teen virtual world with profiles and friend connections, a social network in the early web era.
+- Workplace (×1): **to the Inbox** as Workplace (leak): Workplace by Meta is an enterprise social network with profiles, connections and a shared feed.
+- Xiha Life (×1): **to the Inbox** (judge unsure) as Xiha Life (heisenbug): I do not recognise this as a social networking service, so it needs review.
+- Xtube (×1): not an answer: This is an adult video tube site rather than a social network with a profile graph.
+- YY.com (×1): **to the Inbox** (judge unsure) as YY.com (heisenbug): This is a voice and live-streaming community whose fit with the social network scope is unclear, so it needs review.
+- Yahoo Kickstart (×1): **to the Inbox** (judge unsure) as Yahoo Kickstart (heisenbug): I am not sure whether this was a social network or a content discovery tool, so it needs review.
+- YouTube (×1): **to the Inbox** as YouTube (npe): Channels, subscriptions and comments make it a media-sharing social network.
+- Zalo (×1): **to the Inbox** as Zalo (race): Vietnam's Zalo has profiles, contacts and a shared timeline feed alongside messaging.
+- Zimcelebs (×1): **to the Inbox** (judge unsure) as Zimcelebs (heisenbug): I do not recognise this as a social networking service, so it needs review.
+- Zoop (×1): **to the Inbox** (judge unsure) as Zoop (heisenbug): I do not recognise this as a social networking service, so it needs review.

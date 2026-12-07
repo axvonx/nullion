@@ -110,3 +110,8 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Inbox
 - self-shrinking generator | self-shrinking (suggested: race)
+- A12 Authentication (suggested: heisenbug)
+- CJCSG (suggested: heisenbug)
+- CipherSaber (suggested: race)
+- DICING (suggested: heisenbug)
+- SAVILLE (suggested: heisenbug)

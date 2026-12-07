@@ -1,0 +1,38 @@
+# Universe routing finds: historical-cipher
+
+- Aristocrat Cipher (×1): not an answer: Puzzle-genre name for simple substitution cryptograms, not a named cipher system.
+- BATCO (×1): **to the Inbox** (judge unsure) as BATCO (heisenbug): Cannot confirm a cipher system by this name.
+- Beale ciphers (×1): **to the Inbox** (judge unsure) as Beale ciphers (leak): Named book-cipher set from 1885, but the three texts are specific messages, which are out of scope.
+- Black (×1): not an answer: Not a cipher name.
+- Cipher disk (×1): not an answer: Generic device category, not a named cipher system.
+- Cipher runes (×1): **to the Inbox** (judge unsure) as Cipher runes (heisenbug): Generic term; cannot confirm a named runic cipher system.
+- Cryptogram of Olivier Levasseur (×1): not an answer: A specific pirate's encrypted message, which is out of scope.
+- Cyclometer (×1): **to the Inbox** (judge unsure) as Cyclometer (heisenbug): Cannot confirm whether this is a named cipher device.
+- D'Agapeyeff cipher (×1): **to the Inbox** as D'Agapeyeff cipher (race): Named substitution cipher documented in Alexander D'Agapeyeff's 1939 book Codes and Ciphers.
+- Emigma (×1): the model's name 'Enigma' is already in the bank: Misspelling of Enigma, the rotor cipher machine.
+- Enigmarelle (×1): **to the Inbox** (judge unsure) as Enigmarelle (heisenbug): Cannot confirm a cipher device by this name.
+- Floradora (×1): **to the Inbox** (judge unsure) as Floradora (heisenbug): Known as a musical; cannot confirm a cipher by this name.
+- HC-9 (×1): **to the Inbox** as HC-9 (heisenbug): Crypto AG (Hagelin) HC-9 electromechanical cipher machine from the Cold War era.
+- HX-63 (×1): **to the Inbox** as HX-63 (heisenbug): Crypto AG HX-63 electronic cipher machine from around 1963.
+- JADE (×1): **to the Inbox** (judge unsure) as JADE (heisenbug): Cannot confirm whether this is a named cipher machine.
+- Japanese M-1 cipher machine (×1): **to the Inbox** (judge unsure) as Japanese M-1 cipher machine (heisenbug): Cannot confirm the designation or its documentation.
+- Japanese naval codes (×1): not an answer: Generic codebook systems, not a single named cipher.
+- Jötunvillur (×1): **to the Inbox** (judge unsure) as Jötunvillur (heisenbug): Cannot confirm a named cipher system by this name.
+- KL-51 (×1): **to the Inbox** as KL-51 (heisenbug): NSA (Rockex) cipher machine designation from the Cold War era.
+- KW-37 (×1): **to the Inbox** as KW-37 (heisenbug): US Navy teleprinter cipher machine used in the 1960s and 1970s.
+- Noreen (×1): **to the Inbox** (judge unsure) as Noreen (heisenbug): Cannot confirm a cipher system by this name.
+- Nyctography (×1): not an answer: Night-writing script, not a secret-writing cipher.
+- Pinwheel (×1): **to the Inbox** (judge unsure) as Pinwheel (heisenbug): Cannot confirm a named historical cipher device.
+- Poem code (×1): **to the Inbox** (judge unsure) as Poem code (heisenbug): Generic category of book-style codes, not a confirmed named cipher system.
+- Polish Enigma double (×1): not an answer: A cryptanalytic method, not a cipher system.
+- Rockex (×1): **to the Inbox** as Rockex (heisenbug): Rockex was a Crypto AG cipher device built for CIA and BND use in the Cold War era.
+- Russian copulation (×1): **to the Inbox** (judge unsure) as Russian copulation (heisenbug): Not confidently recognised as a named cipher system, so it goes to review.
+- Short Weather Cipher (×1): **to the Inbox** (judge unsure) as Short Weather Cipher (heisenbug): Possibly a WWII naval weather code, but it is more likely a codebook than a cipher system, so it goes to review.
+- Siemens and Halske T52 (×1): the model's name 'Siemens T52' is already in the bank: The Siemens T52 (Geheimschreiber) is a documented electromechanical teleprinter cipher system from the WWII era.
+- Syko Cipher Device (×1): **to the Inbox** (judge unsure) as Syko Cipher Device (heisenbug): Not recognised as a documented cipher device, so it goes to review.
+- Syllabical and Steganographical Table (×1): **to the Inbox** (judge unsure) as Syllabical and Steganographical Table (heisenbug): Possibly a Trithemius-era table, but the steganographic framing is out of scope and the name is not confirmed, so it goes to review.
+- Tableau de Concordance (×1): **to the Inbox** (judge unsure) as Tableau de Concordance (heisenbug): Likely Vigenère's tabula recta under a French name, but whether a table counts as a named system is unclear, so it goes to review.
+- Theban alphabet (×1): **to the Inbox** as Theban alphabet (heisenbug): The Theban alphabet is a documented substitution-style secret script from the medieval period.
+- Trench code (×1): not an answer: A generic description of ad hoc WWI codes, not a named cipher system.
+- Type B Cipher Machine (×1): **to the Inbox** as Type B Cipher Machine (race): The Japanese Type B cipher machine (Purple) is a documented WWII rotary-switch cipher device.
+- Wadsworth's cipher (×1): **to the Inbox** (judge unsure) as Wadsworth's cipher (heisenbug): Not recognised as a named cipher system, so it goes to review.

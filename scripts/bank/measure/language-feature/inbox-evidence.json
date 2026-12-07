@@ -1,9 +1,25 @@
 {
+ "#pragma once": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pragma_once",
+   "text": "C/C++ directive to block repeated header inclusions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Abstract data types": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
    "text": "Abstract data types",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Abstract type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Abstract_type",
+   "text": "Feature of a programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -15,6 +31,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ad hoc polymorphism": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ad_hoc_polymorphism",
+   "text": "Applying polymorphic functions to arguments of different types",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Advice": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -23,11 +47,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Alias": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alias_%28SQL%29",
+   "text": "Feature of SQL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Anaphoric macro": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Anaphoric macro",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Argument-dependent name lookup": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Argument-dependent_name_lookup",
+   "text": "Behavior in the C++ programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -55,6 +95,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Aspect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aspect_%28computer_programming%29",
+   "text": "Feature linked to many parts of a program, unrelated to program's primary function",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Aspect-oriented programming": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
@@ -71,11 +119,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Assignment operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Assignment_operator_%28C%2B%2B%29",
+   "text": "Operator (=) used for assigning values in C++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Assignment operators": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
    "text": "Assignment operations",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Attribute": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Attribute_%28programming%29",
+   "text": "Metadata which defines a property",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Augmented assignment": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Augmented_assignment",
+   "text": "Type of assignment operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -87,12 +159,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Automatic variable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Automatic_variable",
+   "text": "Local variable in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Autovivification": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Autovivification",
+   "text": "Autovivification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BSAVE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BSAVE",
+   "text": "BSAVE",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Block": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Block",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Blocks": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Blocks_%28C_language_extension%29",
+   "text": "Extension for closures/lambdas to the C programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bounded quantification": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bounded_quantification",
+   "text": "Bounded quantification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Boxing": [
@@ -109,6 +221,46 @@
    "when": "2026-12-06"
   }
  ],
+ "C file input/output": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C_file_input/output",
+   "text": "Input/output functionality in the C programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "C preprocessor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C_preprocessor",
+   "text": "Text processor used with C and C++ and other programming tools",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "C signal handling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C_signal_handling",
+   "text": "Handling of signals in the C programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "C++/CX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C%2B%2B/CX",
+   "text": "Windows Runtime extension for C++ compilers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CAR and CDR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CAR_and_CDR",
+   "text": "Programming language construct in Lisp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "COMEFROM": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
@@ -122,6 +274,22 @@
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
    "text": "Call by object reference",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Call-with-current-continuation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Call-with-current-continuation",
+   "text": "Control flow operator in functional programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Callable object": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Callable_object",
+   "text": "Callable object",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -147,6 +315,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Class variable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Class_variable",
+   "text": "Variable defined in a class whose objects all possess the same copy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Classless": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
@@ -163,11 +339,59 @@
    "when": "2026-12-07"
   }
  ],
+ "Coarray Fortran": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Coarray_Fortran",
+   "text": "Fortran parallel programming extension",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Comma operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comma_operator",
+   "text": "Programming languages binary operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Command substitution": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Command_substitution",
+   "text": "Feature of Unix shells and some programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Common Lisp Object System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Common_Lisp_Object_System",
+   "text": "Feature in the programming language Lisp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Communicating event loops": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
    "text": "communicating event loops",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Compile-time function execution": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Compile-time_function_execution",
+   "text": "The running of functions during program compilation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Composite data type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Composite_data_type",
+   "text": "Programming language construct",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -179,11 +403,43 @@
    "when": "2026-12-07"
   }
  ],
+ "Concept": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Concept_%28generic_programming%29",
+   "text": "Concept (generic programming)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Concepts": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Concepts_%28C%2B%2B%29",
+   "text": "Named type constraints on templates in C++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Concurrency": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
    "text": "concurrent",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Conditional": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Conditional_%28computer_programming%29",
+   "text": "Control flow statement that branches according to a Boolean expression",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cons": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cons",
+   "text": "Function and primitive data structure in Lisp and other functional programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -241,6 +497,38 @@
    "when": "2026-12-07"
   }
  ],
+ "Copy constructor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Copy_constructor_%28C%2B%2B%29",
+   "text": "Constructor that copies the state of another object",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Correlated subquery": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Correlated_subquery",
+   "text": "Computer query in SQL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Covariant return type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Covariant_return_type",
+   "text": "Covariant return type",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cut": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cut_%28logic_programming%29",
+   "text": "Feature in Prolog",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Data type": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
@@ -281,12 +569,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Default argument": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Default_argument",
+   "text": "Parameter in a function with a default value",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Delimited continuation": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
    "text": "Delimited continuation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Dependent type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dependent_type",
+   "text": "Type whose definition depends on a value",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Diamond operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Diamond_operator",
+   "text": "Diamond operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digraphs and trigraphs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digraphs_and_trigraphs_%28programming%29",
+   "text": "Two or three characters, treated as one",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Direct mode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Direct_mode",
+   "text": "In computing, immediate execution of commands",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Distributed computing": [
@@ -303,6 +631,14 @@
    "text": "Docstring",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Double dispatch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Double_dispatch",
+   "text": "Feature in programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Duck typing": [
@@ -329,6 +665,38 @@
    "when": "2026-12-07"
   }
  ],
+ "ECMAScript for XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ECMAScript_for_XML",
+   "text": "JavaScript extension to support XML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Effect system": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Effect_system",
+   "text": "System which describes the computational effects of computer programs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Elvis operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Elvis_operator",
+   "text": "Binary operator in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Escape sequences in C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Escape_sequences_in_C",
+   "text": "Special character sequences in the C programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Evaluation strategy": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
@@ -342,6 +710,14 @@
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
    "text": "event-driven",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Exception chaining": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Exception_chaining",
+   "text": "Exception chaining",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -375,6 +751,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Extension method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extension_method",
+   "text": "Computer programming method type",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "External variable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/External_variable",
+   "text": "Variable defined outside any function block in C programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FLWOR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FLWOR",
+   "text": "Type of expression in the XQuery programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fat comma": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -391,12 +791,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Field specification": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Field_specification",
+   "text": "Defines a portion of a word in some programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "First-class citizen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/First-class_citizen",
+   "text": "Concept in programming language design",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "First-class function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/First-class_function",
+   "text": "Programming language feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fixed-point combinator": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
    "text": "Fixed-point combinator",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Flexible array member": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Flexible_array_member",
+   "text": "C language feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Flow-sensitive typing": [
@@ -415,6 +847,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Friend class": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Friend_class",
+   "text": "Object relationship in programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Friend function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Friend_function",
+   "text": "Friend function",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Function": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -423,11 +871,67 @@
    "when": "2026-12-06"
   }
  ],
+ "Function composition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Function_composition_%28computer_science%29",
+   "text": "Programming mechanism",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Function object": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Function_object",
+   "text": "Programming construct",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Function pointer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Function_pointer",
+   "text": "Pointer that points to a function",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Functional programming": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
    "text": "functional",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Futures and promises": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Futures_and_promises",
+   "text": "Computer science constructs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generic function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generic_function",
+   "text": "Generic function",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generics in Java": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generics_in_Java",
+   "text": "Features of the Java programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Global variable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_variable",
+   "text": "Computer programming, a variable accessible throughout a computer program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -439,11 +943,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Gradual typing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gradual_typing",
+   "text": "Type system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Guard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Guard_%28computer_science%29",
+   "text": "Concept in computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HAVING": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Having_%28SQL%29",
+   "text": "SQL clause",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Here document": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Here document",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hierarchical and recursive queries in SQL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL",
+   "text": "Hierarchical and recursive queries in SQL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -455,11 +991,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Higher-order message": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Higher_order_message",
+   "text": "Higher order message",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hindley–Milner type system": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system",
+   "text": "Type system used in computer programming and mathematics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Hoisting": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
    "text": "Variable hoisting",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hollerith constant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hollerith_constant",
+   "text": "Fortran data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IIf": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IIf",
+   "text": "Function in computer languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -503,11 +1071,83 @@
    "when": "2026-12-06"
   }
  ],
+ "Increment and decrement operators": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Increment_and_decrement_operators",
+   "text": "Unary operators that add or subtract one from their operand, respectively",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Indexer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Indexer_%28programming%29",
+   "text": "Object-oriented programming concept",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Inline": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inline_%28C_and_C%2B%2B%29",
+   "text": "Function in the C and C++ programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Inline assembly": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inline_assembler",
+   "text": "Embedding assembly in a high-level language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Inner class": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inner_class",
+   "text": "Classes declared inside another class",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Iteration in programming": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
    "text": "Iteration in programming",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JOIN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Join_%28SQL%29",
+   "text": "SQL clause",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSX_%28programming%29",
+   "text": "JavaScript syntax extension",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Java Platform Module System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_Platform_Module_System",
+   "text": "Distribution format for Java code and resources",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Java annotation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_annotation",
+   "text": "Syntactic metadata for Java source code",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -525,6 +1165,14 @@
    "text": "Keyword",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LINQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Language_Integrated_Query",
+   "text": "Microsoft .NET Framework component",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Label": [
@@ -549,6 +1197,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Let expression": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Let_expression",
+   "text": "Concept in computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Linear syntax": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
@@ -565,12 +1221,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Local variable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_variable",
+   "text": "Computer programming, a variable only usable in a portion of a program (the scope)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Loop": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
    "text": "Loop",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Magic quotes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Magic_quotes",
+   "text": "Feature of the PHP programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Managed Extensions for C++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Managed_Extensions_for_C%2B%2B",
+   "text": "Deprecated CLR extensions for C++ on .NET",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Manifest typing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Manifest_typing",
+   "text": "Explicit identification of variable type",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Map": [
@@ -581,6 +1269,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Metaclass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Metaclass",
+   "text": "Class that describes common behavior for classes",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Metatable": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -589,12 +1285,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Method cascading": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Method_cascading",
+   "text": "Method cascading",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Method overriding": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Method_overriding",
+   "text": "Language feature in object-oriented programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mixin": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
    "text": "Mixin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Module SQL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Module_SQL",
+   "text": "Computer programming method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Monitor": [
@@ -613,6 +1333,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Move assignment operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Move_assignment_operator",
+   "text": "Operator used in C++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Name binding": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
@@ -621,11 +1349,51 @@
    "when": "2026-12-07"
   }
  ],
+ "Nested function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nested_function",
+   "text": "Named function defined within a function",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Nominal typing": [
   {
    "source": "https://rosettacode.org/wiki/Category:Feature",
    "text": "Typing/Compatibility/Nominative",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Null coalescing operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Null_coalescing_operator",
+   "text": "Binary operator in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Nullable type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nullable_type",
+   "text": "Feature of some programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Nullary constructor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nullary_constructor",
+   "text": "In programming, an object-creating function that takes no arguments",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ORDER BY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Order_by",
+   "text": "SQL clause",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -653,6 +1421,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Off-side rule": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Off-side_rule",
+   "text": "Programming language syntax rule that defines code block demarcation via indentation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Operator": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -677,6 +1453,30 @@
    "when": "2026-12-06"
   }
  ],
+ "P/Invoke": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Platform_Invocation_Services",
+   "text": "CLI feature that enables managed code to call native code",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PEEK and POKE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PEEK_and_POKE",
+   "text": "Commands in some high-level programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PL/I preprocessor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PL/I_preprocessor",
+   "text": "PL/I preprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Parameter passing": [
   {
    "source": "https://rosettacode.org/wiki/Category:Feature",
@@ -689,6 +1489,22 @@
    "text": "Parameter Passing",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Partial application": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Partial_application",
+   "text": "In functional programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Partial template specialization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Partial_template_specialization",
+   "text": "Partial template specialization",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Partially implicit": [
@@ -723,6 +1539,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Placement new": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Placement_syntax",
+   "text": "C++ syntax for specifying placement of objects in memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pointcut": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pointcut",
+   "text": "Pointcut",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Polymorphic recursion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Polymorphic_recursion",
+   "text": "Polymorphic recursion",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Postcondition": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -747,6 +1587,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Predication": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Predication_%28computer_architecture%29",
+   "text": "Form of conditionals in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Primitive wrapper class": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Primitive_wrapper_class_in_Java",
+   "text": "Wrapper classes for primitive types in the Java language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Procedural programming": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
@@ -763,12 +1619,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Quasi-quotation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quasi-quotation",
+   "text": "Linguistic device in formal languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Range": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Range",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ravenscar profile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ravenscar_profile",
+   "text": "Feature of the Ada programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Recursion": [
@@ -787,12 +1659,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Refinement type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Refinement_type",
+   "text": "Types constrained by a predicate",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Regular expression": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Regular expression",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Relational operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Relational_operator",
+   "text": "Programming language construct",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Repeat loop": [
@@ -811,11 +1699,43 @@
    "when": "2026-12-07"
   }
  ],
+ "Row polymorphism": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Row_polymorphism",
+   "text": "Kind of polymorphism",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Run-time type information": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
    "text": "Run-time type information",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SFINAE (Substitution Failure Is Not An Error)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Substitution_failure_is_not_an_error",
+   "text": "C++ programming technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SQL/PSM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SQL/PSM",
+   "text": "SQL extension",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Safe navigation operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Safe_navigation_operator",
+   "text": "Boolean operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -833,12 +1753,84 @@
    "when": "2026-12-06"
   }
  ],
+ "Scope resolution operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scope_resolution_operator",
+   "text": "Concept in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Select": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Select_%28SQL%29",
+   "text": "SQL statement that returns a result set of rows from one or more tables",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Session type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Session_type",
+   "text": "System used to ensure program correctness",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Set operations": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Set_operations_%28SQL%29",
+   "text": "Type of operation in SQL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Short-circuit evaluation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Short-circuit_evaluation",
+   "text": "Programming language construct",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Signals and slots": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signals_and_slots",
+   "text": "Language construct in Qt framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Special member functions": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Special_member_functions",
+   "text": "Potentially compiler-generated class methods in C++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Statement": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
    "text": "Statement",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Static variable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Static_variable",
+   "text": "Programming variable that persists for the lifetime of the program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "String literal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_literal",
+   "text": "Delimited series of characters that represent a string in code",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "String scanning": [
@@ -925,6 +1917,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Template": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Template_%28C%2B%2B%29",
+   "text": "Generic type features in C++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Template Haskell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Template_Haskell",
+   "text": "Computer language extension",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ternary conditional operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ternary_conditional_operator",
+   "text": "Conditional operator in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Thunk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thunk",
+   "text": "Type of subroutine",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trailing return type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trailing_return_type",
+   "text": "C++ alternative syntax for return types",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trait": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trait_%28computer_programming%29",
+   "text": "Set of methods that extend the functionality of a class",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Turtle graphics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Turtle_graphics",
+   "text": "Vector graphics using a relative cursor on a Cartesian plane",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Two-dimensional pattern matching": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
@@ -957,6 +2005,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Type constructor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Type_constructor",
+   "text": "Feature of a typed formal language that builds new types from old ones",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Type conversion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Type_conversion",
+   "text": "Changing an expression from one data type to another",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Type introspection": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
@@ -970,6 +2034,14 @@
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Type punning",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Type qualifier": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Type_qualifier",
+   "text": "Type qualifier",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1021,6 +2093,54 @@
    "when": "2026-12-07"
   }
  ],
+ "Uniform function call syntax": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Uniform_function_call_syntax",
+   "text": "Programming language feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Uniqueness type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Uniqueness_type",
+   "text": "Concept in computing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Unit type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unit_type",
+   "text": "Type that allows only one value",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Update": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Update_%28SQL%29",
+   "text": "SQL statement",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "User-defined function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/User-defined_function",
+   "text": "Function provided by the user of a program or environment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Value semantics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Value_semantics",
+   "text": "Value semantics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Variable": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
@@ -1053,11 +2173,83 @@
    "when": "2026-12-06"
   }
  ],
+ "Variadic macro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Variadic_macro",
+   "text": "Macro taking a varying number of arguments",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Variadic template": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Variadic_template",
+   "text": "Templates in computer programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Virtual function": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_function",
+   "text": "Inheritable and overridable function or method for which dynamic dispatch is facilitated",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Virtual inheritance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_inheritance",
+   "text": "Technique in the C++ language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Virtual thread": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_thread",
+   "text": "Computational threads scheduled by a run-time library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Void safety": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Void_safety",
+   "text": "Feature of object-oriented programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Void type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Void_type",
+   "text": "Return type for functions that do not output values when called",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Weak typing": [
   {
    "source": "https://rosettacode.org/wiki/Category:Feature",
    "text": "Typing/Weak",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wildcard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wildcard_%28Java%29",
+   "text": "Generic type parameter in Java which can be constrained",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XML literals": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML_Literals",
+   "text": "XML Literals",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1067,6 +2259,22 @@
    "text": "Zahn's construct",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "constexpr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Constexpr",
+   "text": "C/C++ specifier referring to constant expression",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "decltype": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Decltype",
+   "text": "Specifier keyword to query an expression's type",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "eval": [
@@ -1093,6 +2301,14 @@
    "when": "2026-12-06"
   }
  ],
+ "long double": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Long_double",
+   "text": "Floating-point data type in C family languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "lvalue": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
@@ -1117,11 +2333,99 @@
    "when": "2026-12-06"
   }
  ],
+ "scanf": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scanf",
+   "text": "Control parameter used in programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "sizeof": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sizeof",
+   "text": "Storage size operator in C and C++",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "static": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Static_%28keyword%29",
+   "text": "Reserved word in some programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "static import": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Static_import",
+   "text": "Java programming language feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "static_cast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Static_cast",
+   "text": "C++ type conversion operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "strictfp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Strictfp",
+   "text": "Obsolete Java keyword for restricted floating-point calculations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "structured": [
   {
    "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
    "text": "structured",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "this": [
+  {
+   "source": "https://en.wikipedia.org/wiki/This_%28computer_programming%29",
+   "text": "In programming languages, the object or class the currently running code belongs to",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "typedef": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Typedef",
+   "text": "Keyword in programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "typename": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Typename",
+   "text": "C++ keyword",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "typeof": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Typeof",
+   "text": "Programming language operator",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "volatile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Volatile_%28computer_programming%29",
+   "text": "Keyword used in some programming languages to tag variables",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ]

@@ -1,10 +1,34 @@
 {
+ "ACL2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ACL2",
+   "text": "Programming language and theorem prover",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Homotopy type theory": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LEGO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LEGO_%28proof_assistant%29",
+   "text": "Proof assistant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Logic of Computable Functions (LCF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Logic_of_Computable_Functions",
+   "text": "Deductive system for computable functions by Dana Scott",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Miden": [
@@ -39,11 +63,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Prototype Verification System (PVS)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Prototype_Verification_System",
+   "text": "Proof assistant program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RISC Zero": [
   {
    "source": "https://github.com/sCrypt-Inc/awesome-zero-knowledge-proofs",
    "text": "Risc Zero",
    "via": "authority-finds.py (proof-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Twelf": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Twelf",
+   "text": "Logic programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ]

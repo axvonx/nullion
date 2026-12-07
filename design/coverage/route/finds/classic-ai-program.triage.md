@@ -1,0 +1,58 @@
+# Universe routing finds: classic-ai-program
+
+- 20Q (×1): **to the Inbox** as 20Q (npe): 20Q is a web-based AI guessing game built on a neural-network-style learner, online since about 2001.
+- AARON (×1): **to the Inbox** as AARON (leak): Harold Cohen's AARON is a named drawing and painting program developed from 1973.
+- Aleph (×1): **to the Inbox** as Aleph (heisenbug): Aleph is a Prolog-based inductive logic programming learning system from the early 2000s.
+- Anusaaraka (×1): **to the Inbox** as Anusaaraka (heisenbug): Anusaaraka is a named language-accessor and machine translation system for Indian languages, developed from 1995.
+- Cepheus (×1): **to the Inbox** as Cepheus (heisenbug): Cepheus is the University of Alberta poker program that played heads-up limit hold'em online from about 2008.
+- Chess (×1): not an answer: Chess is a game, not a named AI program.
+- Coupled pattern learner (×1): **to the Inbox** as Coupled pattern learner (heisenbug): The Coupled Pattern Learner is the named learning component of the NELL system, described in a 2010 paper.
+- Crazy Stone (×1): **to the Inbox** as Crazy Stone (race): Crazy Stone is Rémi Coulom's Monte Carlo Go program, first released in 2006.
+- CuckooChess (×1): **to the Inbox** as CuckooChess (heisenbug): CuckooChess is a chess engine and GUI released around 2009–2010.
+- D3web (×1): **to the Inbox** as D3web (heisenbug): D3web is a German expert-system shell for medical diagnosis developed at the University of Würzburg from about 2004.
+- Dipmeter Advisor (×1): **to the Inbox** as Dipmeter Advisor (race): Dipmeter Advisor is a named 1980s expert system for interpreting oil-well dipmeter logs.
+- Discovery system (×1): **to the Inbox** (judge unsure) as Discovery system (heisenbug): The name is generic and could refer to several scientific-discovery systems, so I cannot tell which is meant.
+- Dynamic Analysis and Replanning Tool (×1): **to the Inbox** as DART (race): DART was a DARPA logistics planning and replanning system from the early 1990s, named in the literature.
+- Expert systems for mortgages (×1): not an answer: A generic description of a category, not a named program.
+- First-order inductive learner (×1): **to the Inbox** as FOIL (race): FOIL is Quinlan's 1990 named inductive logic programming system.
+- GeneRec (×1): not an answer: GeneRec is a bare learning algorithm, not a named system.
+- Global Infectious Disease Epidemiology Network (×1): **to the Inbox** (judge unsure) as GIDEON (heisenbug): GIDEON is a 1990s knowledge-based epidemiology software; I cannot confirm it counts as an AI program.
+- Golem (×1): **to the Inbox** as Golem (race): Golem is a named inductive logic programming system by Muggleton and Feng (1990).
+- Graffiti (×1): not an answer: Graffiti is Palm's glyph-based handwriting input method, not an AI program.
+- Hierarchical temporal memory (×1): not an answer: HTM is a model or technique family, not a named system before 2012.
+- INGENIAS (×1): **to the Inbox** (judge unsure) as INGENIAS (heisenbug): INGENIAS is an agent-oriented methodology and toolkit, and I cannot confirm it counts as an AI program.
+- IPPOLIT (×1): **to the Inbox** (judge unsure) as IPPOLIT (heisenbug): I do not recognise this name as an AI program.
+- Iamus (×1): **to the Inbox** (judge unsure) as Iamus (race): Iamus is a Melomics composition system, but its first public appearance may fall around 2011–2012, which I cannot confirm.
+- Ikarus (×1): **to the Inbox** (judge unsure) as Ikarus (heisenbug): I do not recognise this name as a pre-2012 AI program.
+- IsaPlanner (×1): **to the Inbox** as IsaPlanner (heisenbug): IsaPlanner is a proof planning system for Isabelle from the early 2000s.
+- Jonny (×1): **to the Inbox** (judge unsure) as Jonny (heisenbug): I do not recognise this as a named AI program.
+- Knowledge Engineering Environment (×1): the model's name 'KEE' is already in the bank: KEE, Intellicorp's 1980s expert-system shell, is the system this long form names.
+- LOLITA (×1): **to the Inbox** as LOLITA (race): LOLITA was a large natural-language processing system built at Durham in the 1980s.
+- Lisp-based Intelligent Software Agents (×1): **to the Inbox** (judge unsure) as Lisp-based Intelligent Software Agents (race): This expansion may match a LISA rule engine, but I cannot confirm its date or origin.
+- Mindpixel (×1): **to the Inbox** as Mindpixel (race): Mindpixel was a 1990s crowd-sourced common-sense knowledge project aimed at AI.
+- MontyLingua (×1): **to the Inbox** as MontyLingua (race): MontyLingua is Hugo Liu's MIT natural-language processing toolkit, released in the early 2000s.
+- Naum (×1): **to the Inbox** (judge unsure) as Naum (heisenbug): I do not recognise this as a named AI program.
+- Nemesis (×1): **to the Inbox** (judge unsure) as Nemesis (heisenbug): I cannot tell whether this is a named AI program or a name used elsewhere.
+- PROWLER (×1): **to the Inbox** (judge unsure) as PROWLER (heisenbug): I cannot confirm a named AI program by this name or its date.
+- Production system (×1): not an answer: This is a generic technique or architecture term, not a named system.
+- Progol (×1): **to the Inbox** as Progol (race): Progol is Muggleton's inductive logic programming system, published in 1995.
+- REBEL (×1): **to the Inbox** (judge unsure) as REBEL (heisenbug): I cannot confirm a named AI system by this name.
+- Ringo (×1): **to the Inbox** as Ringo (race): Ringo was an MIT Media Lab collaborative-filtering music recommender from the mid-1990s.
+- Rules extraction system family (×1): **to the Inbox** (judge unsure) as Rules extraction system family (heisenbug): This may refer to the RULES expert-system family, but the phrasing is too generic to match a single named system.
+- Sargon 4 (×1): **to the Inbox** as Sargon 4 (heisenbug): Sargon is a chess program series first released in 1978, and this is one of its named versions.
+- Sargon III (×1): **to the Inbox** as Sargon III (race): Sargon III is a named chess program from the Spracklens' Sargon series, released in 1984.
+- Sargon V: World Class Chess (×1): **to the Inbox** as Sargon V: World Class Chess (heisenbug): This is a later release in the Sargon chess series, whose original program predates 2012.
+- Sigma knowledge engineering environment (×1): **to the Inbox** (judge unsure) as Sigma knowledge engineering environment (race): A SigmA knowledge engineering environment may exist, but I cannot confirm its date or details.
+- SmarThink (×1): **to the Inbox** (judge unsure) as SmarThink (heisenbug): I do not recognise this as a named AI program.
+- Socrates (×1): **to the Inbox** (judge unsure) as Socrates (heisenbug): I cannot identify a named AI program by this name.
+- Spike (×1): **to the Inbox** as Spike (race): Spike is the STScI planning and scheduling system used for the Hubble Space Telescope.
+- Stochastic Neural Analog Reinforcement Calculator (×1): **to the Inbox** as SNARC (race): SNARC was Minsky's 1951 neural-network reinforcement learning machine.
+- Strelka (×1): **to the Inbox** as Strelka (heisenbug): Strelka is a chess engine first released around 2008 to 2009.
+- System on TPTP (×1): **to the Inbox** as SystemOnTPTP (heisenbug): SystemOnTPTP is Sutcliffe's web service for running theorem provers from the TPTP library.
+- TAUM system (×1): **to the Inbox** as TAUM (race): TAUM was the Université de Montréal machine translation system of the 1970s, including TAUM-METEO.
+- The Eureka (×1): **to the Inbox** (judge unsure) as The Eureka (race): I do not recognise this as a named AI program, so a reviewer should check it.
+- ULTRA (×1): not an answer: ULTRA was the WWII codebreaking intelligence programme, not an AI program.
+- WebCrow (×1): **to the Inbox** as WebCrow (leak): WebCrow is an AI crossword-solving system described in papers from the mid-2000s, before 2012.
+- YaneuraOu (×1): not an answer: YaneuraOu is a shogi engine first released in the mid-2010s, after the 2012 cutoff.
+- Z3 Theorem Prover (×1): the model's name 'Z3' is already in the bank: Z3 is Microsoft Research's SMT solver and theorem prover, first released around 2007.
+- Zappa (×1): **to the Inbox** (judge unsure) as Zappa (race): Zappa is a chess engine by Anthony Cozzie, but I am not certain of its first release date relative to 2012.

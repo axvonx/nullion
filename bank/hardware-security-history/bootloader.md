@@ -88,3 +88,5 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Inbox
 - LinuxBoot (suggested: heisenbug)
 - Ventoy (suggested: leak)
+- Common Firmware Environment (CFE) | Common Firmware Environment (suggested: race)
+- Open Network Install Environment (ONIE) | Open Network Install Environment (suggested: race)

@@ -174,3 +174,4 @@ id: window-manager · domain: os-systems · status: approved
 - Noctalia | https://noctalia.dev/umbriel (suggested: heisenbug)
 - UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
 - steamcompmgr | steamcompmgr [ citation needed ] (suggested: race)
+- Skippy-XD (suggested: heisenbug)

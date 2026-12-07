@@ -111,6 +111,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Dynamic Monte Carlo method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_Monte_Carlo_method",
+   "text": "Dynamic Monte Carlo method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Generalized Hamiltonian Monte Carlo": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
@@ -149,6 +157,14 @@
    "when": "2026-12-07"
   }
  ],
+ "KBD algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KBD_algorithm",
+   "text": "Cluster update algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Laplace Dynamic HMC": [
   {
    "source": "https://blackjax-devs.github.io/blackjax/",
@@ -162,6 +178,14 @@
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "blackjax.mcmc.laplace_hmc",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Leimkuhler–Matthews method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leimkuhler%E2%80%93Matthews_method",
+   "text": "Leimkuhler–Matthews method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -181,11 +205,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Metropolis light transport": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Metropolis_light_transport",
+   "text": "Application of the Metropolis–Hastings algorithm to image rendering",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Metropolis-Hastings": [
   {
    "source": "https://docs.pymc.io/en/latest/api/samplers.html",
    "text": "pymc.smc.kernels.MH",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multicanonical ensemble": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multicanonical_ensemble",
+   "text": "Multicanonical ensemble",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -218,6 +258,14 @@
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "blackjax.smc.persistent_sampling",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pivot algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pivot_algorithm",
+   "text": "Pivot algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -255,6 +303,30 @@
    "text": "PreconditionedNoUTurnSampler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pseudo-marginal Metropolis–Hastings algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pseudo-marginal_Metropolis%E2%80%93Hastings_algorithm",
+   "text": "Monte Carlo sampling scheme",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Replica cluster move": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Replica_cluster_move",
+   "text": "Replica cluster move",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Reptation Monte Carlo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Reptation_Monte_Carlo",
+   "text": "Reptation Monte Carlo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Riemannian manifold Hamiltonian Monte Carlo": [
@@ -322,6 +394,22 @@
    "source": "https://blackjax-devs.github.io/blackjax/",
    "text": "Stochastic Gradient MCMC",
    "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Swendsen–Wang algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Swendsen%E2%80%93Wang_algorithm",
+   "text": "Swendsen–Wang algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Transition path sampling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Transition_path_sampling",
+   "text": "Transition path sampling",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

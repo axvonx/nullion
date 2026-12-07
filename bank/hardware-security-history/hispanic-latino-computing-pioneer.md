@@ -101,3 +101,4 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Soraida Martinez (suggested: race)
 - Theresa A. Maldonado (suggested: heisenbug)
 - Valentina L. Garza (suggested: heisenbug)
+- Cristiano Amon (suggested: race)

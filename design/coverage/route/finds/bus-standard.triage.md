@@ -1,0 +1,144 @@
+# Universe routing finds: bus-standard
+
+- AS-Interface (×1): **to the Inbox** as AS-Interface (race): AS-i is a real industrial sensor/actuator fieldbus and peripheral interface.
+- ATAPI (×1): **to the Inbox** as ATAPI (leak): ATAPI (AT Attachment Packet Interface) is a real peripheral interface for optical drives.
+- AXIe (×1): **to the Inbox** as AXIe (heisenbug): AXIe (AdvancedTCA Extensions for Instrumentation and Test) is a real modular bus standard.
+- Advanced Communications Riser (×1): **to the Inbox** as Advanced Communications Riser (ACR) (race): ACR is a real PC expansion riser slot standard.
+- Advanced Mezzanine Card (×1): **to the Inbox** as Advanced Mezzanine Card (AMC) (race): AMC is a real PICMG mezzanine standard with a PCI Express bus interface.
+- Advanced Telecommunications Computing Architecture (×1): **to the Inbox** as Advanced Telecommunications Computing Architecture (ATCA) (race): ATCA is a real PICMG platform standard defining backplane interconnect buses.
+- Apple Communication Slot (×1): **to the Inbox** as Apple Communications Slot (heisenbug): The Apple Communications Slot (ACS) was a real expansion slot on some Power Macintosh models.
+- Attachment Unit Interface (×1): **to the Inbox** as Attachment Unit Interface (AUI) (leak): AUI is a real IEEE 802.3 Ethernet transceiver interface.
+- Audio/modem riser (×1): **to the Inbox** as Audio/Modem Riser (AMR) (race): AMR is a real Intel expansion riser slot standard.
+- BiSS interface (×1): **to the Inbox** as BiSS interface (heisenbug): BiSS is a real open synchronous serial interface for encoders and sensors.
+- Bus SCS (×1): **to the Inbox** (judge unsure) as Bus SCS (heisenbug): I do not recognise a computer bus standard by this name.
+- Byteflight (×1): **to the Inbox** as byteflight (heisenbug): byteflight is a real BMW automotive bus, a FlexRay precursor.
+- CAN FD (×1): **to the Inbox** as CAN FD (leak): CAN FD (CAN with Flexible Data-Rate) is a real automotive bus standard.
+- CC-Link Open Automation Networks (×1): **to the Inbox** as CC-Link (race): CC-Link is a real industrial fieldbus; 'Open Automation Networks' is not its official expansion.
+- CE-ATA (×1): **to the Inbox** as CE-ATA (race): CE-ATA is a real consumer-electronics variant of the ATA storage interface.
+- CNVi (×1): **to the Inbox** as CNVi (heisenbug): CNVi is a real Intel interface connecting wireless connectivity modules to the SoC.
+- CRUVI FPGA card (×1): **to the Inbox** (judge unsure) as CRUVI FPGA card (heisenbug): I do not recognise CRUVI as a named bus or peripheral interface standard.
+- Camera Serial Interface (×1): **to the Inbox** as Camera Serial Interface (CSI) (leak): MIPI CSI is a real camera peripheral interface standard.
+- CcTalk (×1): **to the Inbox** as ccTalk (heisenbug): ccTalk is a real serial bus protocol for coin and bill validators.
+- Channel I/O (×1): **to the Inbox** as Channel I/O (race): Channel I/O is the real IBM mainframe system I/O architecture.
+- Channel Link (×1): **to the Inbox** as Channel Link (heisenbug): Channel Link is a real serial LVDS display and video interface from National Semiconductor/TI.
+- Commercial Standard Digital Bus (×1): **to the Inbox** (judge unsure) as Commercial Standard Digital Bus (heisenbug): I do not recognise a bus standard by this name.
+- Communications and networking riser (×1): **to the Inbox** as Communications and Networking Riser (CNR) (race): CNR is a real Intel PC expansion riser standard.
+- CompactPCI PlusIO (×1): **to the Inbox** as CompactPCI PlusIO (heisenbug): CompactPCI PlusIO is a real PICMG 2.30 extension for I/O on CompactPCI.
+- CompactPCI Serial (×1): **to the Inbox** as CompactPCI Serial (race): CompactPCI Serial is a real PICMG serial backplane bus standard.
+- Compact Camera Port 2 (×1): **to the Inbox** as Compact Camera Port 2 (race): CCP2 is a MIPI-related camera-to-processor serial interface used in mobile SoCs.
+- Computer Automated Measurement and Control (×1): the model's name 'CAMAC' is already in the bank: CAMAC (IEEE 583) is a crate-based data-acquisition bus standard.
+- DCEbus (×1): **to the Inbox** (judge unsure) as DCEbus (heisenbug): I cannot identify this as a known bus standard.
+- DeviceNet (×1): **to the Inbox** as DeviceNet (leak): DeviceNet is an ODVA industrial fieldbus based on CAN.
+- Digital Addressable Lighting Interface (×1): not an answer: DALI is a real lighting-control protocol, not a computer bus or peripheral interface.
+- Digital Control Bus (×1): **to the Inbox** (judge unsure) as Digital Control Bus (heisenbug): This looks like a generic descriptive phrase and I cannot confirm a specific standard by this name.
+- Digital Storage Systems Interconnect (×1): **to the Inbox** (judge unsure) as Digital Storage Systems Interconnect (heisenbug): I cannot recognise this as a named storage interconnect standard.
+- Digital current loop interface (×1): **to the Inbox** (judge unsure) as Digital Current Loop Interface (race): Current-loop serial interfaces are real, but I cannot confirm this exact named standard.
+- Display Data Channel (×1): **to the Inbox** as Display Data Channel (race): DDC is the VESA standard for monitor communication over display connectors.
+- Display Serial Interface (×1): **to the Inbox** as Display Serial Interface (leak): DSI is the MIPI serial interface for connecting displays to processors.
+- Dock connector (×1): **to the Inbox** as Dock connector (leak): The Apple Dock connector is a named peripheral and expansion connector standard.
+- EBUS (×1): **to the Inbox** as EBus (race): EBus was Sun Microsystems' expansion bus on UltraSPARC-era systems.
+- EIA-530 (×1): **to the Inbox** as EIA-530 (race): EIA-530 is an EIA serial data interface standard (RS-449 family).
+- Enclosure Services Interface (×1): **to the Inbox** as Enclosure Services Interface (race): ESI is a storage enclosure services interface standard tied to SCSI/SAS.
+- EnergyBus (×1): **to the Inbox** (judge unsure) as EnergyBus (heisenbug): I cannot confidently identify this as a computer bus standard.
+- Enhanced Small Disk Interface (×1): the model's name 'ESDI' is already in the bank: ESDI is a historical hard-disk drive interface standard.
+- EtherCAT (×1): **to the Inbox** as EtherCAT (leak): EtherCAT is an industrial Ethernet fieldbus standard.
+- ExpEther (×1): **to the Inbox** as ExpEther (heisenbug): ExpEther is a technology for extending PCI Express over Ethernet.
+- Extensible Host Controller Interface (×1): **to the Inbox** as xHCI (leak): xHCI is the Intel-led USB host controller interface specification.
+- External Bus Interface (×1): not an answer: This is a generic term for a microcontroller peripheral block, not a named standard.
+- External memory interface (×1): not an answer: This is a generic descriptive phrase, not a named standard.
+- FPGA Mezzanine Card (×1): **to the Inbox** as FMC (heisenbug): FMC (VITA 57) is a mezzanine expansion standard for FPGA boards.
+- Fieldbus (×1): not an answer: Fieldbus is a generic family term, not one named standard.
+- FlexRay (×1): **to the Inbox** as FlexRay (leak): FlexRay is an automotive in-vehicle bus standard (ISO 17458).
+- Floppy disk drive interface (×1): not an answer: This is a generic descriptive phrase rather than a named standard.
+- Foundation Fieldbus (×1): **to the Inbox** as Foundation Fieldbus (race): Real industrial fieldbus standard maintained by the FieldComm Group, used for process-control device networks.
+- Foundation Fieldbus H1 (×1): **to the Inbox** as Foundation Fieldbus H1 (race): H1 is the 31.25 kbit/s physical-layer variant of Foundation Fieldbus.
+- General-Purpose Serial Interface (×1): **to the Inbox** (judge unsure) as General-Purpose Serial Interface (race): I may recognise GPSI as an Ethernet transceiver interface, but I cannot confirm it well enough to call it a member.
+- General Motors Local Area Network (×1): **to the Inbox** as General Motors Local Area Network (race): GMLAN is GM's CAN-based in-vehicle network standard.
+- GeoPort (×1): **to the Inbox** as GeoPort (heisenbug): Apple's 1990s PowerBook port combining serial and modem functions.
+- H.100 (×1): **to the Inbox** as H.100 (heisenbug): ECTF H.100 is a computer-telephony bus standard for PC-based telephony cards.
+- HIL bus (×1): **to the Inbox** (judge unsure) as HIL bus (heisenbug): HIL is a generic term for hardware-in-the-loop and I do not recognise a specific named bus standard.
+- Hex-Bus (×1): **to the Inbox** as Hex-Bus (heisenbug): Texas Instruments' peripheral expansion bus for its TI-99/4 family of computers.
+- IEBus (×1): **to the Inbox** as IEBus (heisenbug): NEC's Inter-Equipment Bus, a serial bus for connecting microcontrollers in consumer and automotive equipment.
+- IEC 61883 (×1): **to the Inbox** as IEC 61883 (race): IEC standard for carrying audio/video streams over IEEE 1394 (FireWire).
+- IFSP (×1): **to the Inbox** (judge unsure) as IFSP (heisenbug): I do not recognise this as a named computer bus or peripheral interface standard.
+- INTERBUS (×1): **to the Inbox** as INTERBUS (race): Phoenix Contact's industrial fieldbus, standardised as IEC 61158 (Type 24).
+- IO-Link (×1): **to the Inbox** as IO-Link (race): IEC 61131-9 point-to-point interface for connecting sensors and actuators to controllers.
+- ISO 11783 (×1): **to the Inbox** as ISO 11783 (heisenbug): ISO standard for the agricultural tractor-implement bus, known as ISOBUS.
+- ISO 11992 (×1): **to the Inbox** as ISO 11992 (heisenbug): ISO standard for the electrical and data interface between tractors and trailers.
+- Intel Communication Streaming Architecture (×1): **to the Inbox** as Intel Communications Streaming Architecture (heisenbug): Intel's dedicated bus linking the chipset and a network controller, known as CSA.
+- JESD204B (×1): **to the Inbox** as JESD204B (heisenbug): JEDEC high-speed serial interface standard between data converters and logic devices.
+- JTAG (×1): **to the Inbox** as JTAG (leak): IEEE 1149.1 test access port standard, widely used for chip debugging and programming.
+- Joint Level Interface Protocol (×1): **to the Inbox** (judge unsure) as Joint Level Interface Protocol (heisenbug): I do not recognise this as a named computer bus or peripheral interface standard.
+- LANC (×1): **to the Inbox** as LANC (heisenbug): Sony's Control L remote-control port used on camcorders and other video equipment.
+- LAN eXtensions for Instrumentation (×1): **to the Inbox** as LAN eXtensions for Instrumentation (race): LXI is an Ethernet-based standard for test and measurement instrument interfaces.
+- Local Interconnect Network (×1): **to the Inbox** as Local Interconnect Network (race): LIN is a low-cost serial bus standard used in automotive subsystems.
+- Look-Aside Interface (×1): **to the Inbox** as Look-Aside Interface (heisenbug): The Network Processing Forum's LA-1 interface between network processors and lookup devices.
+- M-Module (×1): **to the Inbox** (judge unsure) as M-Module (heisenbug): I may associate M-Module with an early mezzanine-card standard, but I cannot confirm it well enough to call it a member.
+- M-PHY (×1): **to the Inbox** as M-PHY (heisenbug): MIPI Alliance physical-layer standard used with UniPro in UFS and other mobile interfaces.
+- MADI (×1): not an answer: MADI (AES10) is a multichannel digital audio transport link, not a computer bus or peripheral interface standard.
+- MBus (×1): **to the Inbox** as MBus (race): MBus is a named on-chip/chip-to-chip multi-drop bus for low-power sensor systems.
+- MicroTCA (×1): **to the Inbox** as MicroTCA (leak): MicroTCA is a PICMG modular computing and expansion backplane standard.
+- Microsecond Bus (×1): not an answer: No recognised computer bus standard goes by this name.
+- Microsoft pen protocol (×1): **to the Inbox** as Microsoft Pen Protocol (race): Microsoft Pen Protocol is a named digitizer-pen communication protocol for input peripherals.
+- Mobile Display Digital Interface (×1): **to the Inbox** as MDDI (Mobile Display Digital Interface) (race): MDDI is a named serial display interface standard for mobile devices.
+- Mobile High-Definition Link (×1): **to the Inbox** as MHL (Mobile High-Definition Link) (leak): MHL is a named mobile-to-display interface standard.
+- Mobile PCI Express Module (×1): **to the Inbox** as MXM (Mobile PCI Express Module) (race): MXM is a named GPU module expansion standard built on PCI Express.
+- Multi-Drop Bus / Internal Communication Protocol (×1): **to the Inbox** as MDB (Multi-Drop Bus) (race): MDB, the Multi-Drop Bus / Internal Communication Protocol, is a named peripheral interface standard for vending machine devices.
+- NFC-WI (×1): **to the Inbox** as NFC-WI (heisenbug): NFC-WI (NFC Wired Interface) is a named NFC Forum host-to-controller interface standard.
+- NMEA 2000 (×1): **to the Inbox** as NMEA 2000 (race): NMEA 2000 is a named CAN-based instrument bus standard for marine electronics.
+- Open Pluggable Specification (×1): **to the Inbox** as OPS (Open Pluggable Specification) (heisenbug): OPS is a named pluggable computing module interface standard for display systems.
+- PCI Mezzanine Card (×1): **to the Inbox** as PMC (PCI Mezzanine Card) (leak): PMC (IEEE 1386) is a named mezzanine expansion card standard for PCI.
+- PCI eXtensions for Instrumentation (×1): the model's name 'PXI' is already in the bank: PXI is a named PCI-based modular instrumentation bus standard.
+- PICMG 1.0 (×1): **to the Inbox** as PICMG 1.0 (race): PICMG 1.0 is the original PICMG PCI/ISA passive backplane specification.
+- PICMG 1.1 (×1): **to the Inbox** as PICMG 1.1 (race): PICMG 1.1 is a named PICMG specification for SCSI on the backplane.
+- PICMG 1.2 (×1): **to the Inbox** as PICMG 1.2 (race): PICMG 1.2 is a named PICMG specification for InfiniBand backplanes.
+- PICMG 1.3 (×1): **to the Inbox** as PICMG 1.3 (race): PICMG 1.3 is the named SHB Express (PCI Express) backplane specification.
+- PICMG 2.11 (×1): **to the Inbox** (judge unsure) as PICMG 2.11 (heisenbug): PICMG 2.x is a real CompactPCI family, but I cannot confirm what 2.11 covers.
+- PICMG 2.12 (×1): **to the Inbox** (judge unsure) as PICMG 2.12 (heisenbug): PICMG 2.x is a real CompactPCI family, but I cannot confirm what 2.12 covers.
+- PICMG 2.14 (×1): **to the Inbox** as PICMG 2.14 (heisenbug): PICMG 2.14 is a named CompactPCI multi-transport specification.
+- PICMG 2.15 (×1): **to the Inbox** (judge unsure) as PICMG 2.15 (heisenbug): PICMG 2.x is a real CompactPCI family, but I cannot confirm what 2.15 covers.
+- PICMG 2.2 (×1): **to the Inbox** as PICMG 2.2 (heisenbug): PICMG 2.2 is the named CompactPCI component specification.
+- PICMG 2.3 (×1): **to the Inbox** as PICMG 2.3 (heisenbug): PICMG 2.3 is the named CompactPCI Ethernet/PCI Express specification.
+- PICMG 2.4 (×1): **to the Inbox** as PICMG 2.4 (heisenbug): PICMG 2.4 is the named CompactPCI telecom specification.
+- PICMG 2.5 (×1): **to the Inbox** as PICMG 2.5 (heisenbug): PICMG 2.5 is the CompactPCI power interface specification, a named backplane standard.
+- PICMG 2.9 (×1): **to the Inbox** as PICMG 2.9 (heisenbug): PICMG 2.9 is the CompactPCI system management bus specification.
+- PLCBUS (×1): not an answer: PLCBUS is a powerline home-automation control protocol, not a computer bus or peripheral interface.
+- Parallel Peripheral Interface (×1): not an answer: This is a generic description, not a named standard; the real name for the 8255 chip is Programmable Peripheral Interface.
+- Peripheral Sensor Interface 5 (×1): **to the Inbox** as PSI5 (heisenbug): PSI5 is a named automotive sensor-to-ECU peripheral interface standard.
+- PictBridge (×1): **to the Inbox** as PictBridge (leak): PictBridge is the CIPA DC-001 standard for direct camera-to-printer USB connection.
+- Pmod Interface (×1): **to the Inbox** as Pmod interface (race): The Pmod interface is Digilent's named peripheral module connector standard for FPGA and microcontroller boards.
+- PoweredUSB (×1): **to the Inbox** as PoweredUSB (leak): PoweredUSB is a named USB-based peripheral connector standard, used mainly for point-of-sale devices.
+- Qualcomm MSM Interface (×1): **to the Inbox** (judge unsure) as Qualcomm MSM Interface (heisenbug): I am not sure this is a named public standard; it may be an internal Qualcomm chip interface.
+- RS-449 (×1): **to the Inbox** as RS-449 (leak): RS-449 is the EIA serial interface standard for DTE-to-DCE connections.
+- S/PDIF (×1): **to the Inbox** as S/PDIF (leak): S/PDIF is the named Sony/Philips digital audio interface standard for connecting audio devices.
+- SDI-12 (×1): **to the Inbox** as SDI-12 (race): SDI-12 is a named serial sensor interface standard for environmental monitoring devices.
+- SENT (×1): **to the Inbox** as SENT (race): SENT (Single Edge Nibble Transmission, SAE J2716) is a named automotive sensor interface standard.
+- SERCOS interface (×1): **to the Inbox** as SERCOS interface (heisenbug): SERCOS is a named real-time industrial automation bus standard.
+- SGPIO (×1): **to the Inbox** as SGPIO (race): SGPIO (Serial General Purpose Input/Output, SFF-8485) is a named storage-backplane interface standard.
+- SPI-3 (×1): **to the Inbox** as SPI-3 (leak): SPI-3 is the ANSI T10 SCSI Parallel Interface-3 standard.
+- Serial Bus Protocol 2 (×1): **to the Inbox** as SBP-2 (race): SBP-2 is the IEEE 1394 Serial Bus Protocol 2 standard.
+- Serial Digital Video Out (×1): **to the Inbox** as SDVO (race): SDVO (Serial Digital Video Out) is a named Intel graphics-to-display peripheral interface.
+- ServerNet (×1): **to the Inbox** as ServerNet (heisenbug): ServerNet is a named high-speed system-area interconnect originally from Tandem.
+- Simple Sensor Interface protocol (×1): **to the Inbox** as Simple Sensor Interface (SSI) (race): SSI is a named synchronous serial interface protocol for absolute encoders and sensors.
+- Single Wire Protocol (×1): **to the Inbox** as Single Wire Protocol (heisenbug): Single Wire Protocol (SWP, ETSI TS 102 613) is a named single-wire interface between SIM and NFC hardware.
+- Springboard expansion slot (×1): **to the Inbox** as Springboard expansion slot (leak): The Springboard slot is Apple's named expansion connector used in several PowerBook and iMac models.
+- Synchronous Serial Interface (×1): **to the Inbox** (judge unsure) as Synchronous Serial Interface (race): This is a generic description, though it may match a named vendor peripheral such as Freescale's SSI block.
+- Synchronous Serial Port (×1): **to the Inbox** (judge unsure) as Synchronous Serial Port (heisenbug): This is a generic term used by several vendors, not clearly a single named standard.
+- TDM bus (×1): **to the Inbox** (judge unsure) as TDM bus (race): TDM bus is a generic term, though named telecom buses such as H.100 and MVIP exist.
+- Train communication network (×1): **to the Inbox** as Train Communication Network (race): IEC 61375 TCN is a named vehicle bus standard for communication among train computers.
+- Transition-minimized differential signaling (×1): not an answer: TMDS is a signalling technique used inside DVI and HDMI, not a bus or interface standard itself.
+- Tube (×1): not an answer: Not a computing standard or interface name.
+- UALink (×1): **to the Inbox** as UALink (race): UALink is an open accelerator interconnect standard for scale-up computer systems.
+- UCIe (×1): **to the Inbox** as UCIe (leak): Universal Chiplet Interconnect Express is a named die-to-die interconnect standard.
+- UEXT (×1): **to the Inbox** as UEXT (heisenbug): Olimex UEXT is a named expansion connector standard for embedded boards with SPI, I2C and UART.
+- USB On-The-Go (×1): **to the Inbox** as USB On-The-Go (leak): USB On-The-Go (USB OTG) is a named supplement to the USB standard for peer-to-peer connections.
+- USB hardware (×1): not an answer: A generic category of hardware, not a named standard.
+- UniPro (×1): **to the Inbox** as UniPro (heisenbug): MIPI UniPro is a named interconnect protocol standard, used for example under UFS.
+- UniPro protocol stack (×1): not an answer: A description of the layers within the UniPro standard, not a separate named standard.
+- V-by-One US (×1): **to the Inbox** as V-by-One US (heisenbug): THine's V-by-One US is a named high-speed serial interface for displays and cameras.
+- VESA Digital Flat Panel (×1): **to the Inbox** as VESA Digital Flat Panel (race): VESA DFP is a named digital display interface standard based on DVI signalling.
+- VLYNQ (×1): **to the Inbox** as VLYNQ (heisenbug): VLYNQ is a named serial bus and peripheral interface used in Texas Instruments SoCs.
+- Vehicle Area Network (×1): **to the Inbox** as Vehicle Area Network (race): Vehicle Area Network (VAN) is a named automotive bus standard.
+- Video-in video-out (×1): not an answer: A generic description of a graphics card port (VIVO), not a named standard.
+- VirtualLink (×1): **to the Inbox** as VirtualLink (heisenbug): VirtualLink is a named USB-C based interface standard for VR headsets.
+- Wiegand interface (×1): **to the Inbox** as Wiegand (race): Wiegand is a named de facto interface protocol for card readers and access control peripherals.

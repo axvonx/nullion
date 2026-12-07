@@ -1195,3 +1195,18 @@ id: unix-daemon · domain: os-systems · status: approved
 
 ## Inbox
 - biod | biod [ 3 ] (suggested: race)
+- Automounter (suggested: race)
+- amd | Berkeley Automounter (suggested: heisenbug)
+- devfsd (suggested: race)
+- DeviceKit (suggested: heisenbug)
+- esound | Enlightened Sound Daemon (suggested: race)
+- fcron (suggested: race)
+- FAM | File Alteration Monitor (suggested: heisenbug)
+- giFT (suggested: heisenbug)
+- Kudzu (suggested: heisenbug)
+- mrd6 | Multicast Routing Daemon v6 (suggested: heisenbug)
+- OpenOSPFD (suggested: heisenbug)
+- qpsmtpd (suggested: heisenbug)
+- spamd (suggested: race)
+- stratisd | Stratis (suggested: heisenbug)
+- UnrealIRCd (suggested: heisenbug)

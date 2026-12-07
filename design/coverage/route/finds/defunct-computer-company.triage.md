@@ -1,0 +1,206 @@
+# Universe routing finds: defunct-computer-company
+
+- AEG (×1): not an answer: AEG is a German electrical company that still trades under its own name, even though its computer division was sold off.
+- ALi Corporation (×1): **to the Inbox** as ALi Corporation (race): Taiwanese chipset maker (formerly Acer Laboratories) that was merged into MediaTek in 2011.
+- Action Computer Enterprise (×1): **to the Inbox** (judge unsure) as Action Computer Enterprise (race): I do not recognise this as a hardware maker, so it goes to a reviewer.
+- Actix Systems (×1): **to the Inbox** (judge unsure) as Actix Systems (race): I cannot confirm this as a hardware maker, so it goes to a reviewer.
+- AdStar (×1): **to the Inbox** as AdStar (race): IBM's disk-drive subsidiary, absorbed back into IBM and then sold to Hitachi, so the name no longer trades independently.
+- Ad Lib, Inc. (×1): **to the Inbox** as Ad Lib, Inc. (leak): Maker of the Ad Lib sound cards, which ceased operating as an independent company in the 1990s.
+- Advanced Digital Corporation (×1): **to the Inbox** (judge unsure) as Advanced Digital Corporation (race): I cannot confirm a hardware-making company by this name, so it goes to a reviewer.
+- Alaris, Inc. (×1): not an answer: Alaris was a medical-device maker, not a computer hardware company.
+- Alliance Semiconductor (×1): not an answer: The company still operates, now under the Alliance Memory name.
+- Alloy Computer Products (×1): **to the Inbox** (judge unsure) as Alloy Computer Products (race): I believe this was a hardware maker but cannot confirm its fate, so it goes to a reviewer.
+- Ambra Personal Computers (×1): **to the Inbox** (judge unsure) as Ambra Personal Computers (race): Ambra was an Italian PC brand, but I cannot confirm whether the company still exists, so it goes to a reviewer.
+- Apparat, Inc. (×1): **to the Inbox** (judge unsure) as Apparat, Inc. (race): I cannot confirm this as a hardware maker, so it goes to a reviewer.
+- Aquantia Corporation (×1): **to the Inbox** as Aquantia Corporation (leak): Ethernet chip maker acquired by Marvell in 2019 and no longer independent.
+- Artesian Builds (×1): **to the Inbox** (judge unsure) as Artesian Builds (race): I do not recognise this name, so it goes to a reviewer.
+- Asanté Technologies (×1): **to the Inbox** (judge unsure) as Asanté Technologies (leak): A networking hardware maker whose current status I cannot confirm, so it goes to a reviewer.
+- Astec (×1): **to the Inbox** (judge unsure) as Astec (leak): Power-supply maker whose status and fit with computer hardware I cannot confirm, so it goes to a reviewer.
+- Atari, Inc. (×1): **to the Inbox** as Atari, Inc. (npe): The original Atari, Inc. maker of arcade and home hardware, which was split in 1984 and no longer exists under that name.
+- Avatar Systems (×1): **to the Inbox** (judge unsure) as Avatar Systems (race): I do not recognise this name, so it goes to a reviewer.
+- Billings Computer (×1): **to the Inbox** (judge unsure) as Billings Computer (race): I cannot confirm a hardware maker by this name, so it goes to a reviewer.
+- BitBoys (×1): **to the Inbox** as BitBoys (race): Finnish graphics-chip design firm acquired by ATI in 2001.
+- Blue Chip Electronics (×1): **to the Inbox** (judge unsure) as Blue Chip Electronics (race): I cannot confirm this as a hardware maker or its current status, so it goes to a reviewer.
+- Bridge Communications (×1): **to the Inbox** as Bridge Communications (race): Networking hardware maker acquired by 3Com in 1987.
+- Britton Lee, Inc. (×1): **to the Inbox** as Britton Lee, Inc. (heisenbug): Database-machine maker absorbed by Sybase in 1987.
+- Broadcom Corporation (×1): **to the Inbox** as Broadcom Corporation (npe): The company merged into Avago in 2016, and the Broadcom name now belongs to the merged firm.
+- Busicom (×1): **to the Inbox** as Busicom (race): Japanese calculator maker that commissioned the Intel 4004 and has since ceased to exist.
+- CADO Systems (×1): **to the Inbox** (judge unsure) as CADO Systems (heisenbug): I do not recognise this as a hardware maker, so it needs review.
+- CMS Computers (×1): **to the Inbox** (judge unsure) as CMS Computers (race): I cannot confirm this as a hardware maker or whether it still exists.
+- CSR plc (×1): **to the Inbox** as CSR plc (race): Cambridge Silicon Radio, a chip maker, was acquired by Qualcomm in 2016 and no longer trades independently.
+- Caelus Memories (×1): **to the Inbox** (judge unsure) as Caelus Memories (heisenbug): I cannot confirm this as a memory hardware maker or its current status.
+- Calao Systems (×1): **to the Inbox** (judge unsure) as Calao Systems (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Callan Data Systems (×1): **to the Inbox** (judge unsure) as Callan Data Systems (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Celio Technology Corporation (×1): **to the Inbox** (judge unsure) as Celio Technology Corporation (race): I believe it made network and handheld computing devices, but I cannot confirm its hardware scope or current status.
+- Centurion Computer Corporation (×1): **to the Inbox** (judge unsure) as Centurion Computer Corporation (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Chinon Industries (×1): **to the Inbox** as Chinon Industries (race): Japanese maker of floppy and optical drives that ceased operating under its own name.
+- Chromatics Inc. (×1): **to the Inbox** as Chromatics (race): An early-1980s colour graphics computer maker that no longer exists.
+- ClearCube (×1): **to the Inbox** (judge unsure) as ClearCube (race): I believe it made blade PC hardware, but I cannot confirm its current status.
+- ClearSpeed (×1): **to the Inbox** (judge unsure) as ClearSpeed (race): I believe it made array processor chips, but I cannot confirm whether it still trades.
+- Columbia Data Products (×1): **to the Inbox** as Columbia Data Products (race): A 1980s IBM PC clone maker that was later absorbed and no longer operates independently.
+- Com21 (×1): **to the Inbox** (judge unsure) as Com21 (race): I believe it made cable modems, which are networking rather than computer hardware, and I cannot confirm its status.
+- Commodore USA (×1): **to the Inbox** as Commodore USA (race): A revived-brand PC maker that ceased operating around 2014; the Commodore name is a defunct company's brand.
+- Computer Peripherals (×1): **to the Inbox** (judge unsure) as Computer Peripherals (heisenbug): I cannot confirm this as a specific hardware maker or its current status.
+- Computer Research Corporation (×1): **to the Inbox** (judge unsure) as Computer Research Corporation (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Computer Technology Limited (×1): **to the Inbox** (judge unsure) as Computer Technology Limited (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Computer Transceiver Systems, Inc. (×1): **to the Inbox** (judge unsure) as Computer Transceiver Systems, Inc. (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Computing-Tabulating-Recording Company (×1): **to the Inbox** as Computing-Tabulating-Recording Company (race): The 1911 predecessor of IBM, a tabulating-machine maker that was renamed IBM in 1924 and no longer exists under its own name.
+- ConSentry Networks (×1): **to the Inbox** (judge unsure) as ConSentry Networks (race): I believe it made network switches, which are outside computer hardware scope, and I cannot confirm its status.
+- Concentric Data Systems (×1): **to the Inbox** (judge unsure) as Concentric Data Systems (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Constellation 3D (×1): **to the Inbox** as Constellation 3D (race): A graphics chip developer that went bankrupt around 2001 and no longer operates.
+- Core International (×1): **to the Inbox** (judge unsure) as Core International (heisenbug): I cannot confirm this as a hardware maker or its current status.
+- Corollary, Inc. (×1): **to the Inbox** (judge unsure) as Corollary, Inc. (heisenbug): I believe it made multibus-era computer systems, but I cannot confirm its status.
+- Corona Data Systems (×1): **to the Inbox** (judge unsure) as Corona Data Systems (race): Likely a 1980s portable PC maker, but I cannot confirm its history or current status.
+- Crypto AG (×1): **to the Inbox** (judge unsure) as Crypto AG (race): Swiss cipher-machine maker that was wound down and rebranded in 2018, but it is unclear whether cipher devices count as computer hardware.
+- Crystal River Engineering (×1): **to the Inbox** (judge unsure) as Crystal River Engineering (race): Audio and signal-processing hardware firm, but I cannot confirm its current status.
+- Cumulus Corporation (×1): **to the Inbox** (judge unsure) as Cumulus Corporation (heisenbug): I do not recognise this as a computer hardware maker.
+- Czerweny Electrónica (×1): **to the Inbox** (judge unsure) as Czerweny Electrónica (heisenbug): I do not recognise this company.
+- DK'Tronics (×1): **to the Inbox** as DK'Tronics (race): UK maker of ZX Spectrum keyboards and peripherals that has since ceased independent trading.
+- Daqri (×1): **to the Inbox** as Daqri (race): Augmented-reality wearable hardware maker that went bankrupt in 2021 and had its assets sold.
+- Dauphin Technology (×1): **to the Inbox** (judge unsure) as Dauphin Technology (heisenbug): Possibly a disk-drive maker, but I cannot confirm its history.
+- Davidge Data Systems (×1): **to the Inbox** (judge unsure) as Davidge Data Systems (heisenbug): I do not recognise this company.
+- Decillionix (×1): **to the Inbox** (judge unsure) as Decillionix (heisenbug): I do not recognise this name and cannot verify it.
+- Dehomag (×1): **to the Inbox** as Dehomag (race): Deutsche Hollerith Maschinen Gesellschaft, IBM's German punched-card machine maker, absorbed into IBM and no longer trading under its own name.
+- Delta Computer (×1): **to the Inbox** (judge unsure) as Delta Computer (heisenbug): The name is too generic to identify a specific company.
+- Dicomed (×1): **to the Inbox** (judge unsure) as Dicomed (heisenbug): Possibly a 1980s imaging-hardware firm later absorbed, but I cannot confirm it.
+- Dietz Computer Systems (×1): **to the Inbox** (judge unsure) as Dietz Computer Systems (heisenbug): I do not recognise this company.
+- Documation (×1): **to the Inbox** (judge unsure) as Documation (heisenbug): Possibly a word-processing hardware firm, but I cannot confirm its history.
+- EMachines (×1): not an answer: eMachines is explicitly Out: a brand owned by Acer, not a company that no longer exists.
+- Edge Tech Corp (×1): **to the Inbox** (judge unsure) as Edge Tech Corp (heisenbug): The name is too generic to identify a specific hardware maker.
+- EduQuest (×1): **to the Inbox** (judge unsure) as EduQuest (heisenbug): Possibly an educational software firm, which would be Out, but I cannot confirm it.
+- Elektronika (×1): **to the Inbox** (judge unsure) as Elektronika (npe): A Soviet-era computer brand and production association, but I cannot confirm whether the company still trades under its own name.
+- Energy Micro (×1): **to the Inbox** as Energy Micro (race): Norwegian microcontroller maker acquired by Silicon Labs in 2013, so the company no longer exists independently.
+- Enfora (×1): **to the Inbox** (judge unsure) as Enfora (heisenbug): Wireless modem and module maker that may have been acquired, but I cannot confirm its current status.
+- Epoch Systems (×1): **to the Inbox** (judge unsure) as Epoch Systems (heisenbug): I cannot confirm this company or its hardware.
+- Esprit Systems (×1): **to the Inbox** (judge unsure) as Esprit Systems (heisenbug): Possibly a PC clone builder, but I cannot confirm its history.
+- Eurocom Corporation (×1): **to the Inbox** (judge unsure) as Eurocom Corporation (heisenbug): The name is too generic to identify a specific company.
+- Evergreen Technologies (×1): **to the Inbox** (judge unsure) as Evergreen Technologies (heisenbug): The name is too generic to identify a specific hardware maker.
+- Exinda (×1): **to the Inbox** (judge unsure) as Exinda (race): Network appliance maker, unclear whether it counts as computer hardware or whether the name survives.
+- Facit (×1): **to the Inbox** (judge unsure) as Facit (leak): Swedish calculator and computer maker, but the brand may still trade under later owners.
+- Fairchild Camera and Instrument (×1): **to the Inbox** as Fairchild Camera and Instrument (leak): Semiconductor maker that split up and was sold off in 1987, so the parent company is gone.
+- Fairchild Systems (×1): **to the Inbox** (judge unsure) as Fairchild Systems (race): Possibly a Fairchild computer subsidiary, but I cannot confirm its details.
+- Farallon Computing (×1): **to the Inbox** as Farallon Computing (race): Mac networking hardware maker that was later absorbed and no longer trades under its name.
+- Ferranti-Packard (×1): **to the Inbox** as Ferranti-Packard (race): Canadian computer maker (FP-6000 mainframe) that no longer exists as an independent company.
+- Finisar (×1): **to the Inbox** (judge unsure) as Finisar (leak): Optical networking component maker absorbed by Coherent, but it is borderline as computer hardware.
+- Flare Technology (×1): **to the Inbox** (judge unsure) as Flare Technology (race): I do not recognise this as a computer hardware maker.
+- Ford Instrument Company (×1): **to the Inbox** as Ford Instrument Company (race): Mid-century US maker of fire-control and navy computing equipment, later absorbed into Sperry.
+- Formac Elektronik GmbH (×1): **to the Inbox** (judge unsure) as Formac Elektronik GmbH (heisenbug): German Mac graphics and display hardware maker, but I cannot confirm its current status.
+- Friden, Inc. (×1): the model's name 'Friden' is already in the bank: Calculator and Flexowriter maker bought by Singer in 1963, and the Friden name was dropped.
+- Fuhu (×1): **to the Inbox** as Fuhu (heisenbug): Kids' tablet maker (Nabi) that has since shut down or been sold off.
+- Fujitsu Computer Products of America (×1): **to the Inbox** (judge unsure) as Fujitsu Computer Products of America (heisenbug): Fujitsu's US disk drive subsidiary, but I cannot confirm whether the name survives.
+- Gadzoox (×1): **to the Inbox** as Gadzoox Networks (heisenbug): Fibre Channel storage networking hardware maker absorbed by Computer Network Technology.
+- GameFace Labs (×1): **to the Inbox** (judge unsure) as GameFace Labs (heisenbug): I do not recognise this as a game hardware maker.
+- GammaLink (×1): **to the Inbox** as GammaLink (race): Fax and voice board maker acquired by Dialogic in 1997, so the name is gone.
+- Gateway, Inc. (×1): not an answer: Gateway is a brand still sold by Acer, which is explicitly excluded.
+- General Micro-electronics (×1): **to the Inbox** as General Microelectronics (heisenbug): Early MOS chip maker from the 1960s and 1970s that no longer operates independently.
+- General Precision Equipment (×1): **to the Inbox** as General Precision Equipment (race): US parent of Librascope, which made computers, absorbed by Singer in 1968.
+- Gnodal (×1): **to the Inbox** (judge unsure) as Gnodal (heisenbug): UK high-performance switch maker absorbed by Cray, but it is borderline as computer hardware.
+- Grayshift (×1): **to the Inbox** (judge unsure) as Grayshift (heisenbug): Phone-forensics hardware maker acquired by Magnet Forensics, but I cannot confirm the name status.
+- Hand Held Products (×1): **to the Inbox** as Hand Held Products (race): Barcode scanner maker absorbed by Honeywell in 2008, and the name was dropped.
+- Harris Corporation (×1): **to the Inbox** (judge unsure) as Harris Corporation (npe): Made minicomputers, but the company was merged into L3Harris in 2019 and its status is unclear.
+- Hewlett-Packard (×1): **to the Inbox** (judge unsure) as Hewlett-Packard (off-by-one): The original company split in 2015 into HP Inc. and HPE, which trade under their own names.
+- History of Norsk Data (×1): not an answer: This is a page title, not a company name.
+- Hitachi Data Systems (×1): **to the Inbox** as Hitachi Data Systems (leak): Storage maker absorbed into Hitachi Vantara in 2017, so the name no longer trades.
+- Hoeft & Wessel AG (×1): **to the Inbox** (judge unsure) as Hoeft & Wessel AG (race): Possibly a German data-processing equipment maker, but I cannot confirm its fate.
+- Honeywell (×1): not an answer: Honeywell still trades under its own name; only its computer business was sold to Bull.
+- Husky (×1): **to the Inbox** as Husky Computers (race): Husky Computers Ltd made the Husky Hunter portable and went under in the 1980s.
+- Hypercom (×1): **to the Inbox** as Hypercom (leak): Payment-terminal hardware maker acquired by VeriFone in 2016, retiring the name.
+- IBM Microelectronics (×1): **to the Inbox** as IBM Microelectronics (race): IBM's chip division, sold to GlobalFoundries in 2015, so the name no longer operates independently.
+- InVisage Technologies (×1): **to the Inbox** (judge unsure) as InVisage Technologies (race): Image-sensor firm; I cannot confirm whether it has since been absorbed or closed.
+- Indrema (×1): **to the Inbox** as Indrema (race): Indrema Entertainment built the L600 Linux game console, never shipped it, and dissolved around 2001.
+- Inforex 1300 Systems (×1): **to the Inbox** (judge unsure) as Inforex (heisenbug): The Inforex data-terminal maker may be real, but I cannot confirm its status or the product name.
+- Information Control Systems (×1): **to the Inbox** (judge unsure) as Information Control Systems (heisenbug): I do not recognise a hardware maker by this name and cannot confirm it.
+- Intersil (×1): **to the Inbox** as Intersil (leak): Chip maker absorbed by Renesas in 2017; the name survives only as a former brand inside it.
+- Irwin Magnetic Systems (×1): **to the Inbox** (judge unsure) as Irwin Magnetic Systems (race): Possibly a magnetic storage maker, but I cannot confirm its history.
+- Ithaca InterSystems (×1): **to the Inbox** (judge unsure) as Ithaca InterSystems (race): Possibly a 1980s PC hardware maker from Ithaca, NY, but I cannot confirm its status.
+- JT Storage (×1): **to the Inbox** as JTS Corporation (race): Hard-drive maker founded by Jack Tramiel that went bankrupt around 1999.
+- Jonos (×1): **to the Inbox** (judge unsure) as Jonos (heisenbug): I do not recognise a hardware maker by this name and cannot confirm it.
+- Kalok (×1): **to the Inbox** (judge unsure) as Kalok (heisenbug): I do not recognise a hardware maker by this name and cannot confirm it.
+- Kennedy Company (×1): **to the Inbox** (judge unsure) as Kennedy Company (race): Possibly a 1960s magnetic-tape maker, but I cannot confirm its fate.
+- Korea Data Systems (×1): **to the Inbox** (judge unsure) as Korea Data Systems (heisenbug): Possibly a Korean computer maker, but I cannot confirm its status.
+- Kraft Systems (×1): **to the Inbox** (judge unsure) as Kraft Systems (heisenbug): Possibly a computer peripherals maker, but I cannot confirm it.
+- Lear Siegler (×1): **to the Inbox** as Lear Siegler (leak): Maker of the ADM-3A terminal, acquired and broken up in the late 1980s.
+- Librex Computer Systems (×1): **to the Inbox** (judge unsure) as Librex Computer Systems (heisenbug): I do not recognise a hardware maker by this name and cannot confirm it.
+- Litl (×1): **to the Inbox** (judge unsure) as Litl (race): Possibly the maker of the Litl webbook thin client, but I cannot confirm its status.
+- Lytro (×1): **to the Inbox** (judge unsure) as Lytro (race): Light-field camera maker that was wound down, but a camera may not count as computer hardware.
+- Made in Space, Inc. (×1): not an answer: Space 3D-printing firm, not a computer hardware maker, and not in scope.
+- Marchant Calculating Machine Company (×1): **to the Inbox** as Marchant Calculating Machine Company (race): Calculating-machine maker absorbed into Smith-Corona, so the name no longer trades.
+- MathStar (×1): **to the Inbox** as MathStar (heisenbug): Minnesota FPOA chip maker that has since closed and no longer trades.
+- Mentec (×1): **to the Inbox** (judge unsure) as Mentec (heisenbug): Not recognised as a computer hardware maker.
+- Meta (×1): not an answer: Meta Platforms still trades under its own name.
+- Metaflow Technologies (×1): **to the Inbox** (judge unsure) as Metaflow Technologies (heisenbug): Not recognised as a hardware maker.
+- Micro Industries (×1): **to the Inbox** (judge unsure) as Micro Industries (race): Possible early microcomputer maker, but not confidently identified.
+- Microcomputer Associates (×1): **to the Inbox** (judge unsure) as Microcomputer Associates (race): Not recognised as a hardware maker.
+- Microdigital Eletronica (×1): **to the Inbox** as Microdigital Eletrônica (race): Brazilian home computer maker of the 1980s that no longer operates.
+- Microsoft Mobile (×1): not an answer: Former phone unit of Microsoft, and phones are outside the scope's hardware categories.
+- Monroe Systems for Business (×1): **to the Inbox** as Monroe Systems for Business (race): Business computer maker absorbed into Unisys, so the name no longer trades independently.
+- Motorola (×1): not an answer: Motorola still trades under its own name.
+- Nervana Systems (×1): **to the Inbox** as Nervana Systems (race): AI chip startup acquired by Intel in 2016 and absorbed.
+- NetScreen Technologies (×1): **to the Inbox** as NetScreen Technologies (race): Security appliance hardware maker acquired by Juniper in 2004.
+- NetWorth (×1): **to the Inbox** (judge unsure) as NetWorth (race): Possible storage hardware maker, but not confidently identified.
+- Neterion (×1): **to the Inbox** as Neterion (heisenbug): 10GbE network adapter maker absorbed by Exar in 2009.
+- Network General (×1): **to the Inbox** as Network General (race): Network analyzer hardware maker that merged into McAfee in 1997 to form Network Associates.
+- Network Systems Corporation (×1): **to the Inbox** as Network Systems Corporation (race): Minneapolis networking hardware maker absorbed by StorageTek in 1995.
+- New England Digital (×1): **to the Inbox** (judge unsure) as New England Digital (race): Synclavier computer-music maker, but whether it counts as computer hardware is unclear.
+- Numonyx (×1): **to the Inbox** as Numonyx (heisenbug): Memory chip company acquired by Micron in 2010 and absorbed.
+- Octagon Systems (×1): **to the Inbox** as Octagon Systems (heisenbug): PC-compatible industrial control hardware maker that was later acquired.
+- Ogivar (×1): **to the Inbox** (judge unsure) as Ogivar (heisenbug): Not recognised as a hardware maker.
+- Orb Drive (×1): not an answer: Removable drive product line, not a company.
+- Packard Bell (×1): not an answer: Brand still sold by Acer.
+- Packard Bell Corporation (×1): not an answer: Name survives as a brand still sold by Acer.
+- Packeteer (×1): **to the Inbox** as Packeteer (heisenbug): Network traffic-shaping appliance maker acquired by Blue Coat in 2008.
+- Panafacom (×1): **to the Inbox** as Panafacom (heisenbug): Japanese mainframe maker formed by Fujitsu and Matsushita, later absorbed into Fujitsu.
+- Parallel Computers, Inc. (×1): **to the Inbox** (judge unsure) as Parallel Computers, Inc. (heisenbug): I do not recognise this as a computer hardware maker, so it needs review.
+- Parsytec (×1): **to the Inbox** as Parsytec (race): German maker of transputer-based parallel supercomputers that no longer trades independently.
+- Performance Technologies (×1): **to the Inbox** (judge unsure) as Performance Technologies (race): Embedded computing hardware firm whose current independence or ownership status I cannot confirm.
+- Point of View (×1): **to the Inbox** (judge unsure) as Point of View (heisenbug): Possibly a graphics and PC hardware brand, but I cannot confirm its status or scope.
+- PrimeSense (×1): **to the Inbox** as PrimeSense (race): Israeli 3D sensor chip maker acquired by Apple in 2013 and no longer independent.
+- ProCurve (×1): **to the Inbox** (judge unsure) as ProCurve (leak): HP networking brand, and it is unclear whether networking gear falls under computer hardware.
+- Prológica Indústria e Comércio de Microcomputadores (×1): the model's name 'Prológica' is already in the bank: Brazilian 1980s microcomputer maker that no longer operates under its own name.
+- Pronto Computers (×1): **to the Inbox** (judge unsure) as Pronto Computers (heisenbug): I do not recognise this name, so it needs review.
+- Quality Micro Systems (×1): **to the Inbox** (judge unsure) as Quality Micro Systems (heisenbug): I do not recognise this name, so it needs review.
+- Realistic Controls (×1): **to the Inbox** (judge unsure) as Realistic Controls (heisenbug): I do not recognise this name, so it needs review.
+- Recon Instruments (×1): **to the Inbox** as Recon Instruments (heisenbug): Canadian heads-up display and wearable computer maker acquired by Intel in 2015.
+- Reply Corporation (×1): **to the Inbox** (judge unsure) as Reply Corporation (heisenbug): I cannot place this as a computer hardware maker, so it needs review.
+- SOHOware Incorporated (×1): **to the Inbox** (judge unsure) as SOHOware Incorporated (heisenbug): Small-office networking and peripheral maker whose status and scope I cannot confirm.
+- SONICblue Incorporated (×1): **to the Inbox** as SONICblue (leak): Former S3 Inc. that owned Diamond Multimedia graphics and went bankrupt in 2003.
+- Salora Oy (×1): **to the Inbox** (judge unsure) as Salora Oy (race): Finnish electronics maker, but I cannot confirm it built computer hardware.
+- Sarvega (×1): **to the Inbox** as Sarvega (heisenbug): XML acceleration appliance maker acquired by TIBCO in 2005 and no longer independent.
+- Schneider Rundfunkwerke (×1): **to the Inbox** as Schneider Rundfunkwerke (race): German maker of the Schneider CPC computers, sold off to Amstrad and no longer operating independently.
+- Sentient Networks (×1): **to the Inbox** (judge unsure) as Sentient Networks (heisenbug): I do not recognise this name, so it needs review.
+- Shockley Semiconductor Laboratory (×1): **to the Inbox** as Shockley Semiconductor Laboratory (race): Early semiconductor firm founded by William Shockley, later absorbed into Clevite.
+- SiCortex (×1): **to the Inbox** as SiCortex (heisenbug): Maynard, Massachusetts supercomputer maker that shut down in 2009.
+- Siemens Nixdorf (×1): **to the Inbox** as Siemens Nixdorf (leak): Computer division that was merged into Fujitsu Siemens Computers and no longer trades under its own name.
+- Silicon Gaming (×1): **to the Inbox** as Silicon Gaming (heisenbug): Palo Alto game and graphics hardware maker that failed around 2001.
+- Sinclair Radionics (×1): not an answer: Clive Sinclair's calculator and kit company, which did not make computers as its core product.
+- Skiff (×1): not an answer: Known as a privacy-focused software and productivity firm, not a hardware maker.
+- Solectron (×1): **to the Inbox** as Solectron (leak): Contract electronics manufacturer that built computer hardware and was acquired by Flextronics in 2007.
+- Spea Software (×1): **to the Inbox** as Spea Software (heisenbug): German 3D graphics card maker (3D Prophet) absorbed by 3dfx in 1999.
+- Spectrum Information Technologies (×1): **to the Inbox** (judge unsure) as Spectrum Information Technologies (race): Wireless data and storage firm that failed in the 1990s, but I cannot confirm its hardware role.
+- StrataCom (×1): **to the Inbox** as StrataCom (race): Frame relay and ATM networking hardware maker acquired by Cisco in 1996.
+- Symbol Technologies (×1): **to the Inbox** as Symbol Technologies (leak): Barcode scanner and mobile computer maker acquired by Zebra Technologies in 2014.
+- Syntax–Brillian Corporation (×1): **to the Inbox** as Syntax-Brillian Corporation (heisenbug): LCD display and monitor maker that went bankrupt in 2008.
+- Systems Concepts (×1): **to the Inbox** (judge unsure) as Systems Concepts (heisenbug): Cannot tell which hardware company this refers to.
+- Sytek (×1): **to the Inbox** as Sytek (race): LAN hardware maker (LocalNet) absorbed into Hughes LAN Systems in the late 1980s.
+- TallyGenicom (×1): **to the Inbox** as TallyGenicom (race): Printer maker formed by merging Tally Printer and Genicom, later absorbed.
+- Tally (×1): **to the Inbox** as Tally (leak): Tally Printer Corporation, a printer maker that merged into TallyGenicom.
+- Tandberg (×1): **to the Inbox** (judge unsure) as Tandberg (race): Tandberg Data (tape drives) was absorbed into Overland, but the brand is still sold under other owners.
+- Tarari, Inc. (×1): **to the Inbox** (judge unsure) as Tarari, Inc. (heisenbug): Possibly a content-processing chip startup acquired in the 2000s, but I cannot confirm it.
+- Tava Corporation (×1): **to the Inbox** (judge unsure) as Tava Corporation (heisenbug): Cannot confirm it as a computer hardware maker.
+- Teklogix (×1): **to the Inbox** as Teklogix (race): Canadian rugged handheld computer maker absorbed into Psion, then later owners.
+- Telefunken (×1): **to the Inbox** as Telefunken (leak): German electronics firm whose computer division (TR series) was sold to Siemens in 1974.
+- Teridian Semiconductor (×1): **to the Inbox** as Teridian Semiconductor (race): Metering and chip maker acquired by Maxim Integrated in 2005.
+- The Keyboard Company (×1): **to the Inbox** (judge unsure) as The Keyboard Company (heisenbug): Cannot confirm it as a known computer hardware maker.
+- Thomas-Conrad (×1): **to the Inbox** (judge unsure) as Thomas-Conrad (race): Possibly an ARCnet card maker absorbed by a larger firm, but I cannot confirm it.
+- TiVo Corporation (×1): not an answer: The TiVo brand is still sold under a living owner, and DVRs are consumer electronics.
+- Tiger Telematics (×1): **to the Inbox** as Tiger Telematics (heisenbug): UK maker of the Gizmondo handheld game device, which went bankrupt in 2006.
+- Torch Computers (×1): **to the Inbox** (judge unsure) as Torch Computers (heisenbug): Cannot confirm the company or its hardware.
+- Twinhead (×1): **to the Inbox** (judge unsure) as Twinhead (race): Taiwanese notebook maker whose current status I cannot confirm.
+- Umtech (×1): **to the Inbox** (judge unsure) as Umtech (heisenbug): Cannot confirm it as a computer hardware maker.
+- Unisphere Networks (×1): **to the Inbox** as Unisphere Networks (race): Router maker acquired by Juniper Networks in 2005.
+- Victor Technology (×1): **to the Inbox** as Victor Technology (leak): Victor Business Products, maker of the Victor 9000 computer, later sold off.
+- Videx (×1): **to the Inbox** (judge unsure) as Videx (race): Videx made Apple II video cards and terminals, but I cannot confirm its current status.
+- Virtual Computing Environment (×1): **to the Inbox** as Virtual Computing Environment (race): VCE was a Cisco, EMC and VMware joint venture making converged infrastructure systems (Vblock); it was absorbed into Dell EMC and no longer trades.
+- WangDAT (×1): not an answer: WangDAT was a DAT tape drive product line, and products are out of scope.
+- Wincor Nixdorf (×1): **to the Inbox** as Wincor Nixdorf (race): The German ATM and POS hardware maker merged into Diebold Nixdorf in 2016 and no longer trades under its own name.
+- ZUK Mobile (×1): **to the Inbox** (judge unsure) as ZUK Mobile (race): ZUK was a Lenovo smartphone brand that was discontinued, but phones may fall outside the computer hardware scope, so a reviewer should decide.

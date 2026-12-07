@@ -1,0 +1,44 @@
+# Universe routing finds: instruction-set-architecture
+
+- AVR microcontrollers (×1): the model's name 'AVR' is already in the bank: AVR is a named 8-bit microcontroller ISA listed in scope.
+- Alternate Instruction Set (×1): **to the Inbox** (judge unsure) as Alternate Instruction Set (heisenbug): Likely a generic term for an ISA mode or extension, which is out of scope, but I cannot confirm it names a specific ISA.
+- B5000 instruction set (×1): the model's name 'Burroughs B5000' is already in the bank: Burroughs B5000 is a named historical stack-machine ISA.
+- C166 family (×1): **to the Inbox** as Infineon C166 (race): C166 is a named Siemens/Infineon 16-bit microcontroller ISA family.
+- Clipper architecture (×1): the model's name 'Clipper' is already in the bank: Clipper is a named processor architecture listed in the scope examples.
+- Explicitly parallel instruction computing (×1): not an answer: EPIC is a design paradigm; the named ISA in scope is IA-64.
+- Ferranti F100-L (×1): **to the Inbox** as Ferranti F100-L (heisenbug): Ferranti F100-L is a named British minicomputer with its own instruction set.
+- Freescale RS08 (×1): **to the Inbox** as Freescale RS08 (heisenbug): RS08 is a named Freescale 8-bit microcontroller ISA.
+- Graphics Core Next (×1): not an answer: GCN is an AMD GPU microarchitecture name, which the scope excludes.
+- HP Saturn (×1): **to the Inbox** as HP Saturn (heisenbug): Saturn is a named 4-bit processor ISA used in HP calculators.
+- IAPX (×1): **to the Inbox** as Intel iAPX (race): iAPX is Intel's named architecture family name, including the iAPX 432 and iAPX 86 ISAs.
+- IBM Enterprise Systems Architecture (×1): **to the Inbox** as IBM ESA/390 (race): ESA/390 is IBM's named mainframe architecture, the successor to System/370.
+- IBM System/370-XA (×1): **to the Inbox** as IBM System/370-XA (heisenbug): System/370-XA is a named IBM mainframe architecture.
+- Instruction set architecture (×1): not an answer: This is the generic category, not a named ISA.
+- Intel MCS-48 (×1): **to the Inbox** as Intel MCS-48 (heisenbug): MCS-48 is the named Intel 8048 microcontroller ISA.
+- Intel MCS-51 (×1): **to the Inbox** as Intel MCS-51 (leak): MCS-51 is the named Intel 8051 microcontroller ISA listed in scope.
+- Intel MCS-96 (×1): **to the Inbox** as Intel MCS-96 (heisenbug): MCS-96 is the named Intel 8096 microcontroller ISA.
+- Intel i860 (×1): **to the Inbox** as Intel i860 (race): The i860 is a named Intel RISC processor ISA.
+- List of PowerPC processors (×1): not an answer: This is a Wikipedia list page, not a named ISA.
+- Little Computer 3 (×1): the model's name 'LC-3' is already in the bank: LC-3 is a named teaching ISA listed in scope.
+- Media-embedded processor (×1): **to the Inbox** as Toshiba MeP (heisenbug): The Media Embedded Processor (MeP) is a named Toshiba embedded ISA.
+- Motorola 56000 (×1): **to the Inbox** as Motorola DSP56000 (heisenbug): DSP56000 is a named Motorola DSP instruction set architecture.
+- Motorola S08 (×1): **to the Inbox** as Motorola S08 (heisenbug): S08 is a named Motorola/Freescale 8-bit microcontroller ISA.
+- NCR/32 (×1): **to the Inbox** as NCR/32 (heisenbug): NCR/32 is a named 32-bit NCR processor architecture.
+- NEC V60 (×1): **to the Inbox** as NEC V60 (heisenbug): The V60 is a named NEC processor ISA.
+- NS32000 (×1): **to the Inbox** as NS32000 (race): National Semiconductor's 32-bit NS32000 processor architecture, a named historical ISA.
+- NXP ColdFire (×1): the model's name 'ColdFire' is already in the bank: Freescale/NXP's ColdFire is a named embedded ISA derived from the 68000 family.
+- Nios embedded processor (×1): the model's name 'Nios II' is already in the bank: Altera/Intel's Nios soft-core processor family, whose ISA is named Nios II in the scope's In list.
+- PIC instruction listings (×1): not an answer: Describes instruction-listing documents rather than naming an ISA.
+- Parallel Thread Execution (×1): not an answer: PTX is a virtual GPU intermediate representation, which the scope rules out.
+- Quil (×1): not an answer: Rigetti's Quil is a virtual quantum instruction language, not a hardware processor ISA.
+- RDNA (×1): not an answer: RDNA is an AMD GPU microarchitecture family, which the scope rules out like Zen.
+- Rekursiv (×1): **to the Inbox** as Rekursiv (heisenbug): Symbolics' Rekursiv was a named Lisp machine processor architecture.
+- ST200 family (×1): **to the Inbox** as ST200 (heisenbug): STMicroelectronics' ST200 is a named VLIW processor family and ISA.
+- Simplified Instructional Computer (×1): **to the Inbox** as Simplified Instructional Computer (race): SIC is Leland Beck's named teaching ISA used in systems software textbooks.
+- TI MSP430 (×1): the model's name 'MSP430' is already in the bank: Texas Instruments' MSP430 is a named 16-bit microcontroller ISA listed in the scope.
+- TMS34010 (×1): **to the Inbox** as TMS34010 (heisenbug): Texas Instruments' TMS34010 is a named graphics processor ISA.
+- X86 assembly language (×1): not an answer: Assembly syntax is ruled out by the scope, even though it refers to the x86 ISA.
+- XAP processor (×1): the model's name 'XAP' is already in the bank: XAP is a named 16-bit RISC processor architecture from Cambridge Consultants and Xemics.
+- ZPU (×1): **to the Inbox** as ZPU (heisenbug): Zylin's ZPU is a named small stack-based soft-core processor ISA.
+- Zilog Z800 (×1): **to the Inbox** (judge unsure) as Zilog Z800 (heisenbug): Zilog's Z800 was a 16-bit Z80 successor design, and I cannot confirm its status as a named ISA.
+- Zilog Z8000 (×1): **to the Inbox** as Zilog Z8000 (race): Zilog's Z8000 is a named 16-bit microprocessor ISA.

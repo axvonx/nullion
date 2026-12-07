@@ -76,3 +76,5 @@ id: memory-allocator · domain: os-systems · status: approved
 
 ## Inbox
 - PostgreSQL memory contexts (suggested: race)
+- obstack (suggested: npe)
+- Region-based memory management (suggested: race)

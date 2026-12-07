@@ -1,4 +1,12 @@
 {
+ "AppleLink Package": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AppleLink_Package",
+   "text": "Obsolete AppleLink file compression format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "BriefLZ": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -12,6 +20,22 @@
    "source": "https://github.com/inikep/lzbench",
    "text": "csc 2016-10-13",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CWI-2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CWI-2",
+   "text": "Digital text encoding",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Context tree weighting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Context_tree_weighting",
+   "text": "Context tree weighting",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -101,6 +125,14 @@
    "text": "Lempel-Ziv compression",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LZ77 and LZ78": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LZ77_and_LZ78",
+   "text": "Lossless data compression algorithms",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LZ77/LZSS": [
@@ -335,6 +367,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SDCH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SDCH",
+   "text": "Dictionary-based compression algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SLZ": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -351,11 +391,43 @@
    "when": "2026-12-07"
   }
  ],
+ "SQUOZE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SQUOZE",
+   "text": "Compression scheme",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Set redundancy compression": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Set_redundancy_compression",
+   "text": "Set redundancy compression",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SheerVideo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SheerVideo",
+   "text": "Family of proprietary lossless video codecs developed by BitJazz Inc",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tamp": [
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "tamp 2.3.0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Terse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Terse",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -452,6 +524,14 @@
    "source": "https://github.com/inikep/lzbench",
    "text": "mzstd 0.2.15",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "rzip": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rzip",
+   "text": "Data compression computer program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

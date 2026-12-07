@@ -26,6 +26,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Agile testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Agile_testing",
+   "text": "Software testing practice",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Attack patterns": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_testing",
@@ -73,6 +81,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Component-based usability testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Component-based_usability_testing",
+   "text": "Testing approach within software engineering",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Concurrency testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_testing",
@@ -100,12 +116,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Continuous testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Continuous_testing",
+   "text": "Automated testing process in software development",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Control flow testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_testing_tactics",
    "text": "Control flow",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Decision-to-decision (DD) path testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Decision-to-decision_path",
+   "text": "Path of execution between decisions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Delta debugging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Delta_debugging",
+   "text": "Delta debugging",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Destructive testing": [
@@ -128,6 +168,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Dynamic application security testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dynamic_application_security_testing",
+   "text": "Testing process to determine security weaknesses",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fagan inspection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fagan_inspection",
+   "text": "Process of trying to find defects in documents",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Happy path testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Software_testing",
@@ -143,11 +199,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Hardware-in-the-loop testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hardware-in-the-loop_simulation",
+   "text": "Technique used in the development and testing of complex real-time embedded systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Incremental testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_testing_tactics",
    "text": "Incremental",
    "via": "authority-finds.py (testing-technique.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interactive application security testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Interactive_application_security_testing",
+   "text": "Security testing method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lightweight software test automation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lightweight_software_test_automation",
+   "text": "Lightweight software test automation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -159,11 +239,43 @@
    "when": "2026-12-06"
   }
  ],
+ "March test": [
+  {
+   "source": "https://en.wikipedia.org/wiki/March_algorithm",
+   "text": "Memory testing algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Object-oriented testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_testing_tactics",
    "text": "object-oriented",
    "via": "authority-finds.py (testing-technique.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Partial concurrent thinking aloud": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Partial_concurrent_thinking_aloud",
+   "text": "Partial concurrent thinking aloud",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pluralistic walkthrough": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pluralistic_walkthrough",
+   "text": "Method to identify usability issues in software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RITE Method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RITE_Method",
+   "text": "RITE Method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -182,11 +294,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Self-healing test automation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Self-healing_test_automation",
+   "text": "AI-driven technique for automatic repair",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service virtualization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_virtualization",
+   "text": "Service virtualization",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Software inspection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_inspection",
+   "text": "Peer review by trained individuals",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Spiral testing": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_testing_tactics",
    "text": "Spiral",
    "via": "authority-finds.py (testing-technique.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Static application security testing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Static_application_security_testing",
+   "text": "Software securing application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -227,6 +371,22 @@
    "under": "Wikipedia Category:Software testing (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tester-driven development": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tester-driven_development",
+   "text": "Software development process",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trace table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trace_table",
+   "text": "Software testing technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "V-model": [

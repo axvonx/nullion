@@ -1,0 +1,22 @@
+# Universe routing finds: keyboard-layout
+
+- Apple Adjustable Keyboard (×1): not an answer: A physical keyboard model from Apple, which the scope excludes.
+- Arabic keyboard (×1): **to the Inbox** (judge unsure) as Arabic keyboard (leak): Names a script family that has several standard layouts (e.g. Arabic 101/102), so it is unclear which one is meant.
+- British and American keyboards (×1): not an answer: Names two layouts (UK and US QWERTY) in one answer rather than a single named layout.
+- Chorded keyboard (×1): not an answer: A generic input-device category, not a named layout.
+- ETAOI keyboard (×1): **to the Inbox** (judge unsure) as ETAOI keyboard (race): Not a layout I recognise; it may be a misspelling of the ETAOIN frequency ordering.
+- Ergonomic keyboard (×1): not an answer: A generic category of keyboards, not a named layout.
+- FrogPad (×1): not an answer: A branded chorded keyboard device, which falls under keyboard models and brands.
+- Half-keyboard (×1): not an answer: A generic term for one-handed keyboards, not a named layout.
+- Hebrew keyboard (×1): the model's name 'Hebrew' is already in the bank: The Hebrew keyboard layout standardised as SI 1452 is a real, named national layout.
+- IBM PC keyboard (×1): not an answer: A keyboard product line from IBM, which the scope excludes as a model or brand.
+- ISIRI 9147 (×1): **to the Inbox** as ISIRI 9147 (race): The Iranian standard ISIRI 9147 defines a named Persian keyboard layout.
+- Keyboard layout (×1): not an answer: Repeats the prompt itself and names no specific layout.
+- Nudi (×1): not an answer: The name of an input software package for Indic scripts, which the scope excludes.
+- Numeric keypad (×1): not an answer: A physical section of the keyboard, not a named layout.
+- Phonetic keyboard layout (×1): not an answer: A generic category of layouts, not a specific named instance.
+- Sinhala input methods (×1): not an answer: Software input methods, which the scope excludes.
+- Space-cadet keyboard (×1): not an answer: A physical keyboard model from MIT and Symbolics, which the scope excludes.
+- Tamil keyboard (×1): the model's name 'Tamil' is **in the Inbox only: still rejected in play**: Several Tamil layouts exist (e.g. Tamil99), so the guess is ambiguous and needs review.
+- Thumb-shift keyboard (×1): **to the Inbox** (judge unsure) as Thumb-shift keyboard (heisenbug): Thumb-shift is a ZX Spectrum key arrangement, but I cannot tell whether it counts as a named layout.
+- Thumb keyboard (×1): not an answer: A generic term for thumb-operated keyboards, not a named layout.

@@ -1,0 +1,63 @@
+# Universe routing finds: assistive-technology
+
+- 911 Tapping Protocol (×1): **to the Inbox** (judge unsure) as 911 Tapping Protocol (heisenbug): Not a product or named assistive technology I can identify; may be a phone-tapping emergency procedure, not software or hardware.
+- Accessaphone (×1): **to the Inbox** (judge unsure) as Accessaphone (heisenbug): Possibly a telephone aid for people with hearing or speech disabilities, but I cannot confirm it exists.
+- Accessibility Toolkit (×1): not an answer: A generic category name, not a specific named assistive technology.
+- Adapted automobile (×1): not an answer: A generic vehicle modification, not a named computing assistive technology.
+- AlterEgo (×1): **to the Inbox** as AlterEgo (heisenbug): MIT silent-speech wearable interface framed for people with speech or motor impairments to communicate with a computer.
+- Argus retinal prosthesis (×1): **to the Inbox** as Argus II retinal prosthesis (race): Named Second Sight visual prosthesis hardware aid for people with severe vision loss, though not a computer input or output aid.
+- Assistive Technology Service Provider Interface (×1): not an answer: An interface, which the scope rules out, not a technology.
+- Automatik Text Reader (×1): **to the Inbox** (judge unsure) as Automatik Text Reader (heisenbug): I do not recognise this product and cannot confirm it exists.
+- Be My Eyes (×1): **to the Inbox** as Be My Eyes (leak): Named app that connects blind and low-vision users with sighted volunteers by live video to help them see.
+- Bebionic (×1): not an answer: A myoelectric prosthetic hand, which does not help a person perceive or operate a computer.
+- Boston line letter (×1): not an answer: A historical embossed tactile type for reading, not a computing assistive technology.
+- Braille (×1): not an answer: A generic tactile writing system, not a named product or device.
+- Braille e-book (×1): not an answer: A generic category of product, not a specific named assistive technology.
+- Braille technology (×1): not an answer: A generic category, not a specific named product.
+- Braille translator (×1): not an answer: A generic category; named translators exist but this guess names none.
+- Braille watch (×1): not an answer: A generic description of a device type, not a named assistive technology.
+- Cochlear implant (×1): not an answer: A generic hearing prosthesis that does not help a person operate or perceive a computer.
+- Digital Accessible Information System (×1): not an answer: DAISY is a file format and standard, which the scope rules out.
+- Direct acoustic cochlear implant (×1): not an answer: A hearing implant that does not assist a person with computer operation or perception.
+- Dragon Dictation (×1): **to the Inbox** as Dragon Dictation (race): Nuance speech-to-text app in the Dragon family, used for hands-free voice input by people with motor disabilities.
+- ESight (×1): **to the Inbox** as eSight (heisenbug): Wearable electronic eyewear that magnifies and enhances the view for people with low vision.
+- ESpeak (×1): **to the Inbox** as eSpeak (heisenbug): Open-source speech synthesizer used by screen readers such as NVDA to speak the screen.
+- Easy Chirp (×1): **to the Inbox** (judge unsure) as Easy Chirp (heisenbug): I do not recognise this name and cannot confirm it as an assistive technology.
+- Exoskeleton (×1): not an answer: A generic mobility device, not a computing assistive technology.
+- EyeHarp (×1): **to the Inbox** as EyeHarp (heisenbug): Eye-gaze-controlled digital musical instrument built for people with severe motor disabilities.
+- Foreign-language writing aid (×1): not an answer: A generic description of a kind of aid, not a named instance.
+- Gardner–Salinas braille codes (×1): not an answer: A braille encoding, not a product or aid; it is closer to a standard than to a technology.
+- Hybrid Assistive Limb (×1): not an answer: A mobility exoskeleton that does not help a person use a computer.
+- IAccessible2 (×1): not an answer: An accessibility API, which the scope excludes.
+- IBM Home Page Reader (×1): **to the Inbox** as IBM Home Page Reader (heisenbug): A historical IBM screen reader for web pages.
+- Java Access Bridge (×1): not an answer: A Windows accessibility interface layer for Java, which falls under the excluded APIs and protocols.
+- LOMAK (×1): **to the Inbox** (judge unsure) as LOMAK (heisenbug): I do not recognise this name as an assistive technology.
+- Leachim (×1): **to the Inbox** (judge unsure) as Leachim (heisenbug): I believe it was an early Hebrew reading aid for blind users, but I cannot confirm it.
+- Liftware (×1): not an answer: A stabilising utensil for eating, not a computer access aid.
+- Michelangelo Hand (×1): not an answer: A prosthetic hand, not a computer access aid.
+- Microsoft Active Accessibility (×1): not an answer: An accessibility API, which the scope excludes.
+- Microsoft UI Automation (×1): not an answer: An accessibility API, which the scope excludes.
+- Microsoft text-to-speech voices (×1): not an answer: Generic speech voices rather than a named assistive product.
+- Mind-controlled wheelchair (×1): not an answer: A generic description, not a named instance.
+- Open Interface North America (×1): **to the Inbox** (judge unsure) as Open Interface North America (race): This appears to be a company that makes computer-access aids, but a company name is not a technology and I cannot confirm the match.
+- Open Prosthetics Project (×1): not an answer: An open prosthetics community, not a computer access aid.
+- Optical braille recognition (×1): not an answer: A generic description of a technique, not a named instance.
+- Rotating cone tactile device (×1): not an answer: A generic description, not a named instance.
+- Screen reading (×1): not an answer: The generic activity, not a named product.
+- Seeing AI (×1): **to the Inbox** as Seeing AI (leak): Microsoft's app that narrates the world for blind and low-vision users.
+- Self-voicing (×1): not an answer: A generic term for software that speaks, not a named product.
+- Sign language glove (×1): not an answer: A generic description, not a named instance.
+- Slate and stylus (×1): not an answer: General-purpose input devices, which the Accepts line excludes.
+- Soundhawk (×1): **to the Inbox** (judge unsure) as Soundhawk (heisenbug): I am not sure this is a computer access aid; it may be a hearing product.
+- Speakable items (×1): **to the Inbox** as Speakable Items (race): macOS's built-in voice control feature for operating the computer by speech.
+- Speech Recognition & Synthesis (×1): not an answer: A generic category description, not a named product or feature.
+- Speechify (×1): **to the Inbox** as Speechify (leak): A text-to-speech reading app marketed to people with dyslexia and visual impairments.
+- Switch access scanning (×1): the model's name 'Switch Access' is already in the bank: Scanning is a named mode of the Switch Access feature, which is in scope.
+- Tapete (×1): **to the Inbox** (judge unsure) as Tapete (heisenbug): I do not recognise this as a named assistive technology.
+- Text to speech in digital television (×1): not an answer: A generic feature description, not a named instance.
+- Total conversation (×1): **to the Inbox** (judge unsure) as Total Conversation (race): A real communication service for Deaf users, but it may be a standard or service concept rather than a named product, so I cannot tell if it is in scope.
+- Virtual Magnifying Glass (×1): **to the Inbox** (judge unsure) as Virtual Magnifying Glass (heisenbug): I do not recognise a named product by this name, and it may just describe a magnifier.
+- Virtual keyboard (×1): not an answer: A generic term for software keyboards, not a named instance such as On-Screen Keyboard.
+- Voice Finger (×1): **to the Inbox** (judge unsure) as Voice Finger (heisenbug): I do not recognise this as a named assistive technology.
+- WIMATS (×1): **to the Inbox** (judge unsure) as WIMATS (heisenbug): I do not recognise this name.
+- Xbox Adaptive Controller (×1): **to the Inbox** as Xbox Adaptive Controller (race): Microsoft's hardware assistive controller for players with disabilities, which the scope includes as an assistive aid.

@@ -77,6 +77,22 @@
    "when": "2026-12-06"
   }
  ],
+ "FSPF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fabric_Shortest_Path_First",
+   "text": "Routing protocol for Fibre Channel networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GGP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gateway-to-Gateway_Protocol",
+   "text": "Gateway-to-Gateway Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GSR (Global State Routing)": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
@@ -141,6 +157,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LISP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Locator/Identifier_Separation_Protocol",
+   "text": "Locator/Identifier Separation Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MCEDAR": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
@@ -149,12 +173,44 @@
    "when": "2026-12-06"
   }
  ],
+ "MORE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MORE_protocol",
+   "text": "MORE protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MeshCore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MeshCore",
+   "text": "Open-source mesh networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Netsukuku": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Netsukuku",
+   "text": "Netsukuku",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PARO": [
   {
    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
    "text": "PARO",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PAROLI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PAROLI",
+   "text": "Internet routing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PIM-SSM": [
@@ -186,6 +242,22 @@
    "under": "Wikipedia Category:Routing protocols (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Segment Routing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Segment_routing",
+   "text": "Form of computer networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Server Routing Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Server_Routing_Protocol",
+   "text": "Server Routing Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Terminode Routing": [

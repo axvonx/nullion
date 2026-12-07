@@ -1,0 +1,94 @@
+# Universe routing finds: tech-conference
+
+- AI Expo Taiwan (×1): **to the Inbox** as AI Expo Taiwan (race): A recurring Taipei AI and technology expo (trade show) with an expo floor and sessions.
+- Africa Open Data Conference (×1): **to the Inbox** (judge unsure) as Africa Open Data Conference (race): A real recurring open-data policy conference, but its subject is data governance rather than computing, so membership is unclear.
+- Android Developer Lab (×1): **to the Inbox** (judge unsure) as Android Developer Lab (heisenbug): Possibly a branded recurring Google developer event series, but I cannot confirm it is a conference rather than a workshop.
+- AofA—International Meeting on Combinatorial, Probabilistic, and Asymptotic Methods in the Analysis of Algorithms (×1): **to the Inbox** as AofA (heisenbug): A recurring academic meeting series on analysis of algorithms, known as AofA.
+- Arse Elektronika (×1): **to the Inbox** as Arse Elektronika (heisenbug): A recurring San Francisco conference and festival combining technology, art and sexuality.
+- Asia Source (×1): **to the Inbox** (judge unsure) as Asia Source (heisenbug): I do not recognise this as a recurring named computing conference.
+- Asian Young Researchers Conference on Computational and Omics Biology (×1): **to the Inbox** (judge unsure) as Asian Young Researchers Conference on Computational and Omics Biology (heisenbug): A possible computational biology conference series that I cannot confirm.
+- Augmented World Expo (×1): **to the Inbox** as Augmented World Expo (race): AWE is a recurring AR/VR and spatial computing trade show and conference.
+- BETT (×1): **to the Inbox** as BETT (race): The recurring London Bett edtech show has a substantial technology program and expo floor.
+- Bioinformatics Open Source Conference (×1): **to the Inbox** as Bioinformatics Open Source Conference (heisenbug): BOSC is a recurring open-source software conference for bioinformatics, historically a standalone series.
+- CNBloggerCon (×1): **to the Inbox** (judge unsure) as CNBloggerCon (heisenbug): I have a vague sense of a Chinese blogger conference, but cannot confirm it as a computing series.
+- CSUN Assistive Technology Conference (×1): **to the Inbox** as CSUN Assistive Technology Conference (heisenbug): A recurring annual conference on assistive technology with a large technology program.
+- ChinICT (×1): **to the Inbox** (judge unsure) as ChinICT (heisenbug): I cannot confirm this as a recurring named ICT conference or expo.
+- CommunicAsia (×1): **to the Inbox** as CommunicAsia (race): A recurring Singapore ICT trade show and expo.
+- Computer Animation and Social Agents (×1): **to the Inbox** as Computer Animation and Social Agents (heisenbug): CASA is a recurring academic conference on computer animation and social agents.
+- Conference on Implementation and Application of Automata (×1): **to the Inbox** as Conference on Implementation and Application of Automata (heisenbug): CIAA is a recurring academic conference series on automata theory and implementation.
+- Custom Integrated Circuits Conference (×1): **to the Inbox** as Custom Integrated Circuits Conference (heisenbug): CICC is a recurring IEEE conference on integrated circuit design.
+- CyberArts International (×1): **to the Inbox** (judge unsure) as CyberArts International (heisenbug): Possibly an Ars Electronica-linked digital arts event, but I cannot confirm it as a computing conference series.
+- E3 2016 (×1): the model's name 'E3' is already in the bank: The guess names a single edition of the recurring E3 games trade show, and the scope asks for the series name.
+- EVA Conferences (×1): **to the Inbox** as EVA Conferences (race): The recurring Electronic Visualisation and the Arts conference series across several European cities.
+- Esri Education User Conference (×1): **to the Inbox** as Esri Education User Conference (heisenbug): A recurring public GIS software conference run by the vendor Esri.
+- Esri International User Conference (×1): **to the Inbox** as Esri International User Conference (race): Esri's large annual GIS software user conference, a recurring vendor event.
+- Eurographics (×1): **to the Inbox** as Eurographics (race): The recurring annual European computer graphics conference, known as Eurographics.
+- European Conference on Digital Libraries (×1): **to the Inbox** as European Conference on Digital Libraries (heisenbug): ECDL is a recurring academic conference series on digital libraries, later renamed TPDL.
+- European Dialogue on Internet Governance (×1): **to the Inbox** as European Dialogue on Internet Governance (race): EuroDIG is a recurring annual multi-stakeholder conference on internet governance and networks.
+- GITEX AI Europe (×1): **to the Inbox** as GITEX AI Europe (race): Branded European variant of the recurring GITEX technology expo series.
+- GITEX Vietnam (×1): **to the Inbox** as GITEX Vietnam (race): Branded regional edition of the recurring GITEX technology expo series.
+- Game-On (×1): **to the Inbox** (judge unsure) as Game-On (heisenbug): I cannot confirm a recurring named computing or games conference under this name.
+- Game Developers Session (×1): **to the Inbox** (judge unsure) as Game Developers Session (heisenbug): I cannot confirm this is a recurring named conference series rather than a generic session title.
+- GikII (×1): **to the Inbox** as GikII (heisenbug): A recurring conference series on games, law and technology, held roughly 2008 to 2014.
+- Global Artificial Intelligence Summit & Awards (×1): **to the Inbox** (judge unsure) as Global Artificial Intelligence Summit & Awards (heisenbug): I cannot confirm this is a recurring named conference series, as opposed to a one-off event or awards ceremony.
+- Global Mobile Internet Conference (×1): **to the Inbox** as Global Mobile Internet Conference (race): Recurring named mobile internet conference series (GMIC) held in Beijing.
+- Global Standards Symposium (×1): **to the Inbox** as Global Standards Symposium (race): Recurring ITU symposium on telecommunication and ICT standards, a gathering rather than the organization itself.
+- Google Developer Day (×1): **to the Inbox** as Google Developer Day (leak): Recurring named developer conference series run by Google in many regions.
+- Gotland Game Conference (×1): **to the Inbox** as Gotland Game Conference (race): Annual named game development conference held in Visby, Sweden.
+- Humanoids Summit (×1): **to the Inbox** as Humanoids Summit (race): Recurring named summit on humanoid robotics and AI.
+- IBM Think conference (×1): **to the Inbox** as IBM Think (leak): IBM's recurring annual technology conference with sessions and an expo floor.
+- IEEE International Frequency Control Symposium (×1): **to the Inbox** as IEEE International Frequency Control Symposium (heisenbug): Recurring named academic symposium (IFCS) on frequency control and timing technology.
+- ITHC (×1): **to the Inbox** (judge unsure) as ITHC (heisenbug): I cannot confirm which recurring computing conference, if any, this acronym names.
+- ITU Telecom World (×1): **to the Inbox** as ITU Telecom World (race): Recurring ITU telecom and ICT exhibition series, now defunct.
+- Imagina (×1): **to the Inbox** (judge unsure) as Imagina (race): Monaco broadcast and multimedia show with some technology content; I cannot tell whether its computing program is substantial enough.
+- India Mobile Congress (×1): **to the Inbox** as India Mobile Congress (race): Recurring named mobile and telecom technology congress in India.
+- India Mobile Congress 2018 (×1): not an answer: A single edition of the India Mobile Congress series; the series name should be given instead.
+- India Telecom (×1): **to the Inbox** as India Telecom (race): Recurring named telecom and networking exhibition held in New Delhi.
+- Information Processing in Medical Imaging (×1): **to the Inbox** as Information Processing in Medical Imaging (heisenbug): Recurring named biennial academic conference (IPMI) on computational medical image analysis.
+- Information Systems International Conference (×1): **to the Inbox** (judge unsure) as Information Systems International Conference (heisenbug): I cannot confirm this is a recognised recurring named conference series.
+- Information Systems for Crisis Response and Management (×1): **to the Inbox** as Information Systems for Crisis Response and Management (heisenbug): Recurring named academic conference series (ISCRAM).
+- International Broadcasting Convention (×1): **to the Inbox** (judge unsure) as International Broadcasting Convention (race): Recurring Amsterdam broadcast technology show (IBC); I cannot tell whether its computing content meets the scope.
+- International Colloquium on Structural Information and Communication Complexity (×1): **to the Inbox** as International Colloquium on Structural Information and Communication Complexity (heisenbug): Recurring named academic colloquium (SIROCCO) on distributed computing.
+- International Conference on Advances in ICT for Emerging Regions (×1): **to the Inbox** as International Conference on Advances in ICT for Emerging Regions (heisenbug): Recurring named academic conference series (ICTer) on ICT.
+- International Conference on Bioinformatics (×1): **to the Inbox** (judge unsure) as International Conference on Bioinformatics (race): Generic title shared by several unrelated, possibly low-profile events, so I cannot tell which named series it refers to.
+- International Conference on Computational Intelligence Methods for Bioinformatics and Biostatistics (×1): **to the Inbox** as Computational Intelligence Methods for Bioinformatics and Biostatistics (CIBB) (heisenbug): Real recurring academic conference series (CIBB) on computational methods in bioinformatics.
+- International Conference on Computer and Information Technology (×1): **to the Inbox** as International Conference on Computer and Information Technology (ICCIT) (race): Real recurring regional academic conference series (ICCIT, Bangladesh).
+- International Conference on Formal Techniques for Networked and Distributed Systems (×1): **to the Inbox** as Formal Techniques for Networked and Distributed Systems (FORTE) (heisenbug): Real recurring IFIP academic conference series (FORTE).
+- International Conference on Human–Robot Interaction (×1): **to the Inbox** as ACM/IEEE International Conference on Human-Robot Interaction (HRI) (race): Real recurring academic conference series on human-robot interaction (HRI).
+- International Conference on Information Systems Security and Privacy (×1): **to the Inbox** as International Conference on Information Systems Security and Privacy (ICISSP) (heisenbug): Real recurring conference series (ICISSP) in security and privacy.
+- International Conference on Pattern Recognition and Image Analysis (×1): **to the Inbox** as International Conference on Pattern Recognition and Image Analysis (IPRIA) (heisenbug): Real recurring conference series on pattern recognition and image analysis.
+- International Conference on Software Engineering and Formal Methods (×1): **to the Inbox** as International Conference on Software Engineering and Formal Methods (SEFM) (heisenbug): Real recurring academic conference series (SEFM) in software engineering and formal methods.
+- International Conference on Theory and Practice of Electronic Governance (×1): **to the Inbox** as International Conference on Theory and Practice of Electronic Governance (ICEGOV) (heisenbug): Real recurring ACM academic conference series (ICEGOV) on digital government information systems.
+- International ICT Expo (×1): **to the Inbox** (judge unsure) as International ICT Expo (race): I do not recognise a specific recurring ICT expo under this name, so I cannot confirm it.
+- International Teletraffic Congress (×1): **to the Inbox** as International Teletraffic Congress (ITC) (heisenbug): Real recurring networking conference series (ITC) on teletraffic engineering.
+- Local Computer Networks Conference (×1): **to the Inbox** as IEEE Conference on Local Computer Networks (LCN) (race): Real recurring IEEE networking conference series (LCN).
+- MICAD (×1): **to the Inbox** as MICAD (heisenbug): Real recurring Moscow conference on computer-aided design of microelectronics.
+- MWC Barcelona (×1): **to the Inbox** as MWC Barcelona (npe): Mobile World Congress, a recurring trade show in Barcelona.
+- Macworld Australia (×1): **to the Inbox** as Macworld Australia (heisenbug): Regional, historical Macworld Expo edition in Australia.
+- MedInfo (×1): **to the Inbox** as MEDINFO (race): Real recurring IMIA World Congress on Medical and Health Informatics.
+- Mensch Computer (×1): **to the Inbox** as Mensch und Computer (heisenbug): Real recurring German conference on human-computer interaction.
+- Message Understanding Conference (×1): **to the Inbox** as Message Understanding Conference (MUC) (race): Real historical DARPA-run conference series on information extraction (MUC).
+- Mexican International Conference on Artificial Intelligence (×1): **to the Inbox** as Mexican International Conference on Artificial Intelligence (MICAI) (race): Real recurring AI conference series (MICAI).
+- NZNOG (×1): **to the Inbox** as NZNOG (heisenbug): Real recurring New Zealand network operators' conference (NZNOG).
+- NetHui (×1): **to the Inbox** as NetHui (heisenbug): Real recurring New Zealand internet governance and technology conference.
+- Office 2.0 Conference (×1): **to the Inbox** as Office 2.0 Conference (race): Real, defunct web-software industry conference series.
+- Pirate Security Conference (×1): **to the Inbox** (judge unsure) as Pirate Security Conference (heisenbug): I do not recognise a named recurring conference under this name, so I cannot confirm it.
+- Quadrennial Dutch hacker convention (×1): the model's name 'Hacking at Random' is already in the bank: Description of the Dutch Hacking at Random convention, which is held every four years.
+- RightsCon (×1): **to the Inbox** as RightsCon (race): Real recurring digital rights and internet technology summit run by Access Now.
+- RubyKaigi (×1): **to the Inbox** as RubyKaigi (race): Recurring annual Ruby programming conference held in Japan since 2006.
+- Russian Internet Forum (×1): **to the Inbox** as Russian Internet Forum (heisenbug): Recurring Moscow conference on the Russian internet industry (RIF).
+- SAPO Codebits (×1): **to the Inbox** as SAPO Codebits (heisenbug): Portuguese developer and hacker conference run by SAPO, held since 2007.
+- SWAT and WADS conferences (×1): the model's name 'SWAT and WADS' is already in the bank: Two real recurring algorithms conferences, the Scandinavian Symposium on Algorithm Theory and the Workshop on Algorithms and Data Structures.
+- Semicon Taiwan (×1): **to the Inbox** as SEMICON Taiwan (race): Recurring annual semiconductor industry trade show held in Taipei.
+- Shape Modeling International (×1): **to the Inbox** as Shape Modeling International (heisenbug): Recurring academic conference on shape modeling in computer graphics, the SMI series.
+- SiliCon (×1): **to the Inbox** (judge unsure) as SiliCon (heisenbug): I do not recognise a recurring computing conference by this name.
+- Singapore FinTech Festival (×1): **to the Inbox** as Singapore FinTech Festival (race): Recurring annual fintech festival in Singapore with a substantial technology program.
+- South by South Lawn (×1): not an answer: A joke parody of SXSW, not a real event.
+- Stereoscopic Displays and Applications (×1): **to the Inbox** as Stereoscopic Displays and Applications (heisenbug): Recurring academic conference on stereoscopic display technology, part of IS&T Electronic Imaging.
+- Storage World Conference (×1): **to the Inbox** as Storage World Conference (heisenbug): Recurring data storage industry conference and expo.
+- Text Retrieval Conference (×1): **to the Inbox** as Text Retrieval Conference (race): Recurring NIST-run information retrieval evaluation conference (TREC) since 1992.
+- Trinoc*coN (×1): **to the Inbox** (judge unsure) as Trinoc*coN (heisenbug): I cannot confirm a recurring computing conference under this name.
+- VRTO (×1): **to the Inbox** as VRTO (heisenbug): Recurring virtual and augmented reality conference and expo in Toronto.
+- Workshop on Information Technologies and Systems (×1): **to the Inbox** as Workshop on Information Technologies and Systems (heisenbug): Standalone recurring academic workshop series (WITS) since 1991.
+- World Multiconference on Systemics, Cybernetics and Informatics (×1): **to the Inbox** as World Multiconference on Systemics, Cybernetics and Informatics (heisenbug): Recurring multiconference series (WMSCI) held in Orlando since 1997.
+- X (×1): **to the Inbox** (judge unsure) as X (heisenbug): A bare "X" may point to the X.Org Developers' Conference, but I cannot tell which event is meant.

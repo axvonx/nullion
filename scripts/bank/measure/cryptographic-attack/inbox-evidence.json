@@ -22,12 +22,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Algebraic attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Algebraic_attack",
+   "text": "Cryptanalytic attacks using a system of multivariate equations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bicycle attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bicycle_attack",
+   "text": "Method of discovering password length",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cache timing attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cache_timing_attack",
+   "text": "Class of cybersecurity attacks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Coppersmith's method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Coppersmith_method",
+   "text": "Factorisation algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cross-protocol attack": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc7457.html",
    "text": "Cross-Protocol",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Distinguishing attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distinguishing_attack",
+   "text": "Form of cryptanalysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EFAIL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EFAIL",
+   "text": "Email security vulnerability",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Electromagnetic attack": [
@@ -46,12 +94,28 @@
    "when": "2026-12-06"
   }
  ],
+ "GoFetch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GoFetch",
+   "text": "Cryptographic attacks on Apple Silicon CPUs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Hill climbing cryptanalysis": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KRACK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KRACK",
+   "text": "Attack on the Wi-Fi Protected Access protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Klima03": [
@@ -86,6 +150,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Pohlig–Hellman algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pohlig%E2%80%93Hellman_algorithm",
+   "text": "Algorithm for computing logarithms",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Power analysis attack": [
   {
    "source": "https://en.wikipedia.org/wiki/Side-channel_attack",
@@ -109,12 +181,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Reflection attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Reflection_attack",
+   "text": "Attack on challenge–response authentication systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SSL stripping": [
   {
    "source": "https://www.rfc-editor.org/rfc/rfc7457.html",
    "text": "SSL-Stripping",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SigSpoof": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SigSpoof",
+   "text": "Security vulnerabilities that affected GNU Privacy Guard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TEMPEST": [
@@ -131,6 +219,14 @@
    "text": "TIME",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TLBleed": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TLBleed",
+   "text": "Cryptographic side-channel attack on processors using simultaneous multithreading",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Traffic analysis": [

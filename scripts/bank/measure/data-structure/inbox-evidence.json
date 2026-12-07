@@ -1,4 +1,12 @@
 {
+ "0x88 board": [
+  {
+   "source": "https://en.wikipedia.org/wiki/0x88",
+   "text": "Method of representing a chessboard in software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "2-way chaining": [
   {
    "source": "https://www.nist.gov/dads/ui.html",
@@ -23,11 +31,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Abstract semantic graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Abstract_semantic_graph",
+   "text": "Abstract syntax representing expressions as graphs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Always-go-left hashing": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Associative container": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Associative_containers_%28C%2B%2B%29",
+   "text": "Associative data types in the C++ standard library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "BANG file": [
@@ -51,11 +75,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Bidirectional map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bidirectional_map",
+   "text": "Concept in computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Binary expression tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Binary_expression_tree",
+   "text": "Binary tree representing a mathematical expression",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Binomial tree": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bitwise trie with bitmap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bitwise_trie_with_bitmap",
+   "text": "Bitwise trie that uses a bitmap to denote valid child branches",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Blind trie": [
@@ -70,6 +118,30 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Block allocation map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Block_allocation_map",
+   "text": "Block allocation map",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Block availability map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Block_availability_map",
+   "text": "File system data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Block range index": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Block_Range_Index",
+   "text": "Database indexing technique",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Blockchain": [
@@ -96,6 +168,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Bucket queue": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bucket_queue",
+   "text": "Data structure for integer priorities",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cell list": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cell_lists",
+   "text": "Cell lists",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Code property graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Code_property_graph",
+   "text": "Representation of a computer program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Collection": [
   {
    "source": "batch-00.txt line 401",
@@ -119,11 +215,107 @@
    "when": "2026-12-06"
   }
  ],
+ "Compressed data structure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Compressed_data_structure",
+   "text": "Compressed data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Conflict-free replicated data type": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type",
+   "text": "Type of data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cons cell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cons",
+   "text": "Function and primitive data structure in Lisp and other functional programming languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DAWG": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Data control block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Data_Control_Block",
+   "text": "Data Control Block",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Data cube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Data_cube",
+   "text": "Multi-dimensional data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Database index": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Database_index",
+   "text": "Data structure for query optimization in databases",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dexel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dexel",
+   "text": "Dexel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Difference bound matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Difference_bound_matrix",
+   "text": "Difference bound matrix",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Directory information tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Directory_information_tree",
+   "text": "Directory information tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Distance matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distance_matrix",
+   "text": "Square matrix containing the distances between elements in a set",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Distance oracle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distance_oracle",
+   "text": "Distance oracle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Doubly linked face list": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Doubly_linked_face_list",
+   "text": "Doubly linked face list",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Dyadic tree": [
@@ -185,11 +377,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Factor oracle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Factor_oracle",
+   "text": "Factor oracle",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fibonacci tree": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Fieldtree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fieldtree",
+   "text": "Hierarchical data structure for storing spatial information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "File Control Block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/File_Control_Block",
+   "text": "File Control Block",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Forest": [
@@ -212,6 +428,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Forwarding information base": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Forwarding_information_base",
+   "text": "Dynamic table that maps network addresses to ports",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Frame": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Frame_%28artificial_intelligence%29",
+   "text": "Artificial intelligence data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fully inverted index": [
   {
    "source": "https://www.nist.gov/dads/ui.html",
@@ -232,11 +464,115 @@
    "when": "2026-12-06"
   }
  ],
+ "Generalized map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generalized_map",
+   "text": "Generalized map",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generalized suffix array": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generalized_suffix_array",
+   "text": "Generalized suffix array",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Global Descriptor Table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_Descriptor_Table",
+   "text": "Memory data structure in Intel processors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Graph-encoded map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Graph-encoded_map",
+   "text": "Graph describing a topological embedding",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Grid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Grid_%28spatial_index%29",
+   "text": "Partition of a surface into contiguous cells",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HTree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HTree",
+   "text": "Tree data structure for directory indexing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hash filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hash_filter",
+   "text": "Hash filter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hierarchical triangular mesh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hierarchical_triangular_mesh",
+   "text": "Data structure for storing geometric information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "I/O request packet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/I/O_request_packet",
+   "text": "Data structures used in Microsoft Windows for I/O operations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IBLT": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Implicit data structure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Implicit_data_structure",
+   "text": "Categorization among data structures",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Inode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inode",
+   "text": "Data structure in a Unix file system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Integration tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Integration_tree",
+   "text": "Graph visualising software GUI components",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interrupt vector table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Interrupt_vector_table",
+   "text": "Data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Interval union-split-find": [
@@ -247,12 +583,84 @@
    "when": "2026-12-07"
   }
  ],
+ "Irregular matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Irregular_matrix",
+   "text": "Matrix with a different number of elements in each row",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic closest pair": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_closest_pair",
+   "text": "Kinetic data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic convex hull": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_convex_hull",
+   "text": "Kinetic convex hull",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic data structure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_data_structure",
+   "text": "Data structures used to track continuously moving geometric bodies",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kinetic data structures": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Data_structures",
    "text": "Kinetic data structures",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kinetic minimum box": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_minimum_box",
+   "text": "Kinetic data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic minimum spanning tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_minimum_spanning_tree",
+   "text": "Kinetic data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic priority queue": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_priority_queue",
+   "text": "Kinetic priority queue",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic sorted list": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_sorted_list",
+   "text": "Kinetic data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kinetic tournament": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kinetic_tournament",
+   "text": "Data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LCFS hashing": [
@@ -273,6 +681,14 @@
    "text": "LCFS hashing",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LCP array": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LCP_array",
+   "text": "Auxiliary data structure to the suffix array in computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LCRS binary tree": [
@@ -311,6 +727,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Level set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Level_set_%28data_structures%29",
+   "text": "Data structure used in image rendering",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Luleå algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lule%C3%A5_algorithm",
+   "text": "Technique for storing and searching internet routing tables",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "M-ary tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/M-ary_tree",
+   "text": "Tree data structure in which each node has at most m children",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MODIFIND": [
   {
    "source": "https://xlinux.nist.gov/dads/termsType.html",
@@ -345,6 +785,30 @@
    "under": "refs/wikipedia-lists/List_of_data_structures.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Navigation mesh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Navigation_mesh",
+   "text": "Graph data structure for pathfinding",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Nef polygon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nef_polygon",
+   "text": "Set of polygons in mathematics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OLAP cube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OLAP_cube",
+   "text": "Multidimensional data array organized for rapid analysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Oblivious data structure": [
@@ -432,6 +896,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Packed storage matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Packed_storage_matrix",
+   "text": "Programming term",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Partition refinement": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Data_structures",
@@ -440,12 +912,100 @@
    "when": "2026-12-06"
   }
  ],
+ "Passive data structure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Passive_data_structure",
+   "text": "Another term for record",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Persistent array": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Persistent_array",
+   "text": "Computer science data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pile_%28abstract_data_type%29",
+   "text": "Pile (abstract data type)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Postings list": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Postings_list",
+   "text": "Postings list",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Process control block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Process_control_block",
+   "text": "Data structure storing a computer process's information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Program Segment Prefix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Program_Segment_Prefix",
+   "text": "Data structure in DOS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Program dependence graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Program_dependence_graph",
+   "text": "Representation of graph notation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Purely functional data structure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Purely_functional_data_structure",
+   "text": "Data structure implementable in purely functional languages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Quaject": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quaject",
+   "text": "Object-like data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Random-access list": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data_structures",
    "text": "Random- access list",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Randomized meldable heap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Randomized_meldable_heap",
+   "text": "Randomized meldable heap",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Range query tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Range_query_tree",
+   "text": "Tree-based data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Rank-pairing heap": [
@@ -474,6 +1034,14 @@
    "text": "reduced ordered binary decision diagram",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Retroactive data structure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Retroactive_data_structure",
+   "text": "Retroactive data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Right-threaded binary tree": [
@@ -524,6 +1092,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Run queue": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Run_queue",
+   "text": "Data structure of processes waiting for CPU time",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SBB tree": [
   {
    "source": "unknown",
@@ -568,11 +1144,59 @@
    "when": "2026-12-06"
   }
  ],
+ "Schreier vector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Schreier_vector",
+   "text": "Schreier vector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Separate chaining": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Shadow table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shadow_table",
+   "text": "Abstract object in computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shardmap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shardmap",
+   "text": "Shardmap",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shared snapshot objects": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shared_snapshot_objects",
+   "text": "Data structure in distributed computing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shortest-path tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shortest-path_tree",
+   "text": "Type of spanning tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Skyline matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Skyline_matrix",
+   "text": "Form of a matrix storage",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sorted list": [
@@ -588,6 +1212,14 @@
    "text": "sparse array",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Spatial twist continuum": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spatial_twist_continuum",
+   "text": "Dual representation of a hexahedral mesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Spiral storage": [
@@ -650,6 +1282,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Summed-area table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Summed-area_table",
+   "text": "Type of data structure algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Task Control Block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Task_Control_Block",
+   "text": "Instance of a thread control block within IBM OS/360 and successor systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Thread control block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thread_control_block",
+   "text": "Thread control block",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Topology tree": [
   {
    "source": "https://xlinux.nist.gov/dads/termsType.html",
@@ -670,11 +1326,51 @@
    "when": "2026-12-06"
   }
  ],
+ "Trace tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trace_tree",
+   "text": "Trace tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Transposition table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Transposition_table",
+   "text": "Cache of previously seen positions, and associated evaluations in a game tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Triangle strip": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Triangle_strip",
+   "text": "Set of triangles with shared vertices in a triangle mesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Triangulated irregular network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Triangulated_irregular_network",
+   "text": "Representation of a surface as a triangle mesh with elevated vertices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Twin grid file": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Two-choice hashing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/2-choice_hashing",
+   "text": "2-choice hashing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Two-level grid file": [
@@ -699,6 +1395,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Unrooted binary tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unrooted_binary_tree",
+   "text": "Unrooted binary tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Upper triangular matrix": [
   {
    "source": "unknown",
@@ -706,11 +1410,59 @@
    "when": "2026-12-06"
   }
  ],
+ "Use-define chain": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Use-define_chain",
+   "text": "Data structure that tracks variable use and definitions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vantage-point tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vantage-point_tree",
+   "text": "Computer data structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Verlet list": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Verlet_list",
+   "text": "Verlet list",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Virtual method table": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_method_table",
+   "text": "Mechanism for supporting dynamic dispatch",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Weighted graph": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Win32 Thread Information Block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Win32_Thread_Information_Block",
+   "text": "Data structure in Microsoft Windows programming",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XML tree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML_tree",
+   "text": "Data structure seen in XML documents",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "binary decision diagram": [

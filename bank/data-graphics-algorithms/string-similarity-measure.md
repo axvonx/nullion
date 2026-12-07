@@ -86,3 +86,9 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 ## Inbox
 - BLAST (suggested: race)
 - Van der Loo (suggested: heisenbug)
+- Edit distance (suggested: off-by-one)
+- Information distance (suggested: race)
+- Normalized Google distance (suggested: heisenbug)
+- PAM matrix | Point accepted mutation (suggested: leak)
+- String kernel (suggested: race)
+- String metric (suggested: npe)

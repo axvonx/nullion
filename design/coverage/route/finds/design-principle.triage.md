@@ -1,0 +1,26 @@
+# Universe routing finds: design-principle
+
+- Behavioral subtyping (×1): **to the Inbox** (judge unsure) as Behavioral subtyping (race): A formal notion from Liskov and Wing that underlies LSP, but it reads as a concept rather than a named design principle.
+- Codd's 12 rules (×1): **to the Inbox** as Codd's 12 rules (race): A named set of design guidelines for relational database systems from Codd's work.
+- Composability (×1): not an answer: A quality attribute or concept with no principle name of its own.
+- Crash-only software (×1): **to the Inbox** (judge unsure) as Crash-only software (heisenbug): Candea and Fox's design approach, but it may be read as an architecture or technique rather than a principle.
+- Design by contract (×1): **to the Inbox** as Design by contract (race): Meyer's named design discipline, widely cited in textbooks as a design principle.
+- Executable choreography (×1): not an answer: A service-composition technique term, not a design principle.
+- Fail-fast system (×1): the model's name 'Fail-fast' is already in the bank: Fail-fast is a named robustness principle, and this is a variant of its name.
+- Fundamental theorem of software engineering (×1): **to the Inbox** (judge unsure) as Fundamental theorem of software engineering (heisenbug): Its usual form is a maxim about adding levels of indirection, which may be unnamed, so I cannot tell whether it counts.
+- Horton principle (×1): **to the Inbox** (judge unsure) as Horton principle (heisenbug): I do not recognise this name, so I cannot verify it as a named design principle.
+- Jackson structured programming (×1): not an answer: A design method rather than a principle.
+- Modular design (×1): not an answer: A generic concept with no principle name.
+- Object composition (×1): not an answer: A technique or concept; the named principle is composition over inheritance, which this does not match.
+- Open implementation (×1): **to the Inbox** as Open implementation (heisenbug): Kiczales's named design guidelines for open implementations.
+- Principle of deferred decision (×1): **to the Inbox** (judge unsure) as Principle of deferred decision (heisenbug): I do not recognise this as a named design principle, so I cannot confirm it.
+- Privilege separation (×1): **to the Inbox** (judge unsure) as Privilege separation (leak): Close to Saltzer and Schroeder's separation of privilege, but it is also a specific technique, so the classification is unclear.
+- Responsibility-driven design (×1): not an answer: A design method from Wirfs-Brock, not a principle.
+- Service abstraction (×1): **to the Inbox** as Service abstraction (heisenbug): A named service-oriented design principle from Erl's SOA design principles.
+- Service autonomy principle (×1): **to the Inbox** as Service autonomy principle (heisenbug): A named service-oriented design principle from Erl's SOA design principles.
+- Service composability principle (×1): **to the Inbox** as Service composability principle (heisenbug): A named service-oriented design principle from Erl's SOA design principles.
+- Service granularity principle (×1): **to the Inbox** as Service granularity principle (heisenbug): A named service-oriented design principle from Erl's SOA design principles.
+- Service reusability principle (×1): **to the Inbox** as Service reusability principle (heisenbug): A named service-oriented design principle from Erl's SOA design principles.
+- Service statelessness principle (×1): **to the Inbox** as Service statelessness principle (heisenbug): A named service-oriented design principle from Erl's SOA design principles.
+- The Karlskrona Manifesto (×1): not an answer: A manifesto, which is out of scope unless the principle has its own name.
+- Universal usability (×1): not an answer: A design goal from HCI rather than a named software design principle.

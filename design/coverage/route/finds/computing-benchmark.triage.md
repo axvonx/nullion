@@ -1,0 +1,32 @@
+# Universe routing finds: computing-benchmark
+
+- Application Center Test (×1): **to the Inbox** as Application Center Test (race): IBM Rational Application Center Test is a named load-testing tool, in scope as a load-testing tool.
+- BWPing (×1): **to the Inbox** (judge unsure) as BWPing (heisenbug): I cannot confirm this as a named bandwidth-measurement tool.
+- CUTEr (×1): **to the Inbox** as CUTEr (race): CUTEr is a named testing environment and problem suite used to benchmark optimization solvers.
+- DxOMark (×1): **to the Inbox** as DxOMark (leak): DxOMark is a named benchmark protocol for measuring smartphone camera quality.
+- Eggplant Software (×1): not an answer: This is a test-automation company name, not a benchmark.
+- Face Recognition Vendor Test (×1): **to the Inbox** as Face Recognition Vendor Test (race): NIST's FRVT is a named benchmark program for face recognition algorithms.
+- Flood.io (×1): **to the Inbox** as Flood.io (heisenbug): Flood.io is a named cloud load-testing tool.
+- Fraps (×1): **to the Inbox** as Fraps (leak): Fraps is a named tool with a built-in benchmark mode that measures frame rates.
+- FrontierMath (×1): **to the Inbox** as FrontierMath (race): FrontierMath is a named benchmark for evaluating AI mathematical reasoning.
+- Giga-updates per second (×1): not an answer: This is a metric unit (GUPS), which is out of scope.
+- IBM TPNS (×1): **to the Inbox** as IBM TPNS (heisenbug): IBM TPNS is a named network traffic simulator used for load and performance testing.
+- IP load tester (×1): not an answer: This is a generic description with no specific name.
+- Lighthouse (×1): **to the Inbox** as Lighthouse (npe): Google's Lighthouse is a named tool that measures web page performance and quality.
+- LiveBench (×1): **to the Inbox** as LiveBench (race): LiveBench is a named benchmark for large language models.
+- LoadUI (×1): **to the Inbox** as LoadUI (heisenbug): LoadUI is a named open-source load-testing tool.
+- Man or boy test (×1): **to the Inbox** as Man or boy test (heisenbug): Knuth's Man or Boy test is a named benchmark for stress-testing Algol-style compilers and recursion.
+- NetPIPE (×1): **to the Inbox** as NetPIPE (heisenbug): NetPIPE is a named network performance benchmark.
+- Nolot (×1): **to the Inbox** (judge unsure) as Nolot (heisenbug): I do not recognise this name as a benchmark.
+- OpenSTA (×1): not an answer: OpenSTA is a static timing analysis tool for chip design, not a benchmark.
+- Oracle Application Testing Suite (×1): **to the Inbox** as Oracle Application Testing Suite (heisenbug): Oracle Application Testing Suite is a named suite that includes load-testing tools.
+- Rational Performance Tester (×1): **to the Inbox** as Rational Performance Tester (heisenbug): IBM Rational Performance Tester is a named load and performance testing tool.
+- SDET (×1): not an answer: SDET is a job title, not a benchmark.
+- SemEval (×1): **to the Inbox** as SemEval (race): SemEval is a named series of shared NLP evaluation tasks that function as benchmarks.
+- Silk Performer (×1): **to the Inbox** as Silk Performer (heisenbug): Silk Performer is a named load-testing tool.
+- Speedof.me (×1): **to the Inbox** (judge unsure) as Speedof.me (heisenbug): This is a web speed-test site, and I cannot confirm it as a named benchmark program or tool.
+- TPK algorithm (×1): not an answer: The Trabb Pardo-Knuth algorithm is a programming example from a 1977 paper, not a benchmark suite or tool.
+- Test & Performance Tools Platform (×1): **to the Inbox** as TPTP (Test & Performance Tools Platform) (heisenbug): An Eclipse project whose tools include performance and load testing, so it fits as a named benchmarking or load-testing tool.
+- VAX Unit of Performance (×1): not an answer: VUP is a performance unit (a metric), which is out of scope.
+- WebLOAD (×1): **to the Inbox** as WebLOAD (race): RadView WebLOAD is a named commercial load-testing tool.
+- Will Smith eating spaghetti test (×1): not an answer: This is an internet meme about AI video generation, not a named benchmark.

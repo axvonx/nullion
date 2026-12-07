@@ -1,0 +1,37 @@
+# Universe routing finds: neural-network-architecture
+
+- CoDi (×1): **to the Inbox** as CoDi (heisenbug): Composable Diffusion (Tang et al., 2023) is a named any-to-any generative architecture from a paper.
+- Contrastive language–image pre-training (×1): not an answer: This names a training method (used by CLIP), not an architecture.
+- DALL-E (×1): not an answer: It names OpenAI's individual trained text-to-image models, which are out of scope.
+- DeepFace (×1): **to the Inbox** as DeepFace (race): DeepFace is a named deep convolutional face-recognition network from Facebook's 2014 paper.
+- Detection Transformer (×1): **to the Inbox** as Detection Transformer (DETR) (race): This is the descriptive name of DETR, a named transformer-based object detection architecture.
+- Diffusion model (×1): **to the Inbox** as Diffusion model (npe): Diffusion models are a named generative model family that papers and textbooks treat as a design class.
+- FaceNet (×1): **to the Inbox** as FaceNet (race): FaceNet is a named Google face-embedding network architecture from a 2015 paper.
+- Feedback neural network (×1): not an answer: This is a generic description of recurrent-style networks, not a specific named architecture.
+- Flow-based generative model (×1): **to the Inbox** as Flow-based generative model (race): Normalizing flows are a named generative model family (e.g., RealNVP, Glow).
+- Gato (×1): not an answer: Gato is a single DeepMind generalist agent model, i.e., an individual trained model, which is out of scope.
+- Generalized Hebbian algorithm (×1): not an answer: It is a learning rule (Sanger's rule) and therefore a training method, not an architecture.
+- Large memory storage and retrieval neural network (×1): the model's name 'LAMSTAR' is already in the bank: This is the full name of LAMSTAR, a named memory-based neural network architecture by Graupe.
+- Latent diffusion model (×1): **to the Inbox** as Latent diffusion model (race): Latent diffusion is a named variant of diffusion models that papers treat as its own design.
+- LipNet (×1): **to the Inbox** as LipNet (heisenbug): LipNet is a named spatiotemporal convolutional lip-reading network from a 2016 paper.
+- Mark I Perceptron (×1): not an answer: It names a specific hardware machine implementing the perceptron, and hardware is out of scope.
+- Mixture of experts (×1): **to the Inbox** as Mixture of experts (leak): Mixture of experts is a named architecture family for neural networks, used in many transformer models.
+- NETtalk (×1): **to the Inbox** as NETtalk (heisenbug): NETtalk is a named text-to-speech neural network from Sejnowski and Rosenberg (1987).
+- Neural field (×1): **to the Inbox** (judge unsure) as Neural field (race): It is a recognised representation paradigm, but it is unclear whether it counts as a specific architecture or family.
+- Neural modeling fields (×1): **to the Inbox** as Neural modeling fields (heisenbug): Neural modeling fields (NMF) is a named neural model from Perlovsky's work.
+- Neural network (×1): not an answer: This is the generic term for the whole category, not a named architecture.
+- Neural operators (×1): **to the Inbox** as Neural operators (race): Neural operators (e.g., FNO, DeepONet) are a named family of networks for learning mappings between function spaces.
+- Neural radiance field (×1): **to the Inbox** as Neural radiance field (NeRF) (leak): NeRF is a named neural scene-representation architecture from a 2020 paper.
+- PVLV (×1): **to the Inbox** as PVLV (heisenbug): PVLV (Primary Value Learned Value) is a named biologically based neural network model by O'Reilly and colleagues.
+- RAMnets (×1): **to the Inbox** as RAMnets (heisenbug): RAMnets are a named family of weightless RAM-based neural networks (Aleksander).
+- State space model (×1): **to the Inbox** as State space model (leak): State space models are a named sequence-model family that includes S4 and Mamba.
+- StyleGAN (×1): **to the Inbox** as StyleGAN (leak): NVIDIA's named GAN architecture, described in its paper and codebase.
+- T5 (×1): **to the Inbox** as T5 (leak): Google's Text-to-Text Transfer Transformer, a named Transformer architecture family from its paper.
+- TabPFN (×1): **to the Inbox** as TabPFN (heisenbug): Named prior-data fitted transformer network for tabular data, from its paper and package.
+- Unorganized machine (×1): **to the Inbox** as Unorganised machine (heisenbug): Turing's 1948 named neural-like design in 'Intelligent Machinery'.
+- VALL-E (×1): **to the Inbox** as VALL-E (heisenbug): Microsoft's named neural codec language model architecture for text-to-speech, from its paper.
+- Vision-language model (×1): not an answer: A generic class description, not a named architecture or family.
+- Vision–language–action model (×1): not an answer: A generic class description, not a named architecture or family.
+- Word2Vec (×1): **to the Inbox** as Word2Vec (race): Mikolov et al.'s named shallow neural network design (CBOW and skip-gram), as in its paper and gensim.
+- XLNet (×1): **to the Inbox** as XLNet (leak): Named Transformer-based pretraining architecture from its 2019 paper and codebase.
+- You Only Look Once (×1): **to the Inbox** as YOLO (npe): Named object-detection CNN architecture, known by its full name and acronym.

@@ -1,0 +1,35 @@
+# Universe routing finds: testing-technique
+
+- Agile testing (×1): **to the Inbox** as Agile testing (npe): A named testing approach from Crispin and Gregory's literature, not just a development methodology.
+- Built-in self-test (×1): not an answer: Built-in self-test is a hardware test technique, not one for exercising software.
+- Cloud testing (×1): not an answer: A deployment environment rather than a named testing method.
+- Component-based usability testing (×1): **to the Inbox** (judge unsure) as Component-based usability testing (race): A usability-evaluation variant from the HCI literature; I can't confirm it fits the software-exercising scope.
+- Continuous testing (×1): **to the Inbox** as Continuous testing (npe): A named testing practice of running automated tests continuously across delivery, not a CI/CD pipeline itself.
+- Database testing (×1): not an answer: A test target area rather than a named technique.
+- Decision-to-decision path (×1): **to the Inbox** as Decision-to-decision (DD) path testing (race): A structural coverage criterion (DD-path) from Hetzel and Miller's testing literature.
+- Delta debugging (×1): **to the Inbox** as Delta debugging (race): Zeller's technique that isolates failure-inducing inputs or changes by repeatedly running tests.
+- Dry run (×1): not an answer: A generic rehearsal term, not a named testing technique.
+- Dynamic application security testing (×1): **to the Inbox** as Dynamic application security testing (race): A named security testing technique (DAST) that exercises running applications.
+- Fagan inspection (×1): **to the Inbox** as Fagan inspection (race): Fagan's formal inspection is a named static testing technique in ISTQB, even though it doesn't execute code.
+- Given-When-Then (×1): not an answer: A scenario phrasing template used within BDD, not a separate technique.
+- Hardware-in-the-loop simulation (×1): **to the Inbox** as Hardware-in-the-loop testing (race): A named embedded-systems test method that exercises software against simulated hardware.
+- Interactive application security testing (×1): **to the Inbox** as Interactive application security testing (race): A named security testing technique (IAST) that instruments running applications.
+- Lightweight software test automation (×1): **to the Inbox** (judge unsure) as Lightweight software test automation (race): Sounds like a book title or general approach rather than a recognised named technique; I can't confirm.
+- March algorithm (×1): **to the Inbox** as March test (heisenbug): A named memory-testing algorithm family (March C-, etc.) that exercises memory to find faults.
+- Mobile application testing (×1): not an answer: A test target area rather than a named technique.
+- Mock object (×1): not an answer: A test double, which is explicitly out of scope.
+- Partial concurrent thinking aloud (×1): **to the Inbox** (judge unsure) as Partial concurrent thinking aloud (race): A real HCI usability method, but whether it counts as software testing under this scope is unclear.
+- Pluralistic walkthrough (×1): **to the Inbox** (judge unsure) as Pluralistic walkthrough (race): A real usability inspection method (Bias), but its fit with this scope is uncertain.
+- RITE Method (×1): **to the Inbox** (judge unsure) as RITE Method (race): A real usability testing method from Microsoft, but its fit with this scope is uncertain.
+- Self-healing test automation (×1): **to the Inbox** (judge unsure) as Self-healing test automation (race): A common industry term for tools that adapt tests, but I can't confirm it is a named technique in the literature.
+- Service virtualization (×1): **to the Inbox** (judge unsure) as Service virtualization (race): A named test-environment practice that borders on the out-of-scope test doubles category.
+- Software inspection (×1): **to the Inbox** as Software inspection (race): A named static review technique in ISTQB, same as Fagan inspection.
+- Static application security testing (×1): **to the Inbox** as Static application security testing (race): A named security testing technique (SAST), counted with the other static testing methods.
+- Test automation (×1): not an answer: A broad umbrella practice rather than a named testing technique.
+- Test double (×1): not an answer: Test doubles are explicitly out of scope; they are test-construction helpers, not techniques.
+- Test oracle (×1): not an answer: A concept for determining expected behaviour, not a method for designing or running tests.
+- Test stub (×1): not an answer: A test double, which is explicitly out of scope.
+- Tester-driven development (×1): **to the Inbox** (judge unsure) as Tester-driven development (heisenbug): I do not recognise this as an established named practice; it looks like a variant of test-driven development.
+- Trace table (×1): **to the Inbox** as Trace table (leak): A named manual dry-run method that checks code by hand-tracing variable values against test inputs.
+- Web testing (×1): not an answer: A broad application domain rather than a specific named technique.
+- White box (×1): the model's name 'White-box testing' is already in the bank: Alias of white-box testing, a named level/scope approach in the In list.

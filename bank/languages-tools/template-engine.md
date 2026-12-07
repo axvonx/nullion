@@ -130,3 +130,8 @@ id: template-engine · domain: languages-tools · status: approved
 - PHP Text Template (suggested: leak)
 - XSLT (suggested: race)
 - Manifold | manifold-systems (suggested: race)
+- XSP | EXtensible Server Pages (suggested: heisenbug)
+- Facelets (suggested: race)
+- JsRender | JsRender/JsViews (suggested: race)
+- Markaby (suggested: heisenbug)
+- Spyce (suggested: heisenbug)

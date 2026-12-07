@@ -115,6 +115,22 @@
    "when": "2026-12-06"
   }
  ],
+ "ATI Radeon Xpress 200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xpress_200",
+   "text": "Computer chipset by ATI",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ATI Radeon Xpress 3200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xpress_3200",
+   "text": "Computer chipset by ATI",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Adreno 740": [
   {
    "source": "unknown",
@@ -160,6 +176,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Cromemco Octart": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cromemco_Octart",
+   "text": "Cromemco Octart",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Evans & Sutherland ES-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evans_%26_Sutherland_ES-1",
+   "text": "Evans & Sutherland ES-1",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Extended Video Graphics Array": [
@@ -280,6 +312,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Hitachi HD63484 ACRTC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ACRTC_HD63484",
+   "text": "GPU chip created by Hitachi",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Hollywood": [
@@ -423,6 +463,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MOS Technology 8568": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOS_Technology_8568",
+   "text": "Graphics processor for the Commodore 128DCR personal computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mali-G78": [
   {
    "source": "unknown",
@@ -435,6 +483,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Matrox Graphics eXpansion Module": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrox_Graphics_eXpansion_Modules",
+   "text": "Matrox Graphics eXpansion Modules",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Microsoft Basic Display Adapter": [
@@ -580,11 +636,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Motorola 6847": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_6847",
+   "text": "Video display generator (VDG) by Motorola",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NVIDIA Ion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nvidia_Ion",
+   "text": "Product line by Nvidia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NVIDIA NVS": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NVIDIA RTX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nvidia_RTX",
+   "text": "Development platform for rendering graphics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NVIDIA vGPU": [
@@ -972,6 +1052,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Texas Instruments Graphics Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Texas_Instruments_Graphics_Architecture",
+   "text": "Computer graphics card and interface standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Trident TVGA9000": [
   {
    "source": "unknown",
@@ -1031,6 +1119,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Yamaha V9958": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Yamaha_V9958",
+   "text": "Video display processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "i810-DC100": [

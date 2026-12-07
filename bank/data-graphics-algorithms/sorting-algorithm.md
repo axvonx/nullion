@@ -87,3 +87,5 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Approximate sorting (suggested: race)
+- K-way merge | K-way merge algorithm (suggested: race)
+- Stroke-based sorting (suggested: heisenbug)

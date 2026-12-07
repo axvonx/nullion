@@ -83,3 +83,4 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Omayra Ortega (suggested: heisenbug)
 - Ulrica Wilson (suggested: heisenbug)
 - Virginia Newell (suggested: heisenbug)
+- Nii Quaynor (suggested: heisenbug)

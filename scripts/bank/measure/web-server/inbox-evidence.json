@@ -1,4 +1,12 @@
 {
+ "AlphaKnot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AlphaKnot",
+   "text": "Database and web server for analyzing knots in protein structures",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "BusyBox httpd": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -15,11 +23,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Copyparty": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Copyparty_%28software%29",
+   "text": "File sharing software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Eclipse Grizzly": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Eclipse_Grizzly",
+   "text": "Eclipse Grizzly",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Eventlet": [
   {
    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
    "text": "eventlet",
    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GeoServer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoServer",
+   "text": "Geographic information system server",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -201,6 +233,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Mobile Web Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_Web_Server",
+   "text": "Software for smartphones to host web servers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Navisoft": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -325,6 +365,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RoadRunner": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RoadRunner_%28application_server%29",
+   "text": "Open-source application server, load-balancer, and process manager",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SAP NetWeaver": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -362,6 +410,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Sun Java System Web Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sun_Java_System",
+   "text": "Sun Java System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TivoWeb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TivoWeb",
+   "text": "Web server",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Twisted": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -394,6 +458,22 @@
    "when": "2026-12-07"
   }
  ],
+ "WWW Interactive Multipurpose Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WWW_Interactive_Multipurpose_Server",
+   "text": "WWW Interactive Multipurpose Server",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WampServer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WampServer",
+   "text": "Web server software stack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WebLogic Server": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -408,6 +488,14 @@
    "text": "WebSphere",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Webduino": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Webduino",
+   "text": "Webduino",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "WildFly": [

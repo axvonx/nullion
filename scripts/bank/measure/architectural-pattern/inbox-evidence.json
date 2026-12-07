@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ANSI-SPARC architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ANSI-SPARC_Architecture",
+   "text": "Proposed database management system design standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "API Gateway": [
   {
    "source": "https://microservices.io/patterns/",
@@ -37,6 +45,14 @@
    "text": "Backend for front-end",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Broker": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Broker_pattern",
+   "text": "Distributed software architecture pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Bulkhead": [
@@ -101,6 +117,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Collaboration-oriented architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Collaboration-oriented_architecture",
+   "text": "Collaboration-oriented architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Command-side replica": [
   {
    "source": "https://microservices.io/patterns/",
@@ -125,6 +149,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Component-based Scalable Logical Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Component-based_Scalable_Logical_Architecture",
+   "text": "Component-based Scalable Logical Architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Compute Resource Consolidation": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
@@ -141,12 +173,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Data, Context and Interaction": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Data%2C_context_and_interaction",
+   "text": "Architectural pattern in computer software development",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Database per Service": [
   {
    "source": "https://microservices.io/patterns/",
    "text": "Database per Service",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Database-centric architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Database-centric_architecture",
+   "text": "Software architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Decompose by business capability": [
@@ -189,6 +237,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Domain inventory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Domain_inventory_pattern",
+   "text": "Domain inventory pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enterprise inventory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enterprise_inventory_pattern",
+   "text": "Enterprise inventory pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "External Configuration Store": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
@@ -203,6 +267,22 @@
    "text": "Federated Identity",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Federated architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Federated_architecture",
+   "text": "Pattern in enterprise architecture that allows interoperability and information sharing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Front controller": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Front_controller",
+   "text": "Controller that handles all requests for a website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Gatekeeper": [
@@ -253,6 +333,46 @@
    "when": "2026-12-07"
   }
  ],
+ "Hierarchical control system": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hierarchical_control_system",
+   "text": "Layered model for component organization in software and robotics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hybrid transactional/analytical processing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hybrid_transactional/analytical_processing",
+   "text": "Application architecture by Gartner Inc.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JAMstack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JAMstack",
+   "text": "Web development architecture based on client-side JavaScript, APIs, and markup",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSP Model 1 architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSP_model_1_architecture",
+   "text": "Java Web application design model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSP Model 2 architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSP_model_2_architecture",
+   "text": "JSP model 2 architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Messaging": [
   {
    "source": "https://microservices.io/patterns/",
@@ -275,6 +395,30 @@
    "text": "Multiple service instances per host",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Naked Objects": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Naked_objects",
+   "text": "Concept in software engineering",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Node graph architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Node_graph_architecture",
+   "text": "Software design structured around a node graph",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Polyglot persistence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Polyglot_persistence",
+   "text": "System using multiple database types",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Primary-replica": [
@@ -307,6 +451,22 @@
    "text": "Remote Procedure Invocation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Resource-oriented architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resource-oriented_architecture",
+   "text": "Architectural pattern in software design",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Resource-oriented computing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resource-oriented_computing",
+   "text": "Architectural pattern in software design",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Saga": [
@@ -411,6 +571,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Service layer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_layer",
+   "text": "Networking middleware",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service normalization pattern": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_normalization_pattern",
+   "text": "Service normalization pattern",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sharding": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
@@ -435,12 +611,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Sidecar proxy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sidecar_proxy",
+   "text": "App-side proxy in microservices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Software bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_bus",
+   "text": "Software architecture model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Static Content Hosting": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
    "text": "Static Content Hosting",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Subsumption architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Subsumption_architecture",
+   "text": "1980s and 1990s reactive robotic architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "System prevalence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/System_prevalence",
+   "text": "System prevalence",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Three-layer architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Three-layer_architecture",
+   "text": "Three-layer architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Time-Triggered Architecture": [
@@ -459,6 +675,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Transactional inbox and outbox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inbox_and_outbox_pattern",
+   "text": "Patterns for database applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Transactional outbox": [
   {
    "source": "https://microservices.io/patterns/",
@@ -467,12 +691,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Unidirectional data flow": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unidirectional_data_flow",
+   "text": "Pattern of applying one-way mutations to an immutable data state",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Valet Key": [
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
    "text": "Valet Key",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Web-oriented architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web-oriented_architecture",
+   "text": "Architectural pattern in software design",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Windows DNA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Windows_DNA",
+   "text": "Windows DNA",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XRX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XRX_%28web_application_architecture%29",
+   "text": "XRX (web application architecture)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zero trust architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zero_trust_architecture",
+   "text": "Systems security model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "client-server": [

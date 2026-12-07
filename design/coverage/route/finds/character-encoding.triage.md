@@ -1,0 +1,87 @@
+# Universe routing finds: character-encoding
+
+- Base62 (×1): not an answer: A numeral-style binary-to-text scheme not about character data, so it falls under the out-of-scope binary-to-text rule.
+- CJK Unified Ideographs (×1): not an answer: A Unicode block of code points, which the scope excludes.
+- Casio calculator character sets (×1): **to the Inbox** (judge unsure) as Casio calculator character sets (heisenbug): A vague family of vendor display character sets that I cannot match to a specific named encoding.
+- Chen–Ho encoding (×1): **to the Inbox** (judge unsure) as Chen–Ho encoding (heisenbug): I do not recognise this as a specific named character encoding.
+- Code page 1006 (×1): the model's name 'CP1006' is already in the bank: IBM code page 1006 is a named Urdu code page in the IBM CCSID set.
+- Code page 1008 (×1): **to the Inbox** as CP1008 (heisenbug): IBM code page 1008 is a named Arabic code page in the IBM CCSID set.
+- Code page 1009 (×1): **to the Inbox** as CP1009 (heisenbug): IBM code page 1009 is a named IBM CCSID code page for a national ASCII-based set.
+- Code page 1010 (×1): **to the Inbox** as CP1010 (heisenbug): IBM code page 1010 is a named national EBCDIC-style code page in the IBM CCSID set.
+- Code page 1012 (×1): **to the Inbox** as CP1012 (heisenbug): IBM code page 1012 is a named national EBCDIC-style code page in the IBM CCSID set.
+- Code page 1013 (×1): **to the Inbox** as CP1013 (heisenbug): IBM code page 1013 is a named national code page in the IBM CCSID set.
+- Code page 1014 (×1): **to the Inbox** as CP1014 (heisenbug): IBM code page 1014 is a named national code page in the IBM CCSID set.
+- Code page 1015 (×1): **to the Inbox** as CP1015 (heisenbug): IBM code page 1015 is a named national code page in the IBM CCSID set.
+- Code page 1016 (×1): **to the Inbox** as CP1016 (heisenbug): IBM code page 1016 is a named national code page in the IBM CCSID set.
+- Code page 1017 (×1): **to the Inbox** as CP1017 (heisenbug): IBM code page 1017 is a named national code page in the IBM CCSID set.
+- Code page 1018 (×1): **to the Inbox** as CP1018 (heisenbug): IBM code page 1018 is a named national code page in the IBM CCSID set.
+- Code page 1019 (×1): **to the Inbox** as CP1019 (heisenbug): IBM code page 1019 is a named national code page in the IBM CCSID set.
+- Code page 1058 (×1): **to the Inbox** (judge unsure) as Code page 1058 (heisenbug): I cannot confirm that a code page 1058 exists; it may be a confusion with CP1258.
+- Code page 1098 (×1): **to the Inbox** as CP1098 (heisenbug): IBM code page 1098 is a named Farsi (Persian) code page in the IBM CCSID set.
+- Code page 1116 (×1): **to the Inbox** as CP1116 (heisenbug): IBM code page 1116 is a named Hebrew EBCDIC code page in the IBM CCSID set.
+- Code page 1117 (×1): **to the Inbox** as CP1117 (heisenbug): IBM code page 1117 is a named Hebrew code page in the IBM CCSID set.
+- Code page 1118 (×1): **to the Inbox** as CP1118 (heisenbug): IBM code page 1118 is a named Hebrew code page in the IBM CCSID set.
+- Code page 1124 (×1): **to the Inbox** as CP1124 (heisenbug): IBM code page 1124 is a named Cyrillic (Ukrainian) code page in the IBM CCSID set.
+- Code page 1133 (×1): **to the Inbox** as CP1133 (heisenbug): IBM code page 1133 is a named Lao code page in the IBM CCSID set.
+- Code page 737 (×1): the model's name 'CP737' is already in the bank: CP737 is a named DOS Greek OEM code page.
+- Code page 861 (×1): the model's name 'CP861' is already in the bank: CP861 is a named DOS Icelandic OEM code page.
+- Code page 862 (×1): the model's name 'CP862' is already in the bank: IBM DOS code page for Hebrew.
+- Code page 863 (×1): the model's name 'CP863' is already in the bank: IBM DOS code page for Canadian French.
+- Code page 864 (×1): the model's name 'CP864' is already in the bank: IBM DOS code page for Arabic.
+- Code page 865 (×1): the model's name 'CP865' is already in the bank: IBM DOS code page for Nordic languages.
+- Code page 866 (×1): the model's name 'CP866' is already in the bank: IBM DOS code page for Russian Cyrillic, listed in the scope examples.
+- Code page 867 (×1): **to the Inbox** (judge unsure) as Code page 867 (heisenbug): I cannot confirm a named IBM code page 867.
+- Code page 868 (×1): the model's name 'CP868' is already in the bank: IBM code page for Pakistani Urdu.
+- Code page 869 (×1): the model's name 'CP869' is already in the bank: IBM DOS code page for Modern Greek.
+- Code page 895 (×1): **to the Inbox** as CP895 (heisenbug): IBM code page for Kamenicky (Czech).
+- Code page 896 (×1): **to the Inbox** (judge unsure) as Code page 896 (heisenbug): I cannot confirm a named IBM code page 896.
+- Code page 899 (×1): **to the Inbox** (judge unsure) as Code page 899 (heisenbug): I cannot confirm a named IBM code page 899.
+- Code page 912 (×1): **to the Inbox** as CP912 (heisenbug): IBM code page equivalent to ISO 8859-2 (Latin-2).
+- Code page 915 (×1): **to the Inbox** as CP915 (heisenbug): IBM code page equivalent to ISO 8859-5 (Cyrillic).
+- Code page 921 (×1): the model's name 'CP921' is already in the bank: IBM code page equivalent to ISO 8859-13 (Baltic).
+- Code page 922 (×1): the model's name 'CP922' is already in the bank: IBM code page for Estonian Latin.
+- ConScript Unicode Registry (×1): not an answer: A registry of constructed-script code points, not an encoding.
+- DIN 91379 (×1): **to the Inbox** (judge unsure) as DIN 91379 (heisenbug): A German standard for a Latin character repertoire; unsure whether it counts as an encoding.
+- Double-byte character set (×1): not an answer: A generic category, not a named encoding.
+- Extended Latin-8 (×1): **to the Inbox** (judge unsure) as Extended Latin-8 (heisenbug): I do not recognise this name as a known encoding.
+- Four-corner method (×1): not an answer: A Chinese input method, not an encoding.
+- GB 12052 (×1): **to the Inbox** (judge unsure) as GB 12052 (heisenbug): I believe this is a Chinese telegraph code standard but cannot confirm it.
+- ISO-IR-182 (×1): **to the Inbox** (judge unsure) as ISO-IR-182 (heisenbug): An ISO-IR registry number whose charset I cannot confirm.
+- ISO/IEC 8859-10 (×1): the model's name 'ISO 8859-10' is already in the bank: The Latin-6 (Nordic) part of ISO 8859.
+- ISO/IEC 8859-11 (×1): the model's name 'ISO 8859-11' is already in the bank: The Thai part of ISO 8859.
+- ISO/IEC 8859-13 (×1): the model's name 'ISO 8859-13' is already in the bank: The Baltic Rim part of ISO 8859.
+- ISO/IEC 8859-14 (×1): the model's name 'ISO 8859-14' is already in the bank: Latin-8 (Celtic) part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-15 (×1): the model's name 'ISO 8859-15' is already in the bank: Latin-9 revision of ISO 8859-1 with the euro sign, a standard 8-bit part.
+- ISO/IEC 8859-16 (×1): the model's name 'ISO 8859-16' is already in the bank: Latin-10 part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-2 (×1): the model's name 'ISO 8859-2' is already in the bank: Latin-2 (Central European) part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-3 (×1): the model's name 'ISO 8859-3' is already in the bank: Latin-3 (South European) part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-4 (×1): the model's name 'ISO 8859-4' is already in the bank: Latin-4 (North European) part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-5 (×1): the model's name 'ISO 8859-5' is already in the bank: Latin/Cyrillic part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-6 (×1): the model's name 'ISO 8859-6' is already in the bank: Latin/Arabic part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-7 (×1): the model's name 'ISO 8859-7' is already in the bank: Latin/Greek part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-8 (×1): the model's name 'ISO 8859-8' is already in the bank: Latin/Hebrew part of the ISO 8859 8-bit family.
+- ISO/IEC 8859-9 (×1): the model's name 'ISO 8859-9' is already in the bank: Latin-5 (Turkish) part of the ISO 8859 8-bit family.
+- Iran System encoding (×1): **to the Inbox** as Iran System (heisenbug): Persian 8-bit character encoding used in Iran (ISIRI 2900).
+- Japanese language in EBCDIC (×1): **to the Inbox** as Japanese EBCDIC (heisenbug): IBM's Japanese EBCDIC code pages (such as CP930 and CP939) for Katakana and Kanji text.
+- KPS 9566 (×1): **to the Inbox** as KPS 9566 (heisenbug): North Korean national character encoding standard.
+- KS X 1001 (×1): **to the Inbox** as KS X 1001 (race): Korean standard coded character set, formerly KS C 5601 and the base of EUC-KR.
+- KS X 1002 (×1): **to the Inbox** (judge unsure) as KS X 1002 (heisenbug): Appears to be a Korean standard, but I cannot confirm it is a character encoding.
+- Kamenický encoding (×1): **to the Inbox** as Kamenický encoding (heisenbug): Czech 8-bit character encoding used on early Czech computers.
+- Katapayadi system (×1): not an answer: A Sanskrit number-word mnemonic rather than a character encoding.
+- Main code page (×1): **to the Inbox** (judge unsure) as Main code page (race): Too generic to identify a specific named encoding.
+- Manuel de Codage (×1): **to the Inbox** (judge unsure) as Manuel de Codage (heisenbug): Looks like a French Minitel/Teletel coding manual, not a named encoding.
+- Mazovia encoding (×1): **to the Inbox** as Mazovia (heisenbug): Polish 8-bit code page used on DOS-era systems.
+- NEC APC character set (×1): **to the Inbox** as NEC APC character set (heisenbug): Vendor character set for NEC's APC personal computers.
+- RACE encoding (×1): **to the Inbox** (judge unsure) as RACE encoding (heisenbug): I do not recognise this as a named character encoding.
+- RPL character set (×1): **to the Inbox** (judge unsure) as RPL character set (heisenbug): Possibly the HP calculator RPL character set, but I cannot confirm it is a named encoding.
+- Sharp pocket computer character sets (×1): **to the Inbox** (judge unsure) as Sharp pocket computer character sets (heisenbug): Refers to a family of vendor character sets without naming a specific one.
+- TI calculator character sets (×1): **to the Inbox** (judge unsure) as TI calculator character sets (race): A family of TI calculator character sets rather than one named scheme, so the reviewer should decide which, if any, is meant.
+- Telegraph code (×1): **to the Inbox** (judge unsure) as Telegraph code (leak): A generic category that could mean Baudot-Murray or Morse code, both in scope, but it names no single scheme.
+- Transcode (×1): not an answer: A verb for converting between encodings, not an encoding itself.
+- Universal Character Set characters (×1): **to the Inbox** as Universal Character Set (UCS) (leak): UCS is the name of the ISO/IEC 10646 coded character set, though the trailing 'characters' drifts toward out-of-scope individual characters.
+- Western Latin character sets (×1): **to the Inbox** (judge unsure) as Western Latin character sets (race): A generic family name that could cover ISO 8859-1 or Windows-1252, but names no single scheme.
+- Windows-1270 (×1): not an answer: No Windows-1270 code page is known; the Windows code pages in use are 1250 to 1258 and 874.
+- Windows Cyrillic + French (×1): not an answer: A made-up combination; Windows Cyrillic is Windows-1251 and there is no French variant of it.
+- Windows Cyrillic + German (×1): not an answer: A made-up combination; Windows Cyrillic is Windows-1251 and there is no German variant of it.
+- Windows Glyph List 4 (×1): not an answer: WGL4 is a glyph set supported by Microsoft fonts, which the scope explicitly excludes.
+- Windows Polytonic Greek (×1): not an answer: No Windows code page or encoding by this name is known; Windows Greek is Windows-1253 and polytonic Greek is a character repertoire, not a scheme.

@@ -1,4 +1,12 @@
 {
+ "ASDF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Another_System_Definition_Facility",
+   "text": "Another System Definition Facility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Altair FlowTracer": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
@@ -45,6 +53,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Blade": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BLADE_%28software%29",
+   "text": "BLADE (software)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Buildroot": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
@@ -74,6 +90,22 @@
    "source": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
    "text": "GNU build system",
    "via": "authority-finds.py (build-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Incredibuild": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Incredibuild",
+   "text": "Grid computing software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LTIB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LTIB",
+   "text": "LTIB",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

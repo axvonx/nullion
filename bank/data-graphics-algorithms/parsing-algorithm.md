@@ -79,3 +79,6 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - Backtracking parser | backtracking (suggested: npe)
 - Augmented transition network | simulates augmented recursive transition networks (suggested: heisenbug)
 - YAEP (suggested: heisenbug)
+- Burke–Fisher error repair (suggested: race)
+- Data-oriented parsing (suggested: heisenbug)
+- Scannerless parsing (suggested: race)

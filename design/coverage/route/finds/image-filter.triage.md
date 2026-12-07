@@ -1,0 +1,26 @@
+# Universe routing finds: image-filter
+
+- Block-matching and 3D filtering (×1): **to the Inbox** as BM3D (race): Block-matching and 3D filtering (BM3D) is a named denoising filter from Dabov et al. (2007).
+- COSFIRE (×1): **to the Inbox** as COSFIRE (heisenbug): COSFIRE is a named trainable filter from Azzopardi and Petkov for keypoint and vessel detection.
+- Census transform (×1): **to the Inbox** as Census transform (race): The census transform is a named non-parametric local pixel transform from Zabih and Woodfill, used in stereo matching.
+- Edge-preserving smoothing (×1): not an answer: A generic description with no single named algorithm behind it.
+- Edge detection (×1): not an answer: A generic category, not a named filter.
+- Edge enhancement (×1): not an answer: A generic effect with no named algorithm behind it.
+- Fast approximate anti-aliasing (×1): **to the Inbox** as FXAA (leak): FXAA is a named screen-space post-process anti-aliasing filter from NVIDIA (Timothy Lottes).
+- General mn-type image filter (×1): **to the Inbox** (judge unsure) as General mn-type image filter (heisenbug): I do not recognise this as an established named filter, so it goes to review.
+- Homomorphic filtering (×1): **to the Inbox** as Homomorphic filtering (race): Homomorphic filtering is a named frequency-domain technique from Oppenheim for illumination and reflectance separation.
+- Hqx (×1): **to the Inbox** as hqx (heisenbug): hqx is the named pixel-art scaling filter family that includes hq2x, hq3x and hq4x.
+- Huang's algorithm (×1): **to the Inbox** (judge unsure) as Huang's algorithm (heisenbug): Huang's fast sliding-histogram method is a known median implementation, but it is unclear whether it counts as a filter in its own right.
+- Image embossing (×1): the model's name 'Emboss' is already in the bank: Emboss is a named convolution kernel effect in the scope's list and in Pillow's ImageFilter.EMBOSS.
+- Line integral convolution (×1): **to the Inbox** as Line integral convolution (heisenbug): Line integral convolution (LIC) is a named image-space filter over vector fields from Cabral and Leedom (1993).
+- Marr–Hildreth algorithm (×1): the model's name 'Marr-Hildreth' is already in the bank: The Marr-Hildreth edge detector is a named Laplacian-of-Gaussian detector listed in the scope.
+- Mean shift (×1): **to the Inbox** as Mean shift (leak): Mean shift filtering from Comaniciu and Meer is a named edge-preserving smoothing filter.
+- Mitchell–Netravali filters (×1): the model's name 'Mitchell-Netravali' is already in the bank: The Mitchell-Netravali filters are named bicubic resampling kernels listed in the scope.
+- Optimum "L" filter (×1): **to the Inbox** (judge unsure) as Optimum "L" filter (heisenbug): I believe this is a named order-statistic L-filter from the nonlinear filtering literature, but I cannot confirm it, so it goes to review.
+- Oriented energy filters (×1): **to the Inbox** (judge unsure) as Oriented energy filters (heisenbug): This is a class of filters used in texture and edge analysis rather than a single named algorithm, so it goes to review.
+- Pixelization (×1): the model's name 'Pixelate' is already in the bank: Pixelate is a named photo-style effect in the scope's list.
+- Quadrature filter (×1): **to the Inbox** as Quadrature filter (heisenbug): Quadrature filters are a named filter pair family from Granlund and Knutsson used in image analysis.
+- Ridge detection (×1): not an answer: A generic category of detection with no single named algorithm behind it.
+- Steerable filter (×1): **to the Inbox** as Steerable filter (leak): Steerable filters are a named oriented filter family from Freeman and Adelson (1991).
+- Top-hat filter (×1): the model's name 'Top-hat' is already in the bank: The morphological top-hat is a named operator listed in the scope.
+- Wiener deconvolution (×1): **to the Inbox** as Wiener deconvolution (leak): Wiener deconvolution is a named restoration filter, the Wiener filter in the scope's list.

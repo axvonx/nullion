@@ -71,6 +71,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Alert on LAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alert_on_LAN",
+   "text": "Alert on LAN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AlertFox": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -135,6 +143,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Apteligent": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apteligent",
+   "text": "Software platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AquaLogic Monitoring System": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -157,6 +173,14 @@
    "text": "Atatus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Atera": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atera_Networks",
+   "text": "IT management software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "AthTek NetWalk Enterprise Edition": [
@@ -221,6 +245,14 @@
    "text": "Brubeck",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BugSense": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bugsense",
+   "text": "Greek software company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Bugsnag": [
@@ -366,6 +398,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Conky": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Conky_%28software%29",
+   "text": "System monitor for the X Window System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ConnectWise Automate": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -446,6 +486,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Envsys": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Envsys",
+   "text": "Hardware monitoring sensors framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EventSentry": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -476,6 +524,14 @@
    "text": "ExtraHop",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Extromatica Network Monitor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extromatica_Network_Monitor",
+   "text": "Network monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Eye-on Bandwidth": [
@@ -636,6 +692,22 @@
    "when": "2026-12-06"
   }
  ],
+ "HP Business Service Management": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HP_Business_Service_Management",
+   "text": "HP Business Service Management",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HP IT Management Software": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HP_IT_Management_Software",
+   "text": "Hewlett Packard enterprise software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HPE Network Node Manager i (NNMi)": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -649,6 +721,22 @@
    "source": "https://wikipedia.com/wiki/Category:System_administration",
    "text": "HPE Systems Insight Manager",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HWiNFO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hwinfo",
+   "text": "System monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hard Disk Sentinel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hard_Disk_Sentinel",
+   "text": "Hard disk monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -690,6 +778,22 @@
    "text": "Hyperping",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IBM Director": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_Director",
+   "text": "IBM Director",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM OMEGAMON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_OMEGAMON",
+   "text": "IBM OMEGAMON",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IPAudit": [
@@ -825,6 +929,14 @@
    "when": "2026-12-07"
   }
  ],
+ "JBoss Operations Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JBoss_operations_network",
+   "text": "Open-source network management software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "JFFNMS": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -870,6 +982,14 @@
    "source": "https://github.com/Enapiuz/awesome-monitoring",
    "text": "KubeStellar Console",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LPAR2RRD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LPAR2RRD",
+   "text": "LPAR2RRD",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -962,6 +1082,14 @@
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "MTD Network Monitring Software",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MainView": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MainView",
+   "text": "MainView",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1105,6 +1233,14 @@
    "text": "NerveCenter",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Net-SNMP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Net-SNMP",
+   "text": "Net-SNMP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NetBeez": [
@@ -1265,6 +1401,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Network UPS Tools": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_UPS_Tools",
+   "text": "Power system monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Nightingale": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -1361,6 +1505,14 @@
    "when": "2026-12-07"
   }
  ],
+ "OpenText SiteScope": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenText_SiteScope",
+   "text": "Performance monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OpenXtra": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1375,6 +1527,14 @@
    "text": "Opservo",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Oracle Enterprise Manager": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oracle_Enterprise_Manager",
+   "text": "Computer management tools",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Oracle Enterprise Manager Ops Center": [
@@ -1489,6 +1649,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Performance Monitor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Performance_Monitor",
+   "text": "System monitoring program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PingER": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1510,6 +1678,14 @@
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Plenet Network Management",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Plumbr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Plumbr",
+   "text": "Company based in Estonia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1569,6 +1745,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Runscope": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Runscope",
+   "text": "Software testing tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SIPNMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sipnms",
+   "text": "Network management tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SMARTHawk 4": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1591,6 +1783,14 @@
    "text": "SNMP Informant",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "STOR2RRD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/STOR2RRD",
+   "text": "Open-source software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Scalyr": [
@@ -1671,6 +1871,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Server Monitor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Server_Monitor",
+   "text": "Server Monitor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Server Nanny Network Monitor": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1715,6 +1923,14 @@
    "text": "Seyren",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SignalFx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SignalFx",
+   "text": "Cloud infrastructure monitoring platform acquired by Splunk for $1.05 billion in 2019",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Simple Infrastructure Capacity Monitor": [
@@ -1781,6 +1997,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SpeedFan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SpeedFan",
+   "text": "System monitoring tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Spiceworks": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
@@ -1839,6 +2063,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Sun Management Center": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sun_Management_Center",
+   "text": "Computer system monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SysUptime": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -1852,6 +2084,14 @@
    "source": "https://wikipedia.com/wiki/Category:System_administration",
    "text": "Sysload Software",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "System Center Operations Manager": [
+  {
+   "source": "https://en.wikipedia.org/wiki/System_Center_Operations_Manager",
+   "text": "Data center monitoring system for operating systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2127,6 +2367,14 @@
    "when": "2026-12-06"
   }
  ],
+ "XorMon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XorMon",
+   "text": "Infrastructure monitoring tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Zenoss": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems",
@@ -2148,6 +2396,14 @@
    "source": "https://www.context-awesome.com/list/crazy-canux/awesome-monitoring",
    "text": "arguspy",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "bmon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bmon",
+   "text": "Bandwidth monitoring software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2191,12 +2447,36 @@
    "when": "2026-12-07"
   }
  ],
+ "iftop": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Iftop",
+   "text": "Real-time bandwidth usage software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "inspectIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/InspectIT",
+   "text": "InspectIT",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ntop": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Ntop",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ntopng": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ntopng",
+   "text": "Free software for monitoring traffic on a computer network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "op5 Monitor": [
@@ -2247,6 +2527,22 @@
    "when": "2026-12-07"
   }
  ],
+ "smartmontools": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Smartmontools",
+   "text": "Set of computer storage utility programs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "sysstat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sysstat",
+   "text": "Performance monitoring tools for Linux",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "trafd": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2261,6 +2557,14 @@
    "text": "Vkernel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "vnStat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VnStat",
+   "text": "Open source network traffic monitor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

@@ -1,0 +1,126 @@
+# Universe routing finds: data-structure
+
+- 0x88 (×1): **to the Inbox** as 0x88 board (heisenbug): A named chess-engine board representation that stores piece placement in an array layout.
+- 2-choice hashing (×1): **to the Inbox** as Two-choice hashing (race): A named hashing scheme that defines a hash table design, known from power-of-two-choices literature and cuckoo variants.
+- ARP cache (×1): not an answer: A specific kernel cache instance, which the scope excludes.
+- Abstract semantic graph (×1): **to the Inbox** (judge unsure) as Abstract semantic graph (heisenbug): Possibly a compiler or language-tooling graph term, but I cannot confirm it is a recognized named design.
+- Active data structure (×1): not an answer: A generic phrase rather than a named design.
+- Associative containers (×1): **to the Inbox** as Associative container (race): A named family of key-based structures (maps and sets) in the C++ standard and wider literature.
+- Bidirectional map (×1): **to the Inbox** as Bidirectional map (leak): A recognized design (bimap) that stores two-way key-value associations.
+- Binary expression tree (×1): **to the Inbox** as Binary expression tree (npe): A textbook tree structure for representing expressions in compilers.
+- Binary space partitioning (×1): the model's name 'Binary space partitioning tree' is already in the bank: The named BSP tree structure used in graphics and spatial indexing.
+- Bitwise trie with bitmap (×1): **to the Inbox** (judge unsure) as Bitwise trie with bitmap (heisenbug): A descriptive compound that may match a named bitmap-trie variant, but I cannot confirm a recognized name.
+- Block Range Index (×1): **to the Inbox** as Block range index (race): PostgreSQL's BRIN index, a named database index structure.
+- Block allocation map (×1): **to the Inbox** (judge unsure) as Block allocation map (heisenbug): Resembles filesystem block bitmaps, but I cannot confirm it as a recognized named design.
+- Block availability map (×1): **to the Inbox** (judge unsure) as Block availability map (heisenbug): Plausibly a filesystem or allocator map term, but I cannot confirm it as a recognized named design.
+- Bucket queue (×1): **to the Inbox** as Bucket queue (heisenbug): A named priority queue structure used in shortest-path algorithms.
+- Cell lists (×1): **to the Inbox** as Cell list (heisenbug): A named spatial structure (linked-cell lists) used in molecular dynamics simulation.
+- Code property graph (×1): **to the Inbox** as Code property graph (heisenbug): A named graph representation of source code used in program analysis.
+- Column (×1): not an answer: A generic schema term, not a named data structure.
+- Compressed data structure (×1): **to the Inbox** (judge unsure) as Compressed data structure (race): A category term from succinct-structure research, not clearly a single named design.
+- Concurrent data structure (×1): not an answer: A broad category rather than a named design.
+- Conflict-free replicated data type (×1): **to the Inbox** as Conflict-free replicated data type (race): A named family of replicated structures (CRDTs) from distributed systems research.
+- Cons (×1): **to the Inbox** as Cons cell (leak): The Lisp cons cell, a named pair structure.
+- Container (×1): not an answer: A generic term that names no specific structure.
+- Data Control Block (×1): **to the Inbox** as Data control block (heisenbug): A named IBM z/OS control block structure for I/O.
+- Data cube (×1): **to the Inbox** as Data cube (race): A named multidimensional structure used in OLAP and data warehousing.
+- Data structure (×1): not an answer: The generic category itself, not a named instance.
+- Database index (×1): **to the Inbox** as Database index (npe): Index structures such as B-trees are the standard named design behind database indexes.
+- Dexel (×1): **to the Inbox** as Dexel (race): Dexel (depth-element) is a named solid-modeling representation used in graphics literature.
+- Difference bound matrix (×1): **to the Inbox** as Difference bound matrix (heisenbug): DBMs are a named data structure for zones in timed-automata verification, as in UPPAAL.
+- Directory information tree (×1): **to the Inbox** as Directory information tree (heisenbug): The directory information tree is the named hierarchical tree of entries in X.500 and LDAP.
+- Distance matrix (×1): **to the Inbox** as Distance matrix (race): A distance matrix is a named matrix representation of pairwise distances used in graph and metric-space work.
+- Distance oracle (×1): **to the Inbox** as Distance oracle (heisenbug): Distance oracles are named preprocessed structures for answering shortest-path distance queries, such as Thorup-Zwick.
+- Doubly linked face list (×1): **to the Inbox** as Doubly linked face list (heisenbug): The doubly linked face list is a named planar subdivision structure in computational geometry (Muller and Preparata).
+- Dynamic connectivity (×1): not an answer: Dynamic connectivity names a problem, not a specific data structure.
+- Fact table (×1): not an answer: A fact table is a database schema construct, which the scope excludes.
+- Factor oracle (×1): **to the Inbox** as Factor oracle (heisenbug): The factor oracle is a named automaton-based string-matching structure from Allauzen, Crochemore and Raffinot.
+- Fieldtree (×1): **to the Inbox** (judge unsure) as Fieldtree (heisenbug): I do not recognise this name as a data structure.
+- File Control Block (×1): **to the Inbox** as File Control Block (race): The File Control Block is a named kernel structure tracking open files in MS-DOS and CP/M.
+- Forwarding information base (×1): **to the Inbox** as Forwarding information base (race): The forwarding information base is a named router lookup structure, a routing table design.
+- Frame (×1): **to the Inbox** (judge unsure) as Frame (heisenbug): Bare 'frame' could mean an activation record, but it is too generic to call a named structure.
+- Generalized map (×1): **to the Inbox** as Generalized map (heisenbug): Generalized maps are a named topological data structure for cell complexes (Lienhardt).
+- Generalized suffix array (×1): **to the Inbox** as Generalized suffix array (heisenbug): The generalized suffix array is a named index over multiple strings used in string algorithms and bioinformatics.
+- Global Descriptor Table (×1): **to the Inbox** as Global Descriptor Table (race): The Global Descriptor Table is a named x86 kernel table, comparable to the interrupt descriptor table.
+- Graph-encoded map (×1): **to the Inbox** (judge unsure) as Graph-encoded map (heisenbug): I have a vague sense of a graph-encoded map structure in the literature but cannot confirm it.
+- Grid (×1): **to the Inbox** as Grid (npe): A grid, such as a uniform spatial grid or 2D array layout, is a named structure for organizing data.
+- HTree (×1): **to the Inbox** as HTree (heisenbug): HTree is the named hashed directory index in the Linux ext2, ext3 and ext4 filesystems.
+- Hash filter (×1): **to the Inbox** (judge unsure) as Hash filter (heisenbug): This may loosely mean a Bloom-style filter, but it is not a recognised named design.
+- Hierarchical triangular mesh (×1): **to the Inbox** as Hierarchical triangular mesh (heisenbug): The hierarchical triangular mesh is a named spatial indexing scheme used in astronomy catalogues.
+- I/O request packet (×1): **to the Inbox** as I/O request packet (race): The I/O request packet is a named Windows kernel structure for describing I/O operations.
+- Implicit data structure (×1): **to the Inbox** as Implicit data structure (heisenbug): Implicit data structures are a recognised family in textbooks and papers, as in Munro's succinct-structure work.
+- Inode (×1): **to the Inbox** as Inode (race): The inode is a named filesystem structure holding file metadata in Unix-like kernels.
+- Integration tree (×1): **to the Inbox** (judge unsure) as Integration tree (race): I don't recognise this as a named data structure; it may be a misremembered interval or range tree.
+- Intermediate representation (×1): not an answer: A general compiler concept for program representations, not a named data structure.
+- Interrupt vector table (×1): **to the Inbox** as Interrupt vector table (race): A named kernel table of interrupt handler addresses, closely matching the listed interrupt descriptor table.
+- Irregular matrix (×1): **to the Inbox** (judge unsure) as Irregular matrix (race): Unclear whether this names a recognised sparse or jagged layout in any reference.
+- Java ConcurrentMap (×1): not an answer: A Java interface (API), not a recognised design; ConcurrentHashMap would be the structure.
+- Job queue (×1): not an answer: An application use of a queue rather than a distinct named structure.
+- Kinetic closest pair (×1): **to the Inbox** as Kinetic closest pair (heisenbug): A named kinetic data structure from computational geometry literature.
+- Kinetic convex hull (×1): **to the Inbox** as Kinetic convex hull (heisenbug): A named kinetic data structure from computational geometry literature.
+- Kinetic data structure (×1): **to the Inbox** as Kinetic data structure (race): The named kinetic data structure framework (Basch, Guibas and colleagues).
+- Kinetic minimum box (×1): **to the Inbox** (judge unsure) as Kinetic minimum box (heisenbug): I don't recognise this as a standard kinetic structure name; kinetic bounding boxes exist but this exact term is unclear.
+- Kinetic minimum spanning tree (×1): **to the Inbox** as Kinetic minimum spanning tree (heisenbug): A named kinetic minimum spanning tree structure in the KDS literature.
+- Kinetic priority queue (×1): **to the Inbox** as Kinetic priority queue (heisenbug): A named kinetic priority queue (kinetic heap) from the KDS literature.
+- Kinetic sorted list (×1): **to the Inbox** as Kinetic sorted list (heisenbug): A named kinetic sorted list from the KDS literature.
+- Kinetic tournament (×1): **to the Inbox** as Kinetic tournament (heisenbug): The kinetic tournament tree, a named kinetic data structure.
+- LCP array (×1): **to the Inbox** as LCP array (heisenbug): A named auxiliary array paired with suffix arrays for longest common prefixes.
+- Level set (×1): **to the Inbox** (judge unsure) as Level set (heisenbug): Mainly a numerical method concept; I can't confirm it as a named data structure.
+- Lightmap (×1): not an answer: A baked-lighting texture asset, not a recognised data structure.
+- List object (×1): not an answer: A language container type name, not a distinct named structure.
+- Luleå algorithm (×1): **to the Inbox** as Luleå algorithm (heisenbug): Names the compressed trie-based IP lookup structure from Degermark et al.
+- M-ary tree (×1): **to the Inbox** as M-ary tree (race): A textbook general tree family generalising binary trees.
+- Memory map (×1): not an answer: An OS concept and API (mmap), not a named data structure.
+- Metatable (×1): not an answer: A Lua language feature, not a named data structure.
+- Mm tree (×1): the model's name 'M-tree' is already in the bank: Almost certainly a misspelling of the M-tree, a named metric-space tree.
+- Name–value pair (×1): not an answer: A generic key-value concept or record format, not a named structure.
+- Navigation mesh (×1): **to the Inbox** as Navigation mesh (race): A named game-AI structure for representing walkable space in pathfinding.
+- Nef polygon (×1): **to the Inbox** as Nef polygon (heisenbug): A named polygon/polyhedron representation in CGAL, used for boolean operations on regions.
+- Null-terminated string (×1): not an answer: A byte-encoding convention for character arrays, not a named data structure design.
+- OLAP cube (×1): **to the Inbox** as OLAP cube (race): A named multidimensional data organization (data cube) from database and data warehousing literature.
+- Packed storage matrix (×1): **to the Inbox** (judge unsure) as Packed storage matrix (heisenbug): A LAPACK-style storage layout for triangular or symmetric matrices, but it may be a format rather than a structure.
+- Passive data structure (×1): **to the Inbox** (judge unsure) as Passive data structure (heisenbug): I do not recognise this as a named design; it may be a generic descriptive phrase.
+- Persistent array (×1): **to the Inbox** as Persistent array (race): A named persistent (immutable-version) array structure from functional data structure literature.
+- Pile (×1): **to the Inbox** (judge unsure) as Pile (heisenbug): I do not recognise this as a named data structure; it may be a heap-like term in some system.
+- Postings list (×1): **to the Inbox** as Postings list (race): A named component of inverted indexes in information retrieval, storing document IDs per term.
+- Process control block (×1): **to the Inbox** as Process control block (leak): A named kernel structure holding per-process state, standard in OS textbooks.
+- Program Segment Prefix (×1): **to the Inbox** as Program Segment Prefix (heisenbug): A named DOS system memory structure created for each loaded program, documented in DOS references.
+- Program dependence graph (×1): **to the Inbox** as Program dependence graph (race): A named graph representation used in compilers and program analysis.
+- Purely functional data structure (×1): **to the Inbox** as Purely functional data structure (race): A named family of persistent data structures, as in Okasaki's work.
+- Quaject (×1): **to the Inbox** (judge unsure) as Quaject (heisenbug): A Synthesis kernel abstraction combining code and data; unclear whether it counts as a data structure.
+- Randomized meldable heap (×1): **to the Inbox** as Randomized meldable heap (heisenbug): A named heap variant supporting efficient merging, from the randomized meldable heap literature.
+- Range query tree (×1): **to the Inbox** (judge unsure) as Range query tree (race): Probably a generic name for a range tree or segment tree; the exact named design is unclear.
+- Recordset (×1): not an answer: An API or library object for query results, not a recognised data structure design.
+- Retroactive data structure (×1): **to the Inbox** as Retroactive data structure (heisenbug): A named family of structures that support operations inserted into past time, from Demaine et al.
+- Reverse index (×1): the model's name 'Inverted index' is already in the bank: A common name for the inverted index, a named information retrieval structure.
+- Run queue (×1): **to the Inbox** as Run queue (leak): A named kernel scheduler queue of runnable tasks, as in Linux's runqueue.
+- Schreier vector (×1): **to the Inbox** as Schreier vector (heisenbug): A named data structure for storing orbits of permutation groups in computational group theory.
+- Search data structure (×1): not an answer: A generic category term, not a named structure.
+- Sequence container (×1): not an answer: A standard-library category of containers, not a named structure design.
+- Shadow table (×1): **to the Inbox** (judge unsure) as Shadow table (heisenbug): I do not recognise this as a named design; it may refer to a shadow page table or a database concept.
+- Shardmap (×1): **to the Inbox** (judge unsure) as Shardmap (heisenbug): I do not recognise this name; it may be a library or project-specific map type.
+- Shared snapshot objects (×1): **to the Inbox** (judge unsure) as Shared snapshot objects (heisenbug): Related to snapshot objects in concurrent algorithms, but unclear whether this phrase names a data structure.
+- Shortest-path tree (×1): **to the Inbox** as Shortest-path tree (leak): A named graph structure produced by Dijkstra-style algorithms and used in routing and graph textbooks.
+- Skyline matrix (×1): **to the Inbox** as Skyline matrix (heisenbug): A named sparse-matrix storage scheme (envelope/skyline storage) used in finite element codes.
+- Spatial twist continuum (×1): **to the Inbox** as Spatial twist continuum (heisenbug): A named spatial data structure; I cannot independently confirm it from memory, so it is kept as a member on the guess's face.
+- Storage record (×1): not an answer: A generic phrase for a stored row or entry, not a named data structure.
+- Stream (×1): not an answer: A generic abstraction for sequential data flow, not a named data structure.
+- Substring index (×1): not an answer: A generic description of a category, not a specific named structure.
+- Summed-area table (×1): **to the Inbox** as Summed-area table (race): A named prefix-sum structure, also called an integral image, used in graphics and image processing.
+- Super column (×1): not an answer: A Cassandra data-model and schema construct, which the scope excludes.
+- Tagged union (×1): not an answer: A type-system construct for sum types rather than a named data structure.
+- Task Control Block (×1): **to the Inbox** as Task Control Block (race): A named kernel structure for tracking tasks, used in RTOS and OS documentation.
+- Thread control block (×1): **to the Inbox** as Thread control block (race): A named kernel structure for thread state, used in OS and kernel documentation.
+- Trace tree (×1): **to the Inbox** as Trace tree (heisenbug): A named JIT compiler structure for recorded execution traces, as in trace-tree tracing JITs.
+- Transposition table (×1): **to the Inbox** as Transposition table (race): A named hash table of previously searched game positions used in chess engines and game-tree search.
+- Triangle mesh (×1): not an answer: A geometric shape or model, not a named data structure.
+- Triangle strip (×1): **to the Inbox** (judge unsure) as Triangle strip (off-by-one): A graphics primitive encoding that is borderline and needs reviewer judgment.
+- Triangulated irregular network (×1): **to the Inbox** as Triangulated irregular network (heisenbug): A named GIS terrain data structure, commonly called a TIN.
+- Unordered associative containers (×1): not an answer: A C++ API category covering standard-library containers, which the scope excludes.
+- Unrooted binary tree (×1): **to the Inbox** as Unrooted binary tree (race): A named tree variant without a root, used in phylogenetics and graph theory.
+- Use-define chain (×1): **to the Inbox** as Use-define chain (heisenbug): A named compiler data structure linking uses and definitions, also called UD chains.
+- Vantage-point tree (×1): **to the Inbox** as Vantage-point tree (heisenbug): A named metric-space tree for nearest-neighbour search, also called a VP-tree.
+- Verlet list (×1): **to the Inbox** as Verlet list (heisenbug): A named neighbour-list structure used in molecular dynamics simulations.
+- Virtual method table (×1): **to the Inbox** as Virtual method table (race): A named dispatch table, commonly called a vtable, in compiler and language design.
+- Win32 Thread Information Block (×1): **to the Inbox** as Win32 Thread Information Block (race): A documented Windows kernel structure, commonly called the TIB.
+- XML tree (×1): **to the Inbox** (judge unsure) as XML tree (off-by-one): A loose term that may refer to a DOM tree or a serialization, so it needs reviewer judgment.

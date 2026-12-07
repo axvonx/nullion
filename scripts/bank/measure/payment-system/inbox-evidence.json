@@ -40,6 +40,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Access": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Access_%28credit_card%29",
+   "text": "British credit card brand, 1972–1996",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Afriex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Afriex",
+   "text": "US financial technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Afterpay": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
@@ -103,6 +119,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Antom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Antom",
+   "text": "Global merchant payment and digitisation services provider under Ant International",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apple Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apple_Card",
+   "text": "Credit card developed by Apple Inc.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Archipel": [
   {
    "source": "batch-00.txt line 252",
@@ -110,6 +142,38 @@
    "under": "juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AstroPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AstroPay",
+   "text": "Third-party mobile and online payment platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Atlantic Money": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atlantic_Money",
+   "text": "Fixed fee money transfer provider",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AzeriCard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AzeriCard",
+   "text": "AzeriCard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Azimo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Azimo",
+   "text": "Dutch money transfer company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Azonnali Fizetési Rendszer": [
@@ -120,12 +184,44 @@
    "when": "2026-12-06"
   }
  ],
+ "BC Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BC_Card",
+   "text": "Payment processing company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bancomat Pay": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
    "text": "Bancomat Pay",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bank Clearing Center": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bank_Clearing_Center",
+   "text": "Israeli company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bank of America Merchant Services": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bank_of_America_Merchant_Services",
+   "text": "Defunct merchant services company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bankcard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bankcard",
+   "text": "Australian credit card, 1974–2006",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Barclaycard": [
@@ -144,6 +240,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Barik card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Barik_card",
+   "text": "Rechargeable pay card for public transport in Biscay, Spain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bill.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bill.com",
+   "text": "American technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bir ecosystem": [
   {
    "source": "batch-01.txt line 122",
@@ -158,6 +270,14 @@
    "under": "Wikipedia Category:Payments (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "BitPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BitPay",
+   "text": "Bitcoin payment service provider",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Blackhawk Network": [
@@ -221,11 +341,27 @@
    "when": "2026-12-06"
   }
  ],
+ "BusPlus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BusPlus",
+   "text": "Payment system for Belgrade public transport",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CCAvenue": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CIPURSE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CIPURSE",
+   "text": "Security standard for transit fare collection systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CLS": [
@@ -252,6 +388,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Carte Bancaire (CB)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CB_Bank_Card_Group",
+   "text": "French national interbank network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Carte Bleue": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Carte_Bleue",
+   "text": "Former debit card payment system in France",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cartes Bancaires": [
   {
    "source": "model memory",
@@ -269,6 +421,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cayan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cayan",
+   "text": "U.S.-based payment processing company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Chase Paymentech": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
@@ -283,6 +443,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "China T-Union": [
+  {
+   "source": "https://en.wikipedia.org/wiki/China_T-Union",
+   "text": "Contactless transport card used in China",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ChronoPay": [
@@ -332,6 +500,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Clipper": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Clipper_card",
+   "text": "Public transit ticketing system in the San Francisco Bay Area, US",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CurrencyFair": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
@@ -347,6 +523,22 @@
    "when": "2026-12-06"
   }
  ],
+ "DESUCA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DESUCA",
+   "text": "Contactless smart card system of Kōchi Prefecture, Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dankort": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dankort",
+   "text": "National debit card of Denmark",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Digital River": [
   {
    "source": "batch-01.txt line 301",
@@ -354,6 +546,46 @@
    "under": "Wikipedia Category:Payment systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Digital euro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_euro",
+   "text": "Central bank digital currency project",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital pound": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_pound",
+   "text": "Digital pound",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital renminbi (e-CNY)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_renminbi",
+   "text": "Digital currency issued by China's central bank",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital ruble": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_ruble",
+   "text": "Central bank digital currency of Russia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital rupee": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_rupee",
+   "text": "Central bank digital currency of India",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Dinarak": [
@@ -379,6 +611,22 @@
    "when": "2026-12-06"
   }
  ],
+ "E-Toll": [
+  {
+   "source": "https://en.wikipedia.org/wiki/E-Toll_%28Indonesia%29",
+   "text": "Smart card to pay road tolls in parts of Indonesia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "E-ZPass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/E-ZPass",
+   "text": "Electronic toll collection system in the US",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EBA Clearing": [
   {
    "source": "batch-01.txt line 331",
@@ -393,6 +641,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ECache": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ECache",
+   "text": "Digital gold currency provider",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "EPC QR code": [
@@ -417,6 +673,14 @@
    "when": "2026-12-06"
   }
  ],
+ "EZ TAG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EZ_TAG",
+   "text": "Electronic toll collection system in Houston, Texas, United States",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Eagle Cash": [
   {
    "source": "batch-01.txt line 344",
@@ -431,6 +695,14 @@
    "under": "Wikipedia Category:Payments (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EasyCard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EasyCard",
+   "text": "Contactless smart card used in Taiwan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Electronic Benefit Transfer": [
@@ -453,6 +725,38 @@
    "under": "Wikipedia Category:Payments (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Electronic Payment Services": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_Payment_Services",
+   "text": "Largest electronic payment system in Hong Kong, Macau and Shenzhen",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Elo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Elo_%28card_association%29",
+   "text": "Brazilian national financial services corporation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Escrow.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Escrow.com",
+   "text": "Online payment company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Eurocard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Eurocard_%28credit_card%29",
+   "text": "Credit card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Express Payment System": [
@@ -479,11 +783,27 @@
    "when": "2026-12-06"
   }
  ],
+ "FASTag": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FASTag",
+   "text": "Electronic toll collection system in India",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Facebook Payments": [
   {
    "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
    "text": "Facebook Payments",
    "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FasTrak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FasTrak",
+   "text": "Electronic toll collection system in California",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -595,6 +915,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Geldkarte": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Geldkarte",
+   "text": "German electronic card payment system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GoPago": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
@@ -625,12 +953,60 @@
    "when": "2026-12-06"
   }
  ],
+ "Gravity Payments": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gravity_Payments",
+   "text": "Financial services company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Gyft": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
    "text": "Gyft",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "HGS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HGS_%28electronic_toll_collection%29",
+   "text": "Electronic toll collection system in Turkey",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hi-pass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hi-pass",
+   "text": "Wireless toll payment system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hypur": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hypur",
+   "text": "Payment and banking technology platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "I-PASS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/I-Pass",
+   "text": "Electronic toll collection system in Illinois",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IC e-card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IC_e-card",
+   "text": "Contactless smart card system in Matsuyama, Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "InstaPay": [
@@ -646,6 +1022,30 @@
    "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "International Payments Framework": [
+  {
+   "source": "https://en.wikipedia.org/wiki/International_Payments_Framework",
+   "text": "International Payments Framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Internet Open Trading Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Internet_Open_Trading_Protocol",
+   "text": "System-independent protocol for electronic commerce",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Istanbulkart": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Istanbulkart",
+   "text": "Public transit payment card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "JCB": [
@@ -678,12 +1078,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Jak Lingko": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Jak_Lingko",
+   "text": "Indonesian public transport payment card and integration program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kill Bill": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Kitaca": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kitaca",
+   "text": "Smart card ticketing system used in Hokkaido, Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Kuapay": [
@@ -702,12 +1118,36 @@
    "when": "2026-12-06"
   }
  ],
+ "LBCoin": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LBCoin",
+   "text": "National digital currency of Lithuania",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LINE Pay": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
    "text": "Line Pay",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Laser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Laser_%28debit_card%29",
+   "text": "Irish debit card scheme, 1996–2014",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Leaf": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leaf_%28payment_platform%29",
+   "text": "Leaf (payment platform)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LeoPay": [
@@ -733,6 +1173,14 @@
    "when": "2026-12-06"
   }
  ],
+ "LuLuCa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LuLuCa",
+   "text": "Contactless smart card system in Shizuoka, Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MB WAY": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
@@ -756,6 +1204,22 @@
    "under": "Wikipedia Category:Payment systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MOBIB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MOBIB",
+   "text": "Public transit payment system in Belgium",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Macau Pass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macau_Pass",
+   "text": "Chinese contactless smartcard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Maestro": [
@@ -791,6 +1255,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Mejiron Nimoca": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mejiron_Nimoca",
+   "text": "Contactless smart card system in Oita Prefecture, Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Millicent": [
   {
    "source": "model memory",
@@ -813,11 +1285,59 @@
    "when": "2026-12-06"
   }
  ],
+ "Moniepoint Inc.": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Moniepoint_Inc.",
+   "text": "Nigerian fintech company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mozilla WebPayment API": [
   {
    "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
    "text": "Mozilla WebPayment API",
    "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MyRapid Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MyRapid_Card",
+   "text": "Smart card for payment on Kuala Lumpur public transport",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MyanmarPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MyanmarPay",
+   "text": "Myanmar digital payment switch system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Naranja X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Naranja_X",
+   "text": "Argentine fintech company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "National Parking Platform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/National_Parking_Platform",
+   "text": "Open platform for parking payments in the UK",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Nationwide Mutual Usage Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nationwide_Mutual_Usage_Service",
+   "text": "System allowing for reciprocal use of public transport cards in Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -835,6 +1355,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Nimoca": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nimoca",
+   "text": "Contactless smart card system in Kyushu and Hakodate, Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Nium": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
@@ -850,12 +1378,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Noda": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Noda_%28company%29",
+   "text": "Global open banking platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "North": [
+  {
+   "source": "https://en.wikipedia.org/wiki/North_%28payment_processing_company%29",
+   "text": "Payments technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Opay",
+   "text": "Nigerian mobile banking company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OV-chipkaart": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OV-chipkaart",
+   "text": "Dutch public transport card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Octopus": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Oink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oink_%28payment_service%29",
+   "text": "American payment processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Open Banking": [
@@ -890,6 +1458,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Oyster": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oyster_card",
+   "text": "Payment method for public transport in London",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ozow": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ozow",
+   "text": "Ozow",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PESONet": [
   {
    "source": "https://en.wikipedia.org/wiki/Instant_payment",
@@ -905,6 +1489,30 @@
    "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PalmPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PalmPay",
+   "text": "Fintech company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ParkMobile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ParkMobile",
+   "text": "Parking payment mobile application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PayDirect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PayDirect",
+   "text": "Former money transfer service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PayPal": [
@@ -994,6 +1602,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Pepper": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pepper_%28payment_application%29",
+   "text": "Israeli mobile payment application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PiTaPa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PiTaPa",
+   "text": "Contactless smart card and electronic money system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PicPay": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
@@ -1024,12 +1648,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Pingping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pingping_%28payment%29",
+   "text": "Pingping (payment)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PlaySpan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PlaySpan",
+   "text": "PlaySpan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Powa Technologies": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Powa_Technologies",
+   "text": "Defunct UK-based payments company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PowaTag": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
    "text": "PowaTag",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Presto": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Presto_card",
+   "text": "Contactless smart card fare system in Ontario, Canada",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PromptPay": [
@@ -1047,12 +1703,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Qchex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Qchex",
+   "text": "Defunct website for sending checks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Qi Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Qi_Card",
+   "text": "Iraqi national credit card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RBI RTGS": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
    "text": "RBI RTGS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RGK Mobile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RGK_Mobile",
+   "text": "Mobile payments solutions provider",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RTP": [
@@ -1063,11 +1743,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Rabbit Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rabbit_Card",
+   "text": "Thai smart card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rafiki": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Rain": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rain_%28platform%29",
+   "text": "American financial technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rapid Pass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rapid_Pass",
+   "text": "Smart card fare system in Bangladesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RecargaPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RecargaPay",
+   "text": "Brazilian mobile payment app",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Red Dot Payment": [
@@ -1153,12 +1865,68 @@
    "when": "2026-12-06"
   }
  ],
+ "SUBE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SUBE_card",
+   "text": "Card system for public transport in Argentina",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sarafu-Credit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sarafu-Credit",
+   "text": "Kenyan community currency",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Scalapay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scalapay",
+   "text": "European financial technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Sezzle": [
   {
    "source": "https://en.wikipedia.org/wiki/Mobile_payment",
    "text": "Sezzle",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Shanghai Public Transport Card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shanghai_Public_Transport_Card",
+   "text": "Contactless fare collection system used in Shanghai",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shenzhen Tong": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shenzhen_Tong",
+   "text": "Chinese smart card system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SmarTrip": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SmarTrip",
+   "text": "Contactless transit card system used in the Washington, D.C. metro area",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SmartRider": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SmartRider",
+   "text": "Contactless ticketing system in Western Australia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Smscoin": [
@@ -1177,6 +1945,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Solo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Solo_%28debit_card%29",
+   "text": "Debit card in the United Kingdom",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "StormPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/StormPay",
+   "text": "StormPay",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Stripe": [
   {
    "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
@@ -1185,12 +1969,76 @@
    "when": "2026-12-06"
   }
  ],
+ "Suica": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Suica",
+   "text": "Contactless smart card used in Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SunPass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SunPass",
+   "text": "Electronic toll collection system in Florida, United States",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "T-money": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tmoney",
+   "text": "Smartcard payment system in South Korea",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TOICA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TOICA",
+   "text": "Contactless smart card used in Japan",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tarjeta Transporte Público": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tarjeta_Transporte_P%C3%BAblico",
+   "text": "Payment method for public transport in Madrid",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tarjeta bip!": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tarjeta_bip%21",
+   "text": "Payment method for public transport in Santiago, Chile",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Telepass": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Telepass",
+   "text": "Italian mobile app and toll collector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tenpay": [
   {
    "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
    "text": "Tenpay",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tipalti": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tipalti",
+   "text": "American financial technology company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TransferMate": [
@@ -1208,12 +2056,52 @@
    "when": "2026-12-06"
   }
  ],
+ "TrialPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TrialPay",
+   "text": "E-commerce payment system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Troy": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "TrueMoney": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TrueMoney",
+   "text": "Financial company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TxTag": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TxTag",
+   "text": "Electronic toll collection system in Texas, United States",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ualá": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ual%C3%A1",
+   "text": "Argentine financial services company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "V PAY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/V_Pay",
+   "text": "Single Euro Payments Area (SEPA) debit card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "V.me": [
@@ -1237,6 +2125,14 @@
    "under": "Wikipedia Category:Payment systems (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ventra": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ventra",
+   "text": "Public transit smart card used in Chicago, Illinois",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Versapay": [
@@ -1300,6 +2196,46 @@
    "when": "2026-12-06"
   }
  ],
+ "Visa Electron": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Visa_Electron",
+   "text": "Debit card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VisionPLUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VisionPLUS",
+   "text": "Financial software application",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Viva Wallet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Viva_Wallet_Group",
+   "text": "Greek Neobank",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VugaPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VugaPay",
+   "text": "VugaPay",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wave Financial": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wave_Financial",
+   "text": "Canadian financial services provider",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Weve": [
   {
    "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
@@ -1349,12 +2285,28 @@
    "when": "2026-12-06"
   }
  ],
+ "YooKassa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/YooKassa",
+   "text": "Russian online payment system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Zengin": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zentoshin": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zentoshin",
+   "text": "Japanese payment provider company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Ziina": [
@@ -1378,6 +2330,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "e-Cedi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/E-Cedi",
+   "text": "Ghana digital currency",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "eFaktura": [
@@ -1428,6 +2388,22 @@
    "under": "Wikipedia Category:Mobile payments (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "jPOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JPOS",
+   "text": "JPOS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mBridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MBridge",
+   "text": "Banking platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "nanaco": [

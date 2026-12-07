@@ -1,0 +1,40 @@
+# Universe routing finds: chatbot
+
+- AI Mode (×1): **to the Inbox** as AI Mode (leak): Google Search's conversational, Gemini-based AI Mode is a named chat-style assistant.
+- Agent Ruby (×1): **to the Inbox** (judge unsure) as Agent Ruby (heisenbug): I cannot confirm this as a named chatbot or assistant.
+- Albert One (×1): **to the Inbox** (judge unsure) as Albert One (heisenbug): I cannot confirm this as a named chatbot, though it may be an early one.
+- Alice AI (×1): **to the Inbox** as Alice AI (race): Yandex's Alice is a named voice assistant, later also an LLM chat assistant branded Alice AI.
+- Amazon Lex (×1): not an answer: Lex is a bot-building service, which is out of scope.
+- Assistant (×1): not an answer: A generic word, not a named instance.
+- BINA48 (×1): **to the Inbox** as BINA48 (heisenbug): BINA48 is a named social robot that holds spoken and chat conversations.
+- BonziBuddy (×1): **to the Inbox** as BonziBuddy (leak): BonziBuddy was a named 1990s animated desktop agent that talked and chatted with users.
+- ChatScript (×1): not an answer: ChatScript is a chatbot scripting engine and framework, which is out of scope.
+- Claude Mythos (×1): **to the Inbox** (judge unsure) as Claude Mythos (heisenbug): I am not certain this is a real product or model name in the Claude family.
+- Cluely (×1): **to the Inbox** as Cluely (race): Cluely is a named AI assistant that listens and answers conversationally in real time.
+- Deadbot (×1): not an answer: Deadbot is a generic term for a category of bot, not a named product.
+- Devin AI (×1): **to the Inbox** as Devin AI (leak): Devin is Cognition's named AI agent that takes natural-language tasks and reports back in chat.
+- DoNotPay (×1): **to the Inbox** as DoNotPay (leak): DoNotPay is a named chatbot-style AI legal assistant, originally marketed as a robot lawyer.
+- Ed (×1): **to the Inbox** (judge unsure) as Ed (heisenbug): I cannot tell which named assistant, if any, this refers to.
+- ElliQ (×1): **to the Inbox** as ElliQ (heisenbug): ElliQ is a named companion robot that converses with older adults using voice.
+- Fred (×1): **to the Inbox** (judge unsure) as Fred (heisenbug): I cannot confirm a specific named chatbot called Fred.
+- Fred the Webmate (×1): **to the Inbox** (judge unsure) as Fred the Webmate (heisenbug): I cannot confirm this as a named chatbot.
+- GPT-4Chan (×1): not an answer: This is a model name trained on forum posts, not a chatbot product, so it is out of scope.
+- GooglyMinotaur (×1): not an answer: This appears to be a joke or invented name.
+- HKChat (×1): **to the Inbox** (judge unsure) as HKChat (heisenbug): I cannot confirm a named chatbot by this name.
+- Kirobo (×1): **to the Inbox** as Kirobo (heisenbug): Kirobo is Toyota's named companion robot that holds spoken conversations.
+- Kruti (×1): **to the Inbox** (judge unsure) as Kruti (heisenbug): I cannot confirm a named chatbot called Kruti.
+- LaMDA (×1): **to the Inbox** as LaMDA (race): LaMDA is a named Google dialogue system that its paper describes as conversational, similar to Meena.
+- Lenovo Smart Assistant (×1): **to the Inbox** as Lenovo Smart Assistant (race): Lenovo Smart Assistant is a named voice assistant on Lenovo smart speakers and displays.
+- Muse (×1): **to the Inbox** (judge unsure) as Muse (heisenbug): Not sure which named chatbot or assistant this refers to, so it goes to review.
+- Musio (×1): **to the Inbox** as Musio (heisenbug): Musio was a named conversational AI voice assistant and chat robot product.
+- OpenEvidence (×1): **to the Inbox** as OpenEvidence (race): OpenEvidence is a named LLM-based conversational assistant product for clinicians.
+- Prody Parrot (×1): **to the Inbox** (judge unsure) as Prody Parrot (heisenbug): Not sure this is a named conversational chatbot or assistant, so it goes to review.
+- Rabbit r1 (×1): **to the Inbox** as Rabbit R1 (leak): Rabbit R1 is a named AI voice assistant device built around its own assistant software.
+- Siri AI (×1): the model's name 'Siri' is already in the bank: Siri AI is a variant name for Apple's voice assistant Siri, so it counts as Siri.
+- Talkie (×1): **to the Inbox** as Talkie (race): Talkie is a named AI character chat app from MiniMax.
+- Tmall Genie (×1): **to the Inbox** as Tmall Genie (race): Tmall Genie is Alibaba's named voice assistant on smart speakers.
+- Turing Robot (×1): not an answer: Turing Robot is a chatbot API and bot-building platform, which the Out list excludes.
+- Vicuna LLM (×1): not an answer: Vicuna is a model name on its own, which counts only as an alias of a product and is out of scope.
+- Voice Mate (×1): **to the Inbox** (judge unsure) as Voice Mate (heisenbug): Not sure whether this is a named chatbot or assistant, so it goes to review.
+- Xiao-i (×1): **to the Inbox** as Xiaoi (race): Xiaoi (Xiao-i Robot) is a named Chinese chatbot and virtual agent product.
+- Xiaowei (×1): **to the Inbox** (judge unsure) as Xiaowei (heisenbug): Not sure which named assistant this refers to, so it goes to review.

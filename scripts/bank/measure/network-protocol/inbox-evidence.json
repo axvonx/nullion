@@ -31,6 +31,14 @@
    "when": "2026-12-07"
   }
  ],
+ "100BaseVG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/100BaseVG",
+   "text": "Ethernet variant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "10BASE-T": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
@@ -55,11 +63,283 @@
    "when": "2026-12-06"
   }
  ],
+ "10BROAD36": [
+  {
+   "source": "https://en.wikipedia.org/wiki/10BROAD36",
+   "text": "Obsolete Ethernet standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "10G-EPON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/10G-EPON",
+   "text": "Computer networking standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "10G-PON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/10G-PON",
+   "text": "Technology for computer networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3-D Secure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3-D_Secure",
+   "text": "Protocol to secure payment card transactions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3G": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3G",
+   "text": "Third-generation mobile telecommunications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3G-324M": [
+  {
+   "source": "https://en.wikipedia.org/wiki/3G-324M",
+   "text": "3G-324M",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "4in6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/4in6",
+   "text": "Tunneling of IPv4 in IPv6",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "4over6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/4over6",
+   "text": "Internet transition mechanism",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "5G": [
+  {
+   "source": "https://en.wikipedia.org/wiki/5G",
+   "text": "Fifth-generation mobile telecommunications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "6over4": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2529",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "6to4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/6to4",
+   "text": "Internet transition mechanism",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "9-Pin Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/9-Pin_Protocol",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ACARS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ACARS",
+   "text": "Aircraft digital message communication system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ACN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Architecture_for_Control_Networks",
+   "text": "Network protocols for control of entertainment technology equipment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ADCCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Data_Communication_Control_Procedures",
+   "text": "Computer networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ADSL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ADSL",
+   "text": "DSL service where downstream bandwidth exceeds upstream bandwidth",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AFDX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Avionics_Full-Duplex_Switched_Ethernet",
+   "text": "Special-purpose Ethernet physical layer for avionics, by Airbus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AKA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Authentication_and_Key_Agreement",
+   "text": "Authentication protocol used in 3G networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ALSP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aggregate_Level_Simulation_Protocol",
+   "text": "Aggregate Level Simulation Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ALTO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ALTO_%28protocol%29",
+   "text": "ALTO (protocol)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ALTS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ALTS",
+   "text": "Authentication and encryption system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AMIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Audio_Messaging_Interchange_Specification",
+   "text": "Audio Messaging Interchange Specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AMTOR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AMTOR",
+   "text": "AMTOR",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ANSI C12.22": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ANSI_C12.22",
+   "text": "Communication standard for automatic meter reading",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ANT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ANT_%28network%29",
+   "text": "Canadian multicast wireless sensor network technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Authenticated_Received_Chain",
+   "text": "Email authentication system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARINC 629": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARINC_629",
+   "text": "Communications Protocol and Avionics Bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARPA Host Name Server Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARPA_Host_Name_Server_Protocol",
+   "text": "Obsolete hostname lookup protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARQ-M": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARQ-M",
+   "text": "Radio telegraph protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AS1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AS1_%28networking%29",
+   "text": "Network protocol for business-to-business data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AS2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AS2",
+   "text": "Network protocol for business-to-business data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AS3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AS3_%28networking%29",
+   "text": "Network protocol for business-to-business data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AS4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AS4",
+   "text": "Network protocol for business-to-business data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AT Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AT_Protocol",
+   "text": "Decentralized social networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ATM25": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ATM25",
+   "text": "Asynchronous Transfer Mode physical layer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -79,11 +359,75 @@
    "when": "2026-12-07"
   }
  ],
+ "ActivityPub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ActivityPub",
+   "text": "Decentralized social networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Adaptive Internet Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Adaptive_Internet_Protocol",
+   "text": "Protocol allowing apps to run and display on many systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Agent Extensibility Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Agent_Extensibility_Protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Agent2Agent": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Agent2Agent",
+   "text": "Open protocol for communication between AI agents",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AirPlay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AirPlay",
+   "text": "Proprietary wireless streaming protocol developed by Apple Inc.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Alert Standard Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alert_Standard_Format",
+   "text": "Systems management standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Anycast-RP using PIM": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4610",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AppleShare": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AppleShare",
+   "text": "Former Apple product",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AppleTalk Remote Access": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AppleTalk_Remote_Access",
+   "text": "Protocol stack by Apple",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -103,11 +447,51 @@
    "when": "2026-12-07"
   }
  ],
+ "Aurora": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aurora_%28protocol%29",
+   "text": "Link layer communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AuthIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AuthIP",
+   "text": "AuthIP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Autocrypt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Autocrypt",
+   "text": "Autocrypt",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Automated Updates of DNSSEC Trust Anchors": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5011",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Automatic Link Establishment (ALE)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Automatic_link_establishment",
+   "text": "De facto standard in radio communications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "B-ISDN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Broadband_Integrated_Services_Digital_Network",
+   "text": "High-speed Internet access standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -151,6 +535,134 @@
    "when": "2026-12-07"
   }
  ],
+ "BLAST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BLAST_%28protocol%29",
+   "text": "Communications protocol created in the 1980s",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BOSH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BOSH_%28protocol%29",
+   "text": "Transport protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BSC (Binary Synchronous Communications)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Binary_Synchronous_Communications",
+   "text": "IBM mainframe communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BSDP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Boot_Service_Discovery_Protocol",
+   "text": "Boot Service Discovery Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bell 202": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bell_202",
+   "text": "Modem standard developed by Bell System in 1976",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BiModem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BiModem",
+   "text": "File transfer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bitmessage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bitmessage",
+   "text": "Peer-to-peer encrypted communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bluetooth Low Energy (BLE)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+   "text": "Wireless personal area network technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bluetooth Mesh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bluetooth_mesh_networking",
+   "text": "Computer mesh networking standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bristol Standard Asynchronous Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bristol_Standard_Asynchronous_Protocol",
+   "text": "Bristol Standard Asynchronous Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BroadR-Reach": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BroadR-Reach",
+   "text": "Ethernet standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Broadcast and Multicast Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Broadcast_and_Multicast_Service",
+   "text": "Interface in CDMA mobile networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Byteflight": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Byteflight",
+   "text": "Byteflight",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "C-V2X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cellular_V2X",
+   "text": "Standard for V2X applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CAMEL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Customized_Applications_for_Mobile_networks_Enhanced_Logic",
+   "text": "Customized Applications for Mobile networks Enhanced Logic",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CAMEL Application Part (CAP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CAMEL_Application_Part",
+   "text": "Signalling protocol used in the Intelligent Network architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CAN": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
@@ -159,11 +671,91 @@
    "when": "2026-12-06"
   }
  ],
+ "CAN FD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CAN_FD",
+   "text": "Data protocol for motor vehicles",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CAN bus": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
    "text": "CAN bus",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CANaerospace": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CANaerospace",
+   "text": "Higher layer protocol based on Controller Area Network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CBT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Core-based_trees",
+   "text": "Core-based trees",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CC-Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CC-Link_Open_Automation_Networks",
+   "text": "CC-Link Open Automation Networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CCKM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CCKM",
+   "text": "CCKM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CCMP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CCMP_%28cryptography%29",
+   "text": "Authenticated encryption protocol for Wireless LAN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CCSO Nameserver": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CCSO_Nameserver",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CDMA2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CDMA2000",
+   "text": "Family of 3G mobile technology standards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CDPD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cellular_digital_packet_data",
+   "text": "Obsolete wide-area mobile data service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CEBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CEBus",
+   "text": "CEBus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -175,11 +767,83 @@
    "when": "2026-12-07"
   }
  ],
+ "CONS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Connection-Oriented_Network_Service",
+   "text": "Network layer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "COPS (Common Open Policy Service)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2748",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CPRI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Common_Public_Radio_Interface",
+   "text": "Communications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSAFE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Communications_Specification_for_Fitness_Equipment",
+   "text": "Communications Specification for Fitness Equipment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSMA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access",
+   "text": "System allowing transmitters to take turns on a shared media",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSMA/CD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_detection",
+   "text": "Media access control method used most notably in early Ethernet",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cubesat_Space_Protocol",
+   "text": "Small network-layer delivery protocol for cubesats",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSTA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Computer-supported_telecommunications_applications",
+   "text": "Computer-supported telecommunications applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CTAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Client_to_Authenticator_Protocol",
+   "text": "Authentication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CTCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Client-to-client_protocol",
+   "text": "Type of communication between Internet Relay Chat (IRC) clients",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -191,11 +855,139 @@
    "when": "2026-12-07"
   }
  ],
+ "Cache Discovery Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cache_Discovery_Protocol",
+   "text": "Cache Discovery Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CalDAV": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4791",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cambridge Ring": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cambridge_Ring_%28computer_network%29",
+   "text": "Experimental local area network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CardDAV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CardDAV",
+   "text": "Address book client/server protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Carrier-sense multiple access with collision avoidance and resolution using priorities": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_avoidance_and_resolution_using_priorities",
+   "text": "Channel access method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cell Broadcast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cell_Broadcast",
+   "text": "Method of sending messages to multiple mobile phone users",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Certificate Transparency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Certificate_Transparency",
+   "text": "System of public logs of digital certificates",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Circuit Switched Data": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Circuit_Switched_Data",
+   "text": "Data transmission standard for mobile phones",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cisco Compatible EXtensions": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cisco_Compatible_EXtensions",
+   "text": "Cisco Compatible EXtensions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Commercial Internet Protocol Security Option": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Commercial_Internet_Protocol_Security_Option",
+   "text": "Computer networking protocol for secret information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Common Data Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Common_Data_Link",
+   "text": "Military communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Communication Linking Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Communication_Linking_Protocol",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Contract Net Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Contract_Net_Protocol",
+   "text": "Computer task-sharing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "D-STAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/D-STAR",
+   "text": "Digital voice and data protocol specification for amateur radio",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DACP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Audio_Control_Protocol",
+   "text": "Remote control protocol for audio players",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DAFS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Direct_Access_File_System",
+   "text": "Type of file system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DALI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Addressable_Lighting_Interface",
+   "text": "Trademark for network-based product",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -207,6 +999,54 @@
    "when": "2026-12-07"
   }
  ],
+ "DASH7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DASH7",
+   "text": "Open-source wireless sensor and actuator network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DASS1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Access_Signalling_System_1",
+   "text": "Proprietary protocol providing ISDN services",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DASS2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Access_Signalling_System_2",
+   "text": "Digital Access Signalling System 2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DBGp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DBGp",
+   "text": "DBGp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DCC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Direct_Client-to-Client",
+   "text": "Protocol for file transfer and direct chat on Internet Relay Chat",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DCF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_coordination_function",
+   "text": "Fundamental medium access control technique of Wi-Fi and WLAN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DDP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
@@ -215,11 +1055,43 @@
    "when": "2026-12-06"
   }
  ],
+ "DECT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DECT",
+   "text": "ETSI standard for cordless telephony",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DF1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DF-1_Protocol",
+   "text": "DF-1 Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DHCPv6 Leasequery": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5007",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DICOM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DICOM",
+   "text": "Open standard from the medical computer science",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DICOMweb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DICOMweb",
+   "text": "Web development standard in the medical technology industry",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -231,11 +1103,51 @@
    "when": "2026-12-07"
   }
  ],
+ "DIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_Interactive_Simulation",
+   "text": "IEEE standard for real-time platform-level wargaming across multiple host computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DKIM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail",
+   "text": "Email authentication method designed to associate a domain with a message stream",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DLNA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DLNA",
+   "text": "Set of wireless technology protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DNS Long-Lived Queries": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DNS_Long-Lived_Queries",
+   "text": "DNS Long-Lived Queries",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DNS-Based Service Discovery (DNS-SD)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 6763",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DNSCurve": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DNSCurve",
+   "text": "Protocol to encrypt DNS using elliptic curve cryptography",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -247,12 +1159,36 @@
    "when": "2026-12-07"
   }
  ],
+ "DQDB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed-queue_dual-bus",
+   "text": "Distributed-queue dual-bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DSM-CC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DSM_CC",
+   "text": "Digital storage media command and control",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DSP": [
   {
    "source": "https://www.iana.org/assignments/service-names-port-numbers",
    "text": "dsp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DSS2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Subscriber_System_No._2",
+   "text": "Digital Subscriber System No. 2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DTLS-SRTP": [
@@ -263,11 +1199,155 @@
    "when": "2026-12-07"
   }
  ],
+ "DVB-RCS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DVB-RCS",
+   "text": "Satellite return channel specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DVB-RCT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DVB-RCT",
+   "text": "DVB-RCT",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Data Distribution Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Data_Distribution_Service",
+   "text": "Object Management Group standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DataTAC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DataTAC",
+   "text": "DataTAC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Datagram Delivery Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Datagram_Delivery_Protocol",
+   "text": "Datagram Delivery Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dedicated short-range communications": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dedicated_short-range_communications",
+   "text": "Type of wireless communication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DeviceNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DeviceNet",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DiSEqC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DiSEqC",
+   "text": "Communication protocol for satellite receivers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Diameter Credit-Control Application": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Diameter_Credit-Control_Application",
+   "text": "Networking protocol for Diameter protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Media Access Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Media_Access_Protocol",
+   "text": "Apple network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Packet Video Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Packet_Video_Link",
+   "text": "Communication protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Selective Calling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_selective_calling",
+   "text": "Marine radio standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Direct Connect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Direct_Connect_%28protocol%29",
+   "text": "Computer network protocol for file sharing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Direct End to End Secure Chat Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Direct_End_to_End_Secure_Chat_Protocol",
+   "text": "Direct End to End Secure Chat Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DirectNET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DirectNET_Protocol",
+   "text": "DirectNET Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Discovery and Configuration Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Discovery_and_Configuration_Protocol",
+   "text": "Discovery and Configuration Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Distributed Social Networking Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_Social_Networking_Protocol",
+   "text": "Distributed Social Networking Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Duplicate Address Detection Proxy": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4630",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DyNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DyNet",
+   "text": "Communications network and communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -303,11 +1383,51 @@
    "when": "2026-12-07"
   }
  ],
+ "EBICS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Electronic_Banking_Internet_Communication_Standard",
+   "text": "European financial transmission protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ECTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ethernet_Configuration_Testing_Protocol",
+   "text": "Ethernet Configuration Testing Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EDACS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EDACS",
+   "text": "Radio communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EDNS0": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2671",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EEBUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EEBUS",
+   "text": "EEBUS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EFTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EFTP",
+   "text": "Network protocol for file transfer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -335,6 +1455,22 @@
    "when": "2026-12-06"
   }
  ],
+ "EPoC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EPON_Protocol_over_Coax",
+   "text": "EPON Protocol over Coax",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ERMES": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ERMES",
+   "text": "ERMES",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ESMTP (SMTP Service Extensions)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -351,11 +1487,259 @@
    "when": "2026-12-06"
   }
  ],
+ "EST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enrollment_over_Secure_Transport",
+   "text": "Cryptographic protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EV-DO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Evolution-Data_Optimized",
+   "text": "Telecommunications standard for the wireless transmission of data through radio signals",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EnOcean": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EnOcean",
+   "text": "Energy harvesting wireless technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Encoder receiver transmitter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Encoder_receiver_transmitter",
+   "text": "Packet radio protocol for automatic meter reading",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "End System Multicast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/End_System_Multicast",
+   "text": "Live video streaming system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enhanced Messaging Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enhanced_Messaging_Service",
+   "text": "Enhanced Messaging Service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enterprise Extender": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enterprise_Extender",
+   "text": "Standard internet transport protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EtherCAT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EtherCAT",
+   "text": "Ethernet-based fieldbus system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EtherChannel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EtherChannel",
+   "text": "Computer networking link aggregation technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ethernet Ring Protection Switching": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ethernet_Ring_Protection_Switching",
+   "text": "ITU-T Ethernet specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Exchange ActiveSync": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Exchange_ActiveSync",
+   "text": "Proprietary protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Extensible Provisioning Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_Provisioning_Protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Extensible User Interface Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_User_Interface_Protocol",
+   "text": "Extensible User Interface Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FBus",
+   "text": "Data protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FICON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FICON",
+   "text": "IBM name for ANSI FC-SB-3 protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FISH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Files_transferred_over_shell_protocol",
+   "text": "Computer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FIXP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FIXP",
+   "text": "FIXP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FLUTE": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3926",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FSP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/File_Service_Protocol",
+   "text": "File Service Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FSPF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fabric_Shortest_Path_First",
+   "text": "Routing protocol for Fibre Channel networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FTPS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FTPS",
+   "text": "Extension to File Transfer Protocol (FTP) that adds security",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Factory Instrumentation Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Factory_Instrumentation_Protocol",
+   "text": "Field Bus Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fast Pair": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fast_Pair",
+   "text": "Proprietary standard for pairing Bluetooth devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FastTrack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FastTrack",
+   "text": "Peer to peer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FidoNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FidoNet",
+   "text": "International computer network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FinTS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FinTS",
+   "text": "Online banking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FlexE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FlexE",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Foundation Fieldbus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Foundation_Fieldbus",
+   "text": "Communications system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Foundation Fieldbus H1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Foundation_Fieldbus_H1",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Foundry Discovery Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Foundry_Discovery_Protocol",
+   "text": "Foundry Discovery Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "G-PON encapsulation method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/G-PON_encapsulation_method",
+   "text": "Technology for Gigabit-capable Passive Optical Network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "G.fast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/G.fast",
+   "text": "ITU-T Recommendation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -367,11 +1751,243 @@
    "when": "2026-12-06"
   }
  ],
+ "GDOI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Group_Domain_of_Interpretation",
+   "text": "Group Domain of Interpretation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GE Marc V": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GE_Marc_V",
+   "text": "Historic U.S. format or protocol of trunked, two-way radio",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GEO-Mobile Radio Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GEO-Mobile_Radio_Interface",
+   "text": "GEO-Mobile Radio Interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GMLAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General_Motors_Local_Area_Network",
+   "text": "General Motors Local Area Network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GPON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GPON",
+   "text": "Gigabit passive optical network system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GPRS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GPRS",
+   "text": "Packet-oriented mobile data service for 2G and 3G networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GSE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generic_Stream_Encapsulation",
+   "text": "Networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GSM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GSM",
+   "text": "Cellular telephone network standard since 1991",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GSS-SKT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generic_Security_Service_Algorithm_for_Secret_Key_Transaction",
+   "text": "Generic Security Service Algorithm for Secret Key Transaction",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gateway-to-Gateway Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gateway-to-Gateway_Protocol",
+   "text": "Gateway-to-Gateway Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generic Advertisement Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generic_Advertisement_Service",
+   "text": "IEEE network service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gibson MaGIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gibson_MaGIC",
+   "text": "Audio-over-Ethernet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GigE Vision": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GigE_Vision",
+   "text": "Video interface protocol over Ethernet cables",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gigabit Ethernet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gigabit_Ethernet",
+   "text": "Standard for Ethernet networking at a data rate of 1 gigabit per second",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gnutella2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gnutella2",
+   "text": "P2P file-sharing network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Google Cast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Google_Cast",
+   "text": "Streaming protocol developed by Google",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Google Data Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Google_Data_Protocol",
+   "text": "Protocol for reading and writing data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Google Wave Federation Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Google_Wave_Federation_Protocol",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GridFTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GridFTP",
+   "text": "File transfer protocol for grid computing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.235": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.235",
+   "text": "ITU-T Recommendation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.239": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.239",
+   "text": "H.239",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.241": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.241",
+   "text": "H.241",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.320": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.320",
+   "text": "H.320",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.324": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.324",
+   "text": "H.324",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.331": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.331",
+   "text": "Videoconference broadcasting standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.450": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.450",
+   "text": "International Telecommunication Union standards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "H.460": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.460",
+   "text": "H.460",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HAP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1221",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HDSL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High-bit-rate_digital_subscriber_line",
+   "text": "Telecommunications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HDSL2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High-bit-rate_digital_subscriber_line_2",
+   "text": "High-bit-rate digital subscriber line 2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -383,11 +1999,43 @@
    "when": "2026-12-07"
   }
  ],
+ "HFDL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Frequency_Data_Link",
+   "text": "Communications medium for aircraft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HP-IL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HP-IL",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HSPA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Speed_Packet_Access",
+   "text": "3G mobile telecommunications protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HSTS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 6797",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HTCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hypertext_Caching_Protocol",
+   "text": "Hypertext Caching Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -421,6 +2069,14 @@
    "when": "2026-12-07"
   }
  ],
+ "HTTP Speed+Mobility": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HTTP_Speed%2BMobility",
+   "text": "Experimental network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HTTP State Management Mechanism": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -437,12 +2093,68 @@
    "when": "2026-12-07"
   }
  ],
+ "Hessian": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hessian_%28Web_service_protocol%29",
+   "text": "Hessian (Web service protocol)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "High Frequency Internet Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/High_Frequency_Internet_Protocol",
+   "text": "Radio communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Higher Speed PON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Higher_Speed_PON",
+   "text": "ITU-T recommendation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HiperMAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HiperMAN",
+   "text": "Wireless network standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HomeRF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HomeRF",
+   "text": "Wireless networking specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Host Name Server": [
   {
    "source": "https://www.iana.org/assignments/service-names-port-numbers",
    "text": "name",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HostLink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HostLink_Protocol",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Human User Interface Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Human_User_Interface_Protocol",
+   "text": "Android and Wi-Fi communication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "I.430": [
@@ -460,11 +2172,59 @@
    "when": "2026-12-07"
   }
  ],
+ "IEEE 1355": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_1355",
+   "text": "Data communications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IEEE 1394": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEEE 1902.1 (RuBee)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_1902.1",
+   "text": "Low frequency wireless data communication protocol, also known as RuBee",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.11ad": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11ad",
+   "text": "Wireless networking standard in the 802.11 family for WiGig (60 GHz) networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.11af": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11af",
+   "text": "Lond distance Wireless networking standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.11ah": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11ah",
+   "text": "Wireless networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.11n": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11n",
+   "text": "Wireless networking standard in the 802.11 family",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IEEE 802.16": [
@@ -474,11 +2234,43 @@
    "when": "2026-12-06"
   }
  ],
+ "IEEE 802.1Q": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.1Q",
+   "text": "IEEE networking standard supporting VLANs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 802.6 (DQDB)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.6",
+   "text": "International networking standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IGMP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3376",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IKE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Internet_Key_Exchange",
+   "text": "Internet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IMA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Inverse_Multiplexing_for_ATM",
+   "text": "Inverse Multiplexing for ATM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -502,11 +2294,27 @@
    "when": "2026-12-07"
   }
  ],
+ "INAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/INAP",
+   "text": "INAP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "INETPHONE": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1789",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "INTERBUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/INTERBUS",
+   "text": "INTERBUS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -526,11 +2334,67 @@
    "when": "2026-12-07"
   }
  ],
+ "IP over Avian Carriers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IP_over_Avian_Carriers",
+   "text": "Proposal to carry IP traffic by birds",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IP over DVB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IP_over_DVB",
+   "text": "Digital video networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IP-in-IP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IP_in_IP",
+   "text": "Internet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IPComp": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3173",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPFC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPFC",
+   "text": "Internet Protocol over Fibre Channel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPMI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intelligent_Platform_Management_Interface",
+   "text": "Computer interface standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPMX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPMX",
+   "text": "Interoperable video and audio networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPoE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPoE",
+   "text": "Digital networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -550,11 +2414,27 @@
    "when": "2026-12-07"
   }
  ],
+ "IPv4 Residual Deployment (4rd)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPv4_Residual_Deployment",
+   "text": "IPv6 transition mechanism for IPv4 hosts using 4in6 tunnels",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IPv6 Node Information Queries": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4620",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPv6 Rapid Deployment (6rd)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPv6_rapid_deployment",
+   "text": "Internet transition mechanism",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -566,11 +2446,59 @@
    "when": "2026-12-07"
   }
  ],
+ "IQRF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IQRF",
+   "text": "IQRF",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IRCX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IRCX",
+   "text": "Extension to the IRC protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IS-41": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IS-41",
+   "text": "IS-41",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ISA100.11a": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISA100.11a",
+   "text": "ISA100.11a",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ISAKMP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Internet_Security_Association_and_Key_Management_Protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ISATAP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4214",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ISDN User Part": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISDN_User_Part",
+   "text": "Concept in telephony",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -595,6 +2523,70 @@
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1413",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Improved Layer 2 Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Improved_Layer_2_Protocol",
+   "text": "Improved Layer 2 Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IndexNow": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IndexNow",
+   "text": "Protocol for reporting website updates",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "InfiniBand": [
+  {
+   "source": "https://en.wikipedia.org/wiki/InfiniBand",
+   "text": "Network standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Insteon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Insteon",
+   "text": "Home automation system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Integra Serial Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Integra_Serial_Control_Protocol",
+   "text": "Control protocol for home automation and AV receivers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "InterPlaNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/InterPlaNet",
+   "text": "Long-ranged communications and networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interconnect User Part": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Interconnect_User_Part",
+   "text": "Interconnect User Part",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interlaken": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Interlaken_%28networking%29",
+   "text": "Interlaken (networking)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -637,6 +2629,142 @@
    "when": "2026-12-06"
   }
  ],
+ "JIDM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Joint_Inter-Domain_Management",
+   "text": "Joint Inter-Domain Management",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JMAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSON_Meta_Application_Protocol",
+   "text": "Email handling protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JMODEM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JMODEM",
+   "text": "1988 file transfer protocol for modems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JREAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JREAP",
+   "text": "Military datalink system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON-RPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSON-RPC",
+   "text": "JSON-based wire protocol for remote procedure calls",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON-WSP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSON-WSP",
+   "text": "Web service protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Java Debug Wire Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Java_Debug_Wire_Protocol",
+   "text": "Communication protocol for Java debuggers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JenNet-IP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JenNet-IP",
+   "text": "JenNet-IP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jingle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Jingle_%28protocol%29",
+   "text": "Peer-to-peer communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KINK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kerberized_Internet_Negotiation_of_Keys",
+   "text": "Kerberized Internet Negotiation of Keys",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KISS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KISS_%28amateur_radio_protocol%29",
+   "text": "Amateur radio protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KMIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Key_Management_Interoperability_Protocol",
+   "text": "Communication protocol for cryptographic keys",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KNX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KNX",
+   "text": "Standard in building automation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kermit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kermit_%28protocol%29",
+   "text": "File transfer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LAPDm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LAPDm",
+   "text": "LAPDm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LAPF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_Access_Procedure_for_Frame_Relay",
+   "text": "Link Access Procedure for Frame Relay",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LAPM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_Access_Procedure_for_Modems",
+   "text": "Error correction protocol for modems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LDAP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -653,11 +2781,107 @@
    "when": "2026-12-07"
   }
  ],
+ "LEACH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Low-energy_adaptive_clustering_hierarchy",
+   "text": "Low-energy adaptive clustering hierarchy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "LLDP-MED": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
    "text": "LLDP-MED",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LTE Advanced": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LTE_Advanced",
+   "text": "4G mobile communication standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LTE-M": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LTE-M",
+   "text": "Cellular device technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Licklider_Transmission_Protocol",
+   "text": "Point to point protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Language Server Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Language_Server_Protocol",
+   "text": "Protocol between IDEs and programming language-specific servers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lemonade Profile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lemonade_Profile",
+   "text": "Set of email protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Link 16": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_16",
+   "text": "NATO military tactical data exchange network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Link 22": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_22",
+   "text": "Military wireless data exchange standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Link Access Procedure": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_access_procedure",
+   "text": "Link access procedure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Link Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_Control_Protocol",
+   "text": "Link Control Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Link Layer Discovery Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_Layer_Discovery_Protocol",
+   "text": "Protocol used by network devices for advertising their identity",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Link Layer Topology Discovery": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Link_Layer_Topology_Discovery",
+   "text": "Proprietary link layer protocol by Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -669,11 +2893,107 @@
    "when": "2026-12-07"
   }
  ],
+ "Linkback": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Linkback",
+   "text": "Method of notifications for web authors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Linked Data Notifications": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Linked_Data_Notifications",
+   "text": "W3C Recommendation that describes a communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Listserv Distribute Protocol (LDP)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1429",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Livewire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Livewire_%28networking%29",
+   "text": "Real-time professional audio over IP networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LoRaWAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LoRaWAN",
+   "text": "Wireless internet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Local Interconnect Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_Interconnect_Network",
+   "text": "Vehicle network technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Local Mail Transfer Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_Mail_Transfer_Protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Local Management Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_Management_Interface",
+   "text": "Type of signaling standards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Locator/Identifier Separation Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Locator/Identifier_Separation_Protocol",
+   "text": "Locator/Identifier Separation Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LonWorks": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LonWorks",
+   "text": "Building automation network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Long Reach Ethernet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Long_Reach_Ethernet",
+   "text": "Proprietary networking protocol marketed by Cisco Systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Low Bandwidth X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Low_Bandwidth_X",
+   "text": "Protocol to use X Window System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LwM2M": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OMA_LWM2M",
+   "text": "Open Mobile Alliance protocol for M2M or IoT device management",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -685,6 +3005,22 @@
    "when": "2026-12-07"
   }
  ],
+ "MACAW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiple_Access_with_Collision_Avoidance_for_Wireless",
+   "text": "Slotted medium access control protocol widely used in ad hoc networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MADCAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multicast_Address_Dynamic_Client_Allocation_Protocol",
+   "text": "Multicast Address Dynamic Client Allocation Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MAPOS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -693,11 +3029,83 @@
    "when": "2026-12-07"
   }
  ],
+ "MAVLink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MAVLink",
+   "text": "Unmanned vehicle communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MDC-1200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MDC-1200",
+   "text": "Two-way radio data system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MECHATROLINK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MECHATROLINK",
+   "text": "MECHATROLINK",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MIME Object Security Services": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MIME_Object_Security_Services",
+   "text": "IETF security protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MLAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MLAN",
+   "text": "Music and media network based on FireWire",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MLLP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Minimal_Lower_Layer_Protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MMS (Microsoft Media Server)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Media_Server",
+   "text": "Network-streaming protocol by Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MOBIKE": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4621",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MORE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MORE_protocol",
+   "text": "MORE protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MPEG Media Transport": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MPEG_media_transport",
+   "text": "Digital container standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -725,6 +3133,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MPT-1327": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MPT-1327",
+   "text": "MPT-1327",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MPTCP": [
   {
    "source": "model memory",
@@ -749,6 +3165,14 @@
    "when": "2026-12-07"
   }
  ],
+ "MTConnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MTConnect",
+   "text": "MTConnect",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MTP (Mail Transfer Protocol)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -765,11 +3189,139 @@
    "when": "2026-12-07"
   }
  ],
+ "Mail-11": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mail-11",
+   "text": "Mail-11",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Maintenance Operations Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Maintenance_Operations_Protocol",
+   "text": "Method of downlading data to certain computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Management Component Transport Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Management_Component_Transport_Protocol",
+   "text": "Low-level protocol used for controlling hardware components",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Manufacturing Automation Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Manufacturing_Automation_Protocol",
+   "text": "Set of computer network communication protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mapping of Address and Port": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mapping_of_Address_and_Port",
+   "text": "Mapping of Address and Port",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrix_%28protocol%29",
+   "text": "Networking protocol for real-time communication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Matter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matter_%28standard%29",
+   "text": "Smart-home connectivity standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Media Control Channel Framework": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 6230",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Media Dispatch Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Media_Dispatch_Protocol",
+   "text": "Multimedia streaming protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Media Gateway Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Media_Gateway_Control_Protocol",
+   "text": "Telecommunication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Media Object Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Media_Object_Server",
+   "text": "Protocol used in newsroom computer systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Media Transfer Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Media_Transfer_Protocol",
+   "text": "Data transfer protocol designed for mobile devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MelsecNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MelsecNet",
+   "text": "Protocol for data delivery",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MeshCore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MeshCore",
+   "text": "Open-source mesh networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Message Handling System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Message_Handling_System",
+   "text": "Early email protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Message Oriented Text Interchange Systems": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Message_Oriented_Text_Interchange_Systems",
+   "text": "Message Oriented Text Interchange Systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Message Session Relay Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Message_Session_Relay_Protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -789,6 +3341,78 @@
    "when": "2026-12-06"
   }
  ],
+ "Messaging Layer Security": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Messaging_Layer_Security",
+   "text": "Messaging protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MiWi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MiWi",
+   "text": "MiWi",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Micropub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Micropub_%28protocol%29",
+   "text": "Client–server protocol based on HTTP to create, update, and delete posts",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Notification Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Notification_Protocol",
+   "text": "Instant messaging protocol by Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Military Message Handling System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Military_Message_Handling_System",
+   "text": "Military Message Handling System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Minger": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Minger_Email_Address_Verification_Protocol",
+   "text": "Internet Engineering Task Force draft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mioty": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mioty",
+   "text": "Type of wireless telecommunication wide area network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Miracast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Miracast",
+   "text": "Peer-to-peer wireless screencasting standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mobile Application Part": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_Application_Part",
+   "text": "SS7 protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mobile IP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -805,11 +3429,51 @@
    "when": "2026-12-07"
   }
  ],
+ "Mobitex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobitex",
+   "text": "Open-standard mobile data network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Model Context Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+   "text": "Protocol for communicating between LLMs and applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MulteFire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MulteFire",
+   "text": "Extension of LTE technology into unlicensed bands",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multi-Drop Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multi-Drop_Bus_/_Internal_Communication_Protocol",
+   "text": "Networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Multi-LAN Address Resolution": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 925",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multicast DNS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multicast_DNS",
+   "text": "Service discovery protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -837,11 +3501,91 @@
    "when": "2026-12-07"
   }
  ],
+ "Multimedia Messaging Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multimedia_Messaging_Service",
+   "text": "Standard for electronic messages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multipath TCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multipath_TCP",
+   "text": "Transmission Control Protocol technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multiple Registration Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiple_Registration_Protocol",
+   "text": "Registration of attribute values such as VLAN and multicast group membership",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multiprotocol BGP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiprotocol_BGP",
+   "text": "Extension to the Border Gateway Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multiprotocol Encapsulation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiprotocol_Encapsulation",
+   "text": "Multiprotocol Encapsulation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multiprotocol Encapsulation over ATM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiprotocol_Encapsulation_over_ATM",
+   "text": "Multiprotocol Encapsulation over ATM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Multiprotocol Interconnect over X.25 and ISDN": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1356",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multipurpose Transaction Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multipurpose_Transaction_Protocol",
+   "text": "Multipurpose Transaction Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Myrinet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Myrinet",
+   "text": "Local area networking system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NABTS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NABTS",
+   "text": "Protocol for encoding NAPLPS-encoded teletext pages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NACK-Oriented Reliable Multicast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NACK-Oriented_Reliable_Multicast",
+   "text": "Principal protocol used to stream data across an IP network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -861,12 +3605,52 @@
    "when": "2026-12-07"
   }
  ],
+ "NAT64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NAT64",
+   "text": "Mechanism to allow IPv6 hosts to communicate with IPv4 servers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NB-Fi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NB-Fi",
+   "text": "NB-Fi",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NBD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_block_device",
+   "text": "Network storage protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NCP": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NDI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_Device_Interface",
+   "text": "Video network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NFC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Near-field_communication",
+   "text": "Set of device communication protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NFS": [
@@ -883,12 +3667,52 @@
    "when": "2026-12-07"
   }
  ],
+ "NIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_Information_Service",
+   "text": "Directory service protocol from Sun Microsystems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NIS+": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NIS%2B",
+   "text": "Replacement for the original NIS protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NMEA 0183": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NMEA_0183",
+   "text": "Communication standard for marine electronics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NMEA 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NMEA_2000",
+   "text": "Marine plug-and-play communications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NNTP": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
    "text": "NNTP",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NPTv6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPv6-to-IPv6_Network_Prefix_Translation",
+   "text": "Internet communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NSFNET IGP": [
@@ -914,6 +3738,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NTCIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/National_Transportation_Communications_for_Intelligent_Transportation_System_Protocol",
+   "text": "National Transportation Communications for Intelligent Transportation System Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NTP over OSI": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -922,11 +3754,107 @@
    "when": "2026-12-07"
   }
  ],
+ "NVMe over TCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NVMe_over_TCP",
+   "text": "Network transport protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NWLink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NWLink",
+   "text": "Implementation of IPX/SPX protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Narrowband ISDN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Narrowband_ISDN",
+   "text": "Failed digital telephony initiative",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NearLink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NearLink",
+   "text": "Wireless communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Neighbor Discovery Protocol": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4861",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Netgear Switch Discovery Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Netgear_Switch_Discovery_Protocol",
+   "text": "Manufacturer specific management protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Network Computing System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_Computing_System",
+   "text": "Distributed network computing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Network Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_Control_Protocol_%28ARPANET%29",
+   "text": "Obsolete ARPANET network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Network Device Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_Device_Control_Protocol",
+   "text": "Network Device Control Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Network-based Call Signaling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network-based_Call_Signaling",
+   "text": "Protocol used with VoIP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Neuman–Stubblebine protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Neuman%E2%80%93Stubblebine_protocol",
+   "text": "Network authentication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "New IP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/New_IP",
+   "text": "Proposed alternative internet architecture backed by Huawei",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Non-access stratum": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Non-access_stratum",
+   "text": "Non-access stratum",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -946,11 +3874,59 @@
    "when": "2026-12-07"
   }
  ],
+ "OBEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OBject_EXchange",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OCARI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OCARI",
+   "text": "Wireless personal area communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ODMR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/On-Demand_Mail_Relay",
+   "text": "SMTP extension standardized in RFC 2645",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ODMR (On-Demand Mail Relay)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2645",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OData": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Data_Protocol",
+   "text": "Open protocol for creating interoperable Web service APIs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OMA DM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OMA_Device_Management",
+   "text": "Protocol specified by the Open Mobile Alliance",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OMA IMPS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OMA_Instant_Messaging_and_Presence_Service",
+   "text": "Instant messaging protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -970,11 +3946,59 @@
    "when": "2026-12-07"
   }
  ],
+ "ONE-NET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/One-Net",
+   "text": "Open-source standard for wireless networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Platform_Communications",
+   "text": "Industrial communication standards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPC UA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OPC_Unified_Architecture",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPeNDAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OPeNDAP",
+   "text": "OPeNDAP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OSCAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OSCAR_protocol",
+   "text": "Instant messaging and presence information protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OSI CLTS over UDP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1240",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OStatus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OStatus",
+   "text": "Open microblogging protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -993,11 +4017,227 @@
    "when": "2026-12-07"
   }
  ],
+ "Oakley": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oakley_protocol",
+   "text": "Key management protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Obfuscated TCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Obfuscated_TCP",
+   "text": "Obsolete TCP extension",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Oblivious HTTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Oblivious_HTTP",
+   "text": "IETF network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Off-the-Record Messaging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Off-the-Record_Messaging_protocol",
+   "text": "Cryptographic protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Omni-Path": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Omni-Path",
+   "text": "Communication architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "On Demand Routing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/On_Demand_Routing",
+   "text": "Enhancement to Cisco Discovery Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "One-Time Password System (OTP)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1938",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Open Settlement Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Settlement_Protocol",
+   "text": "Internet telephony protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Open Smart Grid Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Smart_Grid_Protocol",
+   "text": "Network protocol for smart grid applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Open Sound Control": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Sound_Control",
+   "text": "Protocol for multimedia devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Open fiber control": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_fiber_control",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenMicroBlogging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenMicroBlogging",
+   "text": "Microblogging protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenPGP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenPGP",
+   "text": "Encryption standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenTherm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenTherm",
+   "text": "Communications protocol for central heating systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenWebNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenWebNet",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Opportunistic Wireless Encryption": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Opportunistic_Wireless_Encryption",
+   "text": "Wi-Fi communication standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Opportunity-Driven Multiple Access": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Opportunity-Driven_Multiple_Access",
+   "text": "Opportunity-Driven Multiple Access",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Optical Transport Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Optical_transport_network",
+   "text": "Standard for optical data packages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Optomux": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Optomux",
+   "text": "1982 Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "P2PSIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Peer-to-peer_SIP",
+   "text": "Distributed VoIP implementation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "P3P": [
+  {
+   "source": "https://en.wikipedia.org/wiki/P3P",
+   "text": "Platform for website privacy preferences",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "P4P": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Proactive_network_provider_participation_for_P2P",
+   "text": "Proactive network provider participation for P2P",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PACTOR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PACTOR",
+   "text": "Digital radio modulation mode",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PANA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Protocol_for_Carrying_Authentication_for_Network_Access",
+   "text": "Protocol for Carrying Authentication for Network Access",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PAROLI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PAROLI",
+   "text": "Internet routing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PCAP-over-IP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PCAP-over-IP",
+   "text": "Method for transmitting captured network traffic over TCP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PCT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Private_Communications_Technology",
+   "text": "Private Communications Technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PENS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PENS_%28software%29",
+   "text": "Content update notification protocol standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1017,11 +4257,43 @@
    "when": "2026-12-07"
   }
  ],
+ "PKI Resource Query Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PKI_Resource_Query_Protocol",
+   "text": "PKI Resource Query Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PLAIN (SASL)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4616",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PLCBUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PLCBUS",
+   "text": "PLCBUS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PLCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Physical_Layer_Convergence_Protocol",
+   "text": "Physical Layer Convergence Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "POCSAG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/POCSAG",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1033,11 +4305,115 @@
    "when": "2026-12-07"
   }
  ],
+ "PPPoX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PPPoX",
+   "text": "PPPoX",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PRIME": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PRIME_%28power-line_communication%29",
+   "text": "PRIME (power-line communication)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PRNET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PRNET",
+   "text": "PRNET",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PROFIBUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Profibus",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PROFINET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Profinet",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PROFIenergy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PROFIenergy",
+   "text": "PROFIenergy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PWE3 Fragmentation and Reassembly": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 4623",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PXE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PXE_boot",
+   "text": "Standard for booting from a server",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Packet Data Convergence Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Packet_Data_Convergence_Protocol",
+   "text": "Packet Data Convergence Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Packet over SONET/SDH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Packet_over_SONET/SDH",
+   "text": "Communications protocol for transferring packets over fiber networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PacketCable": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PacketCable",
+   "text": "PacketCable",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PeSIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PeSIT",
+   "text": "PeSIT",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pingback": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pingback",
+   "text": "Type of linkback method for Web authors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PoC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PoC_radio",
+   "text": "Push to talk over cellular radio",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1057,12 +4433,52 @@
    "when": "2026-12-07"
   }
  ],
+ "Punter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Punter_%28protocol%29",
+   "text": "Punter (protocol)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Push-IMAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Push-IMAP",
+   "text": "Email protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Q-LAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Q-LAN",
+   "text": "Real-time professional audio over IP networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Q.710": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
    "text": "Q.710",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Q.931": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Q.931",
+   "text": "ITU-T recommendation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QSIG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QSIG",
+   "text": "QSIG",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Quote of the Day Protocol": [
@@ -1087,6 +4503,22 @@
    "text": "rap",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RAPIEnet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RAPIEnet",
+   "text": "RAPIEnet",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RDMA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Remote_direct_memory_access",
+   "text": "Low-level hardware direct memory access",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RFC 6492 (RPKI Provisioning Protocol)": [
@@ -1127,6 +4559,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RMI-IIOP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RMI-IIOP",
+   "text": "RMI-IIOP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RMON": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1135,11 +4575,35 @@
    "when": "2026-12-07"
   }
  ],
+ "RNDIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RNDIS",
+   "text": "Microsoft proprietary protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RP-570": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RP-570",
+   "text": "Communications protocol used in industrial environments",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RPC over RDMA": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5666",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RPMsg": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RPMsg",
+   "text": "Inter-processor communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1167,6 +4631,14 @@
    "when": "2026-12-06"
   }
  ],
+ "RSS Cloud": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RSS_Cloud",
+   "text": "RSS Cloud",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RSVP-TE": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1175,11 +4647,179 @@
    "when": "2026-12-07"
   }
  ],
+ "RSocket": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RSocket",
+   "text": "Application protocol that supports Reactive Streams",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RTP-MIDI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RTP-MIDI",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RVU protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RVU_protocol",
+   "text": "Remote user interface protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Radio Data System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Radio_Data_System",
+   "text": "Communications protocol standard in FM radio broadcasts",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Radio Link Control": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Radio_Link_Control",
+   "text": "Radio Link Control",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Radio Link Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Radio_Link_Protocol",
+   "text": "Radio Link Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Radio Resource Control": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Radio_Resource_Control",
+   "text": "Cellular network standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rate Based Satellite Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rate_Based_Satellite_Control_Protocol",
+   "text": "Rate Based Satellite Control Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ravenna": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ravenna_%28networking%29",
+   "text": "Real-time professional audio over IP networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ReFLEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ReFLEX",
+   "text": "ReFLEX",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Real Data Transport": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Real_Data_Transport",
+   "text": "Transport protocol for audio-video data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Realtek Remote Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Realtek_Remote_Control_Protocol",
+   "text": "Internet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Reference Broadcast Infrastructure Synchronization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Reference_Broadcast_Infrastructure_Synchronization",
+   "text": "Synchronization protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Regenerative Satellite Mesh – A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Regenerative_Satellite_Mesh_%E2%80%93_A",
+   "text": "Satellite communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Remote Operations Service Element": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Remote_Operations_Service_Element_protocol",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rendezvous": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rendezvous_protocol",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Resilient Packet Ring": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resilient_Packet_Ring",
+   "text": "Technology for computer networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rich Communication Services": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rich_Communication_Services",
+   "text": "Mobile communication protocol based on mobile service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rights Object Acquisition Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rights_Object_Acquisition_Protocol",
+   "text": "Rights Object Acquisition Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rlogin": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1282",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RoCE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RDMA_over_Converged_Ethernet",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Robust Header Compression": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Robust_Header_Compression",
+   "text": "Network protocol for data compressiom",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1221,6 +4861,14 @@
    "when": "2026-12-07"
   }
  ],
+ "RuBee": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RuBee",
+   "text": "Wireless protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "S-HTTP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1237,11 +4885,123 @@
    "when": "2026-12-07"
   }
  ],
+ "SAE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simultaneous_Authentication_of_Equals",
+   "text": "Password-based authentication method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SCIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Secure_Communications_Interoperability_Protocol",
+   "text": "US standard for secure communications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SCRAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Salted_Challenge_Response_Authentication_Mechanism",
+   "text": "Type of challenge–response authentication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SCSI RDMA Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SCSI_RDMA_Protocol",
+   "text": "For transferring SCSI commands and data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SDC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_11073_service-oriented_device_connectivity",
+   "text": "Communication protocol for point-of-care (PoC) medical devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SDVoE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SDVoE",
+   "text": "System for transferring multimedia over IP-based networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SECIOP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SECIOP",
+   "text": "Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SECS-I": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SECS-I",
+   "text": "Equipment communications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SECS/GEM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SECS/GEM",
+   "text": "Semiconductor equipment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SENT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SENT_%28protocol%29",
+   "text": "Protocol for sending vehicle sensor data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SERCOS III": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SERCOS_III",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SERCOS interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SERCOS_interface",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Secure_Electronic_Transaction",
+   "text": "Communications protocol for credit card",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SFTP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 913",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SIGTRAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SIGTRAN",
+   "text": "SIGTRAN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1253,6 +5013,28 @@
    "when": "2026-12-07"
   }
  ],
+ "SIMNET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SIMNET",
+   "text": "SIMNET",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SIMPLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SIMPLE_%28instant_messaging_protocol%29",
+   "text": "Computer instant messaging protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/SIMPLE_%28military_communications_protocol%29",
+   "text": "Military protocol for data communications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SIP-Specific Event Notification": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1261,11 +5043,67 @@
    "when": "2026-12-07"
   }
  ],
+ "SITOR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SITOR",
+   "text": "System for transmitting text messages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SLAAC": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2462",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SMART Multicast": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SMART_Multicast",
+   "text": "Experimental internet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SMDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Switched_Multi-megabit_Data_Service",
+   "text": "Data network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SMODEM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SMODEM",
+   "text": "File transfer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SMS",
+   "text": "Text messaging service component",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SMTPS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SMTPS",
+   "text": "Method for securing email with transport layer security",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SNADS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SNADS",
+   "text": "SNADS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1317,6 +5155,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SOAP-over-UDP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SOAP-over-UDP",
+   "text": "SOAP-over-UDP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SOCKS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1333,6 +5179,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SONET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Synchronous_optical_networking",
+   "text": "Standardized protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SONET/SDH": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
@@ -1341,11 +5195,51 @@
    "when": "2026-12-07"
   }
  ],
+ "SPICE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Protocol_for_Independent_Computing_Environments",
+   "text": "Remote computer desktop sharing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SQRL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SQRL",
+   "text": "Draft open standard for identity verification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SRM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scalable_Reliable_Multicast",
+   "text": "Metwork protocol ramework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SRT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Secure_Reliable_Transport",
+   "text": "Open source video transport protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SRTP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3711",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SRU": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Search/Retrieve_via_URL",
+   "text": "Search protocol for Internet search queries",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1365,11 +5259,27 @@
    "when": "2026-12-06"
   }
  ],
+ "SSLIOP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SSLIOP",
+   "text": "Internet protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "STARTTLS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3207",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "STIR/SHAKEN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/STIR/SHAKEN",
+   "text": "Protocols and procedures to combat caller ID spoofing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1381,11 +5291,267 @@
    "when": "2026-12-07"
   }
  ],
+ "STUN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/STUN",
+   "text": "Network protocol and related functions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SWIM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SWIM_Protocol",
+   "text": "Distributed computing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SWORD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SWORD_%28protocol%29",
+   "text": "Digital interoperability standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SWP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Single_Wire_Protocol",
+   "text": "Single Wire Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Salmon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Salmon_%28protocol%29",
+   "text": "Salmon (protocol)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sat-IP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sat-IP",
+   "text": "Satellite TV reception via a local area network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Seamoby": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Seamoby",
+   "text": "Experimental internet layer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Secure Copy Protocol (SCP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Secure_copy_protocol",
+   "text": "Network protocol for copying files between computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Secure Network Programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Secure_Network_Programming",
+   "text": "Prototype of Secure Sockets Layer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sender ID": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sender_ID",
+   "text": "Failed anti-spoofing proposal",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sequenced Packet Exchange (SPX)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sequenced_Packet_Exchange",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Serial Line Internet Protocol (SLIP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol",
+   "text": "Internet Protocol encapsulation for serial ports and router connections",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Serial over LAN (SOL)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Serial_over_LAN",
+   "text": "Mechanism that allows the serial port of a managed system to be redirected over IP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Server Routing Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Server_Routing_Protocol",
+   "text": "Server Routing Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Server-Sent Events": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Server-sent_events",
+   "text": "Server push technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service Advertising Protocol (SAP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_Advertising_Protocol",
+   "text": "Service Advertising Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service Data Adaptation Protocol (SDAP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_data_adaptation_protocol",
+   "text": "Service data adaptation protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service Interface for Real Time Information": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_Interface_for_Real_Time_Information",
+   "text": "XML protocol for exchanging real-time public transport information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Service Request Transport Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Service_Request_Transport_Protocol",
+   "text": "Service Request Transport Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Session Announcement Protocol (SAP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Session_Announcement_Protocol",
+   "text": "Session Announcement Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Session Description Protocol (SDP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Session_Description_Protocol",
+   "text": "Protocol for exchanging parameters of multimedia communication sessions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Short Message Peer-to-Peer (SMPP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Short_Message_Peer-to-Peer",
+   "text": "Protocol for transferring short messages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SigComp": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3320",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Signal Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signal_Protocol",
+   "text": "Non-federated cryptographic protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Signaling System No. 5 (SS5)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signaling_System_No._5",
+   "text": "1970s telephone signaling system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Signaling System No. 6 (SS6)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signaling_System_No._6",
+   "text": "Signaling System No. 6",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Signalling Connection Control Part (SCCP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signalling_Connection_Control_Part",
+   "text": "Signalling Connection Control Part",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Signalling System R2 (R2)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Signalling_System_R2",
+   "text": "Signalling System R2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple Common Gateway Interface (SCGI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Common_Gateway_Interface",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple Gateway Control Protocol (SGCP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Gateway_Control_Protocol",
+   "text": "Simple Gateway Control Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple Key-Management for Internet Protocol (SKIP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Key-Management_for_Internet_Protocol",
+   "text": "Simple Key-Management for Internet Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple Mail Access Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Mail_Access_Protocol",
+   "text": "Simple Mail Access Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple Symmetric Transport Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Symmetric_Transport_Protocol",
+   "text": "Protocol for delivering messages between clients and servers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1396,11 +5562,83 @@
    "when": "2026-12-06"
   }
  ],
+ "Softwire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Softwire_%28protocol%29",
+   "text": "Softwire (protocol)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Source Demand Routing Protocol (SDRP)": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1940",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SpaceWire": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SpaceWire",
+   "text": "Spacecraft communications network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Spanning Tree Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol",
+   "text": "Network protocol that builds a loop-free logical topology for Ethernet networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sun RPC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sun_RPC",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SwIPe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SwIPe_%28protocol%29",
+   "text": "SwIPe (protocol)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SyncML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SyncML",
+   "text": "XML standard for information synchronization",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Synchronous Ethernet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Synchronous_Ethernet",
+   "text": "Computer networking standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Synchronous transmit-receive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Synchronous_transmit-receive",
+   "text": "1960s era IBM mainframe networking protocol (no longer in use)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SynqNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SynqNet",
+   "text": "SynqNet",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1420,6 +5658,78 @@
    "when": "2026-12-07"
   }
  ],
+ "T.120": [
+  {
+   "source": "https://en.wikipedia.org/wiki/T.120",
+   "text": "T.120",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "T.37": [
+  {
+   "source": "https://en.wikipedia.org/wiki/T.37",
+   "text": "ITU-T recommendation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "T/TCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/T/TCP",
+   "text": "T/TCP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TADIL-J": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TADIL-J",
+   "text": "J-series message standard for Link 16 tactical data links",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TAIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trimble_ASCII_Interface_Protocol",
+   "text": "Trimble ASCII Interface Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TALQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TALQ_Protocol",
+   "text": "TALQ Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TARP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Terminal_Identifier_%E2%80%93_Address_Resolution_Protocol",
+   "text": "Terminal Identifier – Address Resolution Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TCN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TCN_Protocol",
+   "text": "Proximity contact tracing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TDLS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TDLS",
+   "text": "TDLS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TELNET CHARSET Option": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1433,6 +5743,14 @@
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2840",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TETRAPOL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TETRAPOL",
+   "text": "TETRAPOL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1460,6 +5778,14 @@
    "when": "2026-12-07"
   }
  ],
+ "TKIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Temporal_Key_Integrity_Protocol",
+   "text": "Security protocol in wireless networking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TLS": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1468,11 +5794,59 @@
    "when": "2026-12-07"
   }
  ],
+ "TOC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TOC_protocol",
+   "text": "AOL instant messaging protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TPEG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TPEG",
+   "text": "Transport Protocol Experts Group, data protocol for traffic and travel information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TR-069": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TR-069",
+   "text": "Technical specification for remote management protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TRIP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3219",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TSCH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_Slotted_Channel_Hopping",
+   "text": "Time Slotted Channel Hopping",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TTEthernet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TTEthernet",
+   "text": "Ethernet standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TTP/A": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TTP/A",
+   "text": "TTP/A",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1492,6 +5866,62 @@
    "when": "2026-12-07"
   }
  ],
+ "Tabular Data Stream": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tabular_Data_Stream",
+   "text": "Database protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Telephone User Part": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Telephone_User_Part",
+   "text": "Telephone User Part",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Teletex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Teletex",
+   "text": "Old ITU-T standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Text over IP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Text_over_IP",
+   "text": "Text over IP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Third Party Control Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Third_Party_Control_Protocol",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Thread": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Thread_%28network_protocol%29",
+   "text": "Low-power wireless mesh networking protocol for the Internet of things",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Time Independent Escape Sequence": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_Independent_Escape_Sequence",
+   "text": "Modem protocol standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Time Protocol": [
   {
    "source": "https://www.iana.org/assignments/service-names-port-numbers",
@@ -1508,11 +5938,515 @@
    "when": "2026-12-07"
   }
  ],
+ "Token Binding": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Token_Binding",
+   "text": "Extension for Transport Layer Security",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Token bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Token_bus_network",
+   "text": "Implementation of Token Ring using a virtual ring on a coaxial cable",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tox": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tox_%28protocol%29",
+   "text": "Distributed protocol for telephony and instant messaging",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trackback": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trackback",
+   "text": "Type of linkback method for Web authors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UDP-Lite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UDP-Lite",
+   "text": "Computer networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unified_Diagnostic_Services",
+   "text": "Diagnostic communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ULE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unidirectional_Lightweight_Encapsulation",
+   "text": "Unidirectional Lightweight Encapsulation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "USSD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unstructured_Supplementary_Service_Data",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UnAPI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UnAPI",
+   "text": "UnAPI",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Uni-DSL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Uni-DSL",
+   "text": "Uni-DSL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Universal Powerline Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Universal_powerline_bus",
+   "text": "Universal powerline bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "User Location Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/User_Location_Service",
+   "text": "Standards-based computer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "V5 interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/V5_interface",
+   "text": "Telephone network protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VDCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Video_Disk_Control_Protocol",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VDSL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VDSL",
+   "text": "Digital subscriber line technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VHF Data Link (VDL)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VHF_Data_Link",
+   "text": "Wireless data link used by aviation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VISCA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VISCA_%28protocol%29",
+   "text": "Camera control protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VNET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_VNET",
+   "text": "Corporate computer network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VPIM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VPIM",
+   "text": "VPIM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VQP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VQP",
+   "text": "VLAN Query Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VRPN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VRPN",
+   "text": "VRPN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VSCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Very_Simple_Control_Protocol",
+   "text": "Home automation protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vouch by Reference": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vouch_by_Reference",
+   "text": "Email protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WAPI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WLAN_Authentication_and_Privacy_Infrastructure",
+   "text": "Chinese National Standard for Wireless LANs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WCTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wireless_Communications_Transfer_Protocol",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WDP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wireless_Datagram_Protocol",
+   "text": "Wireless Datagram Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WISPr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WISPr",
+   "text": "Wireless networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Discovery": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Discovery",
+   "text": "Multicast discovery protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Federation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Federation",
+   "text": "Identity Federation specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Management": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Management",
+   "text": "Systems management standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Reliability": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Reliability",
+   "text": "WS-Reliability",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-ReliableMessaging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-ReliableMessaging",
+   "text": "WS-ReliableMessaging",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-SecureConversation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-SecureConversation",
+   "text": "WS-SecureConversation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Security": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Security",
+   "text": "Extension of SOAP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Transaction": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Transaction",
+   "text": "WS-Transaction",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WS-Trust": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WS-Trust",
+   "text": "WS-Trust",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WTLS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wireless_Transport_Layer_Security",
+   "text": "WAP security protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wireless_transaction_protocol",
+   "text": "Mobile telephony standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wake-on-LAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wake-on-LAN",
+   "text": "Mechanism to wake up computers via a network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WaveLAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WaveLAN",
+   "text": "Family of wireless networking technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Weave": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Weave_%28protocol%29",
+   "text": "Network application layer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Application Open Platform Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Application_Open_Platform_Interface",
+   "text": "REST-based document management protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Calendar Access Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Calendar_Access_Protocol",
+   "text": "Web Calendar Access Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Map Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Map_Service",
+   "text": "Technical standard for Geographical Information System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Map Tile Service": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Map_Tile_Service",
+   "text": "Web protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Proxy Auto-Discovery Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Proxy_Auto-Discovery_Protocol",
+   "text": "Ccol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Services for Remote Portlets": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Services_for_Remote_Portlets",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Single Sign-On Metadata Exchange Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Single_Sign-On_Metadata_Exchange_Protocol",
+   "text": "Web Single Sign-On Metadata Exchange Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WebDAV SEARCH": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5323",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WebRTC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WebRTC",
+   "text": "API that supports browser-to-browser communication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WebSub": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WebSub",
+   "text": "Distributed publish-subscribe communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Webmention": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Webmention",
+   "text": "Open standard for linkback notifications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Weightless": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Weightless_%28wireless_communications%29",
+   "text": "Weightless (wireless communications)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wf-XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wf-XML",
+   "text": "Wf-XML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "White Rabbit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/White_Rabbit_Project",
+   "text": "Sub-nanosecond accuracy time transfer using Ethernet",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wi-Fi Direct": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wi-Fi_Direct",
+   "text": "Wi-Fi standard for peer-to-peer wireless connections",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wi-Fi Protected Access": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access",
+   "text": "Security protocol for wireless computer networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wi-Fi Protected Setup": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wi-Fi_Protected_Setup",
+   "text": "Network security standard to create a secure wireless home network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WiGig": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WiGig",
+   "text": "Type of wireless local area network based on IEEE 802.11",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wideband Networking Waveform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wideband_Networking_Waveform",
+   "text": "Radio protocol used by US and NATO military",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wired Equivalent Privacy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wired_Equivalent_Privacy",
+   "text": "Deprecated security algorithm for wireless networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wireless USB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wireless_USB",
+   "text": "Wireless radio communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wireless Village": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wireless_Village",
+   "text": "Wireless Village",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WirelessHART": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WirelessHART",
+   "text": "Wireless sensor networking technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1530,11 +6464,147 @@
    "when": "2026-12-06"
   }
  ],
+ "X.28": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X.28",
+   "text": "X.28",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X.445": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X.445",
+   "text": "X.445",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X10": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X10_%28industry_standard%29",
+   "text": "Home automation communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X10 Wireless Technology": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X10_Wireless_Technology",
+   "text": "X10 Wireless Technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X11 protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X_Window_System_core_protocol",
+   "text": "X Window System core protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XCAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML_Configuration_Access_Protocol",
+   "text": "XML Configuration Access Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XCP_%28protocol%29",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XKMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XKMS",
+   "text": "Cryptographic protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XMLA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML_for_Analysis",
+   "text": "XML for Analysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XMODEM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XMODEM",
+   "text": "File transfer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "YMODEM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/YMODEM",
+   "text": "File transfer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Yggdrasil": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Yggdrasil_%28network%29",
+   "text": "Free and open-source decentralized IPv6 network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Z39.50": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 1729",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ZHLS-GF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ZHLS-GF",
+   "text": "Hybrid routing protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ZRTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ZRTP",
+   "text": "VoIP key-agreement protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zebra Media Access Control": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zebra_Media_Access_Control",
+   "text": "Zebra Media Access Control",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zephyr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zephyr_%28protocol%29",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zigbee": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zigbee",
+   "text": "Low-power, low-bandwidth wireless mesh network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1546,6 +6616,14 @@
    "when": "2026-12-07"
   }
  ],
+ "iSER": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISCSI_Extensions_for_RDMA",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "iTIP": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
@@ -1554,11 +6632,51 @@
    "when": "2026-12-07"
   }
  ],
+ "openSAFETY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenSafety",
+   "text": "Industrial safety communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "pfsync": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pfsync",
+   "text": "Computer firewall protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "sFlow": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3176",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "tcpcrypt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tcpcrypt",
+   "text": "Transport layer communication encryption protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XAP_Home_Automation_protocol",
+   "text": "XAP Home Automation protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xPL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XPL_Protocol",
+   "text": "XPL Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ]

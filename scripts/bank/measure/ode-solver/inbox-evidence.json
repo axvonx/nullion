@@ -131,6 +131,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Bulirsch–Stoer method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bulirsch%E2%80%93Stoer_algorithm",
+   "text": "Bulirsch–Stoer algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CASH_5_2_4": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -182,6 +190,14 @@
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "CASH_KARP_6_4_5",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Chebyshev pseudospectral method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Chebyshev_pseudospectral_method",
+   "text": "Chebyshev pseudospectral method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -671,6 +687,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Lie group integrator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lie_group_integrator",
+   "text": "Method of numerical integration of partial differential equations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Linear multistep method": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
@@ -725,6 +749,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Local linearization method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_linearization_method",
+   "text": "Numerical method for differential equations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Low-Storage Methods": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -769,12 +801,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Nonstandard finite difference scheme": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nonstandard_finite_difference_scheme",
+   "text": "Set of methods in numerical analysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Nordsieck": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "OrdinaryDiffEqNordsieck",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Numerov method": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Numerov%27s_method",
+   "text": "Numerical method",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ODE.jl": [
@@ -912,6 +960,14 @@
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "Parallelized Implicit Extrapolation Methods",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Parareal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parareal",
+   "text": "Parallel algorithm from numerical analysis",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1127,6 +1183,14 @@
    "text": "GIRalston3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Reversible reference system propagation algorithm (RESPA)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Reversible_reference_system_propagation_algorithm",
+   "text": "Time-stepping algorithm in molecular dynamics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Ros4LStab": [
@@ -1349,6 +1413,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Strang splitting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Strang_splitting",
+   "text": "Numerical method for solving differential equations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Strong stability preserving Runge-Kutta 3 (SSP-RK3)": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -1447,6 +1519,14 @@
    "text": "TsitPap8",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Variational integrator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Variational_integrator",
+   "text": "Method of numerical integration",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Veldd4": [

@@ -1961,6 +1961,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".geo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/.geo",
+   "text": "Generic top-level domain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  ".gift": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -3443,6 +3451,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".ngo and .ong": [
+  {
+   "source": "https://en.wikipedia.org/wiki/.ngo_and_.ong",
+   "text": "Internet top-level domains",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  ".party": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -4033,6 +4049,14 @@
    "text": "sfr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".shabaka": [
+  {
+   "source": "https://en.wikipedia.org/wiki/.shabaka",
+   "text": "Arabic top-level domain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  ".sharp": [
@@ -5847,6 +5871,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AlSaudiah": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AlSaudiah",
+   "text": "Internationalized country code top-level domain for Saudi Arabia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Audi": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -5964,6 +5996,14 @@
    "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
    "text": "dunlop",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Emarat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Emarat",
+   "text": "Top-level domain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -6885,6 +6925,14 @@
    "text": "band",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "bangla": [
+  {
+   "source": "https://en.wikipedia.org/wiki/.bangla",
+   "text": "Internationalized country code top-level domain of Bangladesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "barclaycard": [

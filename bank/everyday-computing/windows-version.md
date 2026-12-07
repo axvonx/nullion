@@ -179,3 +179,4 @@ id: windows-version · domain: everyday-computing · status: approved
 - Windows 9x | 9x (suggested: npe)
 - EBS 2008 (suggested: race)
 - Windows Storage Server 2008 (suggested: race)
+- Embedded Compact Extended (suggested: race)

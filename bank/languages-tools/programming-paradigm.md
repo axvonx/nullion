@@ -134,3 +134,8 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - ROOP (suggested: heisenbug)
 - Message passing (suggested: race)
 - Shared memory (suggested: leak)
+- Example-centric programming (suggested: heisenbug)
+- Expression-oriented programming | Expression-oriented programming language (suggested: leak)
+- Grammar-oriented programming (suggested: heisenbug)
+- Natural language programming (suggested: race)
+- Structured concurrency (suggested: race)

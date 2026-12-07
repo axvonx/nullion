@@ -1,0 +1,42 @@
+# Universe routing finds: test-framework
+
+- Appium (×1): not an answer: A mobile device driver like Selenium, which the scope excludes.
+- AutoTester (×1): **to the Inbox** (judge unsure) as AutoTester (heisenbug): Not recognised as a named test framework; needs reviewer check.
+- Behat (×1): **to the Inbox** as Behat (race): PHP behaviour-driven test framework with its own runner.
+- Bogus (×1): not an answer: A fake-data generator library, not a test framework.
+- Cram (×1): **to the Inbox** as Cram (heisenbug): Functional test tool that runs command-line examples, like a shell harness.
+- Crawljax (×1): **to the Inbox** (judge unsure) as Crawljax (heisenbug): Mainly a web crawler for exploring Ajax apps, borderline for the scope.
+- Diffblue (×1): not an answer: A commercial test generator, not a framework that runs tests.
+- ECATT (×1): **to the Inbox** as ECATT (heisenbug): SAP's Extended Computer Aided Test Tool, which runs and reports test scripts.
+- Eggplant Functional (×1): **to the Inbox** as Eggplant Functional (heisenbug): Keysight's commercial functional test automation tool that runs and reports tests.
+- Enterprise test software (×1): not an answer: A generic phrase, not a named framework.
+- EvoSuite (×1): not an answer: A Java test generator, not a framework that runs tests.
+- Factory Bot (×1): not an answer: A Ruby test-data factory library, not a test framework.
+- Fastest (×1): not an answer: Not a test framework; a generic word.
+- Framework for integrated test (×1): **to the Inbox** as FIT (Framework for Integrated Test) (heisenbug): Ward Cunningham's historical acceptance-testing framework.
+- Galen Framework (×1): **to the Inbox** as Galen Framework (heisenbug): A web layout testing framework with its own spec language and test runner.
+- Gatling (×1): **to the Inbox** (judge unsure) as Gatling (heisenbug): A load-testing tool, borderline with the scope's benchmarking exclusion.
+- Gauge (×1): **to the Inbox** as Gauge (race): Thoughtworks' markdown-based test automation framework.
+- Hamcrest (×1): not an answer: A matcher library, which the scope excludes.
+- JavaTest harness (×1): **to the Inbox** as JavaTest harness (heisenbug): The JavaTest harness used to run JDK and JCK test suites.
+- Java Device Test Suite (×1): **to the Inbox** (judge unsure) as Java Device Test Suite (heisenbug): Not recognised as a named test framework; needs reviewer check.
+- Linux Desktop Testing Project (×1): **to the Inbox** as Linux Desktop Testing Project (LDTP) (heisenbug): A GUI test automation framework for Linux desktops with its own runner.
+- MockServer (×1): not an answer: A mock HTTP server, which the scope excludes as a mocking library.
+- Mockito (×1): not an answer: A mocking library alone, which the scope excludes.
+- Oracle Application Testing Suite (×1): **to the Inbox** as Oracle Application Testing Suite (heisenbug): Oracle's commercial suite for functional and load test automation.
+- Probo (×1): **to the Inbox** (judge unsure) as Probo (heisenbug): Not recognised as a named test framework; needs reviewer check.
+- QF-Test (×1): **to the Inbox** as QF-Test (race): Commercial GUI test automation framework with its own test execution and reporting.
+- Ranorex Studio (×1): **to the Inbox** as Ranorex Studio (race): Commercial GUI and web test automation tool that finds, runs and reports tests.
+- Runscope (×1): **to the Inbox** (judge unsure) as Runscope (heisenbug): Hosted API testing and monitoring service; unclear whether it counts as a test framework.
+- Selenium (×1): not an answer: Browser driver, which the scope explicitly excludes.
+- Software Testing Automation Framework (×1): **to the Inbox** as STAF (Software Testing Automation Framework) (heisenbug): Real open-source framework with this name for test automation services and execution.
+- Spec Explorer (×1): **to the Inbox** as Spec Explorer (heisenbug): Microsoft model-based testing tool that generates, runs and reports test cases.
+- TestPartner (×1): **to the Inbox** as TestPartner (heisenbug): Historical Segue/Compuware GUI test automation tool.
+- TestStand (×1): **to the Inbox** as TestStand (heisenbug): NI test executive that sequences, runs and reports tests.
+- TestU01 (×1): **to the Inbox** as TestU01 (heisenbug): C library of statistical test batteries for random number generators that runs tests and reports pass or fail.
+- Test Studio (×1): **to the Inbox** as Test Studio (race): Telerik's Test Studio, a commercial UI test automation framework.
+- Test Template Framework (×1): **to the Inbox** (judge unsure) as Test Template Framework (heisenbug): I do not recognise this as a named test framework.
+- Tox (×1): not an answer: Environment and orchestration tool that delegates to other runners and does not ship its own discovery and execution.
+- UFT One (×1): **to the Inbox** as UFT One (leak): OpenText's Unified Functional Testing tool, formerly HP QuickTest Professional.
+- Visual Test (×1): **to the Inbox** as Visual Test (heisenbug): IBM Rational Visual Test, a historical GUI test automation tool.
+- WinRunner (×1): **to the Inbox** as WinRunner (leak): Mercury Interactive's historical GUI functional test tool.

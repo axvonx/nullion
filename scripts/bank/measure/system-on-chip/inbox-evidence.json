@@ -99,6 +99,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AT91CAP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AT91CAP",
+   "text": "AT91CAP",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AT91CAP7": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -211,6 +219,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Alpha 21364": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alpha_21364",
+   "text": "Microprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Altera Cyclone V": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -297,6 +313,14 @@
    "text": "A12X/A12Z",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Apple M6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apple_M6",
+   "text": "System-on-a-chip series designed by Apple Inc.",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Apple S5L8720": [
@@ -402,6 +426,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Azure Sphere": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Azure_Sphere",
+   "text": "Linux-based microcontroller system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "BCM21xxx": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -424,6 +456,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Baikal-T1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Baikal_CPU",
+   "text": "Russian microprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "BlackParrot": [
@@ -520,6 +560,22 @@
    "when": "2026-12-06"
   }
  ],
+ "DIGIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DIGIC",
+   "text": "Series of Canon digital camera processors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DS80C390": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DS80C390",
+   "text": "8051-compatible microcontroller with dual CAN 2.0B controllers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Dialog DA1469x": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -604,12 +660,28 @@
    "when": "2026-12-06"
   }
  ],
+ "ELVEES Multicore": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ELVEES_Multicore",
+   "text": "Series of microprocessors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EZchip TILE-Mx100": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "EZchip TILE-Mx100",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Emotion Engine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Emotion_Engine",
+   "text": "Central processing unit by Sony Computer Entertainment and Toshiba",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Exynos 1080": [
@@ -918,6 +990,14 @@
    "when": "2026-12-06"
   }
  ],
+ "IXP1200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IXP1200",
+   "text": "IXP1200",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Infineon PSoC Edge": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -964,6 +1044,22 @@
    "text": "InfoTM iMAPx912",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Intel Atom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atom_%28system_on_a_chip%29",
+   "text": "System on chip",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel Timna": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Timna",
+   "text": "Intel Timna",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Juice Box": [
@@ -1132,6 +1228,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MCST-R500S": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MCST-R500S",
+   "text": "MCST-R500S",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MSM2300": [
@@ -2701,6 +2805,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MSX-Engine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MSX-Engine",
+   "text": "Japanese computer chip",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MStar 6A928": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -2715,6 +2827,14 @@
    "text": "MStar 6A938",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MT6235": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MT6235",
+   "text": "Mobile phone processor by MediaTek",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MT673x": [
@@ -2819,6 +2939,14 @@
    "text": "Marvell ThunderX3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MediaGX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MediaGX",
+   "text": "Series of x86-compatible processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MediaTek Dimensity 7200": [
@@ -3031,12 +3159,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Milbeaut": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Milbeaut",
+   "text": "Milbeaut",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Milkymist SoC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Milkymist_SoC",
+   "text": "American technological company",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Mindspeed Comcerto 1000": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Mindspeed Comcerto 1000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NVIDIA BlueField": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nvidia_BlueField",
+   "text": "Data processing hardware by Nvidia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NVIDIA RTX Spark": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nvidia_RTX_Spark",
+   "text": "ARM-based system-on-chip by Nvidia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NXP LPC1100": [
@@ -3317,6 +3477,14 @@
    "text": "Philips Nexperia PNX4008",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PowerQUICC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PowerQUICC",
+   "text": "Name of several microcontrollers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "QCC3001": [
@@ -3857,6 +4025,14 @@
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "QUICC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QUICC",
+   "text": "QUICC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "QorIQ LS1028A": [
@@ -4507,6 +4683,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Samsung_systems_on_a_chip",
    "text": "rz1717",
    "via": "authority-finds.py (system-on-chip.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rabbit 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rabbit_2000",
+   "text": "8-bit microcontroller",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -5423,6 +5607,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SiRFstarIII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SiRFstarIII",
+   "text": "Range of GPS microcontroller chips",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Silicon Labs Precision32": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -5437,6 +5629,14 @@
    "text": "Silicon Labs Wireless Gecko Series 2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Single-chip Cloud Computer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Single-chip_Cloud_Computer",
+   "text": "2009 Intel processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Sitara AM6x": [
@@ -6131,6 +6331,30 @@
    "when": "2026-12-06"
   }
  ],
+ "TILE-Gx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TILE-Gx",
+   "text": "TILE-Gx",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TILE64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TILE64",
+   "text": "TILE64",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TILEPro64": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TILEPro64",
+   "text": "Computer processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TMS320F28xx": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -6163,12 +6387,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Texas Instruments AR7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Texas_Instruments_AR7",
+   "text": "ADSL modem chip",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Texas Instruments DaVinci": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Texas_Instruments_DaVinci",
+   "text": "Family of system-on-a-chip processors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tiva TM4C": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Texas Instruments LM4F/TM4C",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Tolapai": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tolapai",
+   "text": "Intel embedded system on a chip",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Toshiba TX03": [
@@ -6241,6 +6489,14 @@
    "text": "Vorago VA108x0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vybrid": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vybrid_Series",
+   "text": "Vybrid Series",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Wii U Latte": [
@@ -6318,6 +6574,14 @@
    "text": "Xilinx Zynq-7000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Xilleon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xilleon",
+   "text": "Brand of a system on a chip",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ZiiLABS ZMS-05": [

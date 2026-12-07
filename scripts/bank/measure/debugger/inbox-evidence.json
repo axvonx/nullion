@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Bochs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bochs",
+   "text": "Portable emulator and PC debugger",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CA/EZTEST": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_debuggers",
@@ -18,6 +26,14 @@
    "source": "https://en.wikipedia.org/wiki/Category:Debuggers",
    "text": "CA/EZTEST",
    "via": "authority-finds.py (debugger.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cheat Engine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cheat_Engine",
+   "text": "Freeware memory scanner and debugger",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -49,6 +65,14 @@
    "source": "https://en.wikipedia.org/wiki/Debugger",
    "text": "Debugging Tools for Windows",
    "via": "authority-finds.py (debugger.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dr. Watson": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dr._Watson_%28debugger%29",
+   "text": "Application debugger for Microsoft Windows",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -104,6 +128,14 @@
    "source": "https://en.wikipedia.org/wiki/Memory_debugger",
    "text": "OLIVER",
    "via": "authority-finds.py (debugger.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Script Debugger": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Script_Debugger",
+   "text": "Macintosh source-code editor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

@@ -159,3 +159,7 @@ id: profiler · domain: languages-tools · status: approved
 - PyLiveUpdate (suggested: heisenbug)
 - Rational PurifyPlus (suggested: leak)
 - Roofline (suggested: heisenbug)
+- Adobe Scout (suggested: race)
+- CodeXL (suggested: race)
+- JDK Mission Control (suggested: leak)
+- Test & Performance Tools Platform (suggested: heisenbug)

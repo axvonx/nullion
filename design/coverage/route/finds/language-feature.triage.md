@@ -1,0 +1,170 @@
+# Universe routing finds: language-feature
+
+- Abstract type (×1): **to the Inbox** as Abstract type (npe): Abstract data types and abstract classes are standard language and type-theory constructs.
+- Ad hoc polymorphism (×1): **to the Inbox** as Ad hoc polymorphism (leak): Strachey's term for overloading, a named polymorphism capability in language theory.
+- Alias (×1): **to the Inbox** as Alias (npe): Ruby's alias keyword and similar aliasing constructs are documented language features.
+- Argument-dependent name lookup (×1): **to the Inbox** as Argument-dependent name lookup (heisenbug): C++ ADL (Koenig lookup) is defined in the ISO C++ standard.
+- Aspect (×1): **to the Inbox** as Aspect (leak): The aspect construct in AspectJ and aspect-oriented programming is a named language feature.
+- Assignment operator (×1): **to the Inbox** as Assignment operator (off-by-one): The = assignment operator is a basic construct in every language manual.
+- Attribute (×1): **to the Inbox** as Attribute (npe): Attributes are a named construct in C#, Rust, and C++11.
+- Augmented assignment (×1): **to the Inbox** as Augmented assignment (npe): Compound assignment operators like += are named in the Python reference and C specification.
+- Automatic variable (×1): **to the Inbox** as Automatic variable (leak): Automatic storage duration is defined in the C standard; GNU Make also has automatic variables.
+- Autovivification (×1): **to the Inbox** as Autovivification (race): Perl's automatic creation of nested data structures is documented in perlref.
+- BSAVE (×1): **to the Inbox** as BSAVE (heisenbug): BSAVE is a statement in Microsoft BASIC, documented in its language reference.
+- Blocks (×1): **to the Inbox** as Blocks (npe): Blocks are a named construct in Ruby, Smalltalk, and Objective-C.
+- Bounded quantification (×1): **to the Inbox** as Bounded quantification (race): Bounded quantification is a type-system feature from Cardelli and Wegner's research on polymorphism.
+- C++/CX (×1): **to the Inbox** as C++/CX (heisenbug): C++/CX is Microsoft's documented C++ component extensions language dialect.
+- CAR and CDR (×1): **to the Inbox** as CAR and CDR (leak): CAR and CDR are the primitive list accessors in Lisp, defined in its specifications.
+- C file input/output (×1): **to the Inbox** as C file input/output (npe): File I/O via stdio is a standard C library capability described in the C standard.
+- C preprocessor (×1): **to the Inbox** as C preprocessor (npe): The C preprocessor is specified in the C standard and its manual.
+- C signal handling (×1): **to the Inbox** as C signal handling (leak): Signal handling via <signal.h> is a standard C library capability defined in the C standard.
+- Call-with-current-continuation (×1): **to the Inbox** as Call-with-current-continuation (leak): call/cc is a named control construct in the Scheme reports.
+- Callable object (×1): **to the Inbox** as Callable object (npe): Callable objects are a named concept in the Python data model documentation.
+- Class variable (×1): **to the Inbox** as Class variable (npe): Class variables are a named construct in the Python language reference.
+- Coarray Fortran (×1): **to the Inbox** as Coarray Fortran (race): Coarrays are a parallel feature introduced in Fortran 2008.
+- Comma operator (×1): **to the Inbox** as Comma operator (leak): The comma operator is a defined expression operator in the C standard.
+- Command substitution (×1): **to the Inbox** as Command substitution (leak): Command substitution is a shell language feature defined in the POSIX shell specification.
+- Common Lisp Object System (×1): **to the Inbox** as Common Lisp Object System (race): CLOS is the object system specified in the ANSI Common Lisp standard.
+- Compile-time function execution (×1): **to the Inbox** as Compile-time function execution (leak): Named capability in C++ (constexpr/consteval) and D, described in their language specifications.
+- Composite data type (×1): **to the Inbox** as Composite data type (leak): Standard type-system category (structs, arrays, unions) covered in language manuals and references.
+- Concept (×1): **to the Inbox** as Concept (npe): C++20 language feature defined in the ISO C++ standard.
+- Concepts (×1): **to the Inbox** as Concepts (leak): C++20 language feature defined in the ISO C++ standard.
+- Conditional (×1): **to the Inbox** as Conditional (npe): Named control construct (conditional statement/expression) in every major language manual.
+- Cons (×1): **to the Inbox** as Cons (leak): Lisp primitive for building cons cells, documented in Common Lisp and Scheme reports.
+- Constexpr (×1): **to the Inbox** as constexpr (leak): C++11 keyword for compile-time evaluation, defined in the C++ standard.
+- Copy constructor (×1): **to the Inbox** as Copy constructor (npe): Special member function in C++ described in the C++ standard and manuals.
+- Correlated subquery (×1): **to the Inbox** as Correlated subquery (leak): SQL language feature defined in the SQL standard and database manuals.
+- Covariant return type (×1): **to the Inbox** as Covariant return type (leak): Named overriding feature in C++ and Java, covered in their language specifications.
+- Cut (×1): **to the Inbox** as Cut (race): Prolog control construct (!) defined in the ISO Prolog standard and Prolog texts.
+- Decltype (×1): **to the Inbox** as decltype (leak): C++11 keyword/operator for querying expression types, defined in the C++ standard.
+- Default argument (×1): **to the Inbox** as Default argument (npe): Named function-parameter feature in C++, Python, Kotlin and others, documented in their manuals.
+- Dependent type (×1): **to the Inbox** as Dependent type (race): Type-system feature of languages like Agda and Idris, described in type theory papers and their manuals.
+- Diamond operator (×1): **to the Inbox** as Diamond operator (race): Java 7 generic type inference syntax (<>), specified in the Java Language Specification.
+- Digraphs and trigraphs (×1): **to the Inbox** as Digraphs and trigraphs (heisenbug): Alternative token and character sequences defined in the C and C++ standards.
+- Direct mode (×1): **to the Inbox** as Direct mode (race): BASIC execution mode where statements run immediately, described in Microsoft BASIC manuals.
+- Double dispatch (×1): **to the Inbox** as Double dispatch (race): Dispatch technique described in Ingalls' multiple-polymorphism paper and supported natively by CLOS and Julia.
+- ECMAScript for XML (×1): **to the Inbox** as ECMAScript for XML (heisenbug): Standard extension of ECMAScript defined in ECMA-357 (E4X).
+- Effect system (×1): **to the Inbox** as Effect system (race): Type-and-effect system from Lucassen and Gifford's papers, built into languages like Koka.
+- Elvis operator (×1): **to the Inbox** as Elvis operator (race): Null-coalescing ?: operator named in Kotlin and Groovy documentation.
+- Escape sequences in C (×1): **to the Inbox** as Escape sequences in C (npe): Backslash character escape sequences defined in the C standard.
+- Exception chaining (×1): **to the Inbox** as Exception chaining (race): Linking exceptions via cause, documented in Python's PEP 3134 and Java's exception APIs.
+- Extension method (×1): **to the Inbox** as Extension method (leak): Named feature in C#, Kotlin and Swift, described in their language references.
+- External variable (×1): **to the Inbox** as External variable (race): C term for file-scope variables with external linkage, used in K&R's C manual and the C standard.
+- FLWOR (×1): **to the Inbox** as FLWOR (leak): XQuery's For-Let-Where-Order by-Return expression construct, defined in the XQuery specification.
+- Field specification (×1): **to the Inbox** (judge unsure) as Field specification (heisenbug): I cannot tie this to a named construct in a specific language manual or spec.
+- First-class citizen (×1): **to the Inbox** as First-class citizen (npe): Standard programming-language terminology for values with full language rights, used in language literature and Wikipedia.
+- First-class function (×1): **to the Inbox** as First-class function (npe): A named language capability described in PL textbooks and language reports such as Scheme's.
+- Flexible array member (×1): **to the Inbox** as Flexible array member (leak): A named C99/C11 struct feature defined in the C standard (6.7.2.1).
+- Friend class (×1): **to the Inbox** as Friend class (npe): A named C++ feature defined in the C++ standard and manuals.
+- Friend function (×1): **to the Inbox** as Friend function (npe): A named C++ feature described in the C++ standard and manuals.
+- Function composition (×1): **to the Inbox** as Function composition (npe): A named capability in languages such as Haskell, described in its manuals and PL literature.
+- Function object (×1): **to the Inbox** as Function object (leak): A named C++ construct (functor) in the C++ standard library specification.
+- Function pointer (×1): **to the Inbox** as Function pointer (npe): A named C language feature described in the C standard and K&R.
+- Futures and promises (×1): **to the Inbox** as Futures and promises (leak): A named concurrency construct described in language manuals (e.g. C++ std::future) and in research papers.
+- Generic function (×1): **to the Inbox** as Generic function (npe): A named language feature in CLOS and other languages, described in their manuals and papers.
+- Generics in Java (×1): **to the Inbox** as Generics in Java (npe): A named Java language feature defined in the Java Language Specification.
+- Global variable (×1): **to the Inbox** as Global variable (off-by-one): A named language construct covered in every language manual's scoping section.
+- Gradual typing (×1): **to the Inbox** as Gradual typing (leak): A named typing discipline introduced in the Siek and Taha research papers.
+- Guard (×1): **to the Inbox** as Guard (leak): A named pattern-matching construct in Haskell, Erlang and ML-family manuals.
+- Having (×1): **to the Inbox** as HAVING (leak): A named SQL clause defined in the SQL standard for filtering grouped results.
+- Hierarchical and recursive queries in SQL (×1): **to the Inbox** as Hierarchical and recursive queries in SQL (race): A named SQL capability (WITH RECURSIVE, CONNECT BY) defined in the SQL standard and vendor manuals.
+- Higher order message (×1): **to the Inbox** as Higher-order message (heisenbug): A named Smalltalk construct discussed in Smalltalk and Pharo literature.
+- Hindley–Milner type system (×1): **to the Inbox** as Hindley–Milner type system (race): A named type system from Hindley and Milner's published work, used in ML and Haskell.
+- Hollerith constant (×1): **to the Inbox** as Hollerith constant (heisenbug): A named FORTRAN literal form (nH) described in FORTRAN language manuals.
+- IIf (×1): **to the Inbox** as IIf (race): A named built-in conditional function in Visual Basic and VBA documentation.
+- Increment and decrement operators (×1): **to the Inbox** as Increment and decrement operators (npe): Named operators (++ and --) defined in the C and C++ language specifications.
+- Indexer (×1): **to the Inbox** as Indexer (leak): A named C# language feature defined in the C# language specification.
+- Inline (×1): **to the Inbox** as Inline (npe): A named C99 and C++ function specifier defined in the respective language standards.
+- Inline assembler (×1): **to the Inbox** as Inline assembly (leak): Inline assembly is a named C/C++ compiler-extension feature, documented in GCC and MSVC manuals.
+- Inner class (×1): **to the Inbox** as Inner class (npe): Inner classes are a named construct in the Java Language Specification and C++ references.
+- JSX (×1): **to the Inbox** as JSX (leak): JSX is a named syntax extension for JavaScript with its own specification.
+- Java Platform Module System (×1): **to the Inbox** as Java Platform Module System (race): JPMS is a named Java 9 feature defined in JEP 261 and the Java Language Specification.
+- Java annotation (×1): **to the Inbox** as Java annotation (npe): Annotations are a named Java language feature described in the JLS.
+- Join (×1): **to the Inbox** as JOIN (npe): JOIN is a named query construct in the SQL standard and its language manuals.
+- Language Integrated Query (×1): **to the Inbox** as LINQ (leak): LINQ is a named C# language feature documented by Microsoft.
+- Language construct (×1): not an answer: This is a generic phrase, not a named construct.
+- Language primitive (×1): not an answer: This is a generic phrase, not a named construct.
+- Let expression (×1): **to the Inbox** as Let expression (leak): Let expressions are a named construct in Lisp, ML and Haskell references.
+- Local variable (×1): **to the Inbox** as Local variable (npe): Local variables are a named construct defined in language specifications such as the JLS.
+- Long double (×1): **to the Inbox** as long double (leak): long double is a named C/C++ floating-point type in the language standards.
+- Magic quotes (×1): **to the Inbox** as Magic quotes (race): Magic quotes was a named, now-deprecated PHP feature documented in the PHP manual.
+- Managed Extensions for C++ (×1): **to the Inbox** as Managed Extensions for C++ (heisenbug): Managed Extensions for C++ was Microsoft's named C++ language extension for .NET, documented in its manuals.
+- Manifest typing (×1): **to the Inbox** as Manifest typing (race): Manifest typing is an established term for explicit static type declarations, used in type-system literature.
+- Metaclass (×1): **to the Inbox** as Metaclass (leak): Metaclasses are a named construct in the Python and Smalltalk references.
+- Method cascading (×1): **to the Inbox** as Method cascading (heisenbug): Cascading is a named Smalltalk feature for sending multiple messages to one receiver.
+- Method overriding (×1): **to the Inbox** as Method overriding (off-by-one): Method overriding is a named object-oriented capability defined in Java and C++ language references.
+- Module SQL (×1): **to the Inbox** (judge unsure) as Module SQL (race): I can't tell whether this is a standard SQL term, as the SQL module language is the closest I recognise.
+- Move assignment operator (×1): **to the Inbox** as Move assignment operator (race): The move assignment operator is a named C++11 feature defined in the ISO C++ standard.
+- Multiway branch (×1): not an answer: This is a generic description of switch-style branching, not a named construct.
+- Nested function (×1): **to the Inbox** as Nested function (leak): Nested functions are a named feature in Pascal, Python, JavaScript and GCC C references.
+- Null coalescing operator (×1): **to the Inbox** as Null coalescing operator (leak): The null coalescing operator (??) is a named C# feature documented by Microsoft.
+- Nullable type (×1): **to the Inbox** as Nullable type (leak): Nullable types are a named feature in C# and Kotlin language documentation.
+- Nullary constructor (×1): **to the Inbox** as Nullary constructor (race): A nullary constructor is an established term for a constructor taking no arguments, used in Java and C++ literature.
+- Off-side rule (×1): **to the Inbox** as Off-side rule (leak): Layout rule in ISWIM and Landin's work, and in Haskell and Python specs, that makes indentation significant.
+- Order by (×1): **to the Inbox** as ORDER BY (npe): Named clause in the SQL standard for sorting query results.
+- PEEK and POKE (×1): **to the Inbox** as PEEK and POKE (leak): Named memory-access commands in BASIC manuals.
+- PL/I preprocessor (×1): **to the Inbox** as PL/I preprocessor (race): Built-in preprocessing facility described in the PL/I language manual.
+- Partial application (×1): **to the Inbox** as Partial application (leak): Named functional-programming capability described in language papers and manuals.
+- Partial template specialization (×1): **to the Inbox** as Partial template specialization (race): C++ template feature defined in the ISO C++ standard.
+- Placement syntax (×1): **to the Inbox** as Placement new (race): C++ placement new syntax, a named construct in the C++ standard.
+- Platform Invocation Services (×1): **to the Inbox** as P/Invoke (race): The .NET foreign-function mechanism, expanded as Platform Invocation Services.
+- Pointcut (×1): **to the Inbox** as Pointcut (race): Named construct in the AspectJ language and aspect-oriented programming papers.
+- Polymorphic recursion (×1): **to the Inbox** as Polymorphic recursion (race): Named type-system feature in Mycroft's and later type-theory papers.
+- Pragma once (×1): **to the Inbox** as #pragma once (npe): Standard-recognised C/C++ preprocessor directive for single-inclusion.
+- Predication (×1): **to the Inbox** (judge unsure) as Predication (race): Predicated execution is a named ISA feature, but I cannot tell if it is meant as a language feature.
+- Primitive wrapper class in Java (×1): **to the Inbox** as Primitive wrapper class (leak): Java wrapper classes such as Integer, specified in the Java Language Specification.
+- Project Valhalla (×1): not an answer: An OpenJDK project name rather than a named language construct.
+- Quasi-quotation (×1): **to the Inbox** as Quasi-quotation (race): Named metaprogramming construct in Lisp, Scheme and Haskell papers.
+- Ravenscar profile (×1): **to the Inbox** as Ravenscar profile (heisenbug): Restricted tasking profile defined in the Ada 2005 standard, Annex D.
+- Refinement type (×1): **to the Inbox** as Refinement type (race): Named type-system feature in Freeman and Pfenning's work and related language designs.
+- Relational operator (×1): **to the Inbox** as Relational operator (npe): Named operator category (<, >, ==, and so on) in language manuals and specifications.
+- Row polymorphism (×1): **to the Inbox** as Row polymorphism (race): Named type-system feature from Wand and Rémy, used in OCaml and other languages.
+- SQL/PSM (×1): **to the Inbox** as SQL/PSM (heisenbug): Persistent Stored Modules part of the SQL standard.
+- Safe navigation operator (×1): **to the Inbox** as Safe navigation operator (leak): Named null-safe member-access operator (?.) in C#, Ruby and other language specifications.
+- Scanf (×1): **to the Inbox** as scanf (npe): Standard input function specified in the C standard library.
+- Scope resolution operator (×1): **to the Inbox** as Scope resolution operator (npe): C++ :: operator, named in the ISO C++ standard.
+- Select (×1): **to the Inbox** as Select (npe): Named select statement in Go's and Ada's language specifications.
+- Session type (×1): **to the Inbox** as Session type (race): Named type-system feature from Honda's work and related process-calculus papers.
+- Set operations (×1): **to the Inbox** as Set operations (off-by-one): Union, intersection and difference are built-in capabilities documented in Python and SQL manuals.
+- Short-circuit evaluation (×1): **to the Inbox** as Short-circuit evaluation (off-by-one): Documented evaluation rule for logical operators in C, Python and most language manuals.
+- Signals and slots (×1): **to the Inbox** as Signals and slots (leak): Named Qt mechanism for object communication, described in the Qt documentation.
+- Sizeof (×1): **to the Inbox** as sizeof (npe): Standard C and C++ operator, specified in the ISO language standards.
+- Special member functions (×1): **to the Inbox** as Special member functions (leak): Named C++ concept (constructors, destructor, copy and move operations) defined in the C++ standard.
+- Static (×1): **to the Inbox** as static (off-by-one): Keyword with defined storage and linkage behaviour in C, C++, Java and C#.
+- Static cast (×1): **to the Inbox** as static_cast (npe): Named C++ cast operator defined in the C++ standard.
+- Static import (×1): **to the Inbox** as static import (leak): Java language feature (import static) specified in the Java Language Specification.
+- Static variable (×1): **to the Inbox** as Static variable (off-by-one): Named storage-duration construct described in C, C++ and Java manuals.
+- Strictfp (×1): **to the Inbox** as strictfp (heisenbug): Java keyword for strict floating-point semantics, listed in the Java Language Specification.
+- String literal (×1): **to the Inbox** as String literal (off-by-one): Named literal construct defined in every major language specification.
+- Substitution failure is not an error (×1): **to the Inbox** as SFINAE (Substitution Failure Is Not An Error) (race): Named C++ template deduction rule in the C++ standard, usually called SFINAE.
+- Template (×1): **to the Inbox** as Template (off-by-one): Named generic-programming construct in the C++ standard and other language manuals.
+- Template Haskell (×1): **to the Inbox** as Template Haskell (leak): Named GHC metaprogramming extension documented in the GHC user guide and a published paper.
+- Ternary conditional operator (×1): **to the Inbox** as Ternary conditional operator (npe): Named conditional operator (?:) specified in the C and C++ standards.
+- This (×1): **to the Inbox** as this (off-by-one): Keyword referring to the current object in Java, C++ and JavaScript specifications.
+- Thunk (×1): **to the Inbox** as Thunk (leak): Named deferred-evaluation construct described in compiler and lazy-evaluation literature.
+- Trailing return type (×1): **to the Inbox** as Trailing return type (race): Named C++11 function declaration syntax defined in the C++ standard.
+- Trait (×1): **to the Inbox** as Trait (leak): Named construct in Rust, Scala and PHP, described in their language references.
+- Turtle graphics (×1): **to the Inbox** as Turtle graphics (leak): Named capability of the Logo language, described in its manuals and papers.
+- Type constructor (×1): **to the Inbox** as Type constructor (race): Named construct for building parameterised types, described in Haskell and ML literature.
+- Type conversion (×1): **to the Inbox** as Type conversion (off-by-one): Named capability covered by conversion rules in language specifications such as the C standard.
+- Type qualifier (×1): **to the Inbox** as Type qualifier (race): Named C construct (const, volatile, restrict) defined in the C standard.
+- Typedef (×1): **to the Inbox** as typedef (npe): Keyword for declaring type aliases, specified in the C and C++ standards.
+- Typename (×1): **to the Inbox** as typename (leak): C++ keyword used for dependent type names, defined in the C++ standard.
+- Typeof (×1): **to the Inbox** as typeof (npe): The typeof operator is a named JavaScript and TypeScript operator documented in their language references.
+- Uniform function call syntax (×1): **to the Inbox** as Uniform function call syntax (race): UFCS is a named call-syntax feature of D, documented in its language reference and discussed for other languages.
+- Uniqueness type (×1): **to the Inbox** as Uniqueness type (race): Uniqueness types are a named type system feature of Clean, covered in its documentation and research papers.
+- Unit type (×1): **to the Inbox** as Unit type (leak): The unit type, a type with exactly one value, is a named construct in ML, Haskell, and Rust.
+- Update (×1): **to the Inbox** (judge unsure) as Update (race): Too vague to tell whether it means record update syntax or something else, so a reviewer should check where it was found.
+- User-defined function (×1): **to the Inbox** as User-defined function (off-by-one): Function definition is a named language construct described in every language manual.
+- Value semantics (×1): **to the Inbox** as Value semantics (leak): Value semantics is a named capability of languages such as Swift and C++, covered in their documentation.
+- Variadic macro (×1): **to the Inbox** as Variadic macro (race): Variadic macros, using __VA_ARGS__, are a named C99 preprocessor feature in the C standard.
+- Variadic template (×1): **to the Inbox** as Variadic template (race): Variadic templates are a named C++11 feature described in the C++ standard and its references.
+- Virtual function (×1): **to the Inbox** as Virtual function (npe): Virtual functions are a named C++ construct documented in its language reference.
+- Virtual inheritance (×1): **to the Inbox** as Virtual inheritance (race): Virtual inheritance is a named C++ feature for resolving diamond inheritance, defined in the C++ standard.
+- Virtual thread (×1): **to the Inbox** as Virtual thread (leak): Virtual threads are a named Java 21 feature documented in JEP 444 and the Java manual.
+- Void safety (×1): **to the Inbox** as Void safety (heisenbug): Void safety is a named Eiffel language feature described in Bertrand Meyer's work and the Eiffel documentation.
+- Void type (×1): **to the Inbox** as Void type (npe): The void type is a named type in C, C++, and Java, described in their language specifications.
+- Volatile (×1): **to the Inbox** as volatile (race): volatile is a named type qualifier keyword in C, C++, and Java, defined in their specifications.
+- Wildcard (×1): **to the Inbox** as Wildcard (leak): Wildcards are a named feature, such as Java generic wildcards and Rust's _ pattern, documented in their language references.
+- XML Literals (×1): **to the Inbox** as XML literals (heisenbug): XML literals are a named feature of VB.NET and Scala, documented in their language references.
+- Zipping (×1): not an answer: Zipping is a generic verb for an operation, not a named language construct, though it relates to zip builtins.

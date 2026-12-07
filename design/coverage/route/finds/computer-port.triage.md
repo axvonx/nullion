@@ -1,0 +1,46 @@
+# Universe routing finds: computer-port
+
+- 7/16 DIN connector (×1): **to the Inbox** as 7/16 DIN (race): A real coaxial RF connector used on cellular and telecom equipment.
+- 9600 port (×1): not an answer: 9600 is a baud rate, not a named connector.
+- COM (×1): not an answer: A per-instance device name like COM1, which is out of scope.
+- Clock port (×1): not an answer: A generic phrase, not a named connector.
+- DIN 1.0/2.3 (×1): **to the Inbox** as DIN 1.0/2.3 (heisenbug): A real miniature coaxial RF connector family.
+- Digital Control Bus (×1): **to the Inbox** (judge unsure) as Digital Control Bus (heisenbug): I do not recognise this as a named connector.
+- Digital Interface for Video and Audio (×1): **to the Inbox** (judge unsure) as Digital Interface for Video and Audio (heisenbug): I cannot place this name as a known connector or interface.
+- DockPort (×1): **to the Inbox** as DockPort (race): A proprietary laptop docking connector standard.
+- Enhanced mini-USB (×1): **to the Inbox** (judge unsure) as Enhanced mini-USB (leak): I do not recognise this as a named connector variant.
+- ExpressCard (×1): **to the Inbox** as ExpressCard (leak): A laptop expansion card interface with a physical connector.
+- FC connector (×1): **to the Inbox** as FC connector (leak): A fibre optic connector used for Fibre Channel.
+- Feature connector (×1): **to the Inbox** (judge unsure) as Feature connector (race): Too generic to match a specific named connector I can confirm.
+- GG45 (×1): **to the Inbox** as GG45 (race): A 10-gigabit modular connector, a sibling of RJ-45.
+- Gigabit interface converter (×1): **to the Inbox** as GBIC (leak): The GBIC is a standard pluggable transceiver socket.
+- High-Speed Serial Interface (×1): **to the Inbox** as HSSI (race): A serial interface with a defined 50-pin connector.
+- IEEE 1284 (×1): not an answer: A signalling standard named without its connector, so out of scope.
+- Keystone module (×1): **to the Inbox** as Keystone module (race): A standard snap-in network wall jack connector.
+- M.2 (×1): not an answer: An internal card form factor and slot, which is out of scope.
+- Modified Modular Jack (×1): **to the Inbox** as MMJ (heisenbug): A 6P4C modular connector used on older Digital and Apple equipment.
+- Motorola connector (×1): **to the Inbox** (judge unsure) as Motorola connector (heisenbug): Too vague to identify a specific named connector.
+- Multimedia extension connector (×1): **to the Inbox** (judge unsure) as Multimedia extension connector (heisenbug): I do not recognise this as a named connector.
+- OpenLDI (×1): **to the Inbox** (judge unsure) as OpenLDI (race): A display interface standard, and I cannot confirm it names a connector.
+- PC Card (×1): **to the Inbox** as PC Card (leak): A PCMCIA card interface with a defined 68-pin connector.
+- PICMG 2.3 (×1): not an answer: An internal backplane bus standard, which is out of scope.
+- Palm Multi-Connector (×1): **to the Inbox** as Palm Multi-Connector (heisenbug): Palm's proprietary multi-pin device connector.
+- Palm Universal Connector (×1): **to the Inbox** as Palm Universal Connector (race): Palm's proprietary connector for its PDA and handheld line.
+- Parallel Peripheral Interface (×1): not an answer: Not a recognised named connector; PPI usually means the Intel 8255 chip, which is not a connector.
+- Pin header (×1): **to the Inbox** as Pin header (npe): A common physical board connector family named by its form factor.
+- Planar Crown connector (×1): **to the Inbox** (judge unsure) as Planar Crown connector (heisenbug): I do not recognise this connector name, so it goes to a reviewer.
+- PlayStation Link Cable (×1): not an answer: A cable named by vendor and use, not by a connector name; the connector itself is the PlayStation link port.
+- Pogo pin (×1): **to the Inbox** as Pogo pin (leak): Spring-loaded contact used in pogo pin connector families.
+- PoweredUSB (×1): **to the Inbox** as PoweredUSB (race): IBM's proprietary USB-based connector with power for point-of-sale devices.
+- Small Form-factor Pluggable (×1): **to the Inbox** as Small Form-factor Pluggable (SFP) (leak): Standard transceiver form factor with its own connector, used for optical and copper networking.
+- Springboard expansion slot (×1): not an answer: An internal expansion slot, which is out of scope.
+- TERA (×1): **to the Inbox** (judge unsure) as TERA (heisenbug): I do not recognise a connector called TERA, so it goes to a reviewer.
+- TagConnect (×1): **to the Inbox** as TagConnect (heisenbug): Cable-less debug and programming connector used on embedded boards.
+- Telephone jack and plug (×1): **to the Inbox** as Telephone jack and plug (npe): Generic telephone connector family, such as RJ-11, named by its form factor.
+- USB hardware (×1): not an answer: A generic category, not a named connector.
+- Unified Display Interface (×1): **to the Inbox** as Unified Display Interface (race): Early digital display connector standard (UDI) proposed as an HDMI-like interface.
+- VESA Plug and Display (×1): **to the Inbox** as VESA Plug and Display (heisenbug): DVI-based digital display connector variant standardised by VESA.
+- Video-in video-out (×1): **to the Inbox** (judge unsure) as Video-in video-out (heisenbug): Generic description that may refer to VIVO connectors; unclear, so it goes to a reviewer.
+- Wireless Home Digital Interface (×1): not an answer: A wireless standard, which is out of scope.
+- X2 transceiver (×1): **to the Inbox** as X2 transceiver (heisenbug): Optical transceiver module form factor with a defined connector interface, like SFP.
+- Zoomed video port (×1): **to the Inbox** as Zoomed Video port (heisenbug): PC Card-based Zoomed Video (ZV) port used on laptops.

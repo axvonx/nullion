@@ -1,9 +1,129 @@
 {
+ "Automounter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Automounter",
+   "text": "Software that automatically mounts filesystems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DeviceKit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DeviceKit",
+   "text": "DeviceKit",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/File_Alteration_Monitor",
+   "text": "Kernel-independent Unix system software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kudzu": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kudzu_%28computer_daemon%29",
+   "text": "Computer hardware probing program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenOSPFD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenOSPFD",
+   "text": "Open-source implementation of OSPF protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UnrealIRCd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UnrealIRCd",
+   "text": "Open-source IRC daemon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "amd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Berkeley_Automounter",
+   "text": "Berkeley Automounter",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "biod": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Unix_daemons",
    "text": "biod [ 3 ]",
    "via": "authority-finds.py (unix-daemon.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "devfsd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Devfsd",
+   "text": "Devfsd",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "esound": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enlightened_Sound_Daemon",
+   "text": "Sound server",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "fcron": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fcron",
+   "text": "Fcron",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "giFT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GiFT",
+   "text": "Former computer software daemon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mrd6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multicast_Routing_Daemon_v6",
+   "text": "Multicast Routing Daemon v6",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "qpsmtpd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Qpsmtpd",
+   "text": "SMTP daemon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "spamd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spamd",
+   "text": "Spam-deferral daemon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "stratisd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stratis_%28configuration_daemon%29",
+   "text": "Linux storage configuration daemon",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ]

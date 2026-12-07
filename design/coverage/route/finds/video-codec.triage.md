@@ -1,0 +1,22 @@
+# Universe routing finds: video-codec
+
+- 2D-plus-depth (×1): **to the Inbox** (judge unsure) as 2D-plus-depth (heisenbug): A depth-map representation format (MPEG-C Part 3), not clearly a compression codec.
+- AMV video format (×1): the model's name 'AMV' is already in the bank: AMV is a proprietary video codec used in cheap MP4 players, documented in FFmpeg.
+- Advanced Video Coding (×1): the model's name 'H.264/AVC' is already in the bank: Advanced Video Coding is the standard H.264/MPEG-4 AVC video codec.
+- Avid DNx (×1): **to the Inbox** as Avid DNx (race): Avid DNxHD and DNxHR are named intermediate video codecs in FFmpeg and Avid documentation.
+- B-MAC (×1): **to the Inbox** (judge unsure) as B-MAC (heisenbug): B-MAC is an analogue satellite TV transmission standard, and it is unclear whether it counts as a codec.
+- Display Stream Compression (×1): **to the Inbox** as Display Stream Compression (DSC) (race): DSC is a VESA standard for visually lossless video compression over display links.
+- DivX Plus HD (×1): not an answer: A DivX product and container profile name, not a codec in itself.
+- Game Boy Advance Video (×1): **to the Inbox** as Game Boy Advance Video (heisenbug): A named proprietary video format used for full-motion video in Game Boy Advance games.
+- High Efficiency Video Coding (×1): the model's name 'H.265/HEVC' is already in the bank: High Efficiency Video Coding is the standard H.265/HEVC video codec.
+- IFrame (×1): not an answer: IFrame is an HLS playlist tag or an I-frame concept, not a codec.
+- OMS Video (×1): **to the Inbox** (judge unsure) as OMS Video (heisenbug): Not recognised as a named video codec, so it goes to review.
+- QuickTime Graphics (×1): **to the Inbox** as QuickTime Graphics (heisenbug): QuickTime Graphics, also called Apple Graphics or SMC, is a named QuickTime video codec.
+- Scalable Video Coding (×1): **to the Inbox** as H.264/SVC (race): Scalable Video Coding is the SVC extension of H.264/AVC, a named codec.
+- Smacker video (×1): the model's name 'Smacker' is already in the bank: Smacker is a named video codec from RAD Game Tools used in many games.
+- TDVision (×1): **to the Inbox** (judge unsure) as TDVision (heisenbug): Not recognised with confidence as a named video codec, so it goes to review.
+- TICO (×1): **to the Inbox** as TICO (heisenbug): TICO is a named lightweight visually lossless video codec standardised by VESA.
+- Ut Video Codec Suite (×1): the model's name 'Ut Video' is already in the bank: Ut Video is a named lossless video codec suite by Takeshi Umezawa.
+- WMV HD (×1): **to the Inbox** as WMV HD (race): WMV HD is the Windows Media Video HD profile, a named VC-1 based codec.
+- YULS (×1): **to the Inbox** (judge unsure) as YULS (heisenbug): Possibly a lossless video codec, but not recognised with confidence, so it goes to review.
+- ZPEG (×1): **to the Inbox** (judge unsure) as ZPEG (heisenbug): Possibly a video codec, but not recognised with confidence, so it goes to review.

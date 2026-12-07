@@ -71,6 +71,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Adams chromatic valence color space": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Adams_chromatic_valence_color_space",
+   "text": "Adams chromatic valence color space",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Apple Log": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -547,6 +555,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Hexagonal Efficient Coordinate System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hexagonal_Efficient_Coordinate_System",
+   "text": "Coordinate system for digital imaging",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Hunt": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -560,6 +576,22 @@
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.XYZ_to_K_ab_HunterLab1966",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hybrid log-gamma": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hybrid_log%E2%80%93gamma",
+   "text": "High dynamic range standard that was jointly developed by the BBC and NHK",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ICC profile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ICC_profile",
+   "text": "File format that characterizes a color input or output device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -632,6 +664,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LMS color space": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LMS_color_space",
+   "text": "Color space represented by the response of the three types of cones of the human eye",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Linear Adobe RGB Scene": [
@@ -844,6 +884,14 @@
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.log_decoding_PivotedLog",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Practical Color Coordinate System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Practical_Color_Coordinate_System",
+   "text": "Practical Color Coordinate System",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

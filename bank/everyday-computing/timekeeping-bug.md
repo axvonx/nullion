@@ -46,3 +46,6 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - leap second (suggested: npe)
 - leap year (suggested: npe)
 - leap years (suggested: npe)
+- Japanese calendar era bug (suggested: race)
+- Year 2007 problem (suggested: race)
+- Year 2011 problem (suggested: race)

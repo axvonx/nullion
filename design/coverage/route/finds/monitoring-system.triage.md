@@ -1,0 +1,54 @@
+# Universe routing finds: monitoring-system
+
+- Alert on LAN (×1): **to the Inbox** as Alert on LAN (heisenbug): Android network monitor that alerts when devices join or change on the LAN.
+- Apteligent (×1): **to the Inbox** as Apteligent (heisenbug): Mobile application performance monitoring platform, formerly Crittercism.
+- Argus – Audit Record Generation and Utilization System (×1): the model's name 'Argus' is already in the bank: Network flow and audit monitoring system from the QoSient Argus project.
+- Atera Networks (×1): **to the Inbox** as Atera (heisenbug): Commercial RMM and IT monitoring platform whose product is named Atera.
+- Bmon (×1): **to the Inbox** as bmon (heisenbug): Network bandwidth monitor that collects and displays interface statistics.
+- Bugsense (×1): **to the Inbox** as BugSense (heisenbug): Mobile error tracking and monitoring service, later part of Splunk MINT.
+- Cisco Security Monitoring, Analysis, and Response System (×1): not an answer: A security monitoring product, which falls under the out-of-scope security monitors rule.
+- Conky (×1): **to the Inbox** as Conky (heisenbug): Lightweight system monitor that collects and displays host statistics.
+- Envsys (×1): **to the Inbox** (judge unsure) as Envsys (heisenbug): NetBSD hardware sensor framework, a kernel component that may not count as a monitoring system in its own right.
+- Extromatica Network Monitor (×1): **to the Inbox** (judge unsure) as Extromatica Network Monitor (heisenbug): I do not recognise this product well enough to confirm it is a real monitoring system.
+- HP Business Service Management (×1): **to the Inbox** as HP Business Service Management (heisenbug): Enterprise service and application monitoring suite from HP.
+- HP IT Management Software (×1): **to the Inbox** (judge unsure) as HP IT Management Software (heisenbug): A vague umbrella name for HP's management suites, so I cannot tell which monitoring system it refers to.
+- Hard Disk Sentinel (×1): **to the Inbox** as Hard Disk Sentinel (heisenbug): Disk health monitoring tool that watches drive status and alerts on problems.
+- Hwinfo (×1): **to the Inbox** as HWiNFO (heisenbug): Hardware information tool with sensor monitoring, logging and alerts.
+- IBM Director (×1): **to the Inbox** as IBM Director (heisenbug): Historical IBM systems management suite that monitored server hardware and health.
+- IBM OMEGAMON (×1): **to the Inbox** as IBM OMEGAMON (heisenbug): IBM monitoring product family for mainframe and distributed systems.
+- Iftop (×1): **to the Inbox** as iftop (heisenbug): Network bandwidth monitor that tracks traffic per connection.
+- InspectIT (×1): **to the Inbox** as inspectIT (heisenbug): Open-source application performance monitoring tool.
+- JBoss operations network (×1): **to the Inbox** as JBoss Operations Network (heisenbug): Red Hat management and monitoring system for JBoss deployments, formerly RHQ.
+- JConsole (×1): not an answer: A JVM debugging and monitoring tool that inspects one program, which is out of scope.
+- LPAR2RRD (×1): **to the Inbox** as LPAR2RRD (heisenbug): Performance monitoring and graphing tool for IBM Power LPARs.
+- Lm sensors (×1): not an answer: A hardware sensor reading utility and driver framework, a component rather than a monitoring system.
+- MainView (×1): **to the Inbox** as MainView (heisenbug): BMC mainframe performance monitoring product suite.
+- Mission Center (×1): not an answer: A local resource and process viewer, which is out of scope.
+- Net-SNMP (×1): **to the Inbox** as Net-SNMP (race): The project implementing SNMP, which can count under the project-implements-protocol rule, and includes monitoring tooling.
+- Network UPS Tools (×1): **to the Inbox** as Network UPS Tools (race): NUT is an open-source system that monitors UPS hardware and hosts over the network and raises alerts.
+- Nmon (×1): not an answer: Nmon is an interactive local performance viewer like top, which the scope excludes.
+- Ntopng (×1): **to the Inbox** as ntopng (race): ntopng is an open-source network traffic monitoring system with a web dashboard.
+- OSSEC (×1): not an answer: OSSEC is a host intrusion detection system, which the scope puts out of bounds.
+- OpenHPI (×1): not an answer: OpenHPI implements the SA Forum HPI specification as a hardware interface library, not a monitoring system in its own right.
+- OpenText SiteScope (×1): **to the Inbox** as OpenText SiteScope (leak): SiteScope is a commercial agentless infrastructure and application monitoring system, formerly from HP and Micro Focus.
+- Oracle Enterprise Manager (×1): **to the Inbox** as Oracle Enterprise Manager (leak): Oracle Enterprise Manager is a commercial system that monitors and manages Oracle and other infrastructure with alerting.
+- Paessler PRTG (×1): the model's name 'PRTG Network Monitor' is **in the Inbox only: still rejected in play**: PRTG Network Monitor is a commercial network monitoring product from Paessler with sensors, graphs and alerts.
+- Performance Monitor (×1): **to the Inbox** (judge unsure) as Performance Monitor (npe): Windows Performance Monitor is a built-in tool, but the generic name could mean several things, so a reviewer should check.
+- PingER Project (×1): the model's name 'PingER' is already in the bank: PingER is SLAC's long-running network performance measurement project that monitors end-to-end connectivity between hosts.
+- Plumbr (×1): **to the Inbox** as Plumbr (heisenbug): Plumbr is a commercial application performance monitoring product for Java and other applications.
+- Runscope (×1): **to the Inbox** as Runscope (heisenbug): Runscope was a commercial API monitoring and testing service, later acquired by Cloudflare.
+- STOR2RRD (×1): **to the Inbox** as STOR2RRD (heisenbug): STOR2RRD is an open-source performance monitoring and graphing system for storage arrays, built on RRDtool.
+- Sar (×1): not an answer: sar is a single command from the sysstat suite, a named component rather than a monitoring system in its own right.
+- Self-Monitoring, Analysis and Reporting Technology (×1): not an answer: SMART is a drive self-monitoring technology and specification, not a named monitoring system.
+- Server Monitor (×1): **to the Inbox** (judge unsure) as Server Monitor (npe): The generic name matches several products and it is unclear which one is meant, so a reviewer should check.
+- SignalFx (×1): **to the Inbox** as SignalFx (heisenbug): SignalFx is a commercial metrics and observability platform, later acquired by Splunk.
+- Sipnms (×1): **to the Inbox** as SIPNMS (heisenbug): SIPNMS is an open-source network management and monitoring system for SIP and VoIP infrastructure.
+- Smartmontools (×1): **to the Inbox** as smartmontools (race): smartmontools includes smartd, which monitors disk SMART health and sends alerts, so it works as a host health monitor.
+- SpeedFan (×1): **to the Inbox** as SpeedFan (leak): SpeedFan is a Windows hardware monitoring utility that reads temperatures, fan speeds and voltages and can raise alerts.
+- Sun Management Center (×1): **to the Inbox** as Sun Management Center (heisenbug): Sun Management Center was Sun Microsystems' system monitoring and management product, now historical.
+- Sysstat (×1): **to the Inbox** as sysstat (race): sysstat is an open-source performance monitoring suite that collects and reports system activity historically, including via sar.
+- System Center Operations Manager (×1): **to the Inbox** as System Center Operations Manager (npe): System Center Operations Manager (SCOM) is Microsoft's commercial system for monitoring Windows and other infrastructure with alerts.
+- Task manager (×1): not an answer: Windows Task Manager is an interactive local process viewer, which the scope excludes.
+- Vmstat (×1): not an answer: vmstat is a command that reports local memory and process statistics interactively, like top, which the scope excludes.
+- VnStat (×1): **to the Inbox** as vnStat (race): vnStat is a long-running command-line network traffic monitor that collects and stores interface statistics, a network monitor in the scope's sense.
+- XorMon (×1): **to the Inbox** (judge unsure) as XorMon (heisenbug): I do not recognise this as a known monitoring system, so it goes to a reviewer.

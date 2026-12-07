@@ -1,0 +1,120 @@
+# Universe routing finds: instant-messenger
+
+- 2go (×1): **to the Inbox** as 2go (race): Asian mobile chat and social messaging app.
+- AIM+ (×1): **to the Inbox** (judge unsure) as AIM+ (race): Unclear whether this is an AIM client or an add-on; needs review.
+- AMSN (×1): **to the Inbox** as aMSN (leak): Open-source MSN Messenger client.
+- AmIRC (×1): **to the Inbox** (judge unsure) as AmIRC (race): IRC client for AmigaOS; whether IRC chat counts as messenger is a grey area.
+- Arattai (×1): **to the Inbox** as Arattai (race): Zoho's Indian messaging app.
+- Ayoba (×1): **to the Inbox** as Ayoba (race): MTN's African messaging super-app with chat.
+- Bale Messenger (×1): **to the Inbox** as Bale Messenger (race): Iranian messaging app.
+- Bersirc (×1): **to the Inbox** (judge unsure) as Bersirc (heisenbug): Obscure IRC client; whether IRC chat counts as messenger is a grey area.
+- Boljoo (×1): **to the Inbox** (judge unsure) as Boljoo (heisenbug): Unfamiliar name; needs review.
+- Bridgefy (×1): **to the Inbox** as Bridgefy (race): Offline mesh messaging app.
+- CB Simulator (×1): not an answer: A CB radio simulation game, not a messenger.
+- Camfrog (×1): **to the Inbox** (judge unsure) as Camfrog (race): Video-chat rooms; may fall under out-of-scope video calling.
+- ChatON (×1): **to the Inbox** as ChatON (race): Samsung's messaging app.
+- Chatroulette (×1): not an answer: Random video-chat site; video-only chat is out of scope.
+- Chikka (×1): **to the Inbox** as Chikka (race): Philippine SMS and IM messaging service.
+- ChitChat (×1): **to the Inbox** (judge unsure) as ChitChat (heisenbug): Several chat apps share this name; needs review.
+- Climm (×1): **to the Inbox** as Climm (race): Command-line ICQ client.
+- Confide (×1): **to the Inbox** as Confide (race): Secure messaging app with disappearing messages.
+- Couple (×1): **to the Inbox** as Couple (race): Private messaging app for couples.
+- CryptoGraf (×1): **to the Inbox** (judge unsure) as CryptoGraf (heisenbug): Unrecognised; may be an encryption tool rather than a messenger.
+- Cryptocat (×1): **to the Inbox** as Cryptocat (leak): Encrypted chat client.
+- DALnet (×1): **to the Inbox** (judge unsure) as DALnet (race): IRC network; whether IRC chat counts as messenger is a grey area.
+- Direct End to End Secure Chat Protocol (×1): **to the Inbox** (judge unsure) as Direct End to End Secure Chat Protocol (heisenbug): Unrecognised protocol name; needs review.
+- Dtella (×1): **to the Inbox** (judge unsure) as Dtella (heisenbug): Serverless chat for DC++ hubs; a grey area for messenger scope.
+- Eitaa (×1): **to the Inbox** as Eitaa (race): Iranian messaging app.
+- EncroChat (×1): **to the Inbox** as EncroChat (race): Encrypted phone and chat service used by criminals, seized by police in 2020.
+- Exclu (×1): **to the Inbox** (judge unsure) as Exclu (heisenbug): Not recognised as a messenger; it may be a creator subscription platform.
+- Facebook Slingshot (×1): **to the Inbox** as Facebook Slingshot (heisenbug): Facebook's 2014 disappearing-photo messaging app, a Snapchat rival.
+- Fetion (×1): **to the Inbox** as Fetion (race): China Mobile's IM service and client.
+- FireChat (×1): **to the Inbox** as FireChat (race): Offline mesh messaging app that let phones chat without a network.
+- Fluxer (×1): **to the Inbox** (judge unsure) as Fluxer (heisenbug): Not confidently recognised as a messenger; it may be a recent Discord-style chat platform.
+- GameChat (×1): not an answer: A generic term for in-game voice or text chat, not a named messenger.
+- Gizmo5 (×1): **to the Inbox** (judge unsure) as Gizmo5 (heisenbug): A VoIP service (Gizmo Project) that was mainly voice, so it may fall outside the scope.
+- Gooey (×1): not an answer: Not a named messenger; the word is generic.
+- Google Allo (×1): **to the Inbox** as Google Allo (race): Google's smart messaging app, launched 2016 and later discontinued.
+- Google Spaces (×1): **to the Inbox** as Google Spaces (race): Google's group chat and collaboration app, launched 2016.
+- Grove.io (×1): **to the Inbox** (judge unsure) as Grove.io (heisenbug): Not recognised as a messenger; it may be a team chat or collaboration tool.
+- Guilded (×1): **to the Inbox** as Guilded (race): Gaming-focused chat platform where messaging is the core activity.
+- HipChat (×1): **to the Inbox** as HipChat (race): Atlassian's team chat and messaging app.
+- Homer (×1): not an answer: Homer is a SIP capture and monitoring tool, not a messenger.
+- Ii (×1): not an answer: Not a recognisable messenger name.
+- Imo.im (×1): the model's name 'imo' is already in the bank: imo is a cross-platform messaging and video calling app popular in parts of the world.
+- Internet Messaging Program (×1): not an answer: A generic descriptive phrase, not a named messenger.
+- Jabber.org (×1): **to the Inbox** as Jabber.org (race): The public hosted Jabber (XMPP) network, which people signed up to.
+- Jimm (×1): **to the Inbox** as Jimm (heisenbug): A Java ME ICQ client for mobile phones.
+- KDE Telepathy (×1): **to the Inbox** as KDE Telepathy (race): KDE's instant messaging client built on the Telepathy framework.
+- KakaoGroup (×1): **to the Inbox** (judge unsure) as KakaoGroup (heisenbug): Possibly a Kakao group chat product, but I cannot confirm it as a messenger.
+- KeyBase (×1): **to the Inbox** as Keybase (race): Encrypted chat and file-sharing service with messaging as its core.
+- LeafChat (×1): **to the Inbox** (judge unsure) as LeafChat (heisenbug): Not recognised; I cannot tell whether it is a messenger.
+- Liaotianbao (×1): **to the Inbox** (judge unsure) as Liaotianbao (heisenbug): Possibly a Chinese IM client (聊天宝), but I cannot confirm it.
+- MailTime (×1): **to the Inbox** (judge unsure) as MailTime (heisenbug): I cannot place this name as a known messenger, so it needs reviewer checking.
+- Meatspace Chat (×1): not an answer: A jokey term for offline life, not a messenger.
+- MessageMe (×1): **to the Inbox** as MessageMe (race): A mobile chat app for one-to-one and group texting.
+- Message Exchange Bus (×1): not an answer: A messaging middleware concept, not a chat messenger.
+- Microsoft Kaizala (×1): **to the Inbox** as Microsoft Kaizala (heisenbug): Microsoft's enterprise messaging app for group chat with field workers.
+- Microsoft Messaging (×1): **to the Inbox** (judge unsure) as Microsoft Messaging (heisenbug): Too vague to tell whether it names a specific messenger or a messaging API.
+- Microsoft Notification Protocol (×1): the model's name 'MSNP' is already in the bank: The wire protocol behind MSN Messenger, usually called MSNP.
+- Microsoft V-Chat (×1): **to the Inbox** as Microsoft V-Chat (heisenbug): Microsoft's avatar-based chat client from the 1990s.
+- Migme (×1): **to the Inbox** as Migme (heisenbug): A mobile instant messaging service popular in Asia.
+- Momo (×1): **to the Inbox** as Momo (race): A Chinese mobile app built around chat between users.
+- Mysms (×1): **to the Inbox** (judge unsure) as MySMS (heisenbug): An SMS desktop client, which is borderline against the SMS exclusion.
+- Myspace IM (×1): **to the Inbox** as MySpace IM (race): MySpace's own instant messenger product, named as a messenger rather than the social network.
+- NGL (×1): not an answer: An anonymous Q&A app, not a real-time messenger.
+- Nokia Mail and Nokia Chat (×1): **to the Inbox** (judge unsure) as Nokia Mail and Nokia Chat (heisenbug): A combined phrase that could mean a Nokia chat service, but I cannot confirm it.
+- OSCAR protocol (×1): the model's name 'OSCAR' is already in the bank: The wire protocol used by ICQ and AIM, named in the scope's protocol examples.
+- Odigo Messenger (×1): **to the Inbox** as Odigo Messenger (heisenbug): An instant messaging client for consumers and businesses from the early 2000s.
+- Omegle (×1): **to the Inbox** as Omegle (race): A random one-to-one chat site where strangers talked by text and video.
+- OoVoo (×1): not an answer: Mainly a video calling and conferencing app, which is out of scope.
+- Open and Free Technology Community (×1): **to the Inbox** (judge unsure) as OFTC (heisenbug): An IRC network, and IRC's membership under this scope is unclear.
+- PictoChat (×1): **to the Inbox** as PictoChat (heisenbug): The built-in Nintendo DS app for local real-time chat.
+- PowWow (×1): **to the Inbox** as PowWow (heisenbug): Tribal Voice's 1990s chat client for real-time messaging.
+- Quack.com (×1): **to the Inbox** (judge unsure) as Quack.com (heisenbug): I cannot confirm this as a known messenger, so it needs reviewer checking.
+- QuakeNet (×1): **to the Inbox** (judge unsure) as QuakeNet (heisenbug): An IRC network, and IRC's membership under this scope is unclear.
+- Quiet Internet Pager (×1): the model's name 'QIP' is already in the bank: A multi-network instant messaging client usually called QIP.
+- Raptr (×1): not an answer: A gaming social platform whose main purpose is not messaging.
+- Romeo (×1): **to the Inbox** (judge unsure) as Romeo (heisenbug): I can't place a messenger by this name, so it goes to review.
+- Rubika (×1): **to the Inbox** as Rubika (race): Rubika is an Iranian messaging app with text, voice and file sharing.
+- SOMA Messenger (×1): **to the Inbox** (judge unsure) as SOMA Messenger (heisenbug): I don't recognise this messenger, so it goes to review.
+- Sandes (×1): **to the Inbox** (judge unsure) as Sandes (heisenbug): I don't recognise this messenger, so it goes to review.
+- SimpleX Chat (×1): **to the Inbox** as SimpleX Chat (race): SimpleX Chat is a privacy-focused end-to-end encrypted messenger launched in 2021.
+- Skype for Business (×1): **to the Inbox** as Skype for Business (leak): Skype for Business was Microsoft's enterprise messenger, the successor to Lync.
+- Skype for Business Server (×1): not an answer: It is server software that runs a messenger, which the scope rules out.
+- Skype protocol (×1): **to the Inbox** as Skype protocol (race): The Skype protocol was the proprietary wire protocol Skype clients spoke, documented by reverse engineering.
+- SlashNET (×1): not an answer: SlashNET is an IRC chat-room network, which is not an instant messenger as the scope defines it.
+- Slowly (×1): not an answer: Slowly is an asynchronous pen-pal letter app, not real-time messaging.
+- Smuxi (×1): **to the Inbox** as Smuxi (heisenbug): Smuxi is a multi-protocol IM client, mainly for IRC.
+- Soroush Plus (×1): **to the Inbox** as Soroush Plus (race): Soroush Plus is an Iranian messaging app launched in 2017.
+- StICQ (×1): **to the Inbox** as StICQ (leak): StICQ was a Windows client for the ICQ network.
+- Stride (×1): **to the Inbox** as Stride (heisenbug): Stride was Atlassian's team chat app, which was shut down in 2018.
+- Swapnote (×1): not an answer: Swapnote was a Nintendo 3DS note-and-photo exchange app, not real-time messaging.
+- Symphony (×1): **to the Inbox** as Symphony (race): Symphony is an enterprise secure messaging platform.
+- Symphony Communication (×1): the model's name 'Symphony' is **in the Inbox only: still rejected in play**: Symphony Communication Services is the company behind the Symphony enterprise messenger.
+- TOC protocol (×1): **to the Inbox** as TOC protocol (heisenbug): TOC was AOL Instant Messenger's text-based protocol for third-party clients.
+- TalkBox Voice Messenger (×1): **to the Inbox** (judge unsure) as TalkBox Voice Messenger (heisenbug): I don't recognise this voice messenger, so it goes to review.
+- Talkatone (×1): **to the Inbox** as Talkatone (heisenbug): Talkatone is a VoIP app for texting and calling over a second phone number.
+- Talkomatic (×1): **to the Inbox** as Talkomatic (heisenbug): Talkomatic was an early real-time multi-user chat program on PLATO.
+- Tango Live (×1): not an answer: Tango Live is a livestreaming feature, not a messenger.
+- Tawkers (×1): **to the Inbox** (judge unsure) as Tawkers (heisenbug): I don't recognise this chat app, so it goes to review.
+- Teamwire (×1): **to the Inbox** as Teamwire (race): Teamwire is a German secure team messenger.
+- Tellonym (×1): not an answer: Tellonym is an anonymous Q&A social app, not a messenger.
+- TextSecure (×1): **to the Inbox** as TextSecure (race): Open Whisper Systems' encrypted messaging app, later folded into Signal.
+- The World's Online Festival (×1): not an answer: Reads as an event name, not a messenger.
+- Thomson Reuters Messenger (×1): **to the Inbox** as Thomson Reuters Messenger (race): Reuters' enterprise chat client for financial professionals.
+- TigerConnect (×1): **to the Inbox** as TigerConnect (heisenbug): Secure clinician messaging app used in healthcare workplaces.
+- Tlen.pl (×1): **to the Inbox** as Tlen.pl (leak): Polish instant messaging and social service run by Onet.
+- ToTok (×1): **to the Inbox** as ToTok (heisenbug): UAE-made messaging and calling app, removed from stores in 2019 over spying concerns.
+- TorChat (×1): **to the Inbox** as TorChat (heisenbug): Anonymous peer-to-peer instant messenger running over Tor hidden services.
+- Undernet (×1): not an answer: An IRC network of servers, a chat-room network rather than a messenger.
+- Unmute (×1): **to the Inbox** (judge unsure) as Unmute (heisenbug): Unrecognised as a messenger; could not verify.
+- Userplane (×1): **to the Inbox** as Userplane (race): Company that supplied white-label web instant-messaging clients for social sites.
+- WASTE (×1): **to the Inbox** as WASTE (heisenbug): Nullsoft's encrypted peer-to-peer chat and file-sharing app.
+- Windows Chat (×1): **to the Inbox** (judge unsure) as Windows Chat (race): Possibly a Windows-bundled chat app, but the name is too generic to confirm.
+- Wireless Village (×1): **to the Inbox** as Wireless Village (heisenbug): OMA mobile instant-messaging standard and protocol.
+- XiRCON (×1): **to the Inbox** (judge unsure) as XiRCON (heisenbug): Unrecognised name, possibly an IRC client.
+- Xx messenger (×1): **to the Inbox** (judge unsure) as Xx messenger (heisenbug): Unrecognised, reads more like a joke than a named product.
+- Yo (×1): **to the Inbox** as Yo (race): The one-word notification messaging app from 2014.
+- Zipit Wireless Messenger (×1): **to the Inbox** as Zipit Wireless Messenger (heisenbug): Handheld device sold for AIM, Yahoo and MSN instant messaging.
+- Zumbl (×1): **to the Inbox** (judge unsure) as Zumbl (heisenbug): Unrecognised name; could not verify.

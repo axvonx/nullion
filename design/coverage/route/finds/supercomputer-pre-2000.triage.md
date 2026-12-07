@@ -1,0 +1,28 @@
+# Universe routing finds: supercomputer-pre-2000
+
+- AN/FSQ-32 (×1): **to the Inbox** (judge unsure) as AN/FSQ-32 (heisenbug): A real 1950s SAGE computer, but it is usually described as an air-defence mainframe rather than a supercomputer, so membership is unclear.
+- ASCI Blue Mountain (×1): **to the Inbox** as ASCI Blue Mountain (race): A named Los Alamos MPP system delivered in 1998, so it falls in the ASCI-era scope like ASCI Red.
+- ASCI Blue Pacific (×1): **to the Inbox** as ASCI Blue Pacific (race): A named LLNL IBM SP-based MPP system delivered in 1998, so it is in scope.
+- Blitzen (×1): **to the Inbox** (judge unsure) as Blitzen (heisenbug): I do not recognise this as a named supercomputer, so it needs reviewer checking.
+- Bull Gamma 60 (×1): **to the Inbox** as Bull Gamma 60 (heisenbug): A 1958 French machine that the literature treats as one of the early supercomputers.
+- CDC 6000 series (×1): **to the Inbox** as CDC 6000 series (npe): The family that includes the CDC 6600, a named supercomputer family, and model names count as that model.
+- CDC Cyber (×1): **to the Inbox** (judge unsure) as CDC Cyber (race): The family name covers both general-purpose Cyber 170 mainframes (out) and the Cyber 200 vector supercomputers (in), so it cannot be decided from the name alone.
+- Caltech Cosmic Cube (×1): the model's name 'Cosmic Cube' is already in the bank: A named Caltech research prototype multicomputer listed explicitly in the scope.
+- Cray APP (×1): **to the Inbox** (judge unsure) as Cray APP (heisenbug): I cannot confidently identify this as a standalone Cray machine rather than a processor or component.
+- Cray XMS (×1): **to the Inbox** (judge unsure) as Cray XMS (race): I believe this was a Cray Research system model but cannot confirm its details or whether it counts as a supercomputer.
+- EKA (×1): not an answer: The Indian EKA supercomputer was built around 2007, which is after 2000.
+- FPS AP-120B (×1): **to the Inbox** (judge unsure) as FPS AP-120B (heisenbug): A Floating Point Systems attached array processor sold to boost supercomputers, which is borderline between accelerator and machine.
+- GRAPE (×1): **to the Inbox** as GRAPE (heisenbug): A named special-purpose astrophysics machine series from Tokyo in 1989, documented as a research computer.
+- Galeb (×1): **to the Inbox** (judge unsure) as Galeb (heisenbug): I recall a Yugoslav 1980s supercomputer by this name but cannot confirm it, so it needs reviewer checking.
+- Gravity Pipe (×1): not an answer: This is the hardware pipeline component inside GRAPE, not a named computer system.
+- IBM 7950 Harvest (×1): **to the Inbox** as IBM 7950 Harvest (heisenbug): A 1962 IBM supercomputer built for the NSA and documented as such in the literature.
+- IBM Naval Ordnance Research Calculator (×1): **to the Inbox** as IBM Naval Ordnance Research Calculator (heisenbug): The 1954 NORC was for years the fastest computer available and is usually counted among early supercomputers.
+- IBM RS/6000 SP (×1): **to the Inbox** as IBM RS/6000 SP (race): The SP family, which includes the SP2 explicitly listed in scope, first delivered in 1993.
+- IBM System/360 Model 195 (×1): **to the Inbox** as IBM System/360 Model 195 (race): The scope explicitly includes the Model 195 as a supercomputer.
+- IBM System/360 Model 85 (×1): not an answer: It is a general-purpose mainframe and is not listed among the in-scope 360 supercomputer models.
+- ILLIAC (×1): the model's name 'ILLIAC IV' is already in the bank: The family name most players mean is ILLIAC IV, which is listed in scope and was built before 2000.
+- ILLIAC II (×1): **to the Inbox** (judge unsure) as ILLIAC II (heisenbug): A 1962 transistorized University of Illinois machine that was fast for its era, but I cannot confirm it is usually called a supercomputer.
+- ILLIAC III (×1): not an answer: A special-purpose pattern-recognition computer that the literature does not call a supercomputer.
+- SGI Onyx (×1): not an answer: A graphics workstation and server line, which the scope excludes.
+- SGI Onyx2 (×1): not an answer: A graphics workstation and server line, which the scope excludes.
+- STARAN (×1): **to the Inbox** as STARAN (race): Goodyear Aerospace's 1972 associative array processor, a named massively parallel machine delivered before 2000.

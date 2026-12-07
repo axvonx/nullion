@@ -57,6 +57,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CAMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CAMM_%28memory_module%29",
+   "text": "Replaceable RAM form factor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CBRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -106,6 +114,14 @@
    "text": "Cache-only memory architecture",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Carousel memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Carousel_memory",
+   "text": "Early type of computer external data storage",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Cathode ray tube": [
@@ -183,6 +199,22 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DDR3L-RS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DDR3L-RS",
+   "text": "DDR3L-RS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DDR6 SDRAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DDR6_SDRAM",
+   "text": "Type of random-access memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DIMM": [
@@ -413,6 +445,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FJG RAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FJG_RAM",
+   "text": "Novel type of computer memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FeFET memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -431,6 +471,22 @@
    "text": "FeFET memory",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ferroelectric flash memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ferroelectric_flash_memory",
+   "text": "Ferroelectric flash memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Flash Core Module": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Flash_Core_Module",
+   "text": "IBM data storage technology that uses PCI Express and NVMe",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Flip-flop": [
@@ -505,6 +561,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GDDR SDRAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GDDR_SDRAM",
+   "text": "Type of memory used on graphics cards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GDDR3 SDRAM": [
   {
    "source": "unknown",
@@ -571,12 +635,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Linear Flash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Linear_Flash",
+   "text": "Linear Flash",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MCDRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
    "text": "MCDRAM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MNOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Metal%E2%80%93nitride%E2%80%93oxide%E2%80%93semiconductor_transistor",
+   "text": "Metal–nitride–oxide–semiconductor transistor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MOS memory": [
@@ -700,6 +780,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Molecular memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Molecular_memory",
+   "text": "Molecular memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Multi-level cell": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
@@ -749,11 +837,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Nano Memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nano_Memory",
+   "text": "Memory card format created by Huawei",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NoRMA": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
    "text": "NoRMA",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "P2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/P2_%28storage_media%29",
+   "text": "Memory card format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -796,6 +900,14 @@
    "text": "Plated-wire memory",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Polyfuse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Polyfuse_%28PROM%29",
+   "text": "One-time programmable memory component",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Processor registers": [
@@ -943,6 +1055,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Redundant array of independent memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Redundant_array_of_independent_memory",
+   "text": "Computer RAM design feature",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Reflective memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
@@ -965,6 +1085,14 @@
    "text": "Registered memory",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
+  }
+ ],
+ "Replay Protected Memory Block": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Replay_Protected_Memory_Block",
+   "text": "Computer memory block",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Rod memory": [
@@ -1007,6 +1135,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SIPP memory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SIPP_memory",
+   "text": "SIPP memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SONOS": [
@@ -1191,6 +1327,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Transformer read-only storage": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Transformer_read-only_storage",
+   "text": "Type of read-only memory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Twistor memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -1217,6 +1361,14 @@
    "when": "2026-12-06"
   }
  ],
+ "ULLtraDIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ULLtraDIMM",
+   "text": "Solid state storage device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "UltraRAM": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -1235,6 +1387,14 @@
    "text": "UltraRAM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UniDIMM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UniDIMM",
+   "text": "Specification for DIMMs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Universal Flash Storage": [

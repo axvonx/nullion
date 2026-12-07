@@ -127,3 +127,4 @@ id: css-framework · domain: languages-tools · status: approved
 - Blades (suggested: heisenbug)
 - FONG (suggested: heisenbug)
 - dummy.css (suggested: heisenbug)
+- jQuery Mobile (suggested: race)

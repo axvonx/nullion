@@ -7,12 +7,28 @@
    "when": "2026-12-07"
   }
  ],
+ "Edit distance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edit_distance",
+   "text": "Computer science metric of string similarity",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Fuzzy score": [
   {
    "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
    "text": "Fuzzy Score",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Information distance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Information_distance",
+   "text": "Information distance",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Jaccard distance": [
@@ -96,6 +112,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Normalized Google distance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Normalized_Google_distance",
+   "text": "Semantic similarity measure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PAM matrix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Point_accepted_mutation",
+   "text": "Type of similarity matrix in computational biology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Smith-Waterman": [
   {
    "source": "https://en.wikipedia.org/wiki/String_metric",
@@ -110,6 +142,22 @@
    "text": "Sørensen–Dice coefficient",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "String kernel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_kernel",
+   "text": "String kernel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "String metric": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Metric that measures the distance between two strings of text",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TF–IDF distance": [

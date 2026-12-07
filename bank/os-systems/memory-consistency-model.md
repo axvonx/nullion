@@ -87,3 +87,4 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - Fork consistency (suggested: race)
 - Strong consistency (suggested: npe)
 - Vector-field consistency (suggested: heisenbug)
+- Safe semantics (suggested: heisenbug)

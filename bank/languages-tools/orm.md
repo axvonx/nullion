@@ -120,3 +120,8 @@ id: orm · domain: languages-tools · status: approved
 - Prisma Client Go (suggested: race)
 - relate (suggested: heisenbug)
 - web2py (suggested: race)
+- .NET Persistence API (suggested: heisenbug)
+- Apache Empire-db (suggested: race)
+- Apache OJB (suggested: leak)
+- Batoo JPA (suggested: heisenbug)
+- CLSQL (suggested: heisenbug)

@@ -72,6 +72,30 @@
    "when": "2026-12-06"
   }
  ],
+ "CacheFS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CacheFS",
+   "text": "File system technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Captive NTFS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Captive_NTFS",
+   "text": "Captive NTFS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CrossDOS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CrossDOS",
+   "text": "File system handler for accessing FAT formatted media on Amiga computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DECtape": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -107,6 +131,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Extended file system": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extended_file_system",
+   "text": "Linux file system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FAT16": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -135,6 +167,14 @@
    "under": "refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "FatFs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FatFs",
+   "text": "Software library for microcontrollers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Files-11 ODS-1": [
@@ -181,6 +221,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Global Storage Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Global_Storage_Architecture",
+   "text": "Distributed file system by IBM",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IBM SFS": [
@@ -239,6 +287,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Linear Tape File System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Linear_Tape_File_System",
+   "text": "File system for magnetic tape",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LittleFS": [
@@ -320,6 +376,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Multi Protocol File System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multi_Protocol_File_System",
+   "text": "Network filesystem technology developed and sold by EMC Corporation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NTFS": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
@@ -369,6 +433,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Novell Storage Services": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Novell_Storage_Services",
+   "text": "Journaling file system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PolyServe File System": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -395,6 +467,14 @@
    "text": "ProDOS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Professional File System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Professional_File_System",
+   "text": "Improved file system for AmgaOS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "QDOS": [
@@ -540,6 +620,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Semantic File System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Semantic_file_system",
+   "text": "File system prioritizing associative access",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SpadFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -577,12 +665,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Tagsistant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tagsistant",
+   "text": "Semantic file system for the Linux kernel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "UniFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
    "text": "UniFS",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "VDA-FS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VDA-FS",
+   "text": "VDA-FS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "VaultFS": [

@@ -1,4 +1,12 @@
 {
+ "Binary Integer Decimal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Binary_integer_decimal",
+   "text": "Binary integer decimal",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Double-extended": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_754",
@@ -184,6 +192,14 @@
    "source": "https://mrob.com/pub/math/floatformats.html",
    "text": "IEEE 754-2008 binary256",
    "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 854-1987": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_854-1987",
+   "text": "IEEE standard for radix-independent floating-point arithmetic",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

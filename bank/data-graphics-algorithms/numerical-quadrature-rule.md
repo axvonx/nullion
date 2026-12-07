@@ -103,3 +103,5 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Cubature (suggested: leak)
 - Radau (suggested: leak)
 - T-Integration (suggested: heisenbug)
+- Quasi-Monte Carlo method (suggested: race)
+- Tai's model (suggested: heisenbug)

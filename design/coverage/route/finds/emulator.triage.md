@@ -1,0 +1,26 @@
+# Universe routing finds: emulator
+
+- A64 (×1): **to the Inbox** (judge unsure) as A64 (heisenbug): Possibly a Commodore 64 emulator, but I cannot confirm it is packaged or has a Wikipedia article.
+- ARMulator (×1): not an answer: An ARM instruction-set simulator for development, which falls under the out-of-scope architectural and ISA simulators.
+- Beebdroid (×1): not an answer: An obscure hobby BBC Micro emulator app with no distribution package or Wikipedia article.
+- CPMulator (×1): not an answer: A small hobby CP/M environment with no distribution package or Wikipedia article.
+- Ceibo emulator (×1): **to the Inbox** (judge unsure) as Ceibo emulator (heisenbug): I cannot identify this emulator with confidence.
+- Charon (×1): **to the Inbox** as Charon (race): Charon-VAX and Charon-AXP are commercial hardware emulators of DEC minicomputers.
+- CherryOS (×1): **to the Inbox** (judge unsure) as CherryOS (heisenbug): Possibly an obscure Xbox emulator, but I cannot confirm it meets the packaging or Wikipedia criteria.
+- EmuDX (×1): not an answer: A frontend for launching emulators, which is out of scope.
+- FX!32 (×1): not an answer: A binary translator for running x86 applications on Alpha, which is out of scope as a translator.
+- GO64 (×1): **to the Inbox** (judge unsure) as GO64 (heisenbug): Possibly a Commodore 64 emulator, but I cannot confirm it meets the scope criteria.
+- MacWorks XL (×1): **to the Inbox** (judge unsure) as MacWorks XL (heisenbug): Possibly a historical Macintosh emulator for the Atari ST, but I cannot confirm its packaging or article status.
+- MicroEmulator (×1): not an answer: A Java ME platform emulator, not a hardware or console emulator.
+- Minimig (×1): **to the Inbox** (judge unsure) as Minimig (heisenbug): An FPGA Amiga reimplementation, and I cannot confirm it meets the scope criteria.
+- MuMuPlayer (×1): **to the Inbox** (judge unsure) as MuMuPlayer (heisenbug): A commercial Android emulator, and I cannot confirm it meets the hardware-emulator criteria.
+- OpenEmu (×1): not an answer: A macOS frontend for multiple emulators, which is out of scope.
+- Palm OS Simulator (×1): the model's name 'Palm OS Emulator' is already in the bank: The Palm OS Emulator (POSE) reproduces Palm handheld hardware.
+- Q (×1): **to the Inbox** (judge unsure) as Q (heisenbug): Too ambiguous to identify as a specific emulator.
+- ReSID (×1): not an answer: A SID sound-chip emulation library, not a full hardware or console emulator.
+- Ruffle (×1): not an answer: A Flash runtime emulator, which emulates a software platform rather than hardware.
+- Simics (×1): **to the Inbox** as Simics (race): Wind River Simics is a commercial full-system hardware simulator with a Wikipedia article.
+- Spectre GCR (×1): **to the Inbox** as Spectre GCR (heisenbug): Spectre GCR is a historical Macintosh emulator for the Atari ST.
+- TouchHLE (×1): not an answer: A hobby iOS app emulator with no distribution package or Wikipedia article.
+- UTM (×1): not an answer: A frontend for QEMU, and frontends are out of scope.
+- VirtualAcorn (×1): **to the Inbox** as VirtualAcorn (heisenbug): VirtualAcorn was a commercial emulator of Acorn RISC OS hardware for PCs.

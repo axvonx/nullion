@@ -1,4 +1,12 @@
 {
+ "A-0 System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/A-0_System",
+   "text": "Programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ACK": [
   {
    "source": "https://iq.opengenus.org/list-of-c-compilers",
@@ -37,6 +45,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Atari Pascal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Atari_Pascal",
+   "text": "Atari Pascal",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Atlast": [
   {
    "source": "unknown",
@@ -55,6 +71,14 @@
    "source": "https://en.wikipedia.org/wiki/Comparison_of_compilers",
    "text": "BASIC-PLUS",
    "via": "authority-finds.py (compiler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Borland C++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Borland_C%2B%2B",
+   "text": "C++ IDE",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -79,6 +103,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Clipper": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Clipper_%28programming_language%29",
+   "text": "Compiler for xBase",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CodeWarrior": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -100,11 +132,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Cranelift": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cranelift",
+   "text": "Compiler backend written in Rust",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Cray C/C++": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DAP FORTRAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DAP_FORTRAN",
+   "text": "DAP FORTRAN",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Deep Blue C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Deep_Blue_C",
+   "text": "Deep Blue C",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Delphi Prism": [
@@ -184,6 +240,22 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Elements": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Elements_%28toolchain%29",
+   "text": "Elements (toolchain)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Excelsior JET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Excelsior_JET",
+   "text": "Excelsior JET",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "FutureBASIC": [
@@ -277,6 +349,14 @@
    "when": "2026-12-06"
   }
  ],
+ "GNU Prolog": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GNU_Prolog",
+   "text": "GNU Prolog",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GNU Smalltalk": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -333,6 +413,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Gauche": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gauche_%28Scheme_implementation%29",
+   "text": "Gauche (Scheme implementation)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Gforth": [
   {
    "source": "batch-00.txt line 591",
@@ -340,6 +428,14 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HLSL2GLSL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HLSL2GLSL",
+   "text": "HLSL2GLSL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "HP-C": [
@@ -350,6 +446,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Harmony Compiler": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harmony_Compiler",
+   "text": "Compiler written by Peter Samson",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "High Level Assembly": [
   {
    "source": "batch-00.txt line 604",
@@ -357,6 +461,38 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IBM XL C/C++ Compilers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_XL_C/C%2B%2B_Compilers",
+   "text": "IBM XL C/C++ Compilers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IP Pascal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IP_Pascal",
+   "text": "Implementation of Pascal programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Icarus Verilog": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Icarus_Verilog",
+   "text": "Verilog simulation and synthesis tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Impulse C": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Impulse_C",
+   "text": "Impulse C",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Intel C++ Compiler Classic": [
@@ -464,6 +600,22 @@
    "when": "2026-12-06"
   }
  ],
+ "JAL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JAL_%28compiler%29",
+   "text": "Programming language and compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JRT Pascal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JRT_Pascal",
+   "text": "Pascal programming language implementation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "JRuby": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -483,6 +635,22 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "KOMPILER": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KOMPILER",
+   "text": "KOMPILER",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Laning and Zierler system": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Laning_and_Zierler_system",
+   "text": "Laning and Zierler system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Liberty BASIC": [
@@ -513,6 +681,14 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LuaJIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LuaJIT",
+   "text": "Just-in-time compiler for the Lua programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MCP COBOL": [
@@ -600,6 +776,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Norcroft C compiler": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Norcroft_C_compiler",
+   "text": "Norcroft C compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ORCA/Modula-2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ORCA/Modula-2",
+   "text": "ORCA/Modula-2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OS 2200 COBOL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -678,6 +870,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PACT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PACT_%28compiler%29",
+   "text": "Series of IBM compilers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PGI": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -690,6 +890,22 @@
    "text": "PGI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Pascal/MT+": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pascal/MT%2B",
+   "text": "Pascal compiler written in 1980 by Michael Lehman",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PascalABC.NET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PascalABC.NET",
+   "text": "Computer programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PathScale": [
@@ -718,6 +934,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PlaidML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PlaidML",
+   "text": "Open source tensor compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Psyco": [
@@ -778,6 +1002,30 @@
    "when": "2026-12-06"
   }
  ],
+ "RPCGEN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RPCGEN",
+   "text": "Interface generator pre-compiler for Sun Microsystems ONC RPC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ragel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ragel",
+   "text": "Finite state machine compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rakudo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rakudo",
+   "text": "Rakudo",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RealView Compilation Tools": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -790,6 +1038,14 @@
    "text": "RealView Compilation Tools",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Regulus Grammar Compiler": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Regulus_Grammar_Compiler",
+   "text": "Regulus Grammar Compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Retro Forth": [
@@ -911,6 +1167,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TDM-GCC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TDM-GCC",
+   "text": "Compiler suite for Microsoft Windows",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tandem Ada": [
   {
    "source": "unknown",
@@ -939,6 +1203,30 @@
    "when": "2026-12-06"
   }
  ],
+ "TenDRA Compiler": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TenDRA_Compiler",
+   "text": "C/C++ compiler for POSIX-compatible operating systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Triton": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Triton_%28programming_language%29",
+   "text": "Language and compiler for GPU kernels",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Turbo51": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Turbo51",
+   "text": "Pascal compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "VAX BASIC": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -953,12 +1241,44 @@
    "when": "2026-12-06"
   }
  ],
+ "VAX Common Lisp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VAX_Common_Lisp",
+   "text": "VAX Common Lisp",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Visual J++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Visual_J%2B%2B",
+   "text": "Defunct Java implementation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WATFIV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WATFIV",
+   "text": "Implementation of the Fortran computer programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Watcom C": [
   {
    "source": "https://iq.opengenus.org/list-of-c-compilers",
    "text": "Watcom C",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XLA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Accelerated_Linear_Algebra",
+   "text": "Advanced optimization framework for TensorFlow",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "XPL": [
@@ -991,6 +1311,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Z88DK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Z88DK",
+   "text": "Cross compiler for Z80-based computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ZBasic": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ZBasic",
+   "text": "Compiler for the BASIC programming language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ciforth": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -1002,6 +1338,14 @@
    "source": "https://en.wikipedia.org/wiki/Comparison_of_compilers",
    "text": "ciforth [ 83 ] [ 84 ] [ 85 ]",
    "via": "authority-finds.py (compiler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "esbuild": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Esbuild",
+   "text": "Open-source JavaScript module bundler written in Go",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1050,6 +1394,14 @@
    "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "shc": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Shc_%28shell_script_compiler%29",
+   "text": "Shell script compiler written in C",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

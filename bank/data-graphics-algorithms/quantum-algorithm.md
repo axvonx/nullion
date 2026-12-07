@@ -120,3 +120,6 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - graph sparsification (suggested: heisenbug)
 - Principal ideal problem | principal ideal (suggested: race)
 - van Dam and Sasaki (suggested: heisenbug)
+- Counterfactual quantum computation (suggested: race)
+- Feynman's algorithm (suggested: race)
+- Quantum annealing (suggested: npe)

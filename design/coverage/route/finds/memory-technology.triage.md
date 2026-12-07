@@ -1,0 +1,93 @@
+# Universe routing finds: memory-technology
+
+- 3D optical data storage (×1): not an answer: An optical storage medium technique, which belongs to removable storage and is out of scope.
+- 5D optical data storage (×1): not an answer: A research optical storage medium concept, which is removable storage and is out of scope.
+- 9-track tape (×1): not an answer: A tape storage format, explicitly out of scope.
+- Amiga Chip RAM (×1): not an answer: A memory-area architecture concept of the Amiga system, not a memory technology, so it falls under out-of-scope memory management.
+- CAMM (×1): **to the Inbox** as CAMM (race): Compression Attached Memory Module, a JEDEC memory module standard alongside SIMM and DIMM.
+- CFexpress (×1): not an answer: A memory card format, explicitly out of scope.
+- Carousel memory (×1): **to the Inbox** (judge unsure) as Carousel memory (heisenbug): I do not recognise this as a named memory technology, so it goes to a reviewer.
+- Chipkill (×1): not an answer: IBM's error-correction scheme for memory, not a named way of storing bits, so it is out of scope.
+- Commodore REU (×1): not an answer: A RAM Expansion Unit product, and products are out of scope.
+- DDR3L-RS (×1): **to the Inbox** (judge unsure) as DDR3L-RS (heisenbug): A DDR3L variant designation I cannot confirm as a named standard, so it goes to a reviewer.
+- DDR6 SDRAM (×1): **to the Inbox** (judge unsure) as DDR6 SDRAM (race): A named DRAM generation that may be in JEDEC development, but I cannot confirm its standardisation, so it goes to a reviewer.
+- DECtape (×1): not an answer: A tape storage format and product, which is out of scope.
+- DNA digital data storage (×1): not an answer: Presented as a storage medium rather than memory, so it is out by default.
+- Data Storage Technology (×1): not an answer: A generic phrase, not a named memory technology.
+- Digital Linear Tape (×1): not an answer: A tape storage format, which is out of scope.
+- Dual-ported video RAM (×1): the model's name 'VRAM' is already in the bank: Dual-ported video RAM is VRAM, which is named in the scope examples as a common RAM family.
+- Dynamic video memory technology (×1): not an answer: This is DVMT, Intel's shared-memory scheme, which is explicitly out of scope.
+- Expanded memory (×1): not an answer: A memory management scheme, which is explicitly out of scope.
+- FJG RAM (×1): **to the Inbox** (judge unsure) as FJG RAM (heisenbug): I do not recognise this name, so it goes to a reviewer.
+- Fast Cycle DRAM (×1): the model's name 'FCRAM' is already in the bank: Fast Cycle RAM (FCRAM) is Fujitsu's named DRAM variant.
+- Ferroelectric flash memory (×1): **to the Inbox** as Ferroelectric flash memory (race): A named emerging non-volatile memory family in the same class as FeRAM.
+- Flash Core Module (×1): **to the Inbox** (judge unsure) as Flash Core Module (heisenbug): I do not recognise this as a named memory technology, so it goes to a reviewer.
+- Fujitsu Eagle (×1): not an answer: A disk drive product, which is out of scope.
+- Fusion Drive (×1): not an answer: Apple's hybrid storage product, which is removable storage and out of scope.
+- GDDR5 SDRAM (×1): the model's name 'GDDR5' is already in the bank: GDDR5 is an explicitly accepted named DRAM generation in the scope.
+- GDDR SDRAM (×1): **to the Inbox** as GDDR SDRAM (npe): Graphics-oriented DRAM standard family in the In list (GDDR5 is named there).
+- Heat-assisted magnetic recording (×1): not an answer: Hard-disk recording technique (HAMR), listed as Out.
+- Holographic Data Storage System (×1): not an answer: A storage product presented as a storage medium, not a memory technology, so Out by default.
+- Hybrid drive (×1): not an answer: Storage product (SSHD) belonging to removable-storage, not a memory technology.
+- HyperMemory (×1): not an answer: Memory-sharing scheme for GPU use of system RAM, akin to DVMT, which is a memory management technique and Out.
+- IBM 2361 Large Capacity Storage (×1): not an answer: A single IBM unit product, which is Out as a product rather than a technology.
+- IBM 3592 (×1): not an answer: IBM tape cartridge media format, belonging to removable-storage and Out.
+- IBM 7-track (×1): not an answer: Tape recording format (7-track tape), Out as a tape format.
+- IBM drum storage (×1): the model's name 'Drum memory' is already in the bank: Historical main-memory technology: drum memory, used in early IBM computers.
+- Intel 1103 (×1): not an answer: Single chip product, explicitly Out as a product rather than a technology.
+- Intel Turbo Memory (×1): not an answer: Flash cache module product, a unit product rather than a memory technology.
+- JEIDA memory card (×1): not an answer: Memory card form factor, belonging to removable-storage and Out.
+- LV-ROM (×1): not an answer: Optical disc format (LaserVision ROM), belonging to removable-storage and Out.
+- Linear Flash (×1): **to the Inbox** (judge unsure) as Linear Flash (race): Not recognised as a named memory technology; needs reviewer check.
+- Linear Tape-Open (×1): not an answer: LTO tape format, explicitly Out as a tape format.
+- Magnetic-tape data storage (×1): the model's name 'Magnetic tape' is already in the bank: Equivalent to the accepted keep-list answer magnetic tape.
+- Magnetic storage (×1): not an answer: Generic category, not a named technology.
+- Memory ProteXion (×1): not an answer: Error-correction feature rather than a memory cell or device technology, so Out as a memory-management scheme.
+- Memory Stick (×1): not an answer: Memory card product, explicitly Out.
+- Memory card (×1): not an answer: Generic removable-storage term, Out.
+- Memory module (×1): not an answer: Generic term, not a named technology or standard.
+- Metal–nitride–oxide–semiconductor transistor (×1): **to the Inbox** as MNOS (heisenbug): Named transistor technology used for nonvolatile memory cells, a precursor to SONOS.
+- Miniature Card (×1): not an answer: Flash memory card form factor, belonging to memory cards and Out.
+- Molecular memory (×1): **to the Inbox** (judge unsure) as Molecular memory (heisenbug): Possibly a research concept, but not confidently a named technology; needs reviewer check.
+- MultiMediaCard (×1): not an answer: Flash memory card standard (MMC), belonging to memory cards and Out.
+- NCR CRAM (×1): not an answer: A magnetic-card storage product from NCR, so it falls under removable storage.
+- Nano-RAM (×1): the model's name 'NRAM' is already in the bank: Nantero's carbon-nanotube non-volatile memory, listed as NRAM in scope.
+- Nano Memory (×1): **to the Inbox** (judge unsure) as Nano Memory (heisenbug): Too vague to identify a specific named memory technology.
+- Non-volatile random-access memory (×1): the model's name 'NVRAM' is already in the bank: A recognised memory category, usually called NVRAM, covering battery-backed and other non-volatile RAM.
+- Nonvolatile BIOS memory (×1): not an answer: A generic description of the BIOS CMOS chip, not a named technology.
+- Optical storage (×1): not an answer: A generic storage category belonging to removable storage.
+- P2 (×1): **to the Inbox** (judge unsure) as P2 (heisenbug): I cannot identify a memory technology by this name.
+- Paper data storage (×1): not an answer: Punched cards and paper tape are explicitly out of scope.
+- Patterned media (×1): not an answer: A hard-disk recording technique, which is out of scope.
+- Perpendicular recording (×1): not an answer: A hard-disk recording technique, which is out of scope.
+- Polyfuse (×1): **to the Inbox** as Polyfuse (heisenbug): A polysilicon-fuse one-time-programmable memory element, comparable to the antifuse in scope.
+- Punched tape (×1): not an answer: Paper tape is explicitly out of scope.
+- Quad data rate SRAM (×1): the model's name 'QDR SRAM' is already in the bank: A named SRAM standard family, QDR SRAM.
+- Quantum memory (×1): not an answer: Quantum memory is explicitly out of scope.
+- Quarter-inch cartridge (×1): not an answer: A tape format (QIC), which is out of scope.
+- RL01/RL02 (×1): not an answer: Named disk drives, which belong to removable storage.
+- Redundant array of independent memory (×1): **to the Inbox** (judge unsure) as Redundant array of independent memory (heisenbug): Likely the IBM RAIM memory-protection architecture, which may fall under the out-of-scope memory management schemes.
+- Replay Protected Memory Block (×1): **to the Inbox** (judge unsure) as Replay Protected Memory Block (heisenbug): A protected partition feature of eMMC/UFS flash, which may count as a storage product rather than a memory technology.
+- SIPP memory (×1): **to the Inbox** as SIPP memory (heisenbug): A named memory module standard (Single In-line Pin Package) that predates SIMM.
+- Semiconductor memory (×1): not an answer: A generic category, not a named technology.
+- Shadow RAM (×1): not an answer: A memory management technique, which is out of scope.
+- Shift register (×1): not an answer: A generic logic circuit, not a named memory technology.
+- Shingled magnetic recording (×1): not an answer: A hard-disk recording technique, which is out of scope.
+- SmartMedia (×1): not an answer: A memory card format, which belongs to removable storage.
+- Solid-state storage (×1): not an answer: A generic category rather than a named technology.
+- Storage Module Device (×1): not an answer: SMD is a disk drive interface, which is storage media and out of scope.
+- SxS (×1): not an answer: Sony memory card format, which is removable storage and out of scope.
+- Synchronous dynamic random-access memory (×1): the model's name 'SDRAM' is already in the bank: Spelled-out form of SDRAM, a named RAM family.
+- Texture memory (×1): not an answer: Generic term for GPU memory, not a named technology.
+- Touch memory (×1): not an answer: A Dallas/Maxim iButton-family single-device product, not a memory technology.
+- Transformer read-only storage (×1): **to the Inbox** as Transformer read-only storage (heisenbug): Historical transformer-based ROM technology (TROS).
+- TurboCache (×1): not an answer: NVIDIA shared-memory scheme, which is a memory management technique and out of scope.
+- Two-dimensional magnetic recording (×1): not an answer: Hard-disk recording technique, which is explicitly out of scope.
+- ULLtraDIMM (×1): **to the Inbox** (judge unsure) as ULLtraDIMM (race): Named flash DIMM product line; unclear whether it counts as a module standard or an out-of-scope unit product.
+- UNISERVO I (×1): not an answer: UNIVAC magnetic tape drive, which is removable storage and out of scope.
+- UNIVAC FASTRAND (×1): not an answer: UNIVAC drum storage product, which is a unit product and out of scope.
+- UniDIMM (×1): **to the Inbox** (judge unsure) as UniDIMM (heisenbug): Not recognised as a named memory module standard.
+- Video random-access memory (×1): the model's name 'VRAM' is already in the bank: Spelled-out form of VRAM, a named RAM type.
+- Write Once Read Forever (×1): not an answer: Joke expansion of WORM, not a technology.
+- Write once read many (×1): not an answer: Generic storage concept; WORM names an optical-disc class, which is out of scope.
+- XQD card (×1): not an answer: Memory card format, which is removable storage and out of scope.

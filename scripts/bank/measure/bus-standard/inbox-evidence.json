@@ -119,6 +119,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AS-Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AS-Interface",
+   "text": "Industrial networking solution",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ATA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -183,11 +191,51 @@
    "when": "2026-12-06"
   }
  ],
+ "ATAPI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ATAPI",
+   "text": "Protocol that carries SCSI commands over Parallel ATA",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AXIe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AXIe",
+   "text": "AXIe",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Acorn System Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_bus_interfaces",
    "text": "Acorn system bus",
    "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Advanced Communications Riser (ACR)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Communications_Riser",
+   "text": "PC motherboard expansion slot format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Advanced Mezzanine Card (AMC)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Mezzanine_Card",
+   "text": "Printed circuit boards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Advanced Telecommunications Computing Architecture (ATCA)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Telecommunications_Computing_Architecture",
+   "text": "Advanced Telecommunications Computing Architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -205,6 +253,14 @@
    "text": "Analog Expansion Bus",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Apple Communications Slot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apple_Communication_Slot",
+   "text": "Expansion data interface in Apple Macintosh computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Apple II cassette interface": [
@@ -257,6 +313,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Attachment Unit Interface (AUI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Attachment_Unit_Interface",
+   "text": "Ethernet standard interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Audio/Modem Riser (AMR)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Audio/modem_riser",
+   "text": "Computer expansion slot for analog functionality",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BiSS interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BiSS_interface",
+   "text": "Open source interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bluetooth 1.1": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -295,6 +375,14 @@
    "text": "Bluetooth 5.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Bus SCS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bus_SCS",
+   "text": "Home automation technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Bus and Tag": [
@@ -337,6 +425,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CAN FD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CAN_FD",
+   "text": "Data protocol for motor vehicles",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CAPI": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -353,12 +449,44 @@
    "when": "2026-12-06"
   }
  ],
+ "CC-Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CC-Link_Open_Automation_Networks",
+   "text": "CC-Link Open Automation Networks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CE-ATA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CE-ATA",
+   "text": "Interface for small hard drives",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CEBus": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "CEBus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CNVi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CNVi",
+   "text": "Proprietary interface created by Intel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CRUVI FPGA card": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CRUVI_FPGA_card",
+   "text": "Daughter card standard specifically tailored to the needs of FPGAs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Camera Link": [
@@ -379,6 +507,30 @@
    "text": "Camera Link",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Camera Serial Interface (CSI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Camera_Serial_Interface",
+   "text": "Specification that defines an interface between a camera and a host processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Channel I/O": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Channel_I/O",
+   "text": "High-performance input/output architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Channel Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Channel_Link",
+   "text": "Channel Link",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CoaXPress": [
@@ -415,6 +567,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Commercial Standard Digital Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Commercial_Standard_Digital_Bus",
+   "text": "Commercial Standard Digital Bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Commodore C2N": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -449,6 +609,38 @@
    "text": "Commodore bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Communications and Networking Riser (CNR)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Communications_and_networking_riser",
+   "text": "Slot found on certain PC motherboards used for specialized equipment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Compact Camera Port 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Compact_Camera_Port_2",
+   "text": "Compact Camera Port 2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CompactPCI PlusIO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CompactPCI_PlusIO",
+   "text": "CompactPCI PlusIO",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CompactPCI Serial": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CompactPCI_Serial",
+   "text": "CompactPCI Serial",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CoreConnect": [
@@ -497,6 +689,14 @@
    "text": "D²B",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "DCEbus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DCEbus",
+   "text": "Late 20th century computer bus standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "DDR": [
@@ -559,6 +759,38 @@
    "when": "2026-12-06"
   }
  ],
+ "DeviceNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DeviceNet",
+   "text": "Network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Control Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Control_Bus",
+   "text": "Proprietary MIDI-like electronic port",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Current Loop Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_current_loop_interface",
+   "text": "Serial communications scheme",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Digital Storage Systems Interconnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Storage_Systems_Interconnect",
+   "text": "Computer bus used on VAX computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Direct Media Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -595,6 +827,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Display Data Channel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Display_Data_Channel",
+   "text": "Communication protocols",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Display Serial Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Display_Serial_Interface",
+   "text": "Specification by MIPI",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DisplayPort": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -627,6 +875,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Dock connector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dock_connector",
+   "text": "Bus and power connector in laptops and mobile devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DockPort": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -651,12 +907,28 @@
    "when": "2026-12-06"
   }
  ],
+ "EBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EBUS_%28serial_buses%29",
+   "text": "2-wire serial data and power interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EIA-422": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "EIA-422",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EIA-530": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EIA-530",
+   "text": "Balanced serial interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ESCON": [
@@ -699,12 +971,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Enclosure Services Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enclosure_Services_Interface",
+   "text": "Enclosure Services Interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EnergyBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EnergyBus",
+   "text": "EnergyBus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Enterprise Southbridge Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Enterprise Southbridge Interface",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "EtherCAT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EtherCAT",
+   "text": "Ethernet-based fieldbus system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Europe Card Bus": [
@@ -731,6 +1027,14 @@
    "text": "Europe Card Bus 8-Bit/10 MHz",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "ExpEther": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ExpEther",
+   "text": "ExpEther",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ExpressCard": [
@@ -815,6 +1119,14 @@
    "text": "FCoE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FMC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FPGA_Mezzanine_Card",
+   "text": "Standard for FPGA input/output expansion cards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "FPGA Mezzanine Card Plus": [
@@ -909,6 +1221,30 @@
    "when": "2026-12-06"
   }
  ],
+ "FlexRay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FlexRay",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Foundation Fieldbus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Foundation_Fieldbus",
+   "text": "Communications system",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Foundation Fieldbus H1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Foundation_Fieldbus_H1",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Front Panel Data Port": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -989,12 +1325,44 @@
    "when": "2026-12-06"
   }
  ],
+ "General Motors Local Area Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General_Motors_Local_Area_Network",
+   "text": "General Motors Local Area Network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "General-Purpose Serial Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General-Purpose_Serial_Interface",
+   "text": "7 wire communications interface, used as an interface between Ethernet MAC and PHY blocks",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GeoPort": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GeoPort",
+   "text": "Obsolete serial data system created by Apple",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Gunning Transceiver Logic": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "Gunning transceiver logic",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "H.100": [
+  {
+   "source": "https://en.wikipedia.org/wiki/H.100_%28computer_telephony%29",
+   "text": "Legacy telephony equipment standard published by the ECTF",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "HDMI": [
@@ -1026,6 +1394,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "HDMI 2.2 [ 70 ]",
    "via": "authority-finds.py (bus-standard.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HIL bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HIL_bus",
+   "text": "Computer bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1153,6 +1529,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Hex-Bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hex-Bus",
+   "text": "Early experimental perpheral interconnect",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HiSLIP": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -1179,6 +1563,22 @@
    "text": "HyperTransport 3.1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "IEBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEBus",
+   "text": "Communication bus specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEC 61883": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEC_61883",
+   "text": "International standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "IEEE 1355": [
@@ -1211,6 +1611,30 @@
    "when": "2026-12-06"
   }
  ],
+ "IFSP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IFSP",
+   "text": "Printer interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "INTERBUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/INTERBUS",
+   "text": "INTERBUS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IO-Link": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IO-Link",
+   "text": "Communication protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IPI": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -1239,6 +1663,22 @@
    "when": "2026-12-07"
   }
  ],
+ "ISO 11783": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISO_11783",
+   "text": "Computer network protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ISO 11992": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISO_11992",
+   "text": "Digital information standard for trucking",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Infinity Fabric": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -1257,6 +1697,14 @@
    "text": "Infinity Fabric",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Intel Communications Streaming Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_Communication_Streaming_Architecture",
+   "text": "Computer motherboard communication architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Intel High Definition Audio": [
@@ -1407,12 +1855,52 @@
    "when": "2026-12-06"
   }
  ],
+ "JESD204B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JESD204B",
+   "text": "Interface standard for data converters",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JTAG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JTAG",
+   "text": "Serial interface for testing integrated circuits",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Joint Level Interface Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Joint_Level_Interface_Protocol",
+   "text": "Video equipment control data standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "KNX": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "KNX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LAN eXtensions for Instrumentation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LAN_eXtensions_for_Instrumentation",
+   "text": "Ethernet standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LANC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LANC",
+   "text": "LANC",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "LVDS Display Interface": [
@@ -1431,6 +1919,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Local Interconnect Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Local_Interconnect_Network",
+   "text": "Vehicle network technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Look-Aside Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Look-Aside_Interface",
+   "text": "Look-Aside Interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Low Pin Count (LPC)": [
   {
    "source": "https://en.wikipedia.org/wiki/Bus_(computing)",
@@ -1445,6 +1949,22 @@
    "text": "Meter-Bus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "M-Module": [
+  {
+   "source": "https://en.wikipedia.org/wiki/M-Module",
+   "text": "Standard for computer daughterboards",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "M-PHY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/M-PHY",
+   "text": "Data communications physical layer protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "M.2": [
@@ -1467,6 +1987,38 @@
    "text": "Massbus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MBus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MBus_%28SPARC%29",
+   "text": "Computer bus introduced in 1991",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MDB (Multi-Drop Bus)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multi-Drop_Bus_/_Internal_Communication_Protocol",
+   "text": "Networking protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MDDI (Mobile Display Digital Interface)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_Display_Digital_Interface",
+   "text": "Mobile Display Digital Interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MHL (Mobile High-Definition Link)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_High-Definition_Link",
+   "text": "Audio and video interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MIDI": [
@@ -1519,12 +2071,36 @@
    "when": "2026-12-06"
   }
  ],
+ "MXM (Mobile PCI Express Module)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_PCI_Express_Module",
+   "text": "Form factors for GPUs in laptops",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Micro Channel Architecture (MCA)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "MCA 32-bit/10 MHz",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MicroTCA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MicroTCA",
+   "text": "Computing standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Pen Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Microsoft_pen_protocol",
+   "text": "Active stylus protocol developed by Microsoft",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Modbus": [
@@ -1547,6 +2123,22 @@
    "text": "NESA 32-bit/8 MHz",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "NFC-WI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NFC-WI",
+   "text": "NFC wired interface having 2 wires SIGIN and SIGOUT",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NMEA 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NMEA_2000",
+   "text": "Marine plug-and-play communications standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NUMAlink": [
@@ -1663,6 +2255,14 @@
    "text": "NuBus90 20 MHz",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OPS (Open Pluggable Specification)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Pluggable_Specification",
+   "text": "Slot-in computer standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PC/104": [
@@ -1799,6 +2399,118 @@
    "when": "2026-12-06"
   }
  ],
+ "PICMG 1.0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_1.0",
+   "text": "PICMG 1.0",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 1.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_1.1",
+   "text": "PICMG 1.1",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 1.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_1.2",
+   "text": "PICMG 1.2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 1.3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_1.3",
+   "text": "PICMG 1.3",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.11": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.11",
+   "text": "PICMG 2.11",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.12": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.12",
+   "text": "PICMG 2.12",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.14": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.14",
+   "text": "Technical specification for packet-based communication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.15": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.15",
+   "text": "PICMG 2.15",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.2",
+   "text": "Pin assignment standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.3",
+   "text": "Technical specification for connectors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.4",
+   "text": "PICMG 2.4",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.5",
+   "text": "Computer telephony specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PICMG 2.9": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.9",
+   "text": "PICMG 2.9",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PMC (PCI Mezzanine Card)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PCI_Mezzanine_Card",
+   "text": "Printed circuit board assembly manufactured to the IEEE P1386.1 standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PROFIBUS": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -1817,6 +2529,14 @@
    "text": "Profibus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PSI5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Peripheral_Sensor_Interface_5",
+   "text": "Digital interface for sensors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PXI": [
@@ -1883,12 +2603,44 @@
    "when": "2026-12-06"
   }
  ],
+ "PictBridge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PictBridge",
+   "text": "Historical computing industry standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pmod interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pmod_Interface",
+   "text": "Microcontroller peripheral interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PoweredUSB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PoweredUSB",
+   "text": "Proprietary extension to the USB standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Processor Direct Slot": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_computer_bus_interfaces",
    "text": "PDS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Qualcomm MSM Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Qualcomm_MSM_Interface",
+   "text": "Proprietary interface by Qualcomm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RDRAM": [
@@ -1959,6 +2711,14 @@
    "text": "RS-423",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RS-449": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RS-449",
+   "text": "Standard for serial communication",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RSGMII": [
@@ -2035,6 +2795,14 @@
    "when": "2026-12-06"
   }
  ],
+ "S/PDIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/S/PDIF",
+   "text": "Standardized digital audio interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SAE J1939": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -2075,6 +2843,14 @@
    "text": "SATA Express",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SBP-2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Serial_Bus_Protocol_2",
+   "text": "Communications protocol for a serial bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SCSI": [
@@ -2149,6 +2925,46 @@
    "when": "2026-12-06"
   }
  ],
+ "SDI-12": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SDI-12",
+   "text": "Serial communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SDVO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Serial_Digital_Video_Out",
+   "text": "Proprietary Intel technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SENT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SENT_%28protocol%29",
+   "text": "Protocol for sending vehicle sensor data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SERCOS interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SERCOS_interface",
+   "text": "Communications protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SGPIO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SGPIO",
+   "text": "Computer hardware component",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SMD": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -2167,6 +2983,14 @@
    "text": "SMD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SPI-3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SPI-3",
+   "text": "Chip-to-chip, channelized, packet interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SS-50 Bus": [
@@ -2337,12 +3161,36 @@
    "when": "2026-12-06"
   }
  ],
+ "ServerNet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ServerNet",
+   "text": "Switched fabric communications link",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Simple Bus Architecture": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "Simple Bus Architecture",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Simple Sensor Interface (SSI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Sensor_Interface_protocol",
+   "text": "Simple Sensor Interface protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Single Wire Protocol": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Single_Wire_Protocol",
+   "text": "Single Wire Protocol",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SpaceWire": [
@@ -2365,6 +3213,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Springboard expansion slot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Springboard_expansion_slot",
+   "text": "Expansion port for personal digital assistants",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SuperMHL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -2379,6 +3235,30 @@
    "text": "Synchronous Backplane Interconnect",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Synchronous Serial Interface": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Synchronous_Serial_Interface",
+   "text": "Serial interface",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Synchronous Serial Port": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Synchronous_Serial_Port",
+   "text": "Serial port",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TDM bus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TDM_bus",
+   "text": "TDM bus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TOSLINK": [
@@ -2443,6 +3323,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Train Communication Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Train_communication_network",
+   "text": "A hierarchical combination of two fieldbus for data transmission within trains",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "U.2": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -2469,6 +3357,30 @@
    "text": "U.3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "UALink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UALink",
+   "text": "Ultra Accelerator Link",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UCIe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UCIe",
+   "text": "Universal Chiplet Interconnect express",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UEXT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UEXT",
+   "text": "UEXT",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "UNI/O": [
@@ -2541,6 +3453,14 @@
    "when": "2026-12-07"
   }
  ],
+ "USB On-The-Go": [
+  {
+   "source": "https://en.wikipedia.org/wiki/USB_On-The-Go",
+   "text": "Specification for USB devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "USB4": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -2557,6 +3477,14 @@
    "when": "2026-12-06"
   }
  ],
+ "UniPro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UniPro",
+   "text": "High-speed interface technology",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Unified Media Interface": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -2569,6 +3497,14 @@
    "text": "Unified Media Interface",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "V-by-One US": [
+  {
+   "source": "https://en.wikipedia.org/wiki/V-by-One_US",
+   "text": "Electrical digital signaling standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "VAXBI": [
@@ -2589,6 +3525,22 @@
    "text": "VAXBI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "VESA Digital Flat Panel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VESA_Digital_Flat_Panel",
+   "text": "VESA Digital Flat Panel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VLYNQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VLYNQ",
+   "text": "VLYNQ",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "VMEbus": [
@@ -2671,6 +3623,30 @@
    "text": "VXS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Vehicle Area Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vehicle_Area_Network",
+   "text": "Vehicle Area Network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VirtualLink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VirtualLink",
+   "text": "Failed USB-C alternate mode proposal",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wiegand": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wiegand_interface",
+   "text": "De facto wiring standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Wireless USB": [
@@ -2757,6 +3733,22 @@
    "when": "2026-12-06"
   }
  ],
+ "byteflight": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Byteflight",
+   "text": "Byteflight",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ccTalk": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CcTalk",
+   "text": "Serial protocol used in financial transaction",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "eSATA": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
@@ -2784,6 +3776,14 @@
    "under": "freebsd/freebsd-src/sys/dev (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "xHCI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_Host_Controller_Interface",
+   "text": "Computer interface specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

@@ -125,3 +125,6 @@ id: software-metric · domain: languages-tools · status: approved
 - Maintainability (suggested: npe)
 - Size (suggested: npe)
 - propagating cascades (suggested: race)
+- Karp–Flatt metric (suggested: race)
+- Object point (suggested: race)
+- Proportional set size (suggested: heisenbug)

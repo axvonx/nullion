@@ -88,3 +88,4 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (suggested: race)
 - HuFu [ 75 ] (suggested: race)
 - LMS (Leighton-Micali Signature) | cisco/hash-sigs (suggested: race)
+- PORS (suggested: heisenbug)

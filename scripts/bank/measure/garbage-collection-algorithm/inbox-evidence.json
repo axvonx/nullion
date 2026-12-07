@@ -7,6 +7,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Automatic Reference Counting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Automatic_Reference_Counting",
+   "text": "Memory management feature of the Clang compiler",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Baker's algorithm": [
   {
    "source": "https://iecc.com/gclist/GC-algorithms.html",
@@ -31,12 +39,44 @@
    "when": "2026-12-06"
   }
  ],
+ "Boehm–Demers–Weiser garbage collector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Boehm_garbage_collector",
+   "text": "Garbage collector software library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Concurrent Mark Sweep (CMS) collector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Concurrent_mark_sweep_collector",
+   "text": "Concurrent mark sweep collector",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Garbage-First (G1) collector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Garbage-first_collector",
+   "text": "Garbage collection algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Goldberg's tagless garbage collection": [
   {
    "source": "https://iecc.com/gclist/GC-algorithms.html",
    "text": "Goldberg's tagless collection",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Mark-compact algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mark%E2%80%93compact_algorithm",
+   "text": "Type of garbage collection algorithm",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "One-bit reference counting": [

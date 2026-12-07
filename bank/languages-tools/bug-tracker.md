@@ -103,3 +103,8 @@ id: bug-tracker · domain: languages-tools · status: approved
 - HP Application Lifecycle Management (suggested: race)
 - OTOBO (suggested: heisenbug)
 - Zammad (suggested: race)
+- Bugsted (suggested: heisenbug)
+- GForge (suggested: race)
+- Jira Studio (suggested: race)
+- Omnitracker (suggested: heisenbug)
+- PTC Integrity (suggested: heisenbug)

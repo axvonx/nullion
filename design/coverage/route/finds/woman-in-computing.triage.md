@@ -1,0 +1,49 @@
+# Universe routing finds: woman-in-computing
+
+- Alberta Devor (×1): **to the Inbox** (judge unsure) as Alberta Devor (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check it.
+- Alexandra Elbakyan (×1): **to the Inbox** as Alexandra Elbakyan (race): Kazakhstani programmer who created the Sci-Hub platform.
+- Amanda Askell (×1): **to the Inbox** as Amanda Askell (race): AI researcher working on alignment, with a philosophy background.
+- Anima Anandkumar (×1): **to the Inbox** as Anima Anandkumar (race): Computer scientist and machine learning researcher at Caltech and NVIDIA.
+- Arati Prabhakar (×1): **to the Inbox** (judge unsure) as Arati Prabhakar (race): Known mainly as an engineer and government official, so her computing classification is unclear.
+- Brianna Wu (×1): **to the Inbox** (judge unsure) as Brianna Wu (race): Known mainly as a game developer and politician, so her computing classification is unclear.
+- Carol E. Reiley (×1): **to the Inbox** as Carol E. Reiley (heisenbug): Roboticist and AI engineer who co-founded Drive.ai.
+- Chelsea Finn (×1): **to the Inbox** as Chelsea Finn (race): Stanford computer scientist working on machine learning and robotics.
+- Cher Wang (×1): not an answer: Known as a businesswoman and HTC executive rather than a computing figure.
+- Chris Kubecka (×1): **to the Inbox** as Chris Kubecka (heisenbug): Security expert working in information security.
+- Christine Darden (×1): **to the Inbox** (judge unsure) as Christine Darden (heisenbug): NASA aeronautical engineer and mathematician, with computing work that is unclear for classification.
+- Conway Berners-Lee (×1): not an answer: A man, the father of Tim Berners-Lee, so not a woman.
+- Dana Moshkovitz (×1): **to the Inbox** as Dana Moshkovitz (race): Theoretical computer scientist at UT Austin.
+- Daniela Amodei (×1): not an answer: Known as a business executive and Anthropic co-founder, not a computing role.
+- Daniela Rus (×1): **to the Inbox** as Daniela Rus (race): Roboticist and director of MIT CSAIL.
+- Danielle Bunten Berry (×1): **to the Inbox** as Danielle Bunten Berry (race): Video game designer and programmer, creator of M.U.L.E.
+- Diane Greene (×1): **to the Inbox** (judge unsure) as Diane Greene (race): VMware co-founder usually described as a business executive, so classification is unclear.
+- Edith Windsor (×1): not an answer: Known primarily as an LGBT rights activist, not a computing figure.
+- Elizabeth F. Churchill (×1): **to the Inbox** as Elizabeth F. Churchill (heisenbug): Human-computer interaction researcher.
+- Ewin Tang (×1): **to the Inbox** as Ewin Tang (heisenbug): Theoretical computer scientist working on quantum algorithms.
+- Jayshree Ullal (×1): not an answer: Known as a business executive, not a computing role.
+- Joanna Hoffman (×1): not an answer: Known as a marketing executive, not a computing role.
+- Joëlle Pineau (×1): **to the Inbox** as Joëlle Pineau (race): Computer scientist and AI researcher at Meta.
+- Justine Tunney (×1): **to the Inbox** as Justine Tunney (heisenbug): Software engineer known for Cosmopolitan libc and related projects.
+- Kavita Bala (×1): **to the Inbox** as Kavita Bala (heisenbug): Computer scientist working on computer vision and graphics.
+- Lila Ibrahim (×1): not an answer: Her article classes her as a business executive (Intel COO), not in a computing role.
+- Maddy Thorson (×1): **to the Inbox** as Maddy Thorson (race): Game designer and programmer who co-created Celeste, so software work.
+- Maia arson crimew (×1): **to the Inbox** as Maia Arson Crimew (heisenbug): Software developer and Debian contributor with a Wikipedia article for that work.
+- Margaret Mitchell (×1): **to the Inbox** as Margaret Mitchell (race): AI researcher and computer scientist, distinct from the novelist of the same name.
+- Marian Croak (×1): **to the Inbox** as Marian Croak (heisenbug): Engineer and executive known for VoIP and telecom technology patents.
+- Martha Pollack (×1): **to the Inbox** as Martha Pollack (race): Computer scientist known for AI and information retrieval research.
+- Mary Jackson (×1): not an answer: Her article classes her as a NASA aerospace engineer, not a computing role.
+- Megan Smith (×1): **to the Inbox** as Megan Smith (race): Engineer who led Google X and later served as US Chief Technology Officer.
+- Meghan Chayka (×1): **to the Inbox** (judge unsure) as Meghan Chayka (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Melanie Mitchell (×1): **to the Inbox** as Melanie Mitchell (race): Computer scientist known for work on AI and complexity at the Santa Fe Institute.
+- Meredith Whittaker (×1): **to the Inbox** as Meredith Whittaker (race): Computer scientist and AI researcher who led Signal and co-founded AI Now.
+- Naomi Wu (×1): **to the Inbox** (judge unsure) as Naomi Wu (heisenbug): Maker and programmer, but I am unsure how her article classifies her.
+- Natalie Enright Jerger (×1): **to the Inbox** as Natalie Enright Jerger (heisenbug): Computer architecture researcher at the University of Toronto with published computing work.
+- Olga Russakovsky (×1): **to the Inbox** as Olga Russakovsky (race): Computer scientist at Princeton known for co-creating ImageNet.
+- Raluca Ada Popa (×1): **to the Inbox** as Raluca Ada Popa (heisenbug): Computer scientist at Berkeley working on systems security and cryptography.
+- Raquel Urtasun (×1): **to the Inbox** as Raquel Urtasun (race): Computer scientist known for autonomous driving and machine learning research.
+- Rashmila Shakya (×1): **to the Inbox** (judge unsure) as Rashmila Shakya (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Rebecca Heineman (×1): **to the Inbox** as Rebecca Heineman (heisenbug): Video game programmer with a long career in game software.
+- Rediet Abebe (×1): **to the Inbox** as Rediet Abebe (race): Computer scientist working on algorithms and AI, including the Harvard Mechanism Design for Social Good group.
+- Rosalind Picard (×1): **to the Inbox** as Rosalind Picard (race): Computer scientist at MIT who founded the field of affective computing.
+- Stacy Horn (×1): **to the Inbox** (judge unsure) as Stacy Horn (heisenbug): Writer who founded the Echo online community, but I am unsure whether that counts as computing.
+- Virginia Vassilevska Williams (×1): **to the Inbox** as Virginia Vassilevska Williams (heisenbug): Theoretical computer scientist at MIT known for matrix multiplication algorithms.

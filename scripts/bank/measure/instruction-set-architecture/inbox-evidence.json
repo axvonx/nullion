@@ -87,6 +87,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Alternate Instruction Set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Alternate_Instruction_Set",
+   "text": "Instruction set architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Apollo PRISM": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -500,6 +508,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Ferranti F100-L": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ferranti_F100-L",
+   "text": "16-bit microprocessor family",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Freescale HC16": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -512,6 +528,14 @@
    "text": "Freescale HC16",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Freescale RS08": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Freescale_RS08",
+   "text": "Freescale RS08",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GE-600 series": [
@@ -653,6 +677,14 @@
    "text": "HP 3000 \"Classic\" CISC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HP Saturn": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HP_Saturn",
+   "text": "Family of 4-bit datapath microprocessors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "HT RISC": [
@@ -840,6 +872,14 @@
    "when": "2026-12-07"
   }
  ],
+ "IBM ESA/390": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_Enterprise_Systems_Architecture",
+   "text": "IBM Enterprise Systems Architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "IBM Stretch": [
   {
    "source": "https://people.computing.clemson.edu/~mark/architects.html",
@@ -856,11 +896,27 @@
    "when": "2026-12-07"
   }
  ],
+ "IBM System/370-XA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IBM_System/370-XA",
+   "text": "IBM System/370-XA",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Independence architecture processors": [
   {
    "source": "https://people.computing.clemson.edu/~mark/architects.html",
    "text": "Independence architecture processors",
    "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Infineon C166": [
+  {
+   "source": "https://en.wikipedia.org/wiki/C166_family",
+   "text": "Family of 16-bit microcontrollers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -911,6 +967,46 @@
    "source": "https://en.everybodywiki.com/List_of_instruction_sets",
    "text": "80286",
    "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel MCS-48": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_MCS-48",
+   "text": "Family of 8-bit microcontrollers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel MCS-51": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_MCS-51",
+   "text": "Single chip microcontroller series by Intel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel MCS-96": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_MCS-96",
+   "text": "Family of microcontrollers (MCU) commonly used in embedded systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel i860": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_i860",
+   "text": "Microprocessor design by Intel",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel iAPX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IAPX",
+   "text": "Intel processor architecture",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1160,11 +1256,35 @@
    "when": "2026-12-06"
   }
  ],
+ "Motorola DSP56000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_56000",
+   "text": "Family of digital signal processors",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Motorola MC1431x0": [
   {
    "source": "https://people.computing.clemson.edu/~mark/architects.html",
    "text": "Motorola MC1431x0",
    "via": "authority-finds.py (instruction-set-architecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Motorola S08": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Motorola_S08",
+   "text": "8-bit microcontroller family",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NCR/32": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NCR/32",
+   "text": "Microprocessor architecture and chipset",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1180,6 +1300,22 @@
    "text": "SX Series",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NEC V60": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NEC_V60",
+   "text": "CISC microprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NS32000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NS32000",
+   "text": "32-bit microprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NS32008": [
@@ -1469,6 +1605,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Rekursiv": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rekursiv",
+   "text": "Computer processor designed by David M. Harland",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "S-1 (LLNL)": [
   {
    "source": "https://people.computing.clemson.edu/~mark/architects.html",
@@ -1541,6 +1685,14 @@
    "when": "2026-12-07"
   }
  ],
+ "ST200": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ST200_family",
+   "text": "Family of very long instruction word processor cores",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SX-3": [
   {
    "source": "unknown",
@@ -1573,6 +1725,14 @@
    "source": "https://en.everybodywiki.com/List_of_instruction_sets",
    "text": "2650",
    "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simplified Instructional Computer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simplified_Instructional_Computer",
+   "text": "Educational hypothetical computer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1626,6 +1786,14 @@
    "when": "2026-12-06"
   }
  ],
+ "TMS34010": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TMS34010",
+   "text": "Microprocessor with dedicated graphics instructions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Teak": [
   {
    "source": "https://handwiki.org/wiki/List_of_instruction_sets",
@@ -1646,6 +1814,14 @@
    "text": "Tilera ISA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Toshiba MeP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Media-embedded_processor",
+   "text": "Media-embedded processor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Transport-triggered architecture": [
@@ -1767,6 +1943,30 @@
    "text": "Z80000",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ZPU": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ZPU_%28processor%29",
+   "text": "Microprocessor stack machine",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zilog Z800": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z800",
+   "text": "Prototype 16-bit microprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zilog Z8000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+   "text": "16-bit microprocessor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "dsPIC30F": [

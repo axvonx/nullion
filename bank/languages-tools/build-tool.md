@@ -115,3 +115,7 @@ id: build-tool · domain: languages-tools · status: approved
 - GNU Build System (suggested: leak)
 - Open Build Service (suggested: heisenbug)
 - OpenWrt Buildroot (suggested: heisenbug)
+- ASDF | Another System Definition Facility (suggested: race)
+- Blade (suggested: heisenbug)
+- Incredibuild (suggested: race)
+- LTIB (suggested: heisenbug)

@@ -1685,6 +1685,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CryptGenRandom": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CryptGenRandom",
+   "text": "Cryptographic algorithm for random number generation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DbgBreakPoint": [
   {
    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",

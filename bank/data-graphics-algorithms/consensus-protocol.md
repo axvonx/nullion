@@ -115,3 +115,4 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - SecureRing | Kihlstrom et al (suggested: heisenbug)
 - OmniLedger | Kokoris-Kogias et al (suggested: race)
 - TTP | Kopetz and Grunsteidl (suggested: heisenbug)
+- XRP Ledger (suggested: race)

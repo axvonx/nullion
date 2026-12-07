@@ -1,0 +1,28 @@
+# Universe routing finds: scheduling-algorithm
+
+- Cooperative multitasking (×1): not an answer: Generic description of a style of multitasking, not a named policy; the scope excludes 'cooperative'.
+- Critical path method (×1): not an answer: Project-management planning technique (PERT/CPM) with no computing scheduler behind it, which the scope excludes as operations research.
+- Cycle stealing (×1): **to the Inbox** as Cycle stealing (race): Named multi-server queueing and cluster policy in the research literature (Harchol-Balter and others) where jobs run on idle servers.
+- Destination dispatch (×1): not an answer: Elevator-group dispatching algorithm, which is not computing scheduling.
+- Dynamic priority scheduling (×1): not an answer: Generic description of priority that changes over time, not a single named algorithm.
+- Fractional job scheduling (×1): **to the Inbox** (judge unsure) as Fractional job scheduling (heisenbug): I do not recognise this as a named scheduling algorithm, so it needs review.
+- Generic cell rate algorithm (×1): **to the Inbox** (judge unsure) as Generic Cell Rate Algorithm (race): Real ATM traffic-policing and shaping algorithm (GCRA), but it is a rate meter rather than a scheduler, so its scope is unclear.
+- Hilbert curve scheduling (×1): **to the Inbox** (judge unsure) as Hilbert curve scheduling (heisenbug): I do not recognise a named scheduler by this name, though Hilbert-curve ordering appears in some placement research.
+- Hybrid Scheduling (×1): not an answer: Generic label for combined approaches, with no single named policy.
+- I/O scheduling (×1): not an answer: Generic category name; the named policies are the individual I/O schedulers.
+- Lawler's algorithm (×1): not an answer: Operations-research single-machine scheduling method (for example maximum lateness with precedence), which the scope excludes.
+- List scheduling (×1): not an answer: The scope explicitly rules out list scheduling as compiler instruction scheduling.
+- Loop scheduling (×1): **to the Inbox** (judge unsure) as Loop scheduling (race): Generic phrase that could mean OpenMP-style iteration scheduling (in scope) or compiler loop scheduling (out), so it needs review.
+- Low-latency queuing (×1): **to the Inbox** as Low-latency queuing (race): Named Cisco packet queueing discipline (LLQ) that combines strict priority with class-based weighted fair queueing.
+- Maui Cluster Scheduler (×1): not an answer: A job-scheduler product; the scope counts its algorithms (such as backfilling), not its name.
+- Maximum throughput scheduling (×1): not an answer: Generic goal description; the named policy would be something like max-weight scheduling.
+- Pilot job (×1): **to the Inbox** (judge unsure) as Pilot job (race): A grid-computing late-binding pattern (for example DIRAC or glideinWMS), but it is an architecture rather than a clear algorithm.
+- Priority inheritance (×1): **to the Inbox** (judge unsure) as Priority inheritance (leak): Real real-time locking protocol that adjusts scheduling priorities; it is not clearly a scheduler itself.
+- Processor sharing (×1): **to the Inbox** as Processor sharing (leak): Named egalitarian processor-sharing discipline in queueing theory and the ideal fair-share CPU model.
+- Run-to-completion scheduling (×1): not an answer: Generic description of non-preemptive execution, not a named algorithm.
+- Scheduler activations (×1): **to the Inbox** as Scheduler activations (heisenbug): Named user-level thread scheduling mechanism from Anderson et al. (1991), implemented in NetBSD.
+- Scoreboarding (×1): not an answer: Hardware instruction-issue technique (CDC 6600), not a scheduler of tasks, requests, packets or jobs.
+- Shifting bottleneck heuristic (×1): not an answer: Job-shop operations-research heuristic with no computing use, which the scope excludes.
+- Time-driven priority (×1): **to the Inbox** (judge unsure) as Time-driven priority (heisenbug): I do not clearly recognise this as a named scheduling policy, so it needs review.
+- Transposition-driven scheduling (×1): **to the Inbox** as Transposition-driven scheduling (heisenbug): Named parallel tree-search scheduling method for alpha-beta search, introduced by Akl, Barnard and Doran (1982).
+- Work-conserving scheduler (×1): not an answer: Work-conserving is a generic property of a scheduler, not a named policy, which the scope excludes.

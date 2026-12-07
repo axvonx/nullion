@@ -31,6 +31,22 @@
    "when": "2026-12-06"
   }
  ],
+ "AIXM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AIXM",
+   "text": "Aeronautical data exchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ALTO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Analyzed_Layout_and_Text_Object",
+   "text": "Standard for describing text and layout in images of digitized documents",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "AMLX": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -39,12 +55,44 @@
    "when": "2026-12-06"
   }
  ],
+ "ANSI C12.19": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ANSI_C12.19",
+   "text": "Standard for data tables used in automated meter reading",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ANSI X12": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "EDI-X12",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ANSI X12 834": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ANSI_834_Enrollment_Implementation_Format",
+   "text": "Standard file format in the USA",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "APE tag": [
+  {
+   "source": "https://en.wikipedia.org/wiki/APE_tag",
+   "text": "Metadata container",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARINC 424": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ARINC_424",
+   "text": "International standard file format for aircraft navigation data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ASAM A2L": [
@@ -87,6 +135,30 @@
    "when": "2026-12-07"
   }
  ],
+ "ASC CDL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ASC_CDL",
+   "text": "Format for the exchange of basic primary color grading information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASDF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Scientific_Data_Format",
+   "text": "Advanced Scientific Data Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASTERIX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ASTERIX",
+   "text": "Standard for exchange of air traffic data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ASiC-E": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -111,6 +183,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Activity Streams": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Activity_Streams_%28format%29",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ActivityStreams 2.0 (JSON)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -119,11 +199,35 @@
    "when": "2026-12-07"
   }
  ],
+ "Advanced Authoring Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Authoring_Format",
+   "text": "File format for video post-production and authoring",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AecXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AecXML",
+   "text": "AecXML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Amazon KF8 (MOBI 8)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.amazon.mobi8-ebook",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AnIML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AnIML",
+   "text": "AnIML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -167,6 +271,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Apache CarbonData": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apache_CarbonData",
+   "text": "Column-oriented data storage format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache ORC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apache_ORC",
+   "text": "Column-oriented data storage format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Apache Thrift (JSON protocol)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -188,6 +308,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.apache.thrift.compact",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Argument Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Argument_Interchange_Format",
+   "text": "Argument Interchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -231,6 +359,54 @@
    "when": "2026-12-07"
   }
  ],
+ "BAG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bathymetric_attributed_grid",
+   "text": "Bathymetric attributed grid",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BAM_%28file_format%29",
+   "text": "Raw data of genome sequencing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BAML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Binary_Application_Markup_Language",
+   "text": "Binary Application Markup Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BCF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BIM_Collaboration_Format",
+   "text": "Structured file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BED": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BED_%28file_format%29",
+   "text": "File format used for genomes",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BMS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Be-Music_Source",
+   "text": "Rhythm game file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "BUFR": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -239,11 +415,43 @@
    "when": "2026-12-06"
   }
  ],
+ "BXF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Broadcast_Exchange_Format",
+   "text": "File format for broadcasting industry",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BagIt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BagIt",
+   "text": "Hierarchical file packaging format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Base64": [
   {
    "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
    "text": "https://doi.org/10.17487/RFC4648",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BeerXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BeerXML",
+   "text": "Markup language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BiM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BiM",
+   "text": "Standard defining a binary format for encoding XML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -271,11 +479,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Binary XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Binary_XML",
+   "text": "Binary representation of Extensible Markup Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Binson": [
   {
    "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
    "text": "https://github.com/alialavia/binson",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BioPAX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/BioPAX",
+   "text": "Biological Pathway Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -308,6 +532,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.bluetooth.le.oob",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CAEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CAEX",
+   "text": "Data format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -359,6 +591,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CCP4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CCP4_%28file_format%29",
+   "text": "Electron density file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CDA": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -383,11 +623,51 @@
    "when": "2026-12-06"
   }
  ],
+ "CDX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CDX_Format",
+   "text": "Chemical structure file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CDXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CDXML",
+   "text": "CDXML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CDXML (ChemDraw XML)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.chemdraw+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CGNS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CGNS",
+   "text": "CGNS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Crystallographic_Information_File",
+   "text": "File format for crystallographic data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CLIMAT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CLIMAT",
+   "text": "CLIMAT",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -423,6 +703,14 @@
    "when": "2026-12-06"
   }
  ],
+ "COMTRADE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comtrade",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "COSE": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -445,6 +733,14 @@
    "text": "cose-key-set",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "CRAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CRAM_%28file_format%29",
+   "text": "File format for sequence alignments",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "CSTA (XML)": [
@@ -471,6 +767,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Channel Definition Format (CDF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Channel_Definition_Format",
+   "text": "XML file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ChemDraw XML (CDXML)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -484,6 +788,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.citationstyles.style+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CityGML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CityGML",
+   "text": "CityGML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -543,6 +855,30 @@
    "when": "2026-12-06"
   }
  ],
+ "Common Alerting Protocol (CAP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Common_Alerting_Protocol",
+   "text": "XML-based markup language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Common Data Format (CDF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Common_Data_Format",
+   "text": "Library and toolkit for multi-dimensional data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Compound File Binary Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Compound_File_Binary_Format",
+   "text": "Compound document file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "CycloneDX JSON": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -575,6 +911,14 @@
    "when": "2026-12-06"
   }
  ],
+ "DATEX II": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Datex_II",
+   "text": "Datex II",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DBF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -588,6 +932,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "text/vnd.debian.copyright",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DGML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DGML",
+   "text": "DGML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -631,12 +983,52 @@
    "when": "2026-12-06"
   }
  ],
+ "DSML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Directory_Services_Markup_Language",
+   "text": "Directory Services Markup Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DSTV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/DSTV_NC",
+   "text": "Format specified by Deutscher Stahlbau-Verband",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DXF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AutoCAD_DXF",
+   "text": "CAD software interoperability file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Darwin Core Archive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Darwin_Core_Archive",
+   "text": "Darwin Core Archive",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Data Package JSON": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.datapackage+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Databank format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Databank_format",
+   "text": "File format for economic time series data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Debian binary package (.deb)": [
@@ -647,11 +1039,27 @@
    "when": "2026-12-07"
   }
  ],
+ "Digital Forensics XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Digital_Forensics_XML",
+   "text": "Digital Forensics XML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "DrawingML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.openxmlformats-officedocument.drawing+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dual Independent Map Encoding": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dual_Independent_Map_Encoding",
+   "text": "Encoding scheme for storing geographical data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -687,6 +1095,14 @@
    "when": "2026-12-06"
   }
  ],
+ "EDIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EDIF",
+   "text": "File format for electronic designs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EMMA": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -703,12 +1119,108 @@
    "when": "2026-12-06"
   }
  ],
+ "EULUMDAT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/EULUMDAT",
+   "text": "Photometric data file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "EXI": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "exi",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Ecological Metadata Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ecological_Metadata_Language",
+   "text": "Standard for understanding the meaning of ecological data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Election Markup Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Election_Markup_Language",
+   "text": "XML standard for election management purposes",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Encoded Archival Context": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Encoded_Archival_Context",
+   "text": "Encoded Archival Context",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Encoded Archival Description": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Encoded_Archival_Description",
+   "text": "Standard for encoding archival record information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enhanced TV Binary Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enhanced_TV_Binary_Interchange_Format",
+   "text": "Enhanced TV Binary Interchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "European Data Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/European_Data_Format",
+   "text": "European Data Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Extensible Binary Meta Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_Binary_Meta_Language",
+   "text": "Generalized file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Extensible Configuration Checklist Description Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_Configuration_Checklist_Description_Format",
+   "text": "Extensible Configuration Checklist Description Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Extensible Data Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_Data_Format",
+   "text": "Scientific document format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FASTA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FASTA_format",
+   "text": "File format for DNA or protein sequences",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FASTQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FASTQ_format",
+   "text": "File format for sequences and quality scores",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "FDF": [
@@ -766,6 +1278,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FIBEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fibex",
+   "text": "Fibex",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FITS": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -782,6 +1302,14 @@
    "when": "2026-12-06"
   }
  ],
+ "FictionBook": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FictionBook",
+   "text": "Open XML-based e-book file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "FlexBuffers": [
   {
    "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
@@ -790,12 +1318,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Flow Cytometry Standard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Flow_Cytometry_Standard",
+   "text": "Data file standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FpML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FpML",
+   "text": "XML-based markup language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Frictionless Data Resource JSON": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.dataresource+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FundsXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FundsXML",
+   "text": "Data standard for fund managers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "FutoIn CBOR": [
@@ -811,6 +1363,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.futoin+json",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GDSII": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GDSII",
+   "text": "Database file format for data exchange of integrated circuit layout artwork",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -830,12 +1390,36 @@
    "when": "2026-12-07"
   }
  ],
+ "GENDEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GENDEX",
+   "text": "Genealogical file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GESMES/TS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GESMES/TS",
+   "text": "GESMES/TS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GFF3": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "gff3",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GGUF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GGUF",
+   "text": "Binary file format for storing machine-learning models",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GLB": [
@@ -854,12 +1438,84 @@
    "when": "2026-12-06"
   }
  ],
+ "GPS Exchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GPS_Exchange_Format",
+   "text": "Family of open GPS file formats",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "GRIB": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "grib",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "GTFS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GTFS",
+   "text": "Data standard for public transport information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GTFS Realtime": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GTFS_Realtime",
+   "text": "Standard for real-time public transport data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GXL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GXL",
+   "text": "GXL",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gene Transfer Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gene_transfer_format",
+   "text": "File format for genomic features",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "General Data Format for Biomedical Signals": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General_Data_Format_for_Biomedical_Signals",
+   "text": "General Data Format for Biomedical Signals",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "General Exchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General_Exchange_Format",
+   "text": "File exchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "General Feature Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/General_feature_format",
+   "text": "File format for genomic features",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generic Sensor Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Generic_sensor_format",
+   "text": "Generic sensor format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "GeoJSON Text Sequence": [
@@ -910,6 +1566,30 @@
    "when": "2026-12-07"
   }
  ],
+ "Graph Modelling Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Graph_Modelling_Language",
+   "text": "ASCII-based file format for describing graphs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GraphML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GraphML",
+   "text": "File format for graphs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Green Building XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Green_Building_XML",
+   "text": "Open schema developed to facilitate transfer of building data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HAL": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -932,6 +1612,14 @@
    "text": "vnd.hal+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "HAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HAR_%28file_format%29",
+   "text": "JSON-formatted archive file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "HDF4": [
@@ -972,6 +1660,38 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.HandHeld-Entertainment+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Harwell-Boeing File Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Harwell-Boeing_file_format",
+   "text": "Harwell-Boeing file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hierarchical Data Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hierarchical_Data_Format",
+   "text": "Set of file formats",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 1849": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_1849",
+   "text": "XML format for the interchange of high volume event data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IGC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IGC_%28file_format%29",
+   "text": "IGC (file format)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1055,6 +1775,14 @@
    "when": "2026-12-07"
   }
  ],
+ "IPTC Information Interchange Model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IPTC_Information_Interchange_Model",
+   "text": "Metadata format used in digital files",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ISO 11783-10 Task Data": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1071,12 +1799,84 @@
    "when": "2026-12-07"
   }
  ],
+ "ISO 2709": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ISO_2709",
+   "text": "International standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IXML",
+   "text": "Sound metadata standard for Broadcast Wave Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Incident Object Description Exchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Incident_Object_Description_Exchange_Format",
+   "text": "Incident Object Description Exchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Industry Foundation Classes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Industry_Foundation_Classes",
+   "text": "CAD data exchange file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ink Serialized Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ink_Serialized_Format",
+   "text": "File format to store input from a stylus",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "InkML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/inkml+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Intel HEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intel_HEX",
+   "text": "File format for conveying binary information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interchange File Format (IFF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Interchange_File_Format",
+   "text": "Container file format introduced by Electronic Arts and Commodore",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intrusion Detection Message Exchange Format (IDMEF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intrusion_Detection_Message_Exchange_Format",
+   "text": "Intrusion Detection Message Exchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intuit Interchange Format (IIF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Intuit_Interchange_Format",
+   "text": "Intuit Interchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "JCAMP-DX": [
@@ -1116,6 +1916,14 @@
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
    "text": "ECMA-404",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON Feed": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JSON_Feed",
+   "text": "Web feed format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1238,6 +2046,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Job Definition Format (JDF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Job_Definition_Format",
+   "text": "Job Definition Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "KDE KChart (.chart)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1262,6 +2078,22 @@
    "when": "2026-12-06"
   }
  ],
+ "KLV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KLV",
+   "text": "Data encoding standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KMEHR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/KMEHR",
+   "text": "KMEHR",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "KML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1276,6 +2108,14 @@
    "text": "vnd.google-earth.kmz",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Keyhole Markup Language (KML)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Keyhole_Markup_Language",
+   "text": "XML notation for geographic features",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Kryo": [
@@ -1318,6 +2158,38 @@
    "when": "2026-12-06"
   }
  ],
+ "LDAP Data Interchange Format (LDIF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LDAP_Data_Interchange_Format",
+   "text": "Standard plain text data interchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LIDO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LIDO",
+   "text": "XML schema for describing museum or collection objects",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LandXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LandXML",
+   "text": "File format for the exchange of civil engineering and land survey data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Legal Electronic Data Exchange Standard (LEDES)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Legal_Electronic_Data_Exchange_Standard",
+   "text": "Legal Electronic Data Exchange Standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Linkset": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1332,6 +2204,14 @@
    "text": "linkset+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Log ASCII Standard (LAS)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Log_ASCII_standard",
+   "text": "Log ASCII standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Lottie": [
@@ -1363,6 +2243,22 @@
    "text": "vnd.oma.lwm2m+tlv",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "M3U": [
+  {
+   "source": "https://en.wikipedia.org/wiki/M3U",
+   "text": "Computer file format for a multimedia playlist",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MAB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Maschinelles_Austauschformat_f%C3%BCr_Bibliotheken",
+   "text": "Bibliographic data exchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MARC": [
@@ -1403,6 +2299,14 @@
    "text": "application/vnd.mdl",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "METAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/METAR",
+   "text": "Format for weather reports used in aviation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "METS": [
@@ -1460,12 +2364,60 @@
    "when": "2026-12-06"
   }
  ],
+ "MPP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MPP_%28file_format%29",
+   "text": "Microsoft Project file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MPX (Microsoft Project Exchange File Format)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MPX_Microsoft_Project_Exchange_File_Format",
+   "text": "MPX Microsoft Project Exchange File Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MT940": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MT940",
+   "text": "Message format used by the SWIFT network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MTOM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
    "text": "MTOM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "MacBinary": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacBinary",
+   "text": "MacBinary",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Management Information Format (MIF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Management_Information_Format",
+   "text": "Format describing hardware or software component",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MapInfo Interchange Format (MIF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MapInfo_Interchange_Format",
+   "text": "MapInfo Interchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Mapbox Vector Tile": [
@@ -1500,6 +2452,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Matrix Market exchange format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrix_Market_exchange_formats",
+   "text": "Matrix Market exchange formats",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MaxMind DB": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1508,11 +2468,43 @@
    "when": "2026-12-06"
   }
  ],
+ "Meta Content Framework": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Meta_Content_Framework",
+   "text": "Meta Content Framework",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Metalink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Metalink",
+   "text": "File format that describes one or more computer files available for download",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Metalink 4": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/metalink4+xml",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Metro 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Metro_2_format",
+   "text": "Metro 2 format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MicroDVD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MicroDVD",
+   "text": "MicroDVD",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1538,6 +2530,22 @@
    "text": "model/vnd.moml+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Molden": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Molden",
+   "text": "Molden",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mork": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mork_%28file_format%29",
+   "text": "Mork (file format)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MusicXML": [
@@ -1572,6 +2580,22 @@
    "when": "2026-12-06"
   }
  ],
+ "NDR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Network_Data_Representation",
+   "text": "Network Data Representation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NEXUS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nexus_file",
+   "text": "File format used in bioinformatics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "NIFF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1594,6 +2618,62 @@
    "text": "application/nlsml+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "NMR-STAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NMR-STAR_file_format",
+   "text": "NMR-STAR file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NNEF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Neural_Network_Exchange_Format",
+   "text": "Artificial neural network data exchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NZB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NZB",
+   "text": "XML-based file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "National Transfer Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/National_Transfer_Format",
+   "text": "National Transfer Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NeTEx": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NeTEx",
+   "text": "XML file format for public transport",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NeXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NeXML_format",
+   "text": "File format for phylogenetics data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Newick": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Newick_format",
+   "text": "Notation for tree data structures",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "NewsML": [
@@ -1620,12 +2700,44 @@
    "when": "2026-12-06"
   }
  ],
+ "ODB++": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ODB%2B%2B",
+   "text": "Proprietary CAD-to-CAM data exchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ODDL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Data_Description_Language",
+   "text": "Open Data Description Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ODX": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "ODX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OFX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Financial_Exchange",
+   "text": "Financial information file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OIOXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OIOXML",
+   "text": "OIOXML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "OMA LwM2M CBOR": [
@@ -1652,6 +2764,22 @@
    "when": "2026-12-07"
   }
  ],
+ "ONIX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ONIX_%28publishing_protocol%29",
+   "text": "XML standard metadata format for book trade usage",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ONNX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Neural_Network_Exchange",
+   "text": "Open-source artificial intelligence ecosystem",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OPC Relationships Part (Office Open XML)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1668,12 +2796,68 @@
    "when": "2026-12-06"
   }
  ],
+ "OPDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Open_Publication_Distribution_System",
+   "text": "Web syndication format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OPML",
+   "text": "XML format for outlines",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Object Description Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Object_Description_Language",
+   "text": "Object Description Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Office Open XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "text": "Family of document file formats",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenDocument": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenDocument",
+   "text": "XML-based open file format for office applications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "OpenGEX": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "model/vnd.opengex",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "OpenLR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenLR",
+   "text": "Open file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenOffice.org XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenOffice.org_XML",
+   "text": "Default file format for saving files",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "OpenPGP": [
@@ -1724,12 +2908,60 @@
    "when": "2026-12-07"
   }
  ],
+ "PAD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Portable_Application_Description",
+   "text": "Document format for automated software product cataloging",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PAGE XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Page_Analysis_and_Ground_Truth_Elements",
+   "text": "Page Analysis and Ground Truth Elements",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PDB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PDB_%28Palm_OS%29",
+   "text": "Container format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PDN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Portable_Draughts_Notation",
+   "text": "Computer data format for recording draughts games",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PEM": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "pem-certificate-chain",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PFA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Portable_Format_for_Analytics",
+   "text": "Portable Format for Analytics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/People_Finder_Interchange_Format",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PGN": [
@@ -1820,12 +3052,36 @@
    "when": "2026-12-06"
   }
  ],
+ "PMML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Predictive_Model_Markup_Language",
+   "text": "Predictive model interchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "PMTiles": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.pmtiles",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PNML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Petri_Net_Markup_Language",
+   "text": "Petri Net Markup Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PQDIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PQDIF",
+   "text": "File format for electrical measurements",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "PROV-N": [
@@ -1842,6 +3098,14 @@
    "text": "provenance+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "PVL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Parameter_Value_Language",
+   "text": "Parameter Value Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Parasolid XT (binary)": [
@@ -1876,6 +3140,14 @@
    "when": "2026-12-07"
   }
  ],
+ "PhyloXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PhyloXML",
+   "text": "XML language variant",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Pickle (protocol 4)": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
@@ -1889,6 +3161,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "RFC 9457",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Protein Data Bank": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Protein_Data_Bank_%28file_format%29",
+   "text": "File format for protein data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1940,11 +3220,51 @@
    "when": "2026-12-06"
   }
  ],
+ "QTI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QTI",
+   "text": "Specification for assessment contents and results representation",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QWK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QWK_%28file_format%29",
+   "text": "Offline mail reader format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QuakeML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/QuakeML",
+   "text": "Flexible, extensible and modular XML representation of seismological data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "QuarkXPress project file format": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.Quark.QuarkXPress",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Quicken Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Quicken_Interchange_Format",
+   "text": "File format for financial data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RCFile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RCFile",
+   "text": "Data placement structure",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1972,11 +3292,59 @@
    "when": "2026-12-07"
   }
  ],
+ "RINEX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RINEX",
+   "text": "Receiver Independent Exchange Format for raw satellite navigation system data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RIS_%28file_format%29",
+   "text": "Standardized tag format for references exchange",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RNDF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RNDF",
+   "text": "RNDF",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "RPKI CCR": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "RFC-ietf-sidrops-rpki-ccr-11",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RSS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RSS",
+   "text": "Family of web feed formats",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RailML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RailML",
+   "text": "RailML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Really Simple Discovery": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Really_Simple_Discovery",
+   "text": "XML format and publishing convention for service discovery",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -1988,11 +3356,59 @@
    "when": "2026-12-06"
   }
  ],
+ "Requirements Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Requirements_Interchange_Format",
+   "text": "XML file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Resource Interchange File Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Resource_Interchange_File_Format",
+   "text": "Tagged file structure for multimedia resource files",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RoadXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/RoadXML",
+   "text": "RoadXML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rosette Annotated Data Model": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "model/vnd.rosette.annotated-data-model",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rule Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rule_Interchange_Format",
+   "text": "Interchange format for rule systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SAF-T": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SAF-T",
+   "text": "Data interchange standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SAM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SAM_%28file_format%29",
+   "text": "File format for gene sequences",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2052,12 +3468,36 @@
    "when": "2026-12-06"
   }
  ],
+ "SEG-Y": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SEG-Y",
+   "text": "SEG-Y",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SFD": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.font-fontforge-sfd",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SFZ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SFZ_%28file_format%29",
+   "text": "Plain text file format for storing instrument data for software synthesizers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SIE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SIE_%28file_format%29",
+   "text": "Accounting data file format developed in Sweden",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SMPTE 336M": [
@@ -2124,6 +3564,14 @@
    "when": "2026-12-06"
   }
  ],
+ "SPKAC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SPKAC",
+   "text": "Data format for sending a certificate signing request",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ST2110-41": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2186,6 +3634,30 @@
    "text": "application/swid+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SXML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SXML",
+   "text": "Markup language; alternative syntax for writing XML data as S-expressions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sample and Data Relationship Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sample_and_Data_Relationship_Format",
+   "text": "Sample and Data Relationship Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Self-defining Text Archive and Retrieval": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Self-defining_Text_Archive_and_Retrieval",
+   "text": "File format for structured data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SenML": [
@@ -2292,12 +3764,28 @@
    "when": "2026-12-06"
   }
  ],
+ "SensorML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SensorML",
+   "text": "SensorML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Shapefile": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.shp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Short Payment Descriptor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Short_Payment_Descriptor",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Simple Binary Encoding": [
@@ -2308,12 +3796,68 @@
    "when": "2026-12-06"
   }
  ],
+ "Simple Outline XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Simple_Outline_XML",
+   "text": "Simple Outline XML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Siren": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.siren+json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Sitemaps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sitemaps",
+   "text": "Protocol and file format to list the URLs of a website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Smart Game Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Smart_Game_Format",
+   "text": "File format for recording board games",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Spatial Archive and Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spatial_Archive_and_Interchange_Format",
+   "text": "Historical storage format for geospatial data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Standard Flowgram Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Standard_flowgram_format",
+   "text": "Standard flowgram format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Standard Interchange Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Standard_Interchange_Format",
+   "text": "Standard Interchange Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Standard Test Data Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Standard_Test_Data_Format",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "StationXML": [
@@ -2324,12 +3868,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Stockholm format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Stockholm_format",
+   "text": "File format for biological sequence alignments",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Substation Configuration Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Substation_Configuration_Language",
+   "text": "Format for configuration of electrical substations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "SyncML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.syncml+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Synthetic Biology Open Language": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Synthetic_Biology_Open_Language",
+   "text": "Standard for exchange of biological designs",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "TNEF": [
@@ -2356,6 +3924,22 @@
    "when": "2026-12-06"
   }
  ],
+ "TenDRA Distribution Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TenDRA_Distribution_Format",
+   "text": "TenDRA Distribution Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TermBase eXchange": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TermBase_eXchange",
+   "text": "International standard for terminology exchange",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TimeStampedData": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2372,6 +3956,22 @@
    "when": "2026-12-07"
   }
  ],
+ "Training Center XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Training_Center_XML",
+   "text": "Data exchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Translation Memory eXchange": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Translation_Memory_eXchange",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TriG": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2380,11 +3980,35 @@
    "when": "2026-12-06"
   }
  ],
+ "TriX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TriX_%28serialization_format%29",
+   "text": "TriX (serialization format)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Tripos Mol2": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.sybyl.mol2",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trivial Graph Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trivial_Graph_Format",
+   "text": "Trivial Graph Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trusted Data Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Trusted_Data_Format",
+   "text": "Trusted Data Format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2402,6 +4026,14 @@
    "text": "vnd.etsi.tsl+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Two-Line Element Set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Two-line_element_set",
+   "text": "Orbital data format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "UIC DOSIPAS v1": [
@@ -2425,6 +4057,22 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/EDIFACT",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UNIDOC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/UNIDOC",
+   "text": "XML standard for business transactions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "URDF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/URDF",
+   "text": "Computer format representing a robot model",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2476,11 +4124,75 @@
    "when": "2026-12-07"
   }
  ],
+ "Unified Font Object (UFO)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unified_Font_Object",
+   "text": "XML-based source file format for digital fonts",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Universal Business Language (UBL)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Universal_Business_Language",
+   "text": "Business document open library",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Universal File Format": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Universal_File_Format",
+   "text": "File format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Universal Subtitle Format (USF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Universal_Subtitle_Format",
+   "text": "CoreCodec project",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "VML": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "application/vnd.openxmlformats-officedocument.vmlDrawing",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Value Change Dump (VCD)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Value_change_dump",
+   "text": "Format for dumpfiles generated by EDA logic simulation tools",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Variable Message Format (VMF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Variable_Message_Format",
+   "text": "Military message format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Variant Call Format (VCF)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Variant_Call_Format",
+   "text": "File format for genomic variation data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Video Ad Serving Template (VAST)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Video_Ad_Serving_Template",
+   "text": "Metadata format for video advertising",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2516,6 +4228,38 @@
    "when": "2026-12-06"
   }
  ],
+ "WXXM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WXXM_%28data_model%29",
+   "text": "Markup language which enables the management and distribution of weather data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Web Services Inspection Language (WS-Inspection)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Web_Services_Inspection_Language",
+   "text": "Web Services Inspection Language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Well-known text (WKT)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry",
+   "text": "Computer markup language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Well-known text (WKT) for coordinate reference systems": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Well-known_text_representation_of_coordinate_reference_systems",
+   "text": "Markup language for representing coordinate reference systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "X.509": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2532,12 +4276,44 @@
    "when": "2026-12-06"
   }
  ],
+ "XBRL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XBRL",
+   "text": "Exchange format for business information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XDMF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XDMF",
+   "text": "Data format for high-performance computing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XDXF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XDXF",
+   "text": "XDXF",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "XFDF": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "xfdf",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XGMML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XGMML",
+   "text": "Graph markup language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "XLIFF": [
@@ -2561,6 +4337,14 @@
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "vnd.openxmlformats-officedocument.spreadsheetml.sheet",
    "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XMF (Extensible Music Format)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XMF",
+   "text": "Tree-based digital container format used to bundle music-oriented content",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -2596,6 +4380,22 @@
    "when": "2026-12-07"
   }
  ],
+ "XML Metadata Interchange (XMI)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML_Metadata_Interchange",
+   "text": "Standard of Object Management Group",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XML Telemetric and Command Exchange (XTCE)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML_Telemetric_and_Command_Exchange",
+   "text": "XML based data exchange format for spacecraft telemetry and command meta-data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "XML-RPC": [
   {
    "source": "batch-00.txt line 354",
@@ -2605,12 +4405,68 @@
    "when": "2026-12-06"
   }
  ],
+ "XML-binary Optimized Packaging (XOP)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML-binary_Optimized_Packaging",
+   "text": "XML-binary Optimized Packaging",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XML/EDIFACT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XML/EDIFACT",
+   "text": "Electronic Data Interchange format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XMLTV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XMLTV",
+   "text": "File format for describing TV listings",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XMP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Extensible_Metadata_Platform",
+   "text": "ISO standard",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "XOP": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "xop+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "XOXO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XOXO_%28microformat%29",
+   "text": "XML microformat for outlines",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XPDL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XPDL",
+   "text": "Workflow software format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XRDS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/XRDS",
+   "text": "Document format based on XML",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "YANG data in CBOR": [
@@ -2643,6 +4499,14 @@
    "text": "application/yin+xml",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Zarr": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Zarr_%28data_format%29",
+   "text": "Storage format for multidimensional arrays",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "application/CALS-1840": [
@@ -2725,6 +4589,14 @@
    "when": "2026-12-06"
   }
  ],
+ "hOCR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HOCR",
+   "text": "Open standard for OCR'd text",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "iCalendar": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -2763,6 +4635,14 @@
    "text": "mbox",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mmCIF (Macromolecular Crystallographic Information File)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Macromolecular_Crystallographic_Information_File",
+   "text": "File format used for macromolecular structure data",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "multipart/appledouble": [

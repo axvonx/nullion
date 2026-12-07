@@ -1,0 +1,44 @@
+# Universe routing finds: web-browser
+
+- 360 Secure Browser (×1): **to the Inbox** as 360 Secure Browser (race): Qihoo 360's named Chinese desktop web browser product.
+- 360 Web Browser (×1): **to the Inbox** (judge unsure) as 360 Web Browser (heisenbug): Possibly a loose name for the 360 browser line, but I cannot confirm it as a distinct product.
+- BumperCar (×1): **to the Inbox** (judge unsure) as BumperCar (heisenbug): I do not recognise this as a web browser product.
+- Firefox Portable (×1): **to the Inbox** as Firefox Portable (race): PortableApps.com's named portable distribution of the Firefox browser.
+- Firefox for Android (×1): **to the Inbox** as Firefox for Android (race): Mozilla's named mobile browser product for Android.
+- Firefox version history (×1): not an answer: A release history, not a browser product name.
+- Flow (×1): **to the Inbox** (judge unsure) as Flow (heisenbug): A browser named Flow may exist, but the bare name is too generic for me to confirm.
+- Fluid (×1): not an answer: A macOS tool for making site-specific web app wrappers, which is out of scope.
+- Gollum browser (×1): not an answer: Gollum is a wiki engine; this is not a browser product.
+- History of Internet Explorer (×1): not an answer: A history topic, not a browser product name.
+- History of the Opera web browser (×1): not an answer: A history topic, not a browser product name.
+- HtmlUnit (×1): not an answer: A headless Java library for testing, not a user-facing browser.
+- Internet (×1): not an answer: A generic word, not a named browser product.
+- Internet Explorer 6 (×1): not an answer: A version-numbered release, which is out of scope.
+- Internet Explorer 7 (×1): not an answer: A version-numbered release, which is out of scope.
+- Internet Explorer 8 (×1): not an answer: A version-numbered release, which is out of scope.
+- Internet Explorer for UNIX (×1): **to the Inbox** as Internet Explorer for UNIX (race): Microsoft's named historical UNIX variant of the Internet Explorer browser.
+- Internet Explorer shell (×1): not an answer: A Windows shell integration component, not a browser product.
+- Internet Explorer version history (×1): not an answer: A release history, not a browser product name.
+- JioSphere (×1): **to the Inbox** as JioSphere (heisenbug): Reliance Jio's named web browser app, which I recall from its Jio phone line.
+- Kiwix (×1): not an answer: An offline content reader for wiki archives, not a web browser.
+- Kuniao Browser (×1): **to the Inbox** (judge unsure) as Kuniao Browser (heisenbug): I do not recognise this as a confirmed web browser product.
+- MacChoro (×1): **to the Inbox** (judge unsure) as MacChoro (heisenbug): A Mac browser in the Choro family may exist, but I cannot confirm it.
+- MarioNet split web browser (×1): not an answer: A descriptive phrase, not a named browser product.
+- Meta Quest Browser (×1): **to the Inbox** as Meta Quest Browser (race): Meta's named web browser on its Quest headsets.
+- MultiWeb Internet Browser (×1): **to the Inbox** (judge unsure) as MultiWeb Internet Browser (race): I cannot confirm this as a named browser product, so it goes to review.
+- Naenara (×1): **to the Inbox** as Naenara (race): Naenara is North Korea's national web browser, a real named product.
+- Netscape 6 (×1): not an answer: This is a version-numbered release of Netscape, which the scope excludes.
+- Netscape 7 (×1): not an answer: This is a version-numbered release of Netscape, which the scope excludes.
+- Netscape Browser (×1): not an answer: This is a generic category description, not a distinct product name.
+- Netscape Navigator 2 (×1): not an answer: This is a version-numbered release, which the scope excludes.
+- Netscape Navigator 9 (×1): not an answer: This is a version-numbered release, which the scope excludes.
+- Nokia Xpress (×1): **to the Inbox** as Nokia Xpress (race): Nokia Xpress is a real mobile web browser shipped on Nokia phones.
+- PhantomJS (×1): not an answer: PhantomJS is a headless scripting tool, not a user-facing browser for reading pages.
+- PlayStation Broadband Navigator (×1): **to the Inbox** as PlayStation Broadband Navigator (race): This is a real web browser for the PlayStation 2 console, named as a product.
+- Redcore (×1): **to the Inbox** (judge unsure) as Redcore (race): I cannot confirm this as a named browser product, so it goes to review.
+- SpaceTime (×1): **to the Inbox** (judge unsure) as SpaceTime (heisenbug): I do not recognise this as a browser, so it goes to review.
+- Steel (×1): not an answer: Steel is a headless browser API for software agents, not a user-facing browser.
+- Tuber (×1): **to the Inbox** (judge unsure) as Tuber (heisenbug): I do not recognise this as a browser, so it goes to review.
+- Voyager (×1): **to the Inbox** (judge unsure) as Voyager (race): The name is too generic for me to tell if it is a browser, so it goes to review.
+- WebWhacker (×1): not an answer: WebWhacker is an offline site downloader rather than a browser.
+- XB Browser (×1): **to the Inbox** (judge unsure) as XB Browser (heisenbug): I do not recognise this as a named browser, so it goes to review.

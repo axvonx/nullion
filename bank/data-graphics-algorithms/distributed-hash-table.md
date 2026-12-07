@@ -100,3 +100,6 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Tuotu (suggested: heisenbug)
 - Prefix hash tree (suggested: race)
 - etree (suggested: heisenbug)
+- Cjdns (suggested: race)
+- Elliptics (suggested: race)
+- Skip Graph (suggested: npe)

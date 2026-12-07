@@ -1,4 +1,28 @@
 {
+ "Dsw": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dsw_%28command%29",
+   "text": "Obsolete shell command for deleting files with unutterable names",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Graph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Graph_%28Unix%29",
+   "text": "Unix graphing utility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Speak": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Speak_%28Unix%29",
+   "text": "Unix utility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "addpart": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
@@ -15,11 +39,51 @@
    "when": "2026-12-06"
   }
  ],
+ "aplay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Aplay",
+   "text": "Aplay",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "apropos": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Apropos_%28Unix%29",
+   "text": "Unix command to search man page files",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "arping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Arping",
+   "text": "Software utility for discovery of hosts on a computer network",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "badblocks": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Badblocks",
+   "text": "Linux utility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "bg": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "bioctl": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bioctl",
+   "text": "Generic RAID volume management",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "blockdev": [
@@ -46,12 +110,76 @@
    "when": "2026-12-06"
   }
  ],
+ "chsh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Chsh",
+   "text": "Command on Unix-like operating systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "clear": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Clear_%28Unix%29",
+   "text": "Computer operating system command",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "crypt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Crypt_%28Unix%29",
+   "text": "Obsolete encryption program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "cu": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cu_%28Unix_utility%29",
+   "text": "Software to connect two computers",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "delpart": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "delpart",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "dig": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dig_%28command%29",
+   "text": "Network administration command-line tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "doas": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Doas",
+   "text": "Computer software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "dump": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Dump_%28Unix%29",
+   "text": "Dump (Unix)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eqn": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Eqn_%28software%29",
+   "text": "Preprocessor that formats equations for drawing",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "fc": [
@@ -123,6 +251,14 @@
    "when": "2026-12-06"
   }
  ],
+ "groff": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Groff_%28software%29",
+   "text": "Unix typesetting software used for man pages",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "gunzip": [
   {
    "source": "model memory",
@@ -131,12 +267,44 @@
    "when": "2026-12-06"
   }
  ],
+ "hdparm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hdparm",
+   "text": "Linux command-line program for modifying hard disk drive parameters",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ifconfig": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ifconfig",
+   "text": "Network administration utility in Unix-like operating systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "info": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Info_%28Unix%29",
+   "text": "Command-line documentation and help utility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ionice": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "ionice",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "iostat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Iostat",
+   "text": "Iostat",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "isosize": [
@@ -162,6 +330,14 @@
    "when": "2026-12-06"
   }
  ],
+ "lastlog": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lastlog",
+   "text": "Lastlog",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "linux32": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
@@ -184,6 +360,30 @@
    "text": "lslogins",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "lsof": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lsof",
+   "text": "Computing command",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "lspci": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lspci",
+   "text": "Command that prints information about PCI buses and devices",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "makedepend": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Makedepend",
+   "text": "Makedepend",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "md5": [
@@ -226,12 +426,84 @@
    "when": "2026-12-06"
   }
  ],
+ "modprobe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Modprobe",
+   "text": "Linux program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mpstat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mpstat",
+   "text": "Software that show processor-related statistics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "netcat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Netcat",
+   "text": "Computer networking utility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "nroff": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nroff",
+   "text": "Typesetting language",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "objdump": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Objdump",
+   "text": "Program for displaying information about object files",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "partx": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "partx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pgrep": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pgrep",
+   "text": "Command-line utility that searches and displays named processes",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ping": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ping_%28networking_utility%29",
+   "text": "Network utility used to test the reachability of a host",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "portsnap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Portsnap",
+   "text": "Secure snapshots of FreeBSD ports tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "pstree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pstree",
+   "text": "Unix command that shows the running processes as a tree",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "raw": [
@@ -242,6 +514,22 @@
    "when": "2026-12-06"
   }
  ],
+ "rdate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rdate",
+   "text": "Program for querying time on Unix-like systems",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "refer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Refer_%28software%29",
+   "text": "Reference management software",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "rename.ul": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
@@ -250,12 +538,36 @@
    "when": "2026-12-06"
   }
  ],
+ "route": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Route_%28command%29",
+   "text": "Computer operating system command",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "rsh": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Remote_Shell",
+   "text": "Command-line program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "runuser": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "runuser",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "sar": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sar_%28Unix%29",
+   "text": "Unix command to collect, report or save system activity information",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "setterm": [
@@ -274,6 +586,22 @@
    "when": "2026-12-06"
   }
  ],
+ "spell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Spell_%28Unix%29",
+   "text": "Unix spell checking utility",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ssh-keygen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Ssh-keygen",
+   "text": "Component of Secure Shell",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "sulogin": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
@@ -290,12 +618,52 @@
    "when": "2026-12-06"
   }
  ],
+ "sysctl": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Sysctl",
+   "text": "Unix-like software that manages kernel attributes",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "taskset": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "taskset",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "tc": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tc_%28Linux%29",
+   "text": "Linux user-space utility program",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "tcpdump": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tcpdump",
+   "text": "Data-network packet analyzer",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "tnftp": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Tnftp",
+   "text": "Open-source FTP client",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "true and false": [
+  {
+   "source": "https://en.wikipedia.org/wiki/True_and_false_%28commands%29",
+   "text": "Shell commands that exit immediately with a 0/1 status",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "type": [
@@ -343,11 +711,51 @@
    "when": "2026-12-06"
   }
  ],
+ "vipw": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vipw",
+   "text": "Vipw",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "wait": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "watch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Watch_%28command%29",
+   "text": "GNU command-line tool",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xinit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xinit",
+   "text": "Xinit",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xrdb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xrdb",
+   "text": "Xrdb",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xwd": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Xwd",
+   "text": "Command-line program and file format",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

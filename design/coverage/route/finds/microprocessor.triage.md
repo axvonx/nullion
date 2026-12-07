@@ -1,0 +1,201 @@
+# Universe routing finds: microprocessor
+
+- 1801 series CPU (×1): **to the Inbox** as 1801 series (race): The K1801VM1 and related 1801 chips are single-chip PDP-11-compatible Soviet-era CPUs named in Russian documentation.
+- AMD APU (×1): not an answer: APU is a generic product class (CPU plus GPU), not a named processor.
+- AMD Am9080 (×1): **to the Inbox** as AMD Am9080 (race): AMD's second-source clone of the Intel 8080, a named commercial microprocessor.
+- ARM Cortex-A75 (×1): **to the Inbox** as Arm Cortex-A75 (leak): A named Arm core design, comparable to the Cortex-A53 example.
+- AT&T DSP1 (×1): not an answer: A digital signal processor, which is out of scope.
+- AT&T Hobbit (×1): **to the Inbox** as AT&T Hobbit (race): A commercial 32-bit CPU from AT&T Bell Labs, used in Plan 9 systems and documented in papers.
+- American Microsystems S2000 (×1): **to the Inbox** as American Microsystems S2000 (heisenbug): An early commercial single-chip microprocessor from American Microsystems, named in historical references.
+- Apollo PRISM (×1): not an answer: PRISM was a RISC architecture project that was cancelled and never sold as a commercial chip.
+- Athlon (×1): **to the Inbox** as AMD Athlon (npe): A named AMD x86 processor family used as a chip name.
+- Athlon 64 (×1): **to the Inbox** as AMD Athlon 64 (npe): A named AMD 64-bit processor family, used as a chip name.
+- Baikal CPU (×1): **to the Inbox** as Baikal (race): Refers to the Baikal family of Russian processors (Baikal-T1, Baikal-M), a named design line.
+- Blackfin (×1): not an answer: Analog Devices' Blackfin is a DSP architecture, which is out of scope.
+- COP400 (×1): not an answer: A National Semiconductor microcontroller family, which is out of scope.
+- COP8 (×1): not an answer: A National Semiconductor microcontroller family, which is out of scope.
+- CSG 65CE02 (×1): **to the Inbox** as CSG 65CE02 (race): A CMOS 6502-compatible CPU from CSG, documented in Commodore and CSG datasheets.
+- Capricorn (×1): **to the Inbox** (judge unsure) as Capricorn (heisenbug): Not recognised as a named processor, so it needs review.
+- Cell microprocessor implementations (×1): **to the Inbox** as Cell Broadband Engine (npe): Refers to the named Cell processor from Sony, Toshiba and IBM, though the wording is generic.
+- Clarkdale (×1): **to the Inbox** as Clarkdale (heisenbug): An Intel codename for a 32nm processor design, used in Intel documentation.
+- Cyrix 5x86 (×1): **to the Inbox** as Cyrix 5x86 (race): A named Cyrix x86 processor.
+- Cyrix 6x86 (×1): **to the Inbox** as Cyrix 6x86 (race): A named Cyrix x86 processor, also sold as the M1.
+- Cyrix Cx486SLC (×1): **to the Inbox** as Cyrix Cx486SLC (race): A named Cyrix 486-class processor with a model name.
+- DS80C390 (×1): not an answer: A Dallas Semiconductor microcontroller, which is out of scope.
+- DragonBall (×1): **to the Inbox** as Motorola DragonBall (race): A 68000-core processor family that Motorola's documentation calls a microprocessor.
+- ELVEES Multicore (×1): **to the Inbox** (judge unsure) as ELVEES Multicore (heisenbug): A Russian multicore family that appears DSP-oriented, so it may be out of scope; needs review.
+- ERC32 (×1): **to the Inbox** as ERC32 (heisenbug): A SPARC V7 single-chip processor for space use, named in ESA documentation.
+- ETRAX CRIS (×1): **to the Inbox** as ETRAX CRIS (race): Axis Communications' 32-bit CRIS processor core, used in the ETRAX chip family.
+- Elbrus-2S+ (×1): **to the Inbox** as Elbrus-2S+ (race): A named model in the Russian Elbrus microprocessor line from MCST.
+- Elbrus-8S (×1): **to the Inbox** as Elbrus-8S (race): A named model in the Russian Elbrus microprocessor line from MCST.
+- Elbrus 2000 (×1): **to the Inbox** as Elbrus-2000 (race): A named model in the Russian Elbrus microprocessor line from MCST.
+- EnCore Processor (×1): **to the Inbox** (judge unsure) as EnCore Processor (heisenbug): I do not reliably recognise this open-source core, so it needs a reviewer's check.
+- Epyc (×1): not an answer: A product line from AMD, which the scope puts out alongside Ryzen and Core.
+- Essex SX 200 (×1): **to the Inbox** (judge unsure) as Essex SX 200 (heisenbug): I do not recognise this name, so it needs a reviewer's check.
+- FeiTeng (×1): **to the Inbox** as FeiTeng (race): The FeiTeng (Phytium) line of ARM-compatible server and desktop processors.
+- Ferranti F100-L (×1): **to the Inbox** as Ferranti F100-L (heisenbug): Ferranti's 1975 single-chip 16-bit microprocessor.
+- Four-Phase Systems AL1 (×1): **to the Inbox** as Four-Phase Systems AL1 (heisenbug): Four-Phase Systems' 1974 8-bit single-chip microprocessor.
+- Fujitsu A64FX (×1): **to the Inbox** as Fujitsu A64FX (race): Fujitsu's Arm-based processor used in the Fugaku supercomputer.
+- GA144 (×1): **to the Inbox** (judge unsure) as GA144 (heisenbug): A GreenArrays multi-core chip, and it is unclear whether the scope treats it as a processor or a part number.
+- Gekko (×1): **to the Inbox** as Gekko (race): The IBM-designed PowerPC processor codenamed Gekko, used in the Nintendo GameCube.
+- General Instrument CP1600 (×1): **to the Inbox** as General Instrument CP1600 (race): A 16-bit microprocessor listed in the scope's examples.
+- H8 Family (×1): not an answer: The Hitachi H8 is a microcontroller family, which the scope puts out.
+- HAL SPARC64 (×1): **to the Inbox** as HAL SPARC64 (heisenbug): The SPARC64 processor from HAL Computer Systems.
+- HP Focus (×1): **to the Inbox** (judge unsure) as HP Focus (heisenbug): I am unsure whether this is a Hewlett-Packard processor or something else, so it needs a reviewer's check.
+- HP Saturn (×1): **to the Inbox** as HP Saturn (race): The 4-bit single-chip processor used in Hewlett-Packard's HP-48 calculators.
+- Hewlett-Packard Nanoprocessor (×1): **to the Inbox** (judge unsure) as Hewlett-Packard Nanoprocessor (heisenbug): I am unsure whether this is a standalone processor or microcode hardware, so it needs a reviewer's check.
+- Hitachi 6309 (×1): **to the Inbox** as Hitachi 6309 (race): Hitachi's enhanced 6809-compatible microprocessor (HD6309).
+- Hitachi HD64180 (×1): **to the Inbox** as Hitachi HD64180 (race): Hitachi's single-chip Z80-compatible processor.
+- Hudson Soft HuC6280 (×1): **to the Inbox** as Hudson Soft HuC6280 (heisenbug): The 65C02-derived CPU used in the PC Engine console.
+- HyperSPARC (×1): **to the Inbox** as HyperSPARC (heisenbug): The SPARC processor line from Ross Technology.
+- I486SX (×1): not an answer: A model or SKU variant of the Intel 486, which the scope puts out as a part number.
+- I486 OverDrive (×1): not an answer: An Intel upgrade product or SKU, which the scope puts out as a part number.
+- IBM RAD6000 (×1): **to the Inbox** as IBM RAD6000 (race): A radiation-hardened PowerPC-based processor made by IBM for space and military use.
+- IBM Rivina (×1): **to the Inbox** (judge unsure) as IBM Rivina (heisenbug): Not recognised as a named processor; needs reviewer check.
+- Intel 8061 (×1): **to the Inbox** (judge unsure) as Intel 8061 (heisenbug): Unsure whether this is a processor, a microcontroller or another part.
+- Intel 8087 (×1): not an answer: A floating-point coprocessor, which is a support chip rather than a CPU.
+- Intel Atom (×1): not an answer: A brand and product line covering many chips, not a single named design.
+- Intel Core (×1): not an answer: A brand name, which is out of scope.
+- Intel Core 2 (×1): not an answer: A brand and product line, which is out of scope.
+- Intel DX2 (×1): not an answer: A marketing name for a 486 variant, which counts as a part variant and is out of scope.
+- Intel DX4 (×1): not an answer: A marketing name for a 486 variant, which counts as a part variant and is out of scope.
+- Intel Ivy Bridge–based Xeon microprocessors (×1): not an answer: A Xeon product line described by microarchitecture, not a single named design.
+- Intel MCS-296 (×1): not an answer: A 16-bit microcontroller, which is out of scope.
+- Intel MCS-51 (×1): not an answer: A microcontroller family and instruction-set name, which is out of scope.
+- Intel Sandy Bridge-based Xeon microprocessors (×1): not an answer: A Xeon product line described by microarchitecture, not a single named design.
+- K1810VM86 (×1): **to the Inbox** as K1810VM86 (heisenbug): A Soviet-era clone of the Intel 8086 microprocessor.
+- KOMDIV-32 (×1): **to the Inbox** as KOMDIV-32 (heisenbug): A Russian 32-bit RISC microprocessor from the KOMDIV family.
+- KOMDIV-64 (×1): **to the Inbox** as KOMDIV-64 (heisenbug): A Russian 64-bit microprocessor from the KOMDIV family.
+- KR580VM80A (×1): **to the Inbox** as KR580VM80A (race): A Soviet-era clone of the Intel 8080 microprocessor.
+- List of AMD Am2900 and Am29000 families (×1): not an answer: A Wikipedia-style list title, which is page text rather than a processor name.
+- List of AMD Athlon XP processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD Athlon processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD K5 processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD K6 processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD Opteron processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD Ryzen processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD Sempron processors (×1): not an answer: A list title, which is page text rather than a processor name.
+- List of AMD Turion processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Atom processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Celeron processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Itanium processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Pentium 4 processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Pentium D processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Pentium III processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Pentium II processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of Intel Pentium Pro processors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of VIA C3 microprocessors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of VIA C7 microprocessors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of VIA Eden microprocessors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- List of VIA Nano microprocessors (×1): not an answer: A Wikipedia list title, not the name of a single processor.
+- MB86900 (×1): **to the Inbox** as MB86900 (race): Fujitsu's SPARC microprocessor, documented in Fujitsu and SPARC literature as a single-chip CPU.
+- MC68340 (×1): **to the Inbox** (judge unsure) as MC68340 (race): Motorola's 68000-core integrated processor, but it may be classed as a microcontroller, which the scope excludes.
+- MCST-R1000 (×1): **to the Inbox** as MCST-R1000 (heisenbug): A SPARC-compatible microprocessor from the Russian MCST design center.
+- MCST-R2000 (×1): **to the Inbox** as MCST-R2000 (heisenbug): A SPARC-compatible microprocessor from the Russian MCST design center.
+- MCST-R500S (×1): **to the Inbox** as MCST-R500S (heisenbug): A SPARC-compatible microprocessor from the Russian MCST design center.
+- MMN80CPU (×1): **to the Inbox** (judge unsure) as MMN80CPU (heisenbug): I do not recognise this name and cannot tell whether it is a processor, a part number or a page label.
+- MN103 (×1): **to the Inbox** (judge unsure) as MN103 (race): Panasonic's MN103 family, which may be a microcontroller series or a processor family depending on the source.
+- MOS Technology 6507 (×1): **to the Inbox** as MOS Technology 6507 (leak): A 6502-family CPU with a 13-bit address bus, used in the Atari 2600.
+- MOS Technology 6508 (×1): **to the Inbox** as MOS Technology 6508 (heisenbug): A 6502-family MOS microprocessor documented in MOS Technology datasheets.
+- MOS Technology 6509 (×1): **to the Inbox** as MOS Technology 6509 (heisenbug): A 6502-family MOS microprocessor with extended addressing, documented in MOS Technology datasheets.
+- MOS Technology 6510 (×1): **to the Inbox** as MOS Technology 6510 (leak): The 6502-family CPU with an I/O port, used in the Commodore 64.
+- MOS Technology 8502 (×1): **to the Inbox** as MOS Technology 8502 (race): The 6502-family CPU used in the Commodore 128, documented by MOS Technology.
+- MP6 (×1): **to the Inbox** (judge unsure) as MP6 (heisenbug): I do not recognise this as a named processor.
+- MPC5xx (×1): not an answer: A family of Freescale/NXP microcontrollers, which are out of scope.
+- MPT8080 (×1): **to the Inbox** (judge unsure) as MPT8080 (heisenbug): I do not recognise this as a named processor.
+- MediaGX (×1): **to the Inbox** as MediaGX (leak): A single-chip x86 CPU with integrated graphics, sold by Cyrix and National Semiconductor.
+- MicroSPARC (×1): **to the Inbox** as microSPARC (leak): Sun's single-chip SPARC processor, sold as microSPARC I and II.
+- Mongoose-V (×1): **to the Inbox** as Mongoose-V (race): A radiation-hardened MIPS R3000-based processor for NASA spacecraft.
+- Mostek 5065 (×1): **to the Inbox** (judge unsure) as Mostek 5065 (heisenbug): I do not recognise this as a named processor.
+- Motorola 56000 (×1): not an answer: The 56000 is a DSP family, which is out of scope.
+- Motorola 68000 series (×1): the model's name 'Motorola 68000' is already in the bank: The 68000 processor family, a well-known 16/32-bit microprocessor line.
+- Motorola 68008 (×1): **to the Inbox** as Motorola 68008 (race): An 8-bit-bus variant of the 68000 sold as its own chip.
+- Motorola 6800 family (×1): the model's name 'Motorola 6800' is already in the bank: The 6800 8-bit microprocessor and its family.
+- Motorola 68010 (×1): **to the Inbox** as Motorola 68010 (race): A 68000 variant with added virtual-memory support, sold as a processor.
+- Motorola 68HC12 (×1): not an answer: A microcontroller family, which is out of scope.
+- Motorola 68HC16 (×1): not an answer: A microcontroller family, which is out of scope.
+- Motorola 88100 (×1): **to the Inbox** as Motorola 88100 (race): The first chip of the 88000 RISC microprocessor family.
+- Motorola 96000 (×1): not an answer: The 96000 is a DSP family, which is out of scope.
+- Motorola MC10800 (×1): **to the Inbox** as Motorola MC10800 (heisenbug): A Motorola ECL bipolar 4-bit microprocessor chip.
+- Motorola MC14500 (×1): **to the Inbox** as Motorola MC14500 (heisenbug): The MC14500B, a one-bit industrial control unit described as a microprocessor.
+- Motorola S08 (×1): not an answer: An 8-bit microcontroller family, which is out of scope.
+- Multiclet (×1): **to the Inbox** as Multiclet (heisenbug): The Multiclet P1 multicore processor, a commercial Russian chip.
+- NEC SX-Aurora TSUBASA (×1): not an answer: A product line of vector accelerator cards, not a named processor chip.
+- NXP ColdFire (×1): **to the Inbox** as ColdFire (race): The ColdFire processor family, a Motorola/NXP 32-bit CPU line.
+- National Semiconductor PACE (×1): **to the Inbox** as National Semiconductor PACE (heisenbug): The PACE 16-bit microprocessor from National Semiconductor.
+- National Semiconductor SC/MP (×1): **to the Inbox** as National Semiconductor SC/MP (race): The SC/MP 8-bit microprocessor from National Semiconductor.
+- NeuroMatrix (×1): not an answer: The NeuroMatrix line is marketed as a DSP family, which is out of scope.
+- Nova Lake (×1): **to the Inbox** as Nova Lake (race): Intel's desktop CPU codename, a named processor design/microarchitecture generation.
+- Opteron (×1): **to the Inbox** as Opteron (leak): AMD's named server processor family used as a chip name.
+- PIC microcontrollers (×1): not an answer: Microcontrollers are out of scope.
+- Parallax Propeller (×1): not an answer: Parallax calls it a microcontroller, which is out of scope.
+- Parallax SX (×1): not an answer: Parallax SX parts are microcontrollers, which are out of scope.
+- Pentium (×1): not an answer: Intel brand name, explicitly out of scope.
+- Pentium OverDrive (×1): not an answer: A product line under the out-of-scope Pentium brand.
+- Philips 68070 (×1): **to the Inbox** as Philips 68070 (race): Philips' 68000-based CMOS microprocessor, used in CD-i.
+- PicoBlaze (×1): **to the Inbox** (judge unsure) as PicoBlaze (race): Xilinx soft core that its docs often describe as a microcontroller, so the scope rule is unclear.
+- PowerPC 5000 (×1): **to the Inbox** (judge unsure) as PowerPC 5000 (heisenbug): I do not recognise a PowerPC 5000 processor designation.
+- PowerPC 7xx (×1): **to the Inbox** as PowerPC 7xx (race): The 7xx family designation for Freescale/IBM PowerPC G3-era processors.
+- PowerPC G4 (×1): **to the Inbox** as PowerPC G4 (npe): Apple's marketing name for PowerPC 7400/7450 processors.
+- PowerPC e200 (×1): **to the Inbox** as PowerPC e200 (race): Freescale's named e200 PowerPC processor core design.
+- PowerPC e5500 (×1): **to the Inbox** as PowerPC e5500 (race): Freescale's named e5500 PowerPC core, used in QorIQ processors.
+- PowerPC e600 (×1): **to the Inbox** as PowerPC e600 (race): Freescale's named e600 PowerPC core, used in MPC7448 and MPC8641D.
+- PowerPC e6500 (×1): **to the Inbox** as PowerPC e6500 (race): Freescale's named e6500 PowerPC core, used in QorIQ T-series processors.
+- PowerQUICC (×1): **to the Inbox** as PowerQUICC (leak): Freescale/NXP family of PowerPC-based communications microprocessors.
+- QUICC (×1): **to the Inbox** as QUICC (race): Motorola family name for the 68360-based communications processors.
+- QorIQ (×1): **to the Inbox** as QorIQ (leak): NXP's named family of multicore Power Architecture processors.
+- Qorivva (×1): not an answer: NXP's automotive family of microcontrollers, which are out of scope.
+- Qualcomm Hexagon (×1): not an answer: A DSP architecture, which is out of scope.
+- R2000 microprocessor (×1): the model's name 'MIPS R2000' is already in the bank: MIPS's R2000 microprocessor, a named historical RISC chip.
+- R6000 (×1): **to the Inbox** as MIPS R6000 (heisenbug): MIPS's ECL-based R6000 processor from the late 1980s.
+- R800 (×1): **to the Inbox** as R800 (heisenbug): The Z80-compatible CPU in the MSX turbo R, a named processor.
+- R8C (×1): not an answer: Renesas's R8C family of 16-bit microcontrollers, which are out of scope.
+- R8C Tiny (×1): not an answer: Renesas R8C/Tiny is a microcontroller family, which is out of scope.
+- RAD5500 (×1): **to the Inbox** as RAD5500 (race): BAE Systems' radiation-hardened 64-bit PowerPC-based processor.
+- RAD750 (×1): **to the Inbox** as RAD750 (leak): BAE Systems' radiation-hardened PowerPC 750-based processor, used on Mars rovers.
+- RHPPC (×1): **to the Inbox** as RHPPC (race): Honeywell's radiation-hardened PowerPC processor.
+- RIPAC (×1): **to the Inbox** (judge unsure) as RIPAC (heisenbug): Name not recognised as a processor; needs reviewer check.
+- RL78 (×1): not an answer: Renesas RL78 is a 16-bit microcontroller family, which is out of scope.
+- Rabbit 2000 (×1): **to the Inbox** as Rabbit 2000 (race): Rabbit Semiconductor's 8-bit microprocessor, Z80-derived design.
+- RapidCAD (×1): not an answer: A CAD software product, not a processor.
+- Ricoh 5A22 (×1): **to the Inbox** as Ricoh 5A22 (race): Ricoh's 65C816-based CPU used in the Super Nintendo.
+- Rockwell PPS-8 (×1): **to the Inbox** as Rockwell PPS-8 (heisenbug): Rockwell's PPS-8 microprocessor, a successor to the PPS-4 family.
+- SPARC T series (×1): **to the Inbox** as SPARC T series (race): Sun/Oracle's named SPARC processor family (UltraSPARC T1 onward).
+- SPARClite (×1): **to the Inbox** as SPARClite (heisenbug): Fujitsu's embedded SPARC processor family, named as chips in its datasheets.
+- Signetics 8X300 (×1): **to the Inbox** as Signetics 8X300 (heisenbug): Signetics' 8-bit microprocessor.
+- Sitara ARM processor (×1): not an answer: Sitara is a TI product line and SoC brand name, which is out of scope.
+- Sony Handheld Engine (×1): **to the Inbox** (judge unsure) as Sony Handheld Engine (heisenbug): Sony's PSP custom chip; unclear whether it counts as a processor or an SoC marketing name.
+- SpursEngine (×1): **to the Inbox** (judge unsure) as SpursEngine (heisenbug): Toshiba's SPE-based media processor; unclear whether it falls under the DSP/GPU exclusion.
+- Stealey (×1): **to the Inbox** as Stealey (heisenbug): Intel's codename for an Atom x86 processor design.
+- Sunway (×1): **to the Inbox** as Sunway (race): Chinese Sunway (ShenWei) processor family.
+- Sunway SW26010 (×1): **to the Inbox** as Sunway SW26010 (race): Chinese manycore processor used in the Sunway TaihuLight supercomputer.
+- TILE-Gx (×1): **to the Inbox** as TILE-Gx (race): Tilera's TILE-Gx multicore processor family.
+- TI MSP432 (×1): not an answer: A 32-bit microcontroller, which is out of scope.
+- TMS320 (×1): not an answer: TI's DSP family, which is out of scope.
+- TMS34010 (×1): **to the Inbox** as TMS34010 (heisenbug): TI's programmable 32-bit graphics system processor, a general-purpose CPU with graphics instructions.
+- TMS7000 (×1): not an answer: TI's 8-bit microcontroller family, which is out of scope.
+- TigerSHARC (×1): not an answer: Analog Devices' DSP family, which is out of scope.
+- Transmeta Efficeon (×1): **to the Inbox** as Transmeta Efficeon (leak): Transmeta's named x86-compatible VLIW/Code Morphing processor, sold as a commercial chip.
+- TriMedia (×1): not an answer: Philips TriMedia is a media processor (DSP-class), which the scope excludes.
+- TurboSPARC (×1): **to the Inbox** (judge unsure) as TurboSPARC (heisenbug): Appears to be a SPARC-compatible CPU name, but I cannot confirm its details.
+- U80601 (×1): not an answer: Intel-style part number, which the scope excludes.
+- U80701 (×1): not an answer: Intel-style part number, which the scope excludes.
+- U880 (×1): **to the Inbox** as U880 (race): East German (VEB Robotron) licensed Z80 clone sold as a single-chip CPU.
+- UMC Green CPU (×1): **to the Inbox** as UMC Green CPU (heisenbug): United Microelectronics' named low-power 486-compatible x86 processor.
+- UltraSPARC II (×1): **to the Inbox** as UltraSPARC II (leak): Sun's named 64-bit SPARC processor, a commercial chip family.
+- VEGA Microprocessors (×1): **to the Inbox** (judge unsure) as VEGA Microprocessors (heisenbug): Reads as a company name, but it may refer to a named processor line; I cannot tell.
+- VIA C3 (×1): **to the Inbox** as VIA C3 (leak): VIA's named x86 processor family (Samuel, Ezra, Nehemiah).
+- VIA C7 (×1): **to the Inbox** as VIA C7 (leak): VIA's named low-power x86 processor family (Esther).
+- VIA Eden (×1): **to the Inbox** as VIA Eden (race): VIA's named processor brand used as a chip name.
+- VIA Nano (×1): **to the Inbox** as VIA Nano (leak): VIA's named x86 processor family.
+- VIPER microprocessor (×1): **to the Inbox** as VIPER (race): RSRE's named fault-tolerant single-chip processor documented in papers.
+- WDC 65C02 (×1): **to the Inbox** as WDC 65C02 (race): Western Design Center's named CMOS 6502-family microprocessor.
+- WDC 65C816 (×1): **to the Inbox** as WDC 65C816 (race): Western Design Center's named 16-bit 65816 microprocessor.
+- Wolfdale (×1): **to the Inbox** as Wolfdale (race): Intel's named 45nm Core 2 processor design codename.
+- X704 (×1): **to the Inbox** (judge unsure) as X704 (heisenbug): I do not recognise this name, so I cannot tell whether it is a processor.
+- XC2000 family (×1): not an answer: Infineon's XC2000 is a microcontroller family, which the scope excludes.
+- Xeon Phi (×1): **to the Inbox** as Xeon Phi (leak): Intel's named many-core x86 processor line (Knights Corner, Knights Landing).
+- Z80182 (×1): **to the Inbox** as Z80182 (race): Zilog's named Z180-family processor model.
+- Zilog Z280 (×1): **to the Inbox** as Zilog Z280 (race): Zilog's named 16-bit enhanced Z80 successor microprocessor.
+- Zilog Z8 (×1): not an answer: Zilog's Z8 is marketed as a single-chip microcontroller, which the scope excludes.
+- Zilog eZ80 (×1): **to the Inbox** (judge unsure) as eZ80 (race): Zilog's eZ80 has a CPU core but is mostly sold as a microcontroller family; the classification is unclear.

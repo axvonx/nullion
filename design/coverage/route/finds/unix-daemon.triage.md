@@ -1,0 +1,21 @@
+# Universe routing finds: unix-daemon
+
+- Automounter (×1): **to the Inbox** (judge unsure) as Automounter (race): A generic category name that could mean automountd or another automounter, so a reviewer should decide.
+- BIRD Internet Routing Daemon (×1): the model's name 'BIRD' is already in the bank: BIRD is a Unix routing daemon (bird/bird6) with its own project name.
+- Berkeley Automounter (×1): **to the Inbox** as amd (heisenbug): The Berkeley Automounter was the original name of the amd automounter daemon from am-utils.
+- Devfsd (×1): **to the Inbox** as devfsd (race): devfsd is the Linux device filesystem daemon that ran with devfs.
+- DeviceKit (×1): **to the Inbox** (judge unsure) as DeviceKit (heisenbug): DeviceKit is a suite of projects whose daemons (such as devkit-disks-daemon) are the named programs, so the reviewer should decide.
+- Enlightened Sound Daemon (×1): **to the Inbox** as esound (race): esd, the Enlightened Sound Daemon, was a classic audio mixing daemon for Unix.
+- Fcron (×1): **to the Inbox** as fcron (race): fcron is a scheduling daemon (fcrond) that is an alternative to cron.
+- File Alteration Monitor (×1): **to the Inbox** as FAM (heisenbug): FAM is the File Alteration Monitor daemon (fam) used by GNOME and other desktops.
+- GiFT (×1): **to the Inbox** as giFT (heisenbug): giFT is a peer-to-peer file-sharing daemon (giftd) with a Unix backend.
+- Kudzu (×1): **to the Inbox** (judge unsure) as Kudzu (heisenbug): Kudzu is Red Hat's hardware-probing tool, which may be a one-shot program rather than a daemon, so the reviewer should decide.
+- Multicast Routing Daemon v6 (×1): **to the Inbox** as mrd6 (heisenbug): mrd6 is the KAME IPv6 multicast routing daemon.
+- Music Player Daemon (×1): the model's name 'MPD' is already in the bank: MPD is a music player daemon for Unix-like systems that is well known by its acronym.
+- OpenOSPFD (×1): **to the Inbox** as OpenOSPFD (heisenbug): OpenOSPFD (ospfd) is the OpenBSD OSPF routing daemon.
+- Point-to-Point Protocol daemon (×1): the model's name 'pppd' is already in the bank: pppd is the classic PPP daemon on Unix-like systems.
+- Qpsmtpd (×1): **to the Inbox** as qpsmtpd (heisenbug): qpsmtpd is a Perl SMTP server daemon.
+- Spamd (×1): **to the Inbox** as spamd (race): spamd is the OpenBSD spam-deferral daemon used with spamd-greylisting.
+- Stratis (×1): **to the Inbox** as stratisd (heisenbug): stratisd is the Stratis storage-management daemon on Linux.
+- System Security Services Daemon (×1): the model's name 'sssd' is already in the bank: sssd is the System Security Services Daemon on Linux.
+- UnrealIRCd (×1): **to the Inbox** as UnrealIRCd (heisenbug): UnrealIRCd is an IRC server that runs as a daemon on Unix-like systems.

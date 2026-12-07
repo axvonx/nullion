@@ -1,0 +1,89 @@
+# Universe routing finds: map-software
+
+- AAA Map 'n' Go (×1): **to the Inbox** as AAA Map 'n' Go (heisenbug): Desktop trip-planning and mapping software sold under the AAA name in the 1990s.
+- Android Team Awareness Kit (×1): **to the Inbox** as ATAK (race): Map-centred situational awareness app for Android, widely used in military and civil settings.
+- Aspen Movie Map (×1): **to the Inbox** as Aspen Movie Map (heisenbug): Historical MIT interactive map and navigation system for Aspen, a named hypermedia project.
+- BGS Groundhog Desktop (×1): **to the Inbox** (judge unsure) as BGS Groundhog Desktop (heisenbug): Possibly a British Geological Survey geological data tool, but I cannot confirm it is a map or GIS program.
+- BenMAP (×1): **to the Inbox** as BenMAP (heisenbug): EPA's GIS-based Benefits Mapping and Analysis Program for air quality health impacts.
+- Campaign Cartographer (×1): not an answer: A drawing program for fantasy and tabletop RPG maps, not a geographic data tool.
+- Canada Geographic Information System (×1): **to the Inbox** as Canada Geographic Information System (race): CGIS, the 1960s government GIS software, is a named historical GIS system.
+- Cartopedia (×1): not an answer: A reference book about maps, not software.
+- Chandigarh Landstack (×1): **to the Inbox** (judge unsure) as Chandigarh Landstack (heisenbug): Cannot identify this as a known map or GIS program.
+- Conservation Geoportal (×1): **to the Inbox** (judge unsure) as Conservation Geoportal (heisenbug): Unclear whether this is a software project or a data portal.
+- DeepMap (×1): **to the Inbox** as DeepMap (race): HD mapping platform for autonomous driving, a named mapping software product.
+- Digital Chart of the World (×1): not an answer: A vector map dataset, which is data rather than software.
+- DogeQuest (×1): not an answer: Not a real map or GIS program.
+- EJScreen (×1): **to the Inbox** as EJScreen (race): EPA's web mapping tool for environmental justice screening.
+- Epi Map (×1): **to the Inbox** (judge unsure) as Epi Map (heisenbug): May be an Epi Info mapping module, but I cannot confirm it is a named standalone program.
+- Etak (×1): **to the Inbox** as Etak (race): Early digital map database and in-car navigation company and system, Etak Navigator.
+- European Atlas of the Seas (×1): **to the Inbox** (judge unsure) as European Atlas of the Seas (race): A web atlas and map viewer, closer to a single map product than a named program.
+- European Marine Observation and Data Network (×1): not an answer: A data infrastructure network, not software.
+- Ferret Data Visualization and Analysis (×1): **to the Inbox** as Ferret (heisenbug): NOAA PMEL's analysis and visualization program for gridded geographic data, with map plotting.
+- Fire Information for Resource Management System (×1): **to the Inbox** (judge unsure) as FIRMS (race): NASA's fire data service with a map viewer, closer to a data service than map software.
+- GADM (×1): not an answer: The Global Administrative Areas boundary dataset, which is data rather than software.
+- GIS Arta (×1): **to the Inbox** (judge unsure) as GIS Arta (heisenbug): Cannot identify this as a known GIS program.
+- GIS Live DVD (×1): **to the Inbox** (judge unsure) as GIS Live DVD (heisenbug): Sounds like a GIS software distribution, but no named program is identifiable.
+- GMS (×1): **to the Inbox** as GMS (heisenbug): Aquaveo's Groundwater Modeling System, a GIS-based modelling environment.
+- GPlates (×1): **to the Inbox** as GPlates (heisenbug): Plate tectonic reconstruction software that visualizes and analyses geographic data.
+- GTOPO30 (×1): not an answer: A USGS global elevation dataset, not a map program.
+- GenGIS (×1): **to the Inbox** as GenGIS (race): A GIS visualization program for genomic and geographic data, described in Bioinformatics (2009).
+- Geo-Wiki (×1): **to the Inbox** as Geo-Wiki (race): An IIASA geospatial crowdsourcing and validation platform for mapping and land-cover data.
+- GeoAPI (×1): **to the Inbox** as GeoAPI (race): An OGC-based Java API project for geospatial programming, with its own library and site.
+- GeoPlanet (×1): **to the Inbox** (judge unsure) as GeoPlanet (heisenbug): Yahoo's GeoPlanet was a gazetteer and geodata resource, and I am unsure it counts as software rather than data.
+- GeoSTAC (×1): **to the Inbox** (judge unsure) as GeoSTAC (heisenbug): I do not recognise this as a named geospatial program or project.
+- GeoTime (×1): **to the Inbox** as GeoTime (heisenbug): A commercial spatiotemporal visual analytics program from Oculus, used for mapping events and tracks over time.
+- Geocoder (×1): not an answer: A generic term for a geocoding service, not a specific named program.
+- Geographic Names Information System (×1): not an answer: The USGS gazetteer database, which is geographic data rather than software.
+- Global Human Settlement Layer (×1): not an answer: A JRC global dataset of built-up areas and population, not software.
+- Global Map (×1): not an answer: A generic name for a global map dataset, not a specific map program.
+- GlobeXplorer (×1): **to the Inbox** as GlobeXplorer (race): A web-based satellite imagery and mapping service that was later acquired by DigitalGlobe.
+- Great Britain Historical GIS (×1): not an answer: A historical geographic data resource (GBHGIS), not map software.
+- HKmap.live (×1): **to the Inbox** as HKmap.live (heisenbug): A crowdsourced live map app for Hong Kong traffic and incident reporting.
+- ICEBlock (×1): **to the Inbox** as ICEBlock (heisenbug): A crowdsourced iOS map app for reporting sightings, removed from the App Store in 2025.
+- InterMapper (×1): not an answer: Dartware's network monitoring software, which is not geographic.
+- Itiner-e (×1): **to the Inbox** (judge unsure) as Itiner-e (heisenbug): I do not reliably recognise this as a named map or route-planning program.
+- LandView (×1): **to the Inbox** as LandView (heisenbug): EPA's GIS-based software for viewing environmental and census data maps.
+- Landmap (×1): **to the Inbox** (judge unsure) as Landmap (heisenbug): I cannot confirm a named mapping program by this name.
+- Libre Map Project (×1): **to the Inbox** (judge unsure) as Libre Map Project (heisenbug): I cannot confirm a named mapping program or project by this name.
+- Liveuamap (×1): **to the Inbox** as Liveuamap (heisenbug): A map-centric live news site that plots conflict events geographically.
+- MarineTraffic (×1): **to the Inbox** as MarineTraffic (race): A web and app service for tracking ships' AIS positions on a map.
+- Microsoft Research Maps (×1): **to the Inbox** (judge unsure) as Microsoft Research Maps (heisenbug): I cannot confirm a specific named mapping program by this name.
+- Middle Eastern Geodatabase for Antiquities (×1): not an answer: A geodatabase of archaeological data, not software.
+- Missing Maps (×1): not an answer: A humanitarian mapping campaign run through OpenStreetMap, not a software program.
+- MoPilot (×1): **to the Inbox** as MoPilot (race): MoPilot is a GPS navigation app for mobile devices.
+- MountainsMap (×1): **to the Inbox** as MountainsMap (race): MountainsMap is outdoor and ski mapping software for displaying and navigating terrain.
+- Multi-Agency Geographic Information for the Countryside (×1): **to the Inbox** as Multi-Agency Geographic Information for the Countryside (heisenbug): MAGIC is a UK web mapping portal for countryside geodata, a map platform in the data-projects sense.
+- NDrive (×1): **to the Inbox** as NDrive (race): NDrive is a GPS navigation software product.
+- National Historical Geographic Information System (×1): not an answer: NHGIS is a dataset and data-delivery project, not map software.
+- National Public Toilet Map (×1): not an answer: It is a single map dataset of public toilets, not map software.
+- Navigon (×1): **to the Inbox** as Navigon (leak): Navigon is a dedicated GPS navigation software and device brand.
+- Nearmap (×1): **to the Inbox** as Nearmap (race): Nearmap is a web mapping platform built on aerial imagery.
+- Nukemap (×1): **to the Inbox** (judge unsure) as Nukemap (heisenbug): Nukemap is a map-based nuclear effects simulator, which is borderline and needs review.
+- Ocean Data View (×1): **to the Inbox** as Ocean Data View (race): Ocean Data View is software for visualizing and analyzing geolocated oceanographic data on maps.
+- OneGeology (×1): **to the Inbox** as OneGeology (heisenbug): OneGeology is a project providing a web mapping service of geological map data.
+- OpenCPN (×1): **to the Inbox** as OpenCPN (race): OpenCPN is open-source marine chart plotter and navigation software.
+- OpenCelliD (×1): **to the Inbox** as OpenCelliD (heisenbug): OpenCelliD is a crowdsourced geolocation collection project, a geodata data project.
+- OpenGeofiction (×1): not an answer: OpenGeofiction is a fictional world map project, which is out of scope.
+- Opticks (×1): not an answer: Opticks is an optical photon simulation tool with no geographic mapping purpose.
+- PC Globe (×1): **to the Inbox** as PC Globe (heisenbug): PC Globe was an early desktop geography and world map program.
+- Placenames Database of Ireland (×1): not an answer: It is a gazetteer dataset of place names, not map software.
+- Platial (×1): **to the Inbox** as Platial (heisenbug): Platial was a map-based social platform for creating and sharing maps.
+- Ramani Huria (×1): **to the Inbox** as Ramani Huria (heisenbug): Ramani Huria is a community mapping project building OpenStreetMap data in Dar es Salaam.
+- SOTA Mapping Project (×1): **to the Inbox** (judge unsure) as SOTA Mapping Project (heisenbug): I do not recognise this project and cannot confirm it is a mapping program.
+- Sightsmap (×1): **to the Inbox** (judge unsure) as Sightsmap (heisenbug): Sightsmap may be a photo-density map web tool, but I cannot confirm it.
+- Sky Map (×1): not an answer: Sky Map is astronomy software with no terrestrial mapping.
+- Spyglass (×1): **to the Inbox** (judge unsure) as Spyglass (heisenbug): I cannot identify a mapping program named Spyglass with confidence.
+- Stellarium (×1): not an answer: Stellarium is pure astronomy planetarium software with no terrestrial mapping.
+- Street Atlas USA (×1): **to the Inbox** as Street Atlas USA (race): Street Atlas USA was a Microsoft desktop street mapping and routing program.
+- Street Finder (×1): **to the Inbox** (judge unsure) as Street Finder (heisenbug): Several unrelated products share this name, and I cannot tell which, if any, is a mapping program.
+- Streetdirectory.com (×1): **to the Inbox** as Streetdirectory.com (race): A web mapping and local-search service whose main purpose is showing maps and locations.
+- TOXMAP (×1): **to the Inbox** as TOXMAP (heisenbug): A government web GIS application for mapping toxic release and environmental health data.
+- Tamil Nadu Landstack (×1): **to the Inbox** (judge unsure) as Tamil Nadu Landstack (heisenbug): I do not recognise this as a named GIS program or project, so I cannot confirm it.
+- TeleNav (×1): **to the Inbox** as TeleNav (leak): A consumer navigation app and service, known as TeleNav GPS Navigator.
+- TerraGo (×1): **to the Inbox** as TerraGo (heisenbug): A mobile mapping and GeoPDF software product from TerraGo Technologies.
+- Terraserver.com (×1): **to the Inbox** as TerraServer (heisenbug): A web mapping service (Microsoft TerraServer) for browsing aerial and satellite imagery maps.
+- Territorial Environmental Information System of the Colombian Amazon (×1): **to the Inbox** (judge unsure) as Territorial Environmental Information System of the Colombian Amazon (heisenbug): This looks like a regional environmental GIS project, but I cannot confirm it as a named program.
+- Therion (×1): not an answer: It is cave survey and drawing software, not a map or GIS program in the geographic sense.
+- Vector Map (×1): **to the Inbox** (judge unsure) as Vector Map (npe): This is a generic phrase that could refer to several projects, so no specific named program is clear.
+- VisionMap A3 Digital Mapping System (×1): **to the Inbox** (judge unsure) as VisionMap A3 (heisenbug): It is an airborne imaging and mapping system that mixes hardware and software, which may fall under the hardware exclusion.
+- WeoGeo (×1): **to the Inbox** as WeoGeo (race): A geospatial data platform for sharing and selling map and geodata, which fits the data platform and map platform category.

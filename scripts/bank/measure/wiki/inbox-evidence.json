@@ -1,4 +1,20 @@
 {
+ "AboutUs.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/AboutUs.com",
+   "text": "Wiki Internet domain directory",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Amapedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Amapedia",
+   "text": "Wiki run by Amazon.com (2007-2010)",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ArchWiki": [
   {
    "source": "model memory",
@@ -57,6 +73,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Bambara Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bambara_Wikipedia",
+   "text": "Bambara-language version of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bhojpuri Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bhojpuri_Wikipedia",
+   "text": "Bhojpuri-language edition of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Bitbucket Wiki": [
   {
    "source": "model memory",
@@ -79,6 +111,14 @@
    "text": "CLiki2",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Central Desktop": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Central_Desktop",
+   "text": "Wiki hosting service",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Chinese Wikipedia": [
@@ -188,6 +228,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Enlace Hacktivista": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Enlace_Hacktivista",
+   "text": "Wiki-based platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Family History Research Wiki": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wikis",
@@ -213,6 +261,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_wikis",
    "text": "FamilySearch Research Wiki",
    "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FitNesse": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FitNesse",
+   "text": "Software testing tool with web server and wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -267,6 +323,14 @@
    "text": "GCwiki",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "GNOWSYS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/GNOWSYS",
+   "text": "GNOWSYS",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Gardenology.org": [
@@ -342,12 +406,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Glottopedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Glottopedia",
+   "text": "Wiki project devoted to linguistics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gujarati Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gujarati_Wikipedia",
+   "text": "Gujarati Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Guru": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gynopedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Gynopedia",
+   "text": "Gynopedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hackpad": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hackpad",
+   "text": "Web-based collaborative text editor",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ICANNWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ICANNWiki",
+   "text": "Wiki about ICANN and Internet Governance",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Infogalactic": [
@@ -402,6 +506,14 @@
    "when": "2026-12-06"
   }
  ],
+ "JurisPedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/JurisPedia",
+   "text": "Online Encyclopedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Kwiki": [
   {
    "source": "model memory",
@@ -425,6 +537,38 @@
    "when": "2026-12-06"
   }
  ],
+ "Mangapedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mangapedia",
+   "text": "Japanese online encyclopedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Marefa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Marefa",
+   "text": "Online Arabic encyclopedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Math Images Project": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Math_Images_Project",
+   "text": "Wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MicroWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MicroWiki",
+   "text": "Online encyclopedia for micronations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "MindTouch": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
@@ -445,6 +589,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Monoskop": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Monoskop",
+   "text": "Wiki for arts and studies",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "MyWikiBiz": [
@@ -491,6 +643,14 @@
    "when": "2026-12-07"
   }
  ],
+ "OpenWetWare": [
+  {
+   "source": "https://en.wikipedia.org/wiki/OpenWetWare",
+   "text": "Biology and biological engineering wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Orain": [
   {
    "source": "model memory",
@@ -529,6 +689,30 @@
    "when": "2026-12-06"
   }
  ],
+ "PDBWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PDBWiki",
+   "text": "User-contributed wiki database of protein structure annotations",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PlanetPhysics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PlanetPhysics",
+   "text": "PlanetPhysics",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Portland Pattern Repository": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Portland_Pattern_Repository",
+   "text": "American software design pattern repository",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Qiuwen Baike": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
@@ -565,12 +749,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Rigveda Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Rigveda_Wiki",
+   "text": "Korean wiki website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rosetta Code": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Russian Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Russian_Wikipedia",
+   "text": "Russian-language edition of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "SCP Foundation": [
@@ -611,11 +811,27 @@
    "when": "2026-12-06"
   }
  ],
+ "Scandalpedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scandalpedia",
+   "text": "Political website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "ScrewTurn Wiki": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "ScuttlePad": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ScuttlePad",
+   "text": "ScuttlePad",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "ShoutWiki": [
@@ -632,6 +848,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "SlideWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/SlideWiki",
+   "text": "SlideWiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Slite": [
@@ -677,6 +901,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Taiwan.md": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Taiwan.md",
+   "text": "Taiwanese open knowledge base website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "TermWiki": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wikis",
@@ -698,6 +930,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "The Cutting Room Floor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/The_Cutting_Room_Floor_%28website%29",
+   "text": "Video game wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "The Hidden Wiki": [
@@ -752,6 +992,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Unam Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Unam_Wiki",
+   "text": "South Korean conservative wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vienna History Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Vienna_History_Wiki",
+   "text": "Vienna History Wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Vikidia": [
   {
    "source": "unknown",
@@ -767,12 +1023,36 @@
    "when": "2026-12-06"
   }
  ],
+ "VroniPlag Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/VroniPlag_Wiki",
+   "text": "Platform for documenting plagiarism in academic publications",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WackoWiki": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WeRelate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WeRelate",
+   "text": "WeRelate",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WikID": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikID",
+   "text": "Industrial design wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Wiki.gg": [
@@ -807,11 +1087,27 @@
    "when": "2026-12-06"
   }
  ],
+ "WikiIslam": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikiIslam",
+   "text": "Anti-Muslim and anti-Islam website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WikiNi": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "WikiPilipinas": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikiPilipinas",
+   "text": "Online, free content encyclopedic website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "WikiProfessional": [
@@ -834,6 +1130,14 @@
    "when": "2026-12-07"
   }
  ],
+ "WikiShia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikiShia",
+   "text": "Online encyclopedia about Shia Islam",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WikiTide": [
   {
    "source": "model memory",
@@ -842,12 +1146,52 @@
    "when": "2026-12-06"
   }
  ],
+ "WikiToLearn": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikiToLearn",
+   "text": "Knowledge base",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WikiTribune": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikiTribune",
+   "text": "For-profit, user-curated news website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WikiVet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/WikiVet",
+   "text": "Wiki of veterinary content based on the MediaWiki platform",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wikibase": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wikibase",
+   "text": "MediaWiki software extensions",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "WikidPad": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wikifavelas": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wikifavelas",
+   "text": "Wikifavelas",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Wikifunctions": [
@@ -889,6 +1233,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Wikitorial": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wikitorial",
+   "text": "Experimental editorial edited as a wiki",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Wikiversity": [
   {
    "source": "model memory",
@@ -903,6 +1255,22 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Wolof Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Wolof_Wikipedia",
+   "text": "Wolof-language edition of Wikipedia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Yellowikis": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Yellowikis",
+   "text": "Former wiki on businesses",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "YesWiki": [
@@ -927,6 +1295,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "nLab": [
+  {
+   "source": "https://en.wikipedia.org/wiki/NLab",
+   "text": "Wiki for mathematics, physics, and philosophy",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ]
 }

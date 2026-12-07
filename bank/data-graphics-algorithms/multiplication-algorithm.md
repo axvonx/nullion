@@ -89,3 +89,5 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Number-theoretic transform (suggested: leak)
 - FEE method (suggested: heisenbug)
 - Schönhage (suggested: race)
+- Irish logarithm (suggested: heisenbug)
+- Kochanski multiplication (suggested: leak)

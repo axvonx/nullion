@@ -77,6 +77,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Cross-application scripting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cross-application_scripting",
+   "text": "Computing vulnerability",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Denial of Service": [
   {
    "source": "https://owasp.org/www-community/attacks/",
@@ -194,6 +202,14 @@
    "when": "2026-12-06"
   }
  ],
+ "HTTP flood": [
+  {
+   "source": "https://en.wikipedia.org/wiki/HTTP_Flood",
+   "text": "Type of DDoS attack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "HTTP/2 Rapid Reset attack": [
   {
    "source": "https://owasp.org/www-community/attacks/",
@@ -266,6 +282,22 @@
    "when": "2026-12-06"
   }
  ],
+ "Pharming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pharming",
+   "text": "Form of cyberattack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pixel stealing attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Pixel_stealing_attack",
+   "text": "Web security attack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "QRLJacking": [
   {
    "source": "https://owasp.org/www-community/attacks/",
@@ -314,12 +346,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Semantic URL attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Semantic_URL_attack",
+   "text": "Semantic URL attack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Server-Side Includes": [
   {
    "source": "https://owasp.org/www-community/attacks/",
    "text": "Server-Side Includes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Session poisoning": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Session_poisoning",
+   "text": "Session poisoning",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Session prediction": [
@@ -336,6 +384,14 @@
    "text": "Setting Manipulation",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Slow DoS attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Slow_DoS_attack",
+   "text": "Category of denial-of-service attack",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "Web parameter tampering": [
@@ -360,6 +416,14 @@
    "text": "Web skimming",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Website defacement": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Website_defacement",
+   "text": "Unauthorised changes to the appearance of a website",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "XML external entity injection": [

@@ -1174,3 +1174,4 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - RtlFindRange (suggested: heisenbug)
 - MapLS (suggested: heisenbug)
 - MapSL (suggested: heisenbug)
+- CryptGenRandom (suggested: leak)

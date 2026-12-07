@@ -1,0 +1,69 @@
+# Universe routing finds: wiki
+
+- AboutUs.com (×1): **to the Inbox** (judge unsure) as AboutUs.com (race): I cannot confirm whether this is a wiki product or a company profile site.
+- Amapedia (×1): **to the Inbox** (judge unsure) as Amapedia (race): I do not recognise this as a named wiki instance.
+- Bambara Wikipedia (×1): **to the Inbox** as Bambara Wikipedia (race): It is the Bambara-language edition of Wikipedia, a named Wikimedia project.
+- Battlestar Wiki (×1): not an answer: It is a single-show wiki, which is out of scope.
+- Bhojpuri Wikipedia (×1): **to the Inbox** as Bhojpuri Wikipedia (race): It is the Bhojpuri-language edition of Wikipedia, a named Wikimedia project.
+- Central Desktop (×1): **to the Inbox** as Central Desktop (leak): It is a hosted team collaboration platform that offers wiki-style pages.
+- Enlace Hacktivista (×1): **to the Inbox** (judge unsure) as Enlace Hacktivista (race): I do not recognise this as a named wiki instance.
+- FitNesse (×1): **to the Inbox** as FitNesse (leak): It is a wiki-based acceptance testing engine.
+- GNOWSYS (×1): **to the Inbox** (judge unsure) as GNOWSYS (heisenbug): I cannot confirm whether this is a wiki system or only a knowledge tool.
+- Geo-Wiki (×1): not an answer: It is a geospatial crowdsourcing platform, not a collaboratively edited wiki.
+- Glottopedia (×1): **to the Inbox** as Glottopedia (race): It is a named MediaWiki-based wiki for linguistics.
+- Google Sites (×1): not an answer: It is a generic website builder, which is out of scope.
+- Grokipedia (×1): not an answer: It is an AI-generated encyclopedia without user-collaborative editing.
+- Gujarati Wikipedia (×1): **to the Inbox** as Gujarati Wikipedia (race): It is the Gujarati-language edition of Wikipedia, a named Wikimedia project.
+- Gynopedia (×1): **to the Inbox** (judge unsure) as Gynopedia (heisenbug): I do not recognise this as a named wiki instance.
+- Hackpad (×1): **to the Inbox** as Hackpad (leak): It was a collaborative wiki-style document product.
+- Heroes Wiki (×1): not an answer: It is a single-show wiki, which is out of scope.
+- Hidden Palace (×1): not an answer: It is a database and archive of video game prototypes, not a wiki.
+- ICANNWiki (×1): **to the Inbox** (judge unsure) as ICANNWiki (race): It is a named wiki, but I cannot tell whether its single-topic scope is out of scope.
+- JurisPedia (×1): **to the Inbox** (judge unsure) as JurisPedia (race): I cannot confirm whether this is a named wiki instance or a single-topic site.
+- LifeWiki (×1): not an answer: It is a single-topic wiki about Conway's Game of Life, which is out of scope.
+- Lost Media Wiki (×1): not an answer: It is a single-topic wiki about lost media, which is out of scope.
+- LyricWiki (×1): not an answer: It is a single-topic wiki about song lyrics, which is out of scope.
+- Mangapedia (×1): **to the Inbox** (judge unsure) as Mangapedia (race): I cannot tell whether this is a standalone wiki or a single-topic site.
+- Marefa (×1): **to the Inbox** as Marefa (race): It is a named Arabic wiki-based encyclopedia.
+- Math Images Project (×1): **to the Inbox** (judge unsure) as Math Images Project (race): Unsure whether this math-education site is a wiki in the scope's sense.
+- MicroWiki (×1): **to the Inbox** (judge unsure) as MicroWiki (heisenbug): Unsure which, if any, wiki engine or site this name refers to.
+- Monoskop (×1): **to the Inbox** as Monoskop (race): Monoskop is a named wiki about media art and culture, built on MediaWiki.
+- NLab (×1): **to the Inbox** as nLab (race): The nLab is a named collaborative wiki for category theory and mathematics.
+- Nukapedia (×1): not an answer: A single-game (Fallout) fan wiki, which the scope rules out.
+- OpenWetWare (×1): **to the Inbox** as OpenWetWare (heisenbug): OpenWetWare is a named wiki for biology and open science, built on MediaWiki.
+- PDBWiki (×1): **to the Inbox** (judge unsure) as PDBWiki (heisenbug): Unsure whether this is a wiki site or a topic wiki on a host.
+- PlanetPhysics (×1): **to the Inbox** as PlanetPhysics (heisenbug): PlanetPhysics is a named collaborative wiki for physics and mathematics.
+- Portland Pattern Repository (×1): **to the Inbox** as Portland Pattern Repository (race): Its official name for Ward Cunningham's original WikiWikiWeb at c2.com.
+- PsychonautWiki (×1): not an answer: A single-topic wiki about psychoactive substances, which the scope rules out.
+- Rangjung Yeshe Wiki (×1): not an answer: A single-topic Buddhist reference wiki hosted by Tsadra, which the scope rules out.
+- Rigveda Wiki (×1): **to the Inbox** (judge unsure) as Rigveda Wiki (heisenbug): Unsure whether this is a standalone named wiki or a single-topic instance.
+- Russian Wikipedia (×1): **to the Inbox** as Russian Wikipedia (npe): It is the Russian-language edition of the named Wikimedia project Wikipedia.
+- Scandalpedia (×1): **to the Inbox** (judge unsure) as Scandalpedia (heisenbug): Unsure which wiki this name refers to or whether it is a single-topic wiki.
+- ScuttlePad (×1): **to the Inbox** (judge unsure) as ScuttlePad (heisenbug): Unsure whether this is a known wiki or personal knowledge base.
+- Setlist.fm (×1): not an answer: A setlist database, not a wiki.
+- Sky-Map.org (×1): not an answer: A star-map website, not a wiki.
+- SlideWiki (×1): **to the Inbox** as SlideWiki (race): SlideWiki is a named wiki platform for collaborative presentations and open educational resources.
+- Stadtwiki Karlsruhe (×1): not an answer: A one-off city instance of the Stadtwiki network, which the scope rules out in favour of naming the host.
+- Taiwan.md (×1): **to the Inbox** (judge unsure) as Taiwan.md (race): Unsure whether this topic-specific knowledge wiki counts as a named wiki site.
+- The Cutting Room Floor (×1): **to the Inbox** as The Cutting Room Floor (race): A famous named MediaWiki site documenting unused game content, like Memory Alpha.
+- The Unofficial Elder Scrolls Pages (×1): not an answer: A single-game fan wiki, which the scope rules out.
+- Tolkien Gateway (×1): not an answer: A single-topic fan wiki for Tolkien's works, which the scope rules out.
+- Unam Wiki (×1): **to the Inbox** (judge unsure) as Unam Wiki (heisenbug): Unsure which, if any, wiki this name refers to.
+- Vienna History Wiki (×1): **to the Inbox** as Vienna History Wiki (heisenbug): The Vienna History Wiki (Wien Geschichte Wiki) is a named city-run wiki on MediaWiki.
+- VroniPlag Wiki (×1): **to the Inbox** as VroniPlag Wiki (race): A named MediaWiki-based wiki site documenting plagiarism cases, known by its own name.
+- WeRelate (×1): **to the Inbox** as WeRelate (race): A named genealogy wiki site built on MediaWiki.
+- WikID (×1): **to the Inbox** (judge unsure) as WikID (heisenbug): Not recognised as a named wiki engine or site.
+- WikiIslam (×1): **to the Inbox** as WikiIslam (race): A named wiki site on Islam-related topics, run on MediaWiki.
+- WikiPilipinas (×1): **to the Inbox** as WikiPilipinas (race): A named Philippines-focused wiki site.
+- WikiShia (×1): **to the Inbox** as WikiShia (heisenbug): A named wiki site on Shia Islam, run as a wiki.
+- WikiToLearn (×1): **to the Inbox** as WikiToLearn (race): A named Wikimedia-adjacent wiki project for collaborative learning materials.
+- WikiTribune (×1): **to the Inbox** as WikiTribune (race): A named news site widely described as wiki-style collaborative journalism.
+- WikiVet (×1): **to the Inbox** as WikiVet (heisenbug): A named veterinary wiki site.
+- Wiki hosting service (×1): not an answer: A generic description, not a named instance.
+- Wiki software (×1): not an answer: A generic description, not a named instance.
+- Wikibase (×1): **to the Inbox** as Wikibase (race): A named Wikimedia software suite for running wikis with structured data, used by Wikidata.
+- Wikifavelas (×1): **to the Inbox** as Wikifavelas (heisenbug): A named Brazilian wiki site about favelas.
+- Wikitorial (×1): **to the Inbox** (judge unsure) as Wikitorial (heisenbug): Not recognised with enough confidence to name a wiki.
+- Wolof Wikipedia (×1): **to the Inbox** as Wolof Wikipedia (heisenbug): The Wolof-language edition of the named Wikipedia site.
+- Wowpedia (×1): not an answer: A wiki for one game (World of Warcraft), which is out of scope.
+- Yellowikis (×1): **to the Inbox** (judge unsure) as Yellowikis (heisenbug): Not recognised as a named wiki.

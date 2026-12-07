@@ -102,3 +102,8 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Optimistic Adam v2 | optax.optimistic_adam_v2 (suggested: race)
 - Polyak step size | optax.scale_by_polyak (suggested: race)
 - SdcaOptimizer (suggested: race)
+- Method of moving asymptotes (suggested: heisenbug)
+- Quickprop (suggested: heisenbug)
+- Random coordinate descent (suggested: race)
+- Stochastic gradient Langevin dynamics (suggested: heisenbug)
+- Subgradient method (suggested: leak)
