@@ -925,7 +925,7 @@ export class EndCard {
       v.textContent = ` (${via})`;
       li.append(v);
     }
-    if (e.note && (e.tier === 'bitflip' || e.tier === 'womm')) {
+    if (e.note && TIERS[e.tier].pick) {
       const note = document.createElement('span');
       note.className = 'sheet-note';
       note.textContent = ` — ${e.note}`;
