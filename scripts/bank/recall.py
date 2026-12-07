@@ -34,6 +34,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402  # pyright: ignore[reportMissingImports]
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]  (its norm is the game's normalize)
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]  (where Inbox lines were found)
 
 norm = misses.norm
 PLANS = HERE / "plans"
@@ -185,20 +186,32 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
     known = misses.playable_keys(text)  # the Inbox is never played: an Inbox-only member is not covered
     subj = subject(prompt)
     pages: list[str] = []
+    cats_of: dict[str, list[str]] = {}  # page -> the reference categories it is in: the Inbox line's evidence
     for cat in ref:
-        pages += members(cat)[0]
+        got = members(cat)[0]
+        pages += got
+        for p in got:
+            cats_of.setdefault(p, []).append(cat)
     pages = sorted(set(pages))
     covered = [p for p in pages if candidates(p, subj) & known]
     missing = [p for p in pages if p not in covered]
     OUT.mkdir(parents=True, exist_ok=True)
     bare = lambda p: re.sub(r" *[(][^)]*[)]$", "", p)  # noqa: E731
+    found: dict[str, list[dict]] = {}  # bare title -> where it was found (the reference categories holding it)
+    for p in missing:
+        for cat in cats_of[p]:
+            src = cat if cat.startswith("Category:") else f"Category:{cat}"
+            r = PV.record(f"wiki:{src}", "recall.py (reference category)", text=p)
+            if r not in found.setdefault(bare(p), []):
+                found[bare(p)].append(r)
     if no_llm:
         share = len(covered) / len(pages) if pages else 0.0
         judged: list[str] = [f"- {p}" for p in missing]
         real = len(pages)
         line = f"{len(covered)} of {len(pages)} reference articles covered (raw, unjudged: {share:.0%})"
     else:
-        judged, added, aliased = misses.triage(cid, prompt, [(bare(p), 0) for p in missing], False, OUT / f"{cid}.llm.log")
+        judged, added, aliased = misses.triage(cid, prompt, [(bare(p), 0) for p in missing], False, OUT / f"{cid}.llm.log",
+                                               evidence=found)
         real = len(covered) + aliased + added
         share = (len(covered) + aliased) / real if real else 0.0
         line = (f"{len(covered) + aliased} of {real} real reference members covered ({share:.0%}); "
@@ -209,7 +222,8 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
     MISSES.mkdir(parents=True, exist_ok=True)
     (MISSES / f"recall-{cid}.md").write_text("\n".join(
         [f"# nullion missed guesses (recall reference for {cid})", "", f"## {cid} · {prompt}",
-         *[f"- {re.sub(r' *[(][^)]*[)]$', '', p)} · ×0" for p in missing], ""]))
+         *[f"- {bare(p)} · ×0" for p in missing], ""]))
+    misses.sidecar(MISSES / f"recall-{cid}.md").write_text(json.dumps({cid: found}, indent=1, ensure_ascii=False) + "\n")
     return cid, share, len(covered), real
 
 

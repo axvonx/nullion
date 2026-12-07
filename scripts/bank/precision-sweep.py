@@ -26,6 +26,7 @@ import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 OUT = REPO / "design" / "sweeps"
 CHUNK = 20
@@ -63,9 +64,10 @@ def sweep(cid: str, dry: bool) -> dict:
     out_items = [x for x in items if not verdicts[x["name"]]["member"]]
     if out_items and not dry:  # bankedit moves them (suggested: their tier) and drops their links/search keys
         bank = BE.Bank(path, text)
+        finder = PV.Finder(cid, misses.norm)
         for x in out_items:
-            bank.to_inbox(x["name"])
-        BE.write(path, bank.text, bank.render(), index=False)
+            PV.to_inbox(bank, x["name"], "precision-sweep.py (flagged by the reviewer)", finder)
+        BE.write_bank(bank, index=False)
         stale(cid)
     md = [f"# Precision sweep: {cid}", "",
           f"{len(items)} unconfirmed answers judged; {len(out_items)} moved to the Inbox"

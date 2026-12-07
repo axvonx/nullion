@@ -39,6 +39,7 @@ REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402
 
 STEPS = ["baseline", "scope", "memory", "sources", "pipeline", "promote", "names", "recall", "precision", "report"]
@@ -123,8 +124,16 @@ class Resource:
             absent = snap.with_name(snap.name + ".absent")
             if live.exists() and not snap.exists() and not absent.exists():
                 raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {live} by hand")
+        before = (self.run.dir / "resource-before.md").read_text()
+        # Where the baseline's Inbox lines were found, as it was: the run may have folded a line into a tier line,
+        # which took its record along, and the line coming back to the Inbox needs it again.
+        snap = self.run.dir / f"resource-before.{BE.EVIDENCE}"
+        if not snap.exists() and not snap.with_name(snap.name + ".absent").exists():
+            raise ResourceError(f"{self.cid}: no baseline snapshot {snap.name}: restore {BE.EVIDENCE} by hand")
+        names = {e.name for lst in BE.Bank(self.run.bank, before).sections.values() for e in lst}
+        evidence = {k: v for k, v in json.loads(snap.read_text()).items() if k in names} if snap.exists() else {}
         try:
-            BE.write(self.run.bank, self.run.bank.read_text(), (self.run.dir / "resource-before.md").read_text(), index=False)
+            BE.write(self.run.bank, self.run.bank.read_text(), before, index=False, evidence=evidence)
         except BE.BankEditError as e:
             raise ResourceError(f"{self.cid}: cannot restore the baseline: {e}") from e
         with P.global_lock("bank"):  # the exact baseline links/search (write() already dropped the gone keys)
@@ -145,6 +154,13 @@ class Resource:
             raise ResourceError(f"{self.cid} is retired")
         self.run.dir.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(self.run.bank, self.run.dir / "resource-before.md")
+        ev, snap = BE.MEASURE / self.cid / BE.EVIDENCE, self.run.dir / f"resource-before.{BE.EVIDENCE}"
+        snap.unlink(missing_ok=True)
+        snap.with_name(snap.name + ".absent").unlink(missing_ok=True)
+        if ev.exists():
+            shutil.copyfile(ev, snap)
+        else:
+            snap.with_name(snap.name + ".absent").write_text("")
         for live, snap in self.keyed():
             absent = snap.with_name(snap.name + ".absent")
             snap.unlink(missing_ok=True)
@@ -349,8 +365,9 @@ class Resource:
         """Move these added (auto) tier lines to the Inbox (suggested: their tier) for the owner. bankedit drops their
         keys from bank/links and bank/search and refuses anything but an added (auto) line. Returns the names moved."""
         def move(bank):
+            finder = PV.Finder(self.cid, PV.game_norm())
             for n in names:
-                bank.to_inbox(n)
+                PV.to_inbox(bank, n, "resource.py (re-source addition flagged by the reviewer)", finder)
             return list(names)
         try:
             moved, _ = BE.edit(self.cid, move)

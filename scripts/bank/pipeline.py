@@ -68,6 +68,7 @@ import wikilocal  # noqa: E402  # pyright: ignore[reportMissingImports]  (local 
 import llm  # noqa: E402
 import headrecall as HR  # noqa: E402  # pyright: ignore[reportMissingImports]  (head recall: evidence head, per-writer bar)
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the bank lock and the one way to edit a bank file)
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]  (where Inbox lines were found)
 
 CORPORA = pathlib.Path("~/nullion-corpora").expanduser()
 RUNS = HERE / "runs"
@@ -1788,8 +1789,10 @@ def stage_recall(run: Run) -> None:
     for x in probe:
         ks = probe_keys(x["name"], x.get("aliases", []), subj, misses.norm)
         (covered if ks & playable else inbox_only if ks & known else unknown).append(x)
+    via = f"pipeline.py recall ({writer}'s probe)"
     report, added, aliased = misses.triage(run.cid, b["prompt"], [(x["name"], 1) for x in unknown], False,
-                                           run.log("recall"), scope)
+                                           run.log("recall"), scope,
+                                           evidence={x["name"]: [PV.record(PV.MEMORY, via)] for x in unknown})
     if added:
         BE.reindex()
     not_members = sum(1 for l in report if ": not an answer:" in l)
@@ -1986,10 +1989,12 @@ def sourced(cid: str, names: list[str], _cache: dict = {}) -> str | None:
     return None
 
 
-def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
+def precision_evidence(run: Run, sample: list[dict], recorded: "set[str] | frozenset[str]" = frozenset()) -> dict[str, list[str]]:
     """Per sampled answer: the harvest source lines that name it (with their source heading) and the Wikipedia article
     of that title, so the reviewer judges existence from evidence instead of memory (it rejected real obscure answers,
-    fizsh, Penquin, AssertOSRelease, as "can't confirm")."""
+    fizsh, Penquin, AssertOSRelease, as "can't confirm"). `recorded`: answers whose Inbox records say where they were
+    found (inbox-triage): they never get "no source line names it: the filter kept it from memory", which contradicted
+    the records (2026-12-06: the wording behind the Smurf Suite rejection)."""
     lines = source_lines(run.mined)
     said: dict[str, set[str]] = {}  # what the filter passes quoted as evidence, by lowercased name
     for f in sorted(run.mined.glob("batch-[0-9][0-9].[ab]-candidates.json")):
@@ -2006,7 +2011,7 @@ def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
                 kind = "disambiguation page" if wikilocal.is_disambiguation(t) else "article"
                 hits.append(f"Wikipedia {kind} of that title (may be a namesake, not this subject): {t}")
                 break
-        if not any(h.startswith("source line") for h in hits):
+        if s["name"] not in recorded and not any(h.startswith("source line") for h in hits):
             quoted = sorted(said.get(s["name"].lower(), set()))
             mem = [q for q in quoted if q.startswith("memory")]
             hits.insert(0, f"the filter quoted: {quoted[0][:160]}" if quoted and not mem else
@@ -2015,9 +2020,21 @@ def precision_evidence(run: Run, sample: list[dict]) -> dict[str, list[str]]:
     return out
 
 
-def review_answers(run: Run, sample: list[dict], log_name: str = "precision") -> dict[str, dict]:
+RARE_IS_MEMBER = """Obscure is not a reason to reject. A real, named member of the category is a member however rare it is
+(a codename, a tool or variant almost nobody has heard of): the game wants those. Say false only for what is not a
+member (out of scope, another kind of thing, a variant of another answer, a description, a fragment) or not real."""
+
+
+def review_answers(run: Run, sample: list[dict], log_name: str = "precision", model: str = "haiku",
+                   found: dict[str, list[str]] | None = None) -> dict[str, dict]:
     """The evidence-aware precision reviewer over answers [{name, aliases, tier}]: {name: {member, tier_ok, why}}.
-    Used on the 20-answer sample (stage_precision) and on every (auto) line (precision-sweep.py)."""
+    Used on the 20-answer sample (stage_precision) and on every (auto) line (precision-sweep.py). `found` (the Inbox
+    guard of inbox-triage.py, on Sonnet): per answer, where its Inbox line was found (provenance.describe lines),
+    shown as evidence, and the reviewer is told plainly that rarity is no reason to reject (RARE_IS_MEMBER)."""
+    if found is not None:
+        lacking = [x["name"] for x in sample if not found.get(x["name"])]
+        if lacking:
+            raise PipelineError(f"{run.cid}: no record of where these were found: {lacking[:8]}")
     names = [x["name"] for x in sample]
 
     def check(d):
@@ -2033,7 +2050,12 @@ def review_answers(run: Run, sample: list[dict], log_name: str = "precision") ->
     b = parse_bank(run.bank)
     rule = (PROMPTS / "filter.md").read_text()
     rule = rule[rule.index("MEMBERSHIP RULE"):rule.index("Familiarity tier")]
-    ev = precision_evidence(run, sample)
+    ev = precision_evidence(run, sample, set(found or {}))
+    for n, lines in (found or {}).items():
+        if n in ev:
+            ev[n] = [f"found: {x}" for x in lines] + ev[n]
+    rare = ("" if found is None else '\nA "found:" line says where the answer was found (a page that lists it, a '
+            "harvested source line, a Wikipedia category): that shows it exists. " + RARE_IS_MEMBER + "\n")
     listing = "\n".join(f"- {s['name']} (aliases: {', '.join(s['aliases']) or 'none'}) tier: {s['tier']}\n"
                          + "".join(f"    evidence: {e}\n" for e in ev[s['name']]) for s in sample)
     prompt = f"""You are the precision reviewer for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
@@ -2049,13 +2071,13 @@ examples are illustrations, not bank entries: an answer that is one of them (in 
 duplicate. An answer kept
 from memory with no article about it: judge from what you know, and say false when unsure it exists. Mention the
 evidence you relied on in "why".
-
+{rare}
 {rule}{scope_block(run.cid)}
 ANSWERS:
 {listing}
 
 Reply with ONLY a JSON object {{"<answer name exactly as listed>": {{"member": true|false, "tier_ok": true|false, "why": "short reason"}}, ...}} with one key per answer."""
-    return llm.call("haiku", prompt, check, log=run.log(log_name))
+    return llm.call(model, prompt, check, log=run.log(log_name))
 
 
 def stage_precision(run: Run) -> None:
@@ -2091,7 +2113,8 @@ def stage_precision(run: Run) -> None:
         flagged = [n for n, v in verdicts.items() if not v["member"]]
         m1 = re.search(r"precision (\d+)%", run.log("precision").read_text())
         first = f"first sample {m1.group(1) if m1 else '?'}%: {len(flagged)} flagged moved to the Inbox ({', '.join(flagged)}); "
-        BE.edit(run.cid, lambda b: [b.to_inbox(n) for n in flagged])
+        finder = PV.Finder(run.cid, PV.game_norm())
+        BE.edit(run.cid, lambda b: [PV.to_inbox(b, n, "pipeline.py precision (flagged by the reviewer)", finder) for n in flagged])
         seen = set(names)
         rest = [a["name"] for h, lst in parse_bank(run.bank)["tiers"].items() if h in TIER_HEADINGS
                 for a in lst if a.get("auto") and a["name"] not in seen]
@@ -2250,12 +2273,26 @@ def restart(cid: str) -> list[str]:
     gone = [e.line(s)[2:] for s in BE.TIERS for e in bank.sections.get(s, [])]
     for s in BE.TIERS:
         bank.sections.pop(s, None)
-    try:  # the pins are the pipeline's own preliminary picks (state["pins"]): released for exactly this edit
-        BE.write(run.bank, text, bank.render(), owner=True, released=frozenset(pinned))
-    except BE.BankEditError as e:
-        raise PipelineError(f"{cid}: --restart refused by bankedit: {e}") from e
-    shutil.rmtree(run.mined, ignore_errors=True)
-    shutil.rmtree(run.measure, ignore_errors=True)  # memory and probe above all: recall would reuse them
+    # Under the bank lock as one step: the Inbox evidence file is rewritten here, and a bank write elsewhere also
+    # rewrites it. Where the kept Inbox lines were found is not a measurement: it stays with them, but a record
+    # pointing at a harvested line (batch-NN.txt line N) is marked stale, since mined/ goes (its text stays).
+    with BE.bank_lock():
+        try:  # the pins are the pipeline's own preliminary picks (state["pins"]): released for exactly this edit
+            BE.write(run.bank, text, bank.render(), owner=True, released=frozenset(pinned), held=True)
+        except BE.BankEditError as e:
+            raise PipelineError(f"{cid}: --restart refused by bankedit: {e}") from e
+        shutil.rmtree(run.mined, ignore_errors=True)
+        ev = run.measure / BE.EVIDENCE
+        kept = json.loads(ev.read_text()) if ev.exists() else None
+        shutil.rmtree(run.measure, ignore_errors=True)  # memory and probe above all: recall would reuse them
+        if kept is not None:
+            stamp = f" (mined/ deleted by --restart {datetime.now(timezone.utc):%Y-%m-%d})"
+            for recs in kept.values():
+                for r in recs:
+                    if r["source"].startswith("batch-") and "deleted" not in r["source"]:
+                        r["source"] += stamp
+            run.measure.mkdir(parents=True)
+            BE.atomic_write(ev, json.dumps(kept, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
     for p in run.dir.iterdir() if run.dir.exists() else []:
         if p.name not in ("logs", "build.log", "plan-rejected.json"):
             shutil.rmtree(p) if p.is_dir() else p.unlink()

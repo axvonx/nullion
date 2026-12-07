@@ -7,6 +7,8 @@ of every fetched page (candidate or not), in the game's paste format (`## <id> Â
 Then `python3 -I scripts/bank/misses.py <out.md>` judges them (Haiku, scope spec binding) and appends the real ones
 to the Inbox, with a report next to <out.md>. A category with no checked file fails loudly, and so does a page whose new-item list is
 not whole (pages_new); one with no new item on any page is named in a '# ' header line and skipped.
+Next to <out.md> it writes <out.md>.sources.json, {id: {item: [records]}}: the page URL(s) each item was listed on,
+which misses.py stores as the Inbox line's evidence (scripts/bank/provenance.py).
 """
 import json
 import pathlib
@@ -16,6 +18,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 D = REPO / "design" / "authority" / "discovery"
@@ -29,7 +32,7 @@ def bare(x: str) -> str:
     return b
 
 
-def pages_new(cid: str, pages: list[dict]) -> list[list[str]]:
+def pages_new(cid: str, pages: list[dict]) -> list[tuple[str, list[str]]]:
     """Every fetched page's whole new-item list, candidate or not (owner, 2026-12-06: only candidate pages, and only
     their first 300 items, once reached triage; Wikipedia's geometric-algorithms category never did). A page checked
     before `new_total` existed may hold a truncated list: refuse it rather than judge part of a page."""
@@ -42,7 +45,7 @@ def pages_new(cid: str, pages: list[dict]) -> list[list[str]]:
                              f"rerun `discover-authorities.py --recheck {cid}`")
         if len(p["new"]) != p["new_total"]:
             raise SystemExit(f"{cid}: {p['url']} holds {len(p['new'])} new items of {p['new_total']}: a truncated list")
-        out.append(p["new"])
+        out.append((p["url"], p["new"]))
     return out
 
 
@@ -52,11 +55,20 @@ def main() -> int:
         raise SystemExit(__doc__)
     out, ids = pathlib.Path(argv[0]), argv[1:]
     md, empty, total = ["# nullion missed guesses (Opus source finding, every fetched page's new items)", ""], [], 0
+    sources: dict[str, dict[str, list[dict]]] = {}
+    via = f"authority-finds.py ({out.name}; discover-authorities pages)"
     for cid in ids:
         f = D / f"{cid}.checked.json"
         if not f.exists():
             raise SystemExit(f"{cid}: no {f.relative_to(REPO)}: run discover-authorities.py on it first")
-        items = sorted({bare(x) for p in pages_new(cid, json.loads(f.read_text())) for x in p})
+        by_item: dict[str, list[dict]] = {}
+        for url, new in pages_new(cid, json.loads(f.read_text())):
+            for x in new:
+                recs = by_item.setdefault(bare(x), [])
+                if all(r["source"] != url for r in recs):
+                    recs.append(PV.record(url, via, text=x))
+        items = sorted(by_item)
+        sources[cid] = {x: by_item[x] for x in items}
         if not items:
             empty.append(cid)
             continue
@@ -65,6 +77,7 @@ def main() -> int:
     if empty:
         md.insert(1, f"# no new items on any page (skipped): {', '.join(empty)}")  # misses.py skips '# ' lines
     out.write_text("\n".join(md) + "\n")
+    misses.sidecar(out).write_text(json.dumps(sources, indent=1, ensure_ascii=False) + "\n")
     print(f"{total} items in {len(ids) - len(empty)} categories to {out}; no new items: {len(empty)}")
     return 0
 

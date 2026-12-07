@@ -32,6 +32,7 @@ sys.path.insert(0, str(HERE))
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]  (norm = the game's normalize)
 import pipeline  # noqa: E402  # pyright: ignore[reportMissingImports]  (sourced)
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]  (the one way to edit a bank file)
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]  (where Inbox lines were found)
 
 HEADINGS = {"off-by-one": "Off-by-one", "npe": "Null pointer exception", "leak": "Memory leak",
             "race": "Race condition", "heisenbug": "Heisenbug"}
@@ -99,10 +100,11 @@ def demote(path: pathlib.Path, dry: bool) -> tuple[int, list[str]]:
     for s, e in bank.tiered():
         if e.auto and s in TIER_KEY and not {misses.norm(n) for n in e.names} & filtered and not pipeline.sourced(cid, e.names):
             back.append(e.name)
+    finder = PV.Finder(cid, misses.norm) if back else None
     for name in back:
-        bank.to_inbox(name)
+        PV.to_inbox(bank, name, "promote-inbox.py --demote (no source names it)", finder)
     if back and not dry:
-        BE.write(path, bank.text, bank.render(), index=False)
+        BE.write_bank(bank, index=False)
     return len(back), [f"back to the Inbox (no source names it): {b}" for b in back]
 
 

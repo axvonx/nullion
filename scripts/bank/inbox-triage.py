@@ -4,10 +4,15 @@
   python3 -I scripts/bank/inbox-triage.py <id>... | --approved  [--dry-run] [--jobs J]
   python3 -I scripts/bank/inbox-triage.py <id>... --names-only   (redo aliases/links/search after a failed run)
 
-Sonnet judges every Inbox line (40 per call) against the category prompt, its scope spec and any source evidence:
+Sonnet judges every Inbox line (40 per call) against the category prompt, its scope spec and its evidence: where the
+line was found (measure/<id>/inbox-evidence.json: the page, Wikipedia category or harvested line; scripts/bank/
+provenance.py) and the harvested lines naming it. A category with an Inbox line that has no record stops: run
+inbox-evidence-backfill.py on it first.
   accept  a clear member under a name players type -> its suggested tier as an (auto) line (unconfirmed, like any
-          pipeline addition). Guarded like a re-source: the Haiku precision reviewer samples 10 of the accepted; its
-          flagged names stay in the Inbox, and below 90% a second sample decides; a second fail accepts nothing.
+          pipeline addition). Guarded like a re-source: the precision reviewer (Sonnet, given the same evidence and
+          told that obscure is no reason to reject; 2026-12-06: on Haiku with bare names it failed real codenames
+          such as Smurf Suite and accepted nothing of 81 lines) samples 10 of the accepted; its flagged names stay
+          in the Inbox, and below 90% a second sample decides; a second fail accepts nothing.
   reject  clearly not a member -> design/inbox-rejected/<id>.md with the reason (not deleted: rescue by hand).
   alias   another name or version of one answer already tiered (Salsa20/20 -> Salsa20): appended to that line as an
           alias (the curated edit merge-mined also makes: aliases only, never a move or delete).
@@ -29,6 +34,7 @@ sys.path.insert(0, str(HERE))
 import llm  # noqa: E402
 import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
+import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 PI = P.load_module("promote_inbox", HERE / "promote-inbox.py")
@@ -43,11 +49,20 @@ class TriageError(Exception):
 
 
 def inbox(path: pathlib.Path) -> list[dict]:
-    out = []
+    """The Inbox lines, each with where it was found (provenance.describe lines). A line without a record stops the
+    category: the reviewers must not judge a bare name again."""
+    store = BE.load_evidence(path.stem)
+    out, bare = [], []
     for e in BE.Bank(path).inbox():
         if e.suggested is None:
             raise TriageError(f"{path}: Inbox line without a suggested tier: {e.line('Inbox')!r}")
-        out.append({"i": e.at, "line": e.line("Inbox"), "names": e.names, "tier": e.suggested})
+        if not store.get(e.name):
+            bare.append(e.name)
+        out.append({"i": e.at, "line": e.line("Inbox"), "names": e.names, "tier": e.suggested,
+                    "found": [PV.describe(r) for r in store.get(e.name, [])]})
+    if bare:
+        raise TriageError(f"{path.stem}: {len(bare)} Inbox lines have no record of where they were found ({bare[:5]}): "
+                          f"run python3 -I scripts/bank/inbox-evidence-backfill.py {path.stem} first")
     return out
 
 
@@ -70,8 +85,10 @@ def second_pool(acc: list[dict], seen: set[str]) -> list[dict]:
 
 
 def judge(run: P.Run, b: dict, rows: list[dict]) -> dict[int, dict]:
-    ev = P.precision_evidence(run, [{"name": r["names"][0], "aliases": r["names"][1:], "tier": r["tier"]} for r in rows])
+    ev = P.precision_evidence(run, [{"name": r["names"][0], "aliases": r["names"][1:], "tier": r["tier"]} for r in rows],
+                              {r["names"][0] for r in rows})  # every row has records (inbox() refuses one without)
     listing = "\n".join(f"{k}. {r['names'][0]}" + (f" (aliases: {', '.join(r['names'][1:])})" if r["names"][1:] else "")
+                        + "".join(f"\n    found: {f}" for f in r["found"])
                         + "".join(f"\n    evidence: {e}" for e in ev.get(r["names"][0], [])) for k, r in enumerate(rows))
     prompt = f"""You sort answers for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
 Each line below sat in the category's Inbox: an earlier pass was unsure, or no source named it. For each, answer:
@@ -82,7 +99,9 @@ Each line below sat in the category's Inbox: an earlier pass was unsure, or no s
   category spells it. It becomes an alias of that answer.
 - "reject": you are confident it is NOT an answer (wrong kind of thing, out of scope, made up, a duplicate phrase).
 - "unsure": anything else. Prefer unsure over guessing: the owner reads the unsure ones.
-Evidence lines, when present, are harvested source lines naming it; their absence is not proof it is wrong.
+"found" lines say where the line was found (a page listing it, a Wikipedia category, a harvested source line, or a
+model's memory); "evidence" lines are harvested source lines naming it. A page or category listing it shows it is
+real; their absence is not proof it is wrong. {P.RARE_IS_MEMBER}
 {P.scope_block(run.cid)}
 Lines:
 {listing}
@@ -134,14 +153,14 @@ def triage(cid: str, dry: bool) -> str:
 
     # Precision guard on what would become playable, the re-source's two-stage gate: a first sample below 90% sends
     # its flagged names back to the Inbox and a second sample of the rest decides; a second fail accepts nothing.
-    # (The Haiku reviewer is weaker than the sorter: its flags hold back single names, not the whole batch alone.)
+    # (The reviewer runs on Sonnet with each line's evidence: on Haiku with bare names it failed real obscure answers.)
     note = ""
     acc = by["accept"]
 
     def review(pool: list[dict]) -> tuple[int, int, set[str], list[str], set[str]]:
         pick = spread(pool)
         sample = [{"name": r["names"][0], "aliases": r["names"][1:], "tier": PI.HEADINGS[r["tier"]]} for r in pick]
-        rv = P.review_answers(run, sample, "inbox-triage")
+        rv = P.review_answers(run, sample, "inbox-triage", model="sonnet", found={r["names"][0]: r["found"] for r in pick})
         bad = {n for n, v in rv.items() if not v["member"]}
         return (sum(v["member"] for v in rv.values()), len(sample), bad, [f"{n} ({rv[n]['why']})" for n in bad],
                 {x["name"] for x in sample})
