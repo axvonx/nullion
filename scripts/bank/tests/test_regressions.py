@@ -581,7 +581,7 @@ class MissesTriage(unittest.TestCase):
         """2026-12-06: a scraped item "P ||NP" went to the Inbox as an alias as typed; bankedit refused the '|' and the
         whole run stopped after 6 of 16 categories. The judged name (never '|', the judge validates it) still goes in."""
         import misses as MS  # pyright: ignore[reportMissingImports]
-        verdict = [{"guess": "P ||NP", "member": True, "name": "P parallel-NP", "tier": "race", "why": "test"}]
+        verdict = [{"guess": "P ||NP", "member": True, "unsure": False, "name": "P parallel-NP", "tier": "race", "why": "test"}]
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdict), mock.patch.object(MS.BE, "REPO", sb.root), \
                 mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
@@ -594,8 +594,8 @@ class MissesTriage(unittest.TestCase):
         judged as "Planted clique problem", passed (only the judged name was rechecked) and clashed in bankedit."""
         import misses as MS  # pyright: ignore[reportMissingImports]
         guesses = [("Planted clique", 1), ("planted clique", 1)]
-        verdicts = [{"guess": "Planted clique", "member": True, "name": "Planted Clique conjecture", "tier": "race", "why": "t"},
-                    {"guess": "planted clique", "member": True, "name": "Planted clique problem", "tier": "race", "why": "t"}]
+        verdicts = [{"guess": "Planted clique", "member": True, "unsure": False, "name": "Planted Clique conjecture", "tier": "race", "why": "t"},
+                    {"guess": "planted clique", "member": True, "unsure": False, "name": "Planted clique problem", "tier": "race", "why": "t"}]
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdicts), mock.patch.object(MS.BE, "REPO", sb.root), \
                 mock.patch.object(MS.BE, "RUNS", sb.root / "runs"), mock.patch.object(MS.BE, "reindex", lambda: None):
@@ -2121,7 +2121,7 @@ class InboxProvenance(unittest.TestCase):
             self.assertEqual(json.loads(out[f]), {"Swifter": EV})
 
     def test_misses_triage_records_each_guess_and_refuses_none(self):
-        verdict = [{"guess": "nu", "member": True, "name": "Nu", "tier": "race", "why": "t"}]
+        verdict = [{"guess": "nu", "member": True, "unsure": False, "name": "Nu", "tier": "race", "why": "t"}]
         with Sandbox() as sb, mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdict):
             with self.assertRaisesRegex(ValueError, "no record"):
@@ -2132,8 +2132,8 @@ class InboxProvenance(unittest.TestCase):
     def test_authority_finds_sidecar_carries_page_urls_into_the_inbox(self):
         page = {"url": "https://example.org/ant", "ok": True, "new": ['"Smurf Suite"', "Nosey Smurf"], "new_total": 2}
         page2 = {"url": "https://example.org/gchq", "ok": True, "new": ["Smurf Suite"], "new_total": 1}
-        verdicts = [{"guess": "Nosey Smurf", "member": True, "name": "Nosey Smurf", "tier": "race", "why": "t"},
-                    {"guess": "Smurf Suite", "member": True, "name": "Smurf Suite", "tier": "heisenbug", "why": "t"}]
+        verdicts = [{"guess": "Nosey Smurf", "member": True, "unsure": False, "name": "Nosey Smurf", "tier": "race", "why": "t"},
+                    {"guess": "Smurf Suite", "member": True, "unsure": False, "name": "Smurf Suite", "tier": "heisenbug", "why": "t"}]
         with Sandbox() as sb, mock.patch.object(AF, "D", sb.root / "discovery"), \
                 mock.patch.object(AF.misses, "bank_file", lambda cid: sb.bank), mock.patch.object(MS, "bank_file", lambda cid: sb.bank), \
                 mock.patch.object(MS, "judge", lambda *a, **k: verdicts), mock.patch("builtins.print"):
@@ -2877,3 +2877,25 @@ class VerdictKeys(unittest.TestCase):
         v = {"member": True, "tier_ok": True, "why": "x"}
         with self.assertRaises(ValueError):
             P.verdicts_by_name({"abarth": v}, [".aarp"])
+
+
+class JudgeUnsure(unittest.TestCase):
+    """2026-12-07: the guess judge rejected what it did not recognise ("false ... when unsure"); an unsure verdict
+    now reaches the Inbox for inbox-triage's evidence-aware guard."""
+
+    def test_unsure_goes_to_the_inbox(self):
+        with tempfile.TemporaryDirectory() as d:
+            bank = pathlib.Path(d) / "c.md"
+            src = (ROOT / "bank").glob("*/sigint-codename.md").__next__().read_text()
+            bank.write_text(src)
+            v = [{"guess": "Zorbulon", "member": False, "unsure": True, "name": "Zorbulon", "tier": "heisenbug", "why": "t"},
+                 {"guess": "Sign in", "member": False, "unsure": False, "name": "Sign in", "why": "page text"}]
+            written = {}
+            with mock.patch.object(MS, "judge", return_value=v), mock.patch.object(MS, "bank_file", return_value=bank), \
+                    mock.patch.object(MS.BE, "write_bank", side_effect=lambda b, **k: written.update(b=b.render())):
+                rep, n, _ = MS.triage("sigint-codename", "p", [("Zorbulon", 1), ("Sign in", 1)], False,
+                                      pathlib.Path(d) / "log", evidence={"Zorbulon": [PV.record("https://e.org", "t")],
+                                                                          "Sign in": [PV.record("https://e.org", "t")]})
+        self.assertEqual(n, 1)
+        self.assertIn("Zorbulon", written["b"].split("## Inbox", 1)[1])
+        self.assertTrue(any("(judge unsure)" in r for r in rep))
