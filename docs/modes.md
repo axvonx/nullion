@@ -2,6 +2,13 @@
 
 Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature reference lives here).
 
+## Words for a play-through (owner, 2026-12-07)
+
+A play-through of any mode is a **stack**: you unwind it ("Unwinding a new stack", "Back to today's stack"). Buttons
+and copy name the mode's own unit: a **day** (Daily), a **run** (Endless), a **stroll** (the Nulland Void). One prompt
+is a **round**. Ending a run early is to **abort** it. "Dive" is flavour only ("click what you see while you dive",
+Fast-dive), never the noun for a play-through.
+
 ## Stack modes (`src/core/modes.ts`)
 
 `MODE_RULES: Record<StackMode, ModeRules>` (`rulesFor(mode)`) holds everything a mode decides: layer stack and max depth, prompt source (the day's 7 vs a pool) and how a pool draws (`pool`, `src/core/pool-draw.ts`), hearts (`hearts`, null for Daily) and the frames an answer pushes (`framesFor`), the watchdog, whether it persists the daily save / counts stats / shows the next-day countdown, whether a run is saved (`persistsRun`), round slots vs hearts, end-card headline, summary line, backtrace heading and chip, share title and glyph style (row or tally), world geometry (per-frame height, last-layer px), kernel-rain layer, unlisted crossing effect, sound-bed layer, realm nav, forced scroll mode, and scroll steps. `layersFor`, `maxDepthFor`, `layerIndexAt`, `layerAt`, `layerById` and `ANSWER_MS` also live there (`layers.ts` is layer data only). Never compare mode strings in callers: add a rule. Strings are compared only where they are identity (the `?endless=` param in `main.ts` and the debug inspector's Stack mode, `StackChoice` in `src/debug/menu.ts`).
