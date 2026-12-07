@@ -10,6 +10,9 @@ import { InvalidRecord, type Codec, type Store } from '../storage';
 /** Most distinct misses kept; past it the oldest go (a log, not a record). */
 export const MAX_MISSES = 5000;
 
+/** Where a log lives: play's (`misses`), or the debug prompt desk's own (`desk.misses`), kept apart on purpose. */
+export type MissLog = 'misses' | 'desk.misses';
+
 export interface Miss {
   /** The prompt's question id (the bank category). */
   q: string;
@@ -37,16 +40,16 @@ const MISSES_CODEC: Codec<Miss[]> = {
 };
 
 /** The log. Unavailable storage is an empty log; a log that is there but unreadable is quarantined and reported. */
-export function loadMisses(store: Store): MissesLoad {
-  const r = store.record('misses', MISSES_CODEC, { callerReports: true }).read();
+export function loadMisses(store: Store, log: MissLog = 'misses'): MissesLoad {
+  const r = store.record(log, MISSES_CODEC, { callerReports: true }).read();
   return r.kind === 'ok' ? { kind: 'ok', misses: r.value } : r.kind === 'none' ? { kind: 'ok', misses: [] } : r;
 }
 
 /** Add a rejected guess (counted if this prompt already has it). Storage trouble just means it isn't kept. An
  *  unreadable log is quarantined here and the app's notice says so; this miss starts a fresh one. */
-export function recordMiss(store: Store, miss: { q: string; prompt: string; guess: string; at: number }): void {
+export function recordMiss(store: Store, miss: { q: string; prompt: string; guess: string; at: number }, log: MissLog = 'misses'): void {
   if (!normalize(miss.guess)) return;
-  const rec = store.record('misses', MISSES_CODEC);
+  const rec = store.record(log, MISSES_CODEC);
   const got = rec.read();
   const misses = got.kind === 'ok' ? got.value : [];
   const key = normalize(miss.guess);
@@ -61,18 +64,18 @@ export function recordMiss(store: Store, miss: { q: string; prompt: string; gues
   rec.write(misses);
 }
 
-export function clearMisses(store: Store): void {
-  store.record('misses', MISSES_CODEC).remove();
+export function clearMisses(store: Store, log: MissLog = 'misses'): void {
+  store.record(log, MISSES_CODEC).remove();
 }
 
 /**
  * The log as Markdown for `scripts/bank/misses.py`: one `## <question id> · <prompt>` section per prompt, then
  * `- <guess> · ×<n>` lines, most-guessed first.
  */
-export function missesMarkdown(misses: readonly Miss[], copiedAt: Date): string {
+export function missesMarkdown(misses: readonly Miss[], copiedAt: Date, title = 'nullion missed guesses'): string {
   const byQ = new Map<string, Miss[]>();
   for (const m of misses) byQ.set(m.q, [...(byQ.get(m.q) ?? []), m]);
-  const out = [`# nullion missed guesses (copied ${copiedAt.toISOString().slice(0, 10)})`, ''];
+  const out = [`# ${title} (copied ${copiedAt.toISOString().slice(0, 10)})`, ''];
   for (const [q, ms] of [...byQ].sort((a, b) => a[0].localeCompare(b[0]))) {
     out.push(`## ${q} · ${ms[0]!.prompt}`);
     for (const m of [...ms].sort((a, b) => b.n - a.n || a.guess.localeCompare(b.guess))) out.push(`- ${m.guess} · ×${m.n}`);

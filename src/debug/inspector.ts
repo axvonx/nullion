@@ -32,6 +32,8 @@ interface View {
 export interface InspectorOpts {
   status(): string;
   copy(text: string, what: string): void;
+  /** An action entry shown as a wide button pinned under the body, always visible while open (the prompt desk). */
+  footer?: string;
 }
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] {
@@ -82,6 +84,15 @@ export function mountInspector(reg: Registry, opts: InspectorOpts) {
   const tabs = el('nav', 'dbg-tabs');
   const body = el('div', 'dbg-body');
   panel.append(head, pinRow, searchWrap, tabs, body);
+  if (opts.footer) {
+    const id = opts.footer;
+    const e = reg.get(id);
+    enforce(e.kind === 'action', `debug: footer '${id}' must be an action`);
+    const wide = el('button', 'dbg-desk-btn', e.label);
+    wide.type = 'button';
+    wide.addEventListener('click', () => reg.run(id));
+    panel.append(wide);
+  }
   document.body.append(floating, toggle, panel);
 
   let query = '';

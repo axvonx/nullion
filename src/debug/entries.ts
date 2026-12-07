@@ -18,6 +18,8 @@ import type { Entry } from './registry';
 export interface InspectorUi {
   close(): void;
   copy(text: string, what: string): void;
+  /** Open the prompt desk (desk.ts). */
+  openDesk(): void;
 }
 
 const STACK_CHOICES: Record<StackChoice, string> = { off: 'Daily', endless: 'Endless', 'true-endless': 'True Endless' };
@@ -291,6 +293,14 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
     return g.rounds.flatMap((r) => r.rejected.map((guess) => ({ question: r.question.id, guess })));
   };
   const data: Entry[] = [
+    {
+      id: 'data.desk',
+      group: 'Data',
+      label: 'Prompt desk: any prompt, no clock',
+      kind: 'action',
+      keywords: 'desk lookup answer test check prompt random score tier inbox',
+      run: () => ui.openDesk(),
+    },
     {
       id: 'data.link',
       group: 'Data',

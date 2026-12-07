@@ -26,6 +26,17 @@ screenshots of the old surfaces and the B × D hybrid prototypes, is in `.lavish
 - **`src/debug/menu.ts`**: mounts it all (and the debug-only player icon and menu). `DebugHooks` is what `main.ts`
   hands over, including `stackMode()` / `setStackMode()` for Daily / Endless / True Endless.
 
+- **`src/debug/desk.ts` + `desk-core.ts` (`desk-core.test.ts`) + `desk.css`**: the prompt desk (owner, 2026-12-07),
+  for probing prompts with no clock. The wide button pinned under the inspector's body (the `data.desk` entry,
+  passed as `footer` to `mountInspector`) opens it. Pick any approved prompt (search, or Random: drawn evenly from
+  the pool), type answers: each is judged by the answer set play uses (Run → Answer set), so it shows the tier, the
+  frames and whether play would ask to confirm. A rejected guess is looked up in this prompt's Inbox and, as an exact
+  hit, in every other category (drafts and retired too), so it says *unplayed*, *elsewhere* or *nowhere*. Scope
+  reveals the `>` line, hidden at first for a cold read. Rejected guesses go to the desk's own log (`desk.misses`,
+  Copy log gives the same Markdown as play's export), never play's: desk misses are coverage evidence, play misses
+  are how prompts read. Nothing on the desk touches the day, the save or the Field Manual. No bank edits from here:
+  findings go to GitHub issues (label `blind-spot`).
+
 ## Use
 
 - **Open:** the 🐞 (bottom-right) or the `` ` `` key. **Search:** `/`; Enter runs (or flips) the first result; Esc

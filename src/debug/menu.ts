@@ -21,6 +21,7 @@ import { makeDemos } from './demos';
 import { DEFAULT_PINS, debugEntries, playFinale, statusLine } from './entries';
 import { scrollFinale } from './scroll-finale';
 import { mountInspector } from './inspector';
+import { mountDesk, type DeskView } from './desk';
 import { Registry } from './registry';
 
 /** The stack mode the debug build is playing: identity strings, as `?endless=` names them (see main.ts). */
@@ -49,12 +50,24 @@ export function mountDebugMenu(h: DebugHooks) {
 
   const demos = makeDemos(h);
   const reg = new Registry();
+  // The prompt desk judges with the answer set play uses (Run → Answer set), mounted the first time it opens.
+  let desk: { view: DeskView; set: string } | undefined;
   const ui = {
     close: () => inspector.close(),
     copy: (text: string, what: string) => copy(h, text, what),
+    openDesk: () => {
+      const id = settings.get().answerSet;
+      const source = h.sets[id];
+      enforce(source, `debug: no answer set ${id}`);
+      if (desk?.set !== id) {
+        desk?.view.close();
+        desk = { view: mountDesk(source, ui.copy), set: id };
+      }
+      desk.view.open();
+    },
   };
   reg.add(...debugEntries(h, demos, ui)).seal(DEFAULT_PINS);
-  const inspector = mountInspector(reg, { status: () => statusLine(h), copy: ui.copy });
+  const inspector = mountInspector(reg, { status: () => statusLine(h), copy: ui.copy, footer: 'data.desk' });
 
   // Scrolling to the bottom of Endless in scroll-only mode plays the finale (toggle in Events; scroll-finale.ts).
   scrollFinale.watch({

@@ -195,6 +195,10 @@ revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, a
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
 
+- Prompt desk (2026-12-07, debug build): open the 🐞, press the wide **Prompt desk** button at its foot. Search or
+  Random, type answers with no clock; each says its tier and frames, or, when rejected, whether it sits in an Inbox,
+  in another category, or nowhere. Copy log hands the desk's misses to Claude, like play's export. Does it work the
+  way you pictured, and is anything missing?
 - Endless's depth draw (2026-12-06): play a run or two. Do the first prompts feel easy enough, does each stretch's
   topic read as the stack's (everyday computing at the surface, OS internals in the kernel), and is 55% home too
   much or too little (`ENDLESS_POOL.homeShare`)?

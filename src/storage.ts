@@ -35,6 +35,7 @@ export const KEY_NAMES = [
   'registry',
   'scrollFinale',
   'playerMode',
+  'desk.misses',
 ] as const;
 type AnyName = (typeof KEY_NAMES)[number];
 export type KeyName = Exclude<AnyName, `${string}.*`>;
