@@ -148,7 +148,10 @@ export class Reveal {
     if (lk) {
       // Always step quipProvider so run telemetry stays in sync even when the bank entry has its own note.
       const dynamic = this.host.quipProvider?.(round, r, lk.entry.tier);
-      const custom = lk.entry.note ?? dynamic;
+      // A bank note is a pick's story: only the owner's picks (Bit Flip, Works on my machine) show it. A note left on
+      // an answer whose tier has since moved falls back to the dynamic quip.
+      const pick = lk.entry.tier === 'bitflip' || lk.entry.tier === 'womm';
+      const custom = (pick ? lk.entry.note : undefined) ?? dynamic;
       this.showTier(lk.entry.tier, lk.entry.name, lk.pushed, custom);
     } else {
       this.showTimeout(this.host.quipProvider?.(round, r, 'timeout'));

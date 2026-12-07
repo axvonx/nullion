@@ -1415,6 +1415,30 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
     expect(h.$('[data-el="rvName"]').textContent).toBe('Time’s up');
   });
 
+  it('shows a bank note only on a Bit Flip or Works-on-my-machine reveal, else the dynamic quip', () => {
+    const h = setup();
+    h.hud.quipProvider = () => 'Dynamic quip.';
+    const playAs = (tier: string) => {
+      h.toAnswering();
+      const entry = SET.entries(h.game.current()!.question.id).find((e) => e.tier === tier)!;
+      expect(entry, `round has a ${tier} answer`).toBeDefined();
+      const mutable = entry as { note?: string };
+      const before = mutable.note;
+      mutable.note = 'Bank note.';
+      try {
+        h.submit(entry.name);
+        expect(h.revealUp()).toBe(true);
+        return h.$('[data-el="rvLine"]').textContent;
+      } finally {
+        if (before === undefined) delete mutable.note;
+        else mutable.note = before;
+      }
+    };
+    expect(playAs('npe')).toBe('Dynamic quip.');
+    h.unwind();
+    expect(playAs('bitflip')).toBe('Bank note.');
+  });
+
   it('preserves a restored buzzer draft when Hud.setGame switches from a finished game into an answering game', () => {
     const h = setup();
     // Put HUD into a disabled-input state (`between`).
