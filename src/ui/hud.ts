@@ -1,7 +1,7 @@
 import { TIER_BLURBS } from './tier-blurbs';
 import { jiggleClock, jiggleReach, jiggleSlow } from '../render/reaction-fx';
 import { VERSION_LABEL } from '../version';
-import { ALL_LAYER_IDS, PROMPTS_PER_DAY, TRUE_ENDLESS_LAYERS, type LayerId } from '../core/layers';
+import { PROMPTS_PER_DAY, TRUE_ENDLESS_LAYERS, byLayer } from '../core/layers';
 import { layerAt, rulesFor } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import { ANSWER_MS } from '../core/modes';
@@ -80,7 +80,7 @@ function answerPlaceholder(): string {
 }
 
 /** What each layer is (`LAYER_ART[id].blurb`), for the stack's tooltips. */
-const LAYER_BLURBS = Object.fromEntries(ALL_LAYER_IDS.map((id) => [id, LAYER_ART[id].blurb])) as Record<LayerId, string>;
+const LAYER_BLURBS = byLayer((id) => LAYER_ART[id].blurb);
 
 /** How long an info notice stays before it fades (errors stay until closed). */
 const NOTICE_INFO_MS = 6000;

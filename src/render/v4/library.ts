@@ -1,5 +1,5 @@
 import { enforce } from '../../core/enforce';
-import type { LayerId } from '../../core/layers';
+import { byLayer, type LayerId } from '../../core/layers';
 import { checkLibrary, type EntityDef } from './kit';
 import type { Library } from './place';
 import type { TopicTag } from './topics';
@@ -47,8 +47,7 @@ export interface LayerSpec {
  * Borrowed copies never keep `floor` (the donor's floor line is its own) and take the donor's tags only if it set them.
  */
 export function buildLibraries(specs: Record<LayerId, LayerSpec>, layerTags: Record<LayerId, readonly TopicTag[]>): Record<LayerId, Library> {
-  const out = {} as Record<LayerId, Library>;
-  for (const id of Object.keys(specs) as LayerId[]) {
+  return byLayer((id) => {
     const spec = specs[id];
     const defaults = layerTags[id];
     enforce(defaults.length > 0, `v4: layer ${id} has no default topic tags`);
@@ -89,7 +88,7 @@ export function buildLibraries(specs: Record<LayerId, LayerSpec>, layerTags: Rec
       (floorIds.length > 0) === (spec.floorOffset !== undefined),
       `v4: layer ${id} ${floorIds.length ? 'has floor props but no floorOffset' : 'sets floorOffset but has no floor props'}`,
     );
-    out[id] = {
+    return {
       near,
       anchors,
       density: spec.density,
@@ -97,6 +96,5 @@ export function buildLibraries(specs: Record<LayerId, LayerSpec>, layerTags: Rec
       far: spec.far,
       ...(spec.floorOffset !== undefined ? { floor: { offset: spec.floorOffset, ids: new Set(floorIds) } } : {}),
     };
-  }
-  return out;
+  });
 }

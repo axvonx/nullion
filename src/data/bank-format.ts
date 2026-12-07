@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
+import { TIERS, TIER_IDS, isTierId, type TierId } from '../core/tiers';
 
 /**
  * The answer bank's file format: one Markdown file per category, bank/<domain>/<id>.md (bank/reports/ holds
@@ -39,7 +39,9 @@ export interface BankEntry {
   aliases: string[];
   tier: TierId;
   note?: string;
-  /** Accepted by the pipeline and not yet confirmed by a person. */
+  /** Accepted by the pipeline and not yet confirmed by a person. A review label for the bank's curator only: an
+   *  (auto) answer plays its full tier and players are never told (decided 2026-11-26: the cap made deep cuts like
+   *  MACRO-11 pay 3 frames instead of 8). */
   auto?: true;
 }
 
@@ -67,15 +69,6 @@ const HEADER_RE = /^id: (\S+) · domain: (\S+) · status: (\S+)$/;
 const STRIP_RE = /^[a-z0-9]+(?:[ -][a-z0-9]+)*$/;
 const SUGGESTED_RE = /^(.*?)\s+\(suggested: ([a-z-]+)\)$/;
 const AUTO_RE = /^(.*?)\s+\(auto\)$/;
-
-/**
- * The tier an entry plays at. Unconfirmed (auto) answers play their full tier, and players are never told
- * an answer is unconfirmed (decided 2026-11-26: the cap made deep cuts like MACRO-11 pay 3 frames instead
- * of 8). "(auto)" is a review label for the bank's curator only.
- */
-export function playTier(e: BankEntry): TierId {
-  return e.tier;
-}
 
 function splitNames(text: string, where: string): { name: string; aliases: string[] } {
   const parts = text.split(' | ').map((p) => p.trim());
@@ -158,8 +151,8 @@ export function parseBankFile(path: string, text: string): BankCategory {
         let names = body;
         if (sm) {
           const s = sm[2]!;
-          enforce((TIER_IDS as readonly string[]).includes(s), `${where}: unknown suggested tier "${s}"`);
-          suggested = s as TierId;
+          enforce(isTierId(s), `${where}: unknown suggested tier "${s}"`);
+          suggested = s;
           names = sm[1]!;
         }
         const n = splitNames(names, where);

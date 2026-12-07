@@ -3,7 +3,7 @@ import { buildAnswerSet } from '../core/answers';
 import { deepAnswersNamed, safeHint } from './hint';
 import HINTS_JSON_RAW from '../../bank/hints.json';
 import { BANK_INDEX, BANK_QUESTIONS, bankHintFor, hintIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
-import { formatBankFile, parseBankFile, playTier, type BankCategory } from './bank-format';
+import { formatBankFile, parseBankFile, type BankCategory } from './bank-format';
 
 const HINTS_JSON = HINTS_JSON_RAW as Record<string, string | null>;
 
@@ -151,7 +151,6 @@ describe('bank file grammar', () => {
       ['ERESOURCE', ['executive resource'], 'heisenbug', true],
       ['fissile lock', [], 'heisenbug', undefined],
     ]);
-    expect(c.entries.map(playTier)).toEqual(['off-by-one', 'heisenbug', 'heisenbug']);
     expect(() => parse('## Bit Flip\n- b (auto)\n')).toThrow(/picked by a person/);
     expect(() => parse('## Inbox\n- b (auto)\n')).not.toThrow(); // inbox lines take names literally
   });

@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { parseBankFile, parseIndex, playTier, type BankCategory, type IndexRow } from './bank-format';
+import { parseBankFile, parseIndex, type BankCategory, type IndexRow } from './bank-format';
 import type { Question, Term } from '../core/answers';
 import type { Topic } from '../core/topics';
 import indexText from '../../bank/index.md?raw';
@@ -133,7 +133,7 @@ export function categoryTerms(c: BankCategory): Term[] {
   return c.entries.map((e) => ({
     name: e.name,
     ...(e.aliases.length ? { aliases: e.aliases } : {}),
-    tags: { [c.id]: playTier(e) },
+    tags: { [c.id]: e.tier },
     ...(e.note ? { note: e.note } : {}),
   }));
 }

@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { ALL_LAYER_IDS, type LayerId } from '../core/layers';
+import { ALL_LAYER_IDS, byLayer, type LayerId } from '../core/layers';
 import { layersFor } from '../core/modes';
 import { look } from '../looks';
 import { offscreen, vis, type Art, type Band } from './art-common';
@@ -265,10 +265,7 @@ function entities(ctx: Ctx, b: Band, id: LayerId) {
 // ---------------------------------------------------------------------------------------------
 // Layers: each paints its own background in its module (src/layers/<layer-id>.ts), calling back to place its props.
 
-export const LAYER_ART_V4: Record<LayerId, Art> = {} as Record<LayerId, Art>;
-for (const id of ALL_LAYER_IDS) {
-  LAYER_ART_V4[id] = (ctx, b) => {
-    use(id, b);
-    LAYER_ART[id].background(ctx, b, { T, entities: () => entities(ctx, b, id) });
-  };
-}
+export const LAYER_ART_V4: Record<LayerId, Art> = byLayer((id) => (ctx, b) => {
+  use(id, b);
+  LAYER_ART[id].background(ctx, b, { T, entities: () => entities(ctx, b, id) });
+});

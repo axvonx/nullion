@@ -5,7 +5,7 @@ import { PROMPTS_PER_DAY, type StackMode } from '../core/layers';
 import { rulesFor, type ModeRules } from '../core/modes';
 import { drawPooled, poolFields } from '../core/pool-draw';
 import { isNonCanonical, normalize, type CategoryEntry } from '../core/match';
-import { TIER_IDS, type TierId } from '../core/tiers';
+import { isTierId, type TierId } from '../core/tiers';
 import { text } from '../text';
 import type { Question } from '../core/answers';
 
@@ -72,11 +72,7 @@ export interface GameSnapshot {
     timedOut: boolean;
     missed?: boolean;
   }[];
-  phase:
-    | { kind: 'reading'; round: number; until: number }
-    | { kind: 'answering'; round: number; until: number | null }
-    | { kind: 'between'; round: number }
-    | { kind: 'done' };
+  phase: Exclude<Phase, { kind: 'ready' }>;
 }
 
 /** A save that cannot be restored (corrupt, wrong shape, or from different questions). Expected input failure, not a bug. */
@@ -456,9 +452,9 @@ export class Game {
           if (typeof x !== 'string') return bad(`round ${i}: an answer is not a name`);
           return findAnswer(this.set, qid, x, guess) ?? bad(`round ${i}: unknown answer ${JSON.stringify(x)}`);
         }
-        if (!isObj(x) || typeof x.name !== 'string' || !(TIER_IDS as readonly unknown[]).includes(x.tier))
+        if (!isObj(x) || typeof x.name !== 'string' || !isTierId(x.tier))
           return bad(`round ${i}: malformed answer ${JSON.stringify(x)}`);
-        return savedAnswer(this.set, qid, { name: x.name, tier: x.tier as TierId }, guess);
+        return savedAnswer(this.set, qid, { name: x.name, tier: x.tier }, guess);
       };
       if (!Array.isArray(sr.extra) || !isStrs(sr.rejected)) return bad(`round ${i}: extra/rejected must be lists`);
       if (typeof sr.timedOut !== 'boolean') return bad(`round ${i}: timedOut must be a boolean`);

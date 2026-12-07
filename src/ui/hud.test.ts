@@ -2,7 +2,7 @@
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
-import { TIERS, TIER_IDS } from '../core/tiers';
+import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
 import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
@@ -51,7 +51,7 @@ class FakeScene {
   vignette: boolean[] = [];
   holds: boolean[] = [];
   unstickCalls: (boolean | undefined)[] = [];
-  dives: { to: number; tier: string; frames: number }[] = [];
+  dives: { to: number; tier: TierId; frames: number }[] = [];
   introDives = 0;
   rejectNudges = 0;
   lowTimes: boolean[] = [];
@@ -101,7 +101,7 @@ class FakeScene {
   setWorldWarp(warp: unknown) {
     this.worldWarped.push(warp !== null);
   }
-  diveTo(to: number, tier: string, frames: number, _react?: boolean, onLand?: () => void) {
+  diveTo(to: number, tier: TierId, frames: number, _react?: boolean, onLand?: () => void) {
     this.dives.push({ to, tier, frames });
     this.displayDepth = to;
     onLand?.();
@@ -138,7 +138,7 @@ function setup(opts: Partial<{ unlimited: boolean; autocorrect: 'confirm' | 'aut
     $<HTMLFormElement>('form').dispatchEvent(new Event('submit', { cancelable: true }));
     step();
   };
-  const answerFor = (tier?: string) => {
+  const answerFor = (tier?: TierId) => {
     const entries = SET.entries(game.current()!.question.id);
     return (entries.find((e) => !tier || e.tier === tier) ?? entries[0]!).name;
   };
@@ -1418,7 +1418,7 @@ describe('UI focus, watchdog & quip telemetry regressions', () => {
   it('shows a bank note only on a Bit Flip or Works-on-my-machine reveal, else the dynamic quip', () => {
     const h = setup();
     h.hud.quipProvider = () => 'Dynamic quip.';
-    const playAs = (tier: string) => {
+    const playAs = (tier: TierId) => {
       h.toAnswering();
       const entry = SET.entries(h.game.current()!.question.id).find((e) => e.tier === tier)!;
       expect(entry, `round has a ${tier} answer`).toBeDefined();

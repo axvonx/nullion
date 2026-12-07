@@ -30,10 +30,21 @@ const TIER_LIST: readonly Tier[] = [
   { id: 'bitflip', wiki: 'https://en.wikipedia.org/wiki/Soft_error', name: 'Bit Flip', frames: 13, glyph: '⚡', pick: true },
 ];
 
-export const TIERS: Readonly<Record<TierId, Tier>> = Object.fromEntries(TIER_LIST.map((t) => [t.id, t])) as Record<
-  TierId,
-  Tier
->;
+/** A record with one value per tier, built from `fn`: complete by construction (the only cast to one). */
+export function byTier<T>(fn: (id: TierId) => T): Record<TierId, T> {
+  return Object.fromEntries(TIER_IDS.map((id) => [id, fn(id)])) as Record<TierId, T>;
+}
+
+export const TIERS: Readonly<Record<TierId, Tier>> = byTier((id) => {
+  const t = TIER_LIST.find((x) => x.id === id);
+  enforce(t, `TIER_LIST has no ${id}`);
+  return t;
+});
+
+/** Whether a value (parsed from a save or a bank file) names a tier. */
+export function isTierId(x: unknown): x is TierId {
+  return (TIER_IDS as readonly unknown[]).includes(x);
+}
 
 /** Each tier's colour: the one table (the scene, the finale, the icons; style.css's --t-* must match, a test checks). */
 export const TIER_INK: Readonly<Record<TierId, string>> = {

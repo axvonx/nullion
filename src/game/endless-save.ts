@@ -1,7 +1,7 @@
 import { enforce } from '../core/enforce';
 import type { StackMode } from '../core/layers';
 import { rulesFor } from '../core/modes';
-import { TIER_IDS, type TierId } from '../core/tiers';
+import { isTierId, type TierId } from '../core/tiers';
 import { ANY, InvalidRecord, type Codec, type Store } from '../storage';
 import { InvalidSaveError, type Game } from './game';
 
@@ -54,7 +54,7 @@ const RUNS_CODEC: Codec<RunsFile> = {
       if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return bad('a bad run');
       if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return bad('a bad run');
       if ('a' in r && r.a !== true) return bad('a bad run');
-      for (const [k, n] of Object.entries(r.t)) if (!(TIER_IDS as readonly string[]).includes(k) || !count(n) || n === 0) return bad('a bad run');
+      for (const [k, n] of Object.entries(r.t)) if (!isTierId(k) || !count(n) || n === 0) return bad('a bad run');
     }
     return j as RunsFile;
   },

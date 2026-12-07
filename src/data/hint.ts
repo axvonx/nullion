@@ -1,6 +1,6 @@
 import { normalize } from '../core/match';
 import type { TierId } from '../core/tiers';
-import { playTier, type BankEntry } from './bank-format';
+import type { BankEntry } from './bank-format';
 
 /**
  * The hint after two misses is the category's Accepts line, whose examples in brackets were written to scope the
@@ -28,7 +28,7 @@ export function deepAnswersNamed(text: string, entries: readonly BankEntry[]): B
   for (const m of text.matchAll(LIST_RE)) {
     for (const item of m[1]!.split(',')) {
       const e = byKey.get(normalize(item));
-      if (e && !HINT_TIERS.has(playTier(e))) out.push(e);
+      if (e && !HINT_TIERS.has(e.tier)) out.push(e);
     }
   }
   return out;
@@ -40,7 +40,7 @@ export function safeHint(accepts: string, entries: readonly BankEntry[]): string
   return accepts.replace(/ ?\(([^()]*)\)/g, (all, list: string) => {
     const items = list.split(',').map((x) => x.trim()).filter((item) => {
       const e = byKey.get(normalize(item));
-      return !e || HINT_TIERS.has(playTier(e));
+      return !e || HINT_TIERS.has(e.tier);
     });
     if (items.length === list.split(',').length) return all;
     return items.length ? `${all.startsWith(' ') ? ' ' : ''}(${items.join(', ')})` : '';

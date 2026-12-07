@@ -1,5 +1,5 @@
 import { enforce } from '../core/enforce';
-import { TIER_IDS, type TierId } from '../core/tiers';
+import { byTier, type TierId } from '../core/tiers';
 import { InvalidRecord, type Codec, type Store } from '../storage';
 import type { RunResult } from './endless-save';
 import type { DayResult } from './stats';
@@ -164,7 +164,7 @@ export function saveOpened(store: Store, opened: ReadonlySet<string>): boolean {
 
 /** Earned achievements per tier, and how many each tier has in all (the menu's rarity tally). */
 export function tierTally(states: readonly AchievementState[]): Record<TierId, { earned: number; total: number }> {
-  const out = Object.fromEntries(TIER_IDS.map((t) => [t, { earned: 0, total: 0 }])) as Record<TierId, { earned: number; total: number }>;
+  const out = byTier(() => ({ earned: 0, total: 0 }));
   for (const s of states) {
     out[s.def.tier].total++;
     if (s.earned) out[s.def.tier].earned++;

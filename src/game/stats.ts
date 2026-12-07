@@ -1,6 +1,6 @@
 import { enforce } from '../core/enforce';
 import { MAX_DEPTH, PROMPTS_PER_DAY } from '../core/layers';
-import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
+import { TIERS, byTier, isTierId, type TierId } from '../core/tiers';
 import { InvalidRecord, type Codec, type Store } from '../storage';
 import type { Game } from './game';
 
@@ -55,7 +55,7 @@ export const STATS_CODEC: Codec<StatsFile> = {
       let sum = 0;
       for (const t of r.t) {
         if (t === null) continue;
-        if (typeof t !== 'string' || !(TIER_IDS as readonly string[]).includes(t)) return bad(`#${k}: unknown tier`);
+        if (!isTierId(t)) return bad(`#${k}: unknown tier`);
         sum += TIERS[t as TierId].frames;
       }
       if (sum !== r.d) return bad(`#${k}: depth does not match tiers`);
@@ -71,7 +71,7 @@ export function computeStats(days: Record<string, DayResult>, today: number): St
   const nums = Object.keys(days)
     .map(Number)
     .sort((a, b) => a - b);
-  const tiers = Object.fromEntries(TIER_IDS.map((t) => [t, 0])) as Record<TierId, number>;
+  const tiers = byTier(() => 0);
   let sum = 0;
   let best = 0;
   for (const n of nums) {

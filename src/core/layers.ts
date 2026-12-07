@@ -152,6 +152,11 @@ for (const d of LAYERS) enforce(STACK_ORDER.includes(d.id), `layers: Daily layer
 /** All unique layer IDs across Daily, Endless, and True Endless modes. */
 export const ALL_LAYER_IDS: readonly LayerId[] = [...STACK_ORDER, ...TRUE_ENDLESS_LAYERS.map((l) => l.id)];
 
+/** A record with one value per layer, built from `fn`: complete by construction (the only cast to one). */
+export function byLayer<T>(fn: (id: LayerId) => T): Record<LayerId, T> {
+  return Object.fromEntries(ALL_LAYER_IDS.map((id) => [id, fn(id)])) as Record<LayerId, T>;
+}
+
 for (const stack of [DAILY_LAYERS, ENDLESS_LAYERS, TRUE_ENDLESS_LAYERS]) {
   for (let i = 1; i < stack.length; i++) {
     enforce(stack[i]!.from > stack[i - 1]!.from, 'layer thresholds must strictly increase');

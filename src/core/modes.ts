@@ -79,9 +79,9 @@ const TRUE_ENDLESS_POOL: PoolRules = { homeShare: 0, stretches: [{ from: 0, home
 
 /** Endless per-prompt watchdog tightens as you descend deeper into the stack. */
 export function endlessAnswerMs(depth: number): number {
-  if (depth < 605) return 30000;
-  if (depth < 1325) return 25000;
-  if (depth < 2030) return 20000;
+  if (depth < endlessFrom('userspace')) return 30000;
+  if (depth < endlessFrom('vmm')) return 25000;
+  if (depth < endlessFrom('microcode')) return 20000;
   return 16000;
 }
 
@@ -130,7 +130,6 @@ export interface ModeRules {
   cardLine(framesLabel: string): string;
   /** First line of the share text. */
   shareTitle(puzzle: number): string;
-  /** Most glyphs the share text carries. */
   /** The share's glyph line: one glyph per round ('row', a day's 7), or a count per tier ('tally', a long run). */
   readonly shareGlyphs: 'row' | 'tally';
   /** The end card's heading over the backtrace. */
